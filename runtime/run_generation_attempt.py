@@ -1,6 +1,7 @@
-﻿import json,urllib.request,urllib.error,time
+﻿import json,os,urllib.request,urllib.error,time
 from pathlib import Path
-base='http://127.0.0.1:8787'
+# 打的是后端 /api/*，端口跟 APP_PORT 一致（默认 8790）；APP_BASE 可覆盖。
+base=os.environ.get('APP_BASE','http://127.0.0.1:8790')
 root=Path(__file__).resolve().parent
 body={"city":"杭州","landmark":"西湖","theme":"西湖春日宋韵游","culture":"宋韵文化与江南园林","festival":"春日","audience":"年轻游客","duration":15,"style":"诗意纪实","voice":"女声","music_mood":"无音乐","shot_count":4,"asset_source":"ai","output_resolution":"720x1280","fps":25,"custom_brief":"必须使用AI生成首帧并进行图生视频，生成有镜头运动的连续视频；不使用音乐。"}
 def call(path,method='POST',data=None):
