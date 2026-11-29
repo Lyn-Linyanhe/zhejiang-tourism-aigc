@@ -171,7 +171,7 @@ python scripts/verify_kb_quotes.py
 python scripts/verify_kb_quotes.py --city 湖州 绍兴
 ```
 
-会联网逐条比对 `evidence_quote` 与来源页面，带页面缓存与退避。当前 535/535 通过。
+会联网逐条比对 `evidence_quote` 与来源页面，带页面缓存与退避。当前 633/633 通过（杭州 163、湖州 108 全部核验）。
 
 ### 文案质量评测
 

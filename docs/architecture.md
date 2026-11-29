@@ -155,7 +155,7 @@ flowchart LR
 }
 ```
 
-**当前规模**：11 城 / 181 实体 / 689 条事实 / 544 条来源记录，其中 535 条有 `evidence_quote` + `source_url`，可由 `scripts/verify_kb_quotes.py` 联网复核。
+**当前规模**：11 城 / 181 实体 / 688 条事实 / 642 条来源记录，其中 633 条有 `evidence_quote` + `source_url`，可由 `scripts/verify_kb_quotes.py` 联网复核。
 
 `fact_records` 与 `facts` 的关系：`facts` 是注入用的正文列表，`fact_records` 是来源记录。一条记录可以只登记核心事实（如西湖 6 条事实只登记 1 条来源），未登记的事实注入时标为「其余仅作背景」。
 

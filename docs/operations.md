@@ -197,7 +197,7 @@ python scripts/verify_kb_quotes.py
 python scripts/verify_kb_quotes.py --city huzhou shaoxing
 ```
 
-脚本带页面缓存与退避重试。当前 **535/535 通过**（544 条记录中 535 条有 `evidence_quote` + `source_url`；其余 9 条在宁波，只有 `text` + `source_url`，没有原文摘录，脚本会跳过）。
+脚本带页面缓存与退避重试。当前 **633/633 通过**（642 条记录中 633 条有 `evidence_quote` + `source_url`；其余 9 条在宁波，只有 `text` + `source_url`，没有原文摘录，脚本会跳过）。
 
 > `--city` 按知识库文件名匹配，**要传拼音**（`huzhou` 不是「湖州」）。传中文会静默跳过、输出 `checked 0 records`。
 

@@ -33,7 +33,7 @@
     "杭州": {
       "file": "hangzhou.json",
       "entities": 46,
-      "facts": 210,
+      "facts": 209,
       "types_covered": [
         "cuisine",
         "festival",
@@ -43,8 +43,8 @@
         "scenic"
       ],
       "scenario_tags_total": 192,
-      "status": "完整样板：46 实体覆盖景区/非遗/美食/节庆/传说/名人六类，全部 46 个实体均有逐条 fact_records（共 65 条）。来源分两档：中国非遗网 3 项 + 景区官网/政府站 4 项标待核许可；其余 39 项为维基百科，标 CC BY-SA 4.0。全部 65 条引文已通过 verify_kb_quotes.py 联网逐条核验。注意：每个实体只登记了核心事实（如西湖 6 条事实登记 1 条），未登记的事实注入时标为“其余仅作背景”。",
-      "fact_records": 65,
+      "status": "完整样板：46 实体覆盖景区/非遗/美食/节庆/传说/名人六类，163 条 fact_records。杭州 209 条事实中 163 条已绑定来源记录，其余 46 条为维基条目未覆盖的细节（已在实体上标注）。全部引文经 verify_kb_quotes.py 联网核验通过。来源以维基百科为主（CC BY-SA 4.0），另有非遗网与景区官网。",
+      "fact_records": 163,
       "entities_with_records": 46
     },
     "宁波": {
