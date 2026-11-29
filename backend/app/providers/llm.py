@@ -215,7 +215,7 @@ class OpenAICompatibleLLMProvider(LLMProvider):
         max_by_floor = max(1, int(duration // 4))
         auto_shots = min(12, max_by_floor, max(2, round(duration / 5)))
         auto_shots = max(1, auto_shots)
-        shot_count = int(context.get("shot_count") or auto_shots)
+        shot_count = int(context.get("shot_count") or min(auto_shots, duration // 3))
         # 每镜旁白要和它的配音时长对得上：中文配音约每秒 4 字。旁白超出镜头时长时，
         # 渲染器会把成片锁回用户选择的秒数，多出来的部分只能被裁掉。
         budget = plan_narration_budget(duration, shot_count)

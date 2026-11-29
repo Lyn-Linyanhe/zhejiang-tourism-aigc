@@ -43,7 +43,7 @@ def get_catalog(config=settings) -> dict[str, Any]:
         "music_ducking": ["不压低", "轻微", "标准"],
         # 时长是自由输入（5–180 秒），这里给的是常用快捷档，不是可选上限。
         "durations": [15, 30, 60],
-        "duration_range": [5, 180],
+        "duration_range": [6, 180],
         "duration_default": 15,
         "shot_count_range": [2, 12],
         "shot_count_default": 0,

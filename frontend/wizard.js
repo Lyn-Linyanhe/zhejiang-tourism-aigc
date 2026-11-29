@@ -161,6 +161,8 @@ function stepScriptMarkup(task) {
     <label>摘要<textarea class="draft-summary">${escapeHtml(task.summary)}</textarea></label>
     <label>CTA<textarea class="draft-cta">${escapeHtml(task.cta)}</textarea></label>
     <label>完整旁白<textarea class="draft-narration">${escapeHtml(task.narration)}</textarea></label>
+    <label>目标时长（秒）<input type="number" min="6" max="180" step="1" data-input-field="duration" value="${Number(task.input.duration)}" /></label>
+    ${task.audio?.timing_block ? `<p class="error-box" role="alert">${escapeHtml(task.audio.timing_block.message)}</p>` : ""}
     ${scriptSoundMarkup(task)}
     <section class="review-block">
       <div class="review-block-head"><span class="section-index">03 / SHOTS</span><h5>逐镜要念的、要拍的</h5></div>
@@ -175,6 +177,8 @@ function stepPromptMarkup(task) {
     <div class="wizard-head"><span class="section-index">04 / PROMPT</span><h4>审核画面 prompt</h4>
       <p>每镜的完整 prompt 是实际发给生成模型的主要内容；本镜回避会作为负向词一并发送。锚点会被语义验收逐条核对覆盖率。</p></div>
     ${detailGateMarkup(task)}
+    ${task.audio?.storyboard_check?.problems?.length ? `<div class="error-box" role="alert"><strong>分镜仍需修正</strong><ul>${task.audio.storyboard_check.problems.map(issue => `<li>${escapeHtml(issue)}</li>`).join("")}</ul></div>` : ""}
+    ${task.audio?.storyboard_check?.warnings?.length ? `<details><summary>分镜复核提示</summary><ul>${task.audio.storyboard_check.warnings.map(issue => `<li>${escapeHtml(issue)}</li>`).join("")}</ul></details>` : ""}
     ${promptSettingsMarkup(task)}
     <section class="review-block">
       <div class="review-block-head"><span class="section-index">04 / SHOTS</span><h5>逐镜画面规格</h5></div>
@@ -188,26 +192,44 @@ function stepPromptMarkup(task) {
   </section>`;
 }
 
+function renderRevisionPanel(task) {
+  if (task.status !== "completed") return "";
+  if (!task.video_revisions) {
+    return '<p class="muted" role="status">视频修订需要新版服务。请重启本地工作台后刷新页面。</p>';
+  }
+  if (typeof revisionMarkup !== "function") {
+    return '<p class="muted" role="status">视频修订脚本加载失败，请刷新页面重试。</p>';
+  }
+  return revisionMarkup(task);
+}
+
 function stepRenderMarkup(task) {
-  const render = task.render || {};
-  const error = task.error ? `<div class="error-box"><strong>任务失败</strong><p>${escapeHtml(task.error)}</p><button class="text-button" data-retry="${escapeHtml(task.id)}">从脚本阶段重试</button></div>` : "";
-  const mediaLinks = render.video_url ? `<a href="${render.video_url}" target="_blank">打开 MP4</a><a href="${render.video_url}" download>下载 MP4</a><a href="${render.subtitle_url}" target="_blank">下载 SRT</a>${task.audio?.voice_url ? `<a href="${task.audio.voice_url}" target="_blank">试听配音</a>` : ""}${task.audio?.music_url ? `<a href="${task.audio.music_url}" target="_blank">试听音乐</a>` : ""}` : "";
+  const render = task.status === "completed" ? (task.render || {}) : {};
+  const blocked = task.audio?.timing_block;
+  const error = task.error ? `<div class="error-box" role="alert"><strong>${blocked ? "旁白需要调整" : "生成未完成"}</strong><p>${escapeHtml(task.error)}</p>${blocked ? "" : `<button class="text-button" data-retry="${escapeHtml(task.id)}">使用当前草稿重试</button>`}</div>` : "";
+  const formal = task.input?.visual_usage === "publication";
+  const approved = task.publication?.status === "approved";
+  const releaseStatus = formal && render.video_url ? `<p role="status"><strong>${approved ? "已通过正式发布审核" : "待正式发布审核"}</strong> ${escapeHtml((task.publication?.issues || []).join(" · "))}</p>` : "";
+  const download = formal ? (approved ? `<a href="/api/tasks/${encodeURIComponent(task.id)}/delivery" download>下载正式 MP4</a>` : "") : `<a href="${render.video_url}" download>下载预览 MP4</a>`;
+  const mediaLinks = render.video_url ? `<a href="${render.video_url}" target="_blank">打开 MP4 预览</a>${download}<a href="${render.subtitle_url}" target="_blank">下载 SRT</a>${task.audio?.voice_url ? `<a href="${task.audio.voice_url}" target="_blank">试听配音</a>` : ""}${task.audio?.music_url ? `<a href="${task.audio.music_url}" target="_blank">试听音乐</a>` : ""}` : "";
   return `<section class="wizard-panel">
     <div class="wizard-head"><span class="section-index">05 / RENDER</span><h4>生成与验收</h4>
       <p>${["queued", "running"].includes(task.status) ? "正在生成，下面的进度会实时更新。" : "生成完成后，这里会出现播放器与两层验收结果。"}</p></div>
     ${error}
+    ${releaseStatus}
     <div class="task-links"><a href="/api/tasks/${encodeURIComponent(task.id)}/export?format=md" download>导出文案</a>${mediaLinks}</div>
     ${render.video_url ? `<video class="result-video" controls playsinline src="${render.video_url}"></video>` : ""}
     ${assetList(task)}
     ${semanticQaMarkup(task)}
     ${visualQaMarkup(task)}
     ${visualReviewMarkup(task)}
+    ${renderRevisionPanel(task)}
     ${billingMarkup(task)}
     ${(task.audio?.subject_reviews || []).map((sheet) => sheet.url ? `<a href="${escapeHtml(sheet.url)}" target="_blank">复核 ${escapeHtml(sheet.group)} · 首中尾帧</a>` : escapeHtml(sheet.error)).join(" ")}
     ${task.audio?.subtitle_alignment ? '<p>字幕对齐 · ' + task.audio.subtitle_alignment.segments.map((segment) => escapeHtml(segment.shot_id + " " + (segment.source === "sentence" ? "句级（" + segment.reason + "）" : segment.source))).join(" / ") + "</p>" : ""}
     <p>${escapeHtml(task.audio?.music_notice || (task.audio?.music_match?.id ? (task.audio.music_match.title || task.audio.music_match.id) + " · " + task.audio.music_match.license : ""))}</p>
     <div class="task-links"><a href="/api/tasks/${encodeURIComponent(task.id)}/ledger" download>下载任务底账</a></div>
-    <div class="trace-line">文本 provider: ${escapeHtml(task.trace?.provider || "pending")} / 模型: ${escapeHtml(task.trace?.model || "pending")} / fallback: ${String(Boolean(task.trace?.fallback_used))}<br />配音: ${escapeHtml(task.audio?.voice_provider || "pending")} / 音乐: ${escapeHtml(task.audio?.music_provider || "pending")} / 音频: ${render.has_audio ? "有" : "无"} / 烧录字幕: ${render.has_burned_subtitles ? "有" : "无"}<br />Provider 报告成本: ${Number(task.cost?.total || 0).toFixed(4)}（${escapeHtml(task.cost?.unit || "等待统计")}）</div>
+    <div class="trace-line">文本 provider: ${escapeHtml(task.trace?.provider || "pending")} / 模型: ${escapeHtml(task.trace?.model || "pending")} / fallback: ${String(Boolean(task.trace?.fallback_used))}<br />配音: ${escapeHtml(task.audio?.voice_provider || "pending")} / 音乐: ${escapeHtml(task.audio?.music_provider || "pending")} / 音频: ${render.has_audio ? "有" : "无"} / 烧录字幕: ${render.has_burned_subtitles ? "有" : "无"}<br />${escapeHtml(taskMetricsLabels(task).costLabel)}</div>
   </section>`;
 }
 
@@ -220,6 +242,7 @@ function shotScriptEditors(task) {
     </div>
     <label>镜头标题<input data-shot-field="title" data-shot-id="${escapeHtml(shot.id)}" value="${escapeHtml(shot.title)}" /></label>
     <label>旁白<textarea data-shot-field="narration" data-shot-id="${escapeHtml(shot.id)}">${escapeHtml(shot.narration)}</textarea></label>
+    ${(shot.fact_evidence || []).map(fact => `<p class="field-note">${escapeHtml(fact.entity_name)} · <a href="${escapeHtml(fact.source_url)}" target="_blank" rel="noopener">事实来源</a> · ${escapeHtml(fact.fact_record_id)}${fact.reuse_status?.includes("pending") ? " · 复用许可待核" : ""}${fact.freshness === "expired" ? " · 已过期" : ""}</p>`).join("")}
     <label>字幕<textarea data-shot-field="subtitle" data-shot-id="${escapeHtml(shot.id)}">${escapeHtml(shot.subtitle)}</textarea></label>
     <div class="shot-editor-row">
       <label>进入转场<select data-shot-field="transition" data-shot-id="${escapeHtml(shot.id)}">${[["fade","淡变"],["dissolve","叠化"],["smoothleft","平滑左移"],["smoothright","平滑右移"],["circleopen","圆形展开"],["wipeleft","向左划像"],["wiperight","向右划像"],["zoom","推近"],["slideleft","左移（兼容）"],["slideright","右移（兼容）"]].map(([value, label]) => `<option value="${value}" ${shot.transition === value ? "selected" : ""}>${label}</option>`).join("")}</select></label>

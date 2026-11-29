@@ -169,15 +169,12 @@ def normalize_detail(
     shots: list[dict[str, Any]] = []
     for index, (row, seconds) in enumerate(zip(selected, per_shot_seconds), start=1):
         item = by_candidate[str(row["candidate_id"])]
-        spec = {
-            "subject": dict(item.get("subject") or {}),
-            "environment": dict(item.get("environment") or {}),
-            "lighting": dict(item.get("lighting") or {}),
-            "composition": dict(item.get("composition") or {}),
-            "palette": dict(item.get("palette") or {}),
-            "motion": dict(item.get("motion") or {}),
-            "continuity": dict(item.get("continuity") or {}),
-        }
+        sections = ("subject", "environment", "lighting", "composition", "palette", "motion", "continuity")
+        spec = {key: dict(item[key]) if isinstance(item.get(key), dict) else {} for key in sections}
+        if isinstance(item.get("continuity"), str):
+            spec["continuity"]["relation_to_prev"] = _text(item["continuity"])
+        include = item.get("must_include")
+        avoid = item.get("must_avoid")
         shots.append(
             {
                 "id": f"shot_{index}",
@@ -190,10 +187,10 @@ def normalize_detail(
                 "subtitle": _text(item.get("subtitle")),
                 "prompt_spec": spec,
                 "intent_anchors": [
-                    _text(anchor) for anchor in (item.get("must_include") or []) if _text(anchor)
+                    _text(anchor) for anchor in (include if isinstance(include, list) else []) if _text(anchor)
                 ],
                 "must_avoid": [
-                    _text(anchor) for anchor in (item.get("must_avoid") or []) if _text(anchor)
+                    _text(anchor) for anchor in (avoid if isinstance(avoid, list) else []) if _text(anchor)
                 ],
             }
         )
@@ -411,13 +408,24 @@ def plan_detail_durations(hints: list[float], total_duration: float) -> list[flo
     count = len(hints)
     if count == 0:
         return []
-    safe = [max(3.0, float(value or 5.0)) for value in hints]
-    scale = float(total_duration) / sum(safe)
-    durations = [round(value * scale, 2) for value in safe]
-    elapsed = sum(durations[:-1])
-    durations[-1] = round(float(total_duration) - elapsed, 2)
-    if durations[-1] < 1:
-        raise ValueError("所选总时长无法分配到这些镜头，请减少镜头数或延长时长")
+    ticks = round(total_duration * 100)
+    reserved = 300 * count
+    if ticks < reserved:
+        raise ValueError("所选总时长无法分配到这些镜头，每镜至少 3 秒")
+    weights = [max(0.1, float(value or 5.0)) for value in hints]
+    # Preserve normal proportion when it fits. Otherwise distribute the spare
+    # time above the guaranteed minimum by the original weights.
+    weights_total = sum(weights)
+    if all(ticks * weight / weights_total >= 300 for weight in weights):
+        reserved = 0
+    available = ticks - reserved
+    durations = []
+    cumulative_weight, assigned = 0.0, 0
+    for weight in weights:
+        cumulative_weight += weight
+        end = round(available * cumulative_weight / weights_total)
+        durations.append((reserved // count + end - assigned) / 100)
+        assigned = end
     return durations
 
 

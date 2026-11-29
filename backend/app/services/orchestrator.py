@@ -14,13 +14,15 @@ from typing import Any, Callable
 from ..config import Settings
 from ..models import AssetRecord, Shot, ShotCandidate, Task, TaskInput, TraceRecord, now_iso, new_id
 from ..providers.audio_runtime import AudioRuntimeClient
-from ..providers.media_ffmpeg import validate_audio_file
-from ..providers.music import select_music
+from ..providers.llm import plan_narration_budget
+from ..providers.media_ffmpeg import find_cjk_font, validate_audio_file
+from ..providers.music import publication_authorized, select_music
 from ..providers.registry import ProviderRegistry, build_provider_registry, invoke_create_or_find
 from ..providers.vision import build_vision_provider
 from ..storage import Storage, TaskBusyError, library_provenance
 from .subject_review import reference_path, review_group
 from .visual_review import build_review, write_json
+from .video_revisions import VideoRevisions
 from .cost import billing_scope
 from .subtitle_alignment import align_subtitles
 from . import consistency
@@ -30,7 +32,7 @@ from . import semantic_qa
 from . import shot_candidates as candidate_service
 from . import shot_detail as detail_service
 from . import visual_qa
-from .audio_sync import PerShotAudioBuilder
+from .audio_sync import NarrationTimingError, PerShotAudioBuilder, require_narration_fit
 from .library import library_asset_record
 from .voice_studio import validate_clip, plan_track
 from ..providers.contract import SHOT_TAGS, TRANSITIONS
@@ -84,6 +86,7 @@ class Orchestrator:
         # 逐镜素材并发生成时，task.assets / trace.events / 进度都会被多个线程碰。
         # 用同一把锁保护，避免交错写坏任务快照。
         self._state_lock = threading.RLock()
+        self.video_revisions = VideoRevisions(self)
 
     def recover_interrupted_tasks(self) -> list[str]:
         """进程重启后，内存里的线程丢了，任务却还躺在 running 状态。
@@ -92,6 +95,7 @@ class Orchestrator:
         这里把这些孤儿任务标记为 failed，写清中断原因，用户可以用
         「从 XX 阶段重试」继续——已落盘的素材和音频会按既有规则复用。
         """
+        self.video_revisions.recover()
         recovered: list[str] = []
         for data in self.storage.list_tasks(200):
             if data.get("status") not in {"queued", "running"}:
@@ -326,6 +330,7 @@ class Orchestrator:
         gate = dict(outcome.get("gate") or {})
         if not gate.get("ok"):
             event["gate_problems"] = (gate.get("problems") or [])[:8]
+        self._refresh_storyboard(task)
         self.update(task, status="draft", stage="preview", progress=35, event=event)
         return {
             "task_id": task.id,
@@ -366,6 +371,14 @@ class Orchestrator:
             raise ValueError("The draft has no storyboard")
         if task.input.voice_engine == "reselect":
             raise ValueError("原声库已停用，请重新选择音色后合成")
+        self._refresh_storyboard(task)
+        check = task.audio["storyboard_check"]
+        if check["problems"]:
+            self.update(task)
+            raise ValueError("请先修正分镜：" + "；".join(check["problems"][:6]))
+        if task.input.visual_usage == "publication":
+            self._require_publication_inputs(task)
+        self.update(task)
         self.start(task_id, "storyboard")
         return {"task_id": task_id, "accepted": True, "from_stage": "storyboard"}
 
@@ -484,6 +497,12 @@ class Orchestrator:
             abs(float(shot.duration_sec) - float(original_durations[shot.id])) > 0.000001
             for shot in task.shots
         )
+        if task.shots and not changed_duration and task.input.duration != original_duration and patch.get("redistribute_shots") is True:
+            durations = detail_service.plan_detail_durations(
+                [shot.duration_sec for shot in task.shots], task.input.duration
+            )
+            for shot, duration in zip(task.shots, durations):
+                shot.duration_sec = duration
         if (changed_duration or task.input.duration != original_duration) and abs(
             sum(shot.duration_sec for shot in task.shots) - task.input.duration
         ) > 0.01:
@@ -492,6 +511,7 @@ class Orchestrator:
         task.stage = "preview"
         task.progress = 35
         task.error = ""
+        self._refresh_storyboard(task)
         self.update(task, event={"type": "preview", "status": "edited"})
         return task.to_dict()
 
@@ -509,6 +529,8 @@ class Orchestrator:
             current = self._threads.get(task_id)
             if current and current.is_alive():
                 return
+            if self.video_revisions.has_versions(task_id):
+                raise TaskBusyError("此作品已有视频版本，请在作品档案中修订或重试指定镜头")
             thread = threading.Thread(target=self._run, args=(task_id, from_stage), daemon=True)
             self._threads[task_id] = thread
             thread.start()
@@ -536,7 +558,7 @@ class Orchestrator:
         saved_input = {"output_resolution": "720x1280", "fps": 25, "music_ducking": "不压低", **data["input"]}
         task = Task(
             id=data["id"],
-            input=TaskInput.from_dict(saved_input),
+            input=TaskInput.from_dict(saved_input, saved=True),
             initial_input=data.get("initial_input"),
             status=data.get("status", "queued"),
             stage=data.get("stage", "queued"),
@@ -623,8 +645,17 @@ class Orchestrator:
                 "rendering": self._render,
             }
             for stage in PIPELINE[stage_names.index(selected_stage):]:
+                if stage.name in {"audio", "assets", "rendering"} and task.input.visual_usage == "publication":
+                    self._require_publication_inputs(task)
+                if stage.name in {"assets", "rendering"}:
+                    self._require_delivery_timing(task)
                 handlers[stage.name](task)
             self.update(task, status="completed", stage="review", progress=100)
+        except NarrationTimingError as exc:
+            task.error = str(exc)
+            task.audio["timing_block"] = {"message": str(exc), **exc.details}
+            self.update(task, status="draft", stage="audio", progress=48,
+                        event={"type": "timing_block", **task.audio["timing_block"]})
         except Exception as exc:
             task.error = str(exc)
             self.update(
@@ -642,7 +673,7 @@ class Orchestrator:
             run_entry.update(
                 finished_at=datetime.now(timezone.utc).isoformat(),
                 duration_seconds=round(elapsed, 3),
-                status="failed" if task.status == "failed" else "completed",
+                status={"draft": "blocked", "failed": "failed"}.get(task.status, "completed"),
                 stage=task.stage,
             )
             self.update(task)
@@ -684,6 +715,7 @@ class Orchestrator:
         task.tags = list(result.data["tags"])
         task.narration = str(result.data["narration"])
         task.shots = [Shot(**item) for item in normalized_shots]
+        self._refresh_storyboard(task)
         trace_event = dict(result.event)
         trace_event.setdefault("type", "llm")
         trace_event.setdefault("cost_reported", bool(trace_event.get("cost_reported", False)))
@@ -814,27 +846,13 @@ class Orchestrator:
     def _normalize_shots(shots: list[dict[str, Any]], duration: int) -> list[dict[str, Any]]:
         if not shots:
             raise ValueError("Provider returned no shots")
-        total = sum(max(0.1, float(item.get("duration_sec", 0))) for item in shots)
-        elapsed = 0.0
-        normalized: list[dict[str, Any]] = []
-        for index, item in enumerate(shots, start=1):
-            copy = dict(item)
-            copy["id"] = str(copy.get("id") or f"shot_{index}")
-            copy["order"] = index
-            if index == len(shots):
-                value = round(duration - elapsed, 2)
-            else:
-                value = round(duration * max(0.1, float(copy.get("duration_sec", 0))) / total, 2)
-            if value < 1:
-                value = 1.0
-            copy["duration_sec"] = value
-            elapsed += value
-            normalized.append(copy)
-        normalized[-1]["duration_sec"] = round(
-            normalized[-1]["duration_sec"] + duration - elapsed, 2
+        durations = detail_service.plan_detail_durations(
+            [float(item.get("duration_sec") or 0) for item in shots], duration
         )
-        if normalized[-1]["duration_sec"] < 1:
-            raise ValueError("Provider shot durations cannot fit the requested duration")
+        normalized: list[dict[str, Any]] = []
+        for index, (item, seconds) in enumerate(zip(shots, durations), start=1):
+            normalized.append({**item, "id": str(item.get("id") or f"shot_{index}"),
+                               "order": index, "duration_sec": seconds})
         # A model often repeats "fade" for every shot. Set a varied default
         # during initial drafting; subsequent user edits remain untouched.
         if len({str(item.get("transition") or "fade") for item in normalized[1:]}) <= 1:
@@ -856,19 +874,8 @@ class Orchestrator:
             },
         )
 
-    def _assets(self, task: Task) -> None:
-        self.update(
-            task,
-            stage="assets",
-            progress=67,
-            event={"type": "stage", "stage": "assets", "status": "started"},
-        )
-        directory = self.settings.media_dir / task.id / "assets"
+    def _asset_style(self, task: Task) -> dict[str, Any]:
         knowledge = task.audio.get("knowledge", {})
-        asset_source = task.input.asset_source
-        # 素材来源 → 降级链（P2 的 cloud-i2v → cloud-t2i → local-library → offline）
-        candidates = tuple(self.registry.asset_chain_for(asset_source))
-        # P2 一致性策略：统一调色参数（进 RenderRequest.grade），画面 provider 与渲染线共用
         style_ctx = {
             "task_id": task.id,
             "city": task.input.city,
@@ -887,7 +894,6 @@ class Orchestrator:
             # 直接塞 "720x1280" 会被 video.normalize_resolution 拒掉。
             "output_resolution": task.input.output_resolution,
             "visual_usage": task.input.visual_usage,
-            "city": task.input.city,
         }
         style_ctx.update(
             consistency.output_spec(
@@ -895,6 +901,55 @@ class Orchestrator:
             )
         )
         style_ctx["grade"] = consistency.grade(style_ctx)
+        return style_ctx
+
+    def _refresh_storyboard(self, task: Task) -> None:
+        context = self._asset_style(task)
+        shots = [vars(shot) for shot in task.shots]
+        composed = detail_service.build_composed_prompts(shots, context)
+        problems = []
+        warnings = []
+        primary = zhejiang_kb.resolve_entity(task.input.landmark, city=task.input.city, allow_tags=False)
+        for shot in task.shots:
+            shot.composed_prompt = composed[shot.id]
+            shot.fact_evidence = zhejiang_kb.narration_evidence(task.input.city, shot.narration)
+            if not shot.visual_prompt.strip() or not shot.narration.strip():
+                problems.append(f"第 {shot.order} 镜缺少画面描述或旁白")
+            if any(item["freshness"] in {"expired", "not_started"} for item in shot.fact_evidence):
+                warnings.append(f"第 {shot.order} 镜引用了当前不在有效期的事实，请核对后改写")
+            entity = zhejiang_kb.get_entity(shot.entity_id, city=task.input.city) if shot.entity_id else (
+                zhejiang_kb.resolve_entity(shot.title, shot.visual_prompt, city=task.input.city, allow_tags=False)
+            )
+            if primary and entity and entity["id"] != primary["id"]:
+                warnings.append(f"第 {shot.order} 镜是城市关联镜头（{entity['name']}），请确认与目标景区 {primary['name']} 的关系")
+        if task.creation_mode == "explore" and task.shots:
+            chosen = [str(row["candidate_id"]) for row in task.selection]
+            selected = [{**candidate.to_dict(), "candidate_id": candidate.id}
+                        for candidate in task.shot_candidates if candidate.id in chosen]
+            if chosen != [shot.candidate_id for shot in task.shots]:
+                problems.append("候选选择已经变化，请重新生成逐镜详述")
+            gate = detail_service.validate_detail(
+                shots, selected=selected, city=task.input.city,
+                narration_budget=plan_narration_budget(task.input.duration, len(shots)), composed=composed,
+            )
+            for issue in gate.problems:
+                if any(term in issue for term in ("未继承候选锚点", "不逐字对应", "矛盾", "不在所选城市", "visual_prompt 为空")):
+                    problems.append(issue)
+                else:
+                    warnings.append(issue)
+        task.audio["storyboard_check"] = {"ok": not problems, "problems": problems, "warnings": warnings}
+
+    def _assets(self, task: Task) -> None:
+        self.update(task, stage="assets", progress=67,
+                    event={"type": "stage", "stage": "assets", "status": "started"})
+        directory = self.settings.media_dir / task.id / "assets"
+        knowledge = task.audio.get("knowledge", {})
+        asset_source = task.input.asset_source
+        candidates = tuple(self.registry.asset_chain_for(asset_source))
+        if (task.input.visual_usage == "preview" and getattr(self.settings, "semantic_qa_strict", False)
+                and candidates[0] in REGENERABLE_ASSET_PROVIDERS and not build_vision_provider(self.settings)):
+            raise ValueError("严格语义验收需要配置可用的 VISION_MODEL，尚未提交画面生成。")
+        style_ctx = self._asset_style(task)
         task.audio["grade"] = style_ctx["grade"]
         existing_assets = {asset.shot_id: asset for asset in task.assets}
         groups = {}
@@ -941,16 +996,21 @@ class Orchestrator:
                 continue
             item = self._plan_shot(task, shot)
             reference = references.get(shot.subject_group, "") if candidates[0] in FRAME_REQUIRED_PROVIDERS else ""
-            selection_key = ""
-            if reference or stock_source:
-                selection = [candidates[0], task.input.city, task.input.landmark, task.input.style,
-                             task.input.output_resolution, shot.title, shot.visual_prompt, item["payload"].get("search_query"),
-                             shot.duration_sec, reference]
-                selection_key = hashlib.sha256(json.dumps(selection, ensure_ascii=False).encode()).hexdigest()
-                item["payload"]["selection_key"] = selection_key
+            if not reference and candidates[0] in FRAME_REQUIRED_PROVIDERS:
+                item["payload"]["reference_image_path"] = self._scenic_reference(task, shot, item["payload"])
+            selection_key = self._asset_selection_key(task, shot, item["payload"], style_ctx, candidates, reference)
+            item["payload"]["selection_key"] = selection_key
+            if selection_key and shot.asset_first_frame_key != selection_key:
+                item["payload"]["asset_first_frame_path"] = ""
             existing = existing_assets.get(shot.id)
+            legacy_reuse = (
+                existing is not None and not existing.selection_key and not stock_source
+                and not reference and not item["payload"].get("reference_image_path")
+                and not task.input.subject_lock and not task.input.subject_reference_path
+                and not shot.intent_anchors and not shot.must_avoid
+            )
             if (existing and self._prompt_matches(existing, shot)
-                    and (not stock_source or existing.page_url) and existing.selection_key == selection_key
+                    and (not stock_source or existing.page_url) and (existing.selection_key == selection_key or legacy_reuse)
                     and self._is_reusable(existing, strict_dynamic)):
                 reused[shot.id] = self._reused_asset(existing)
             else:
@@ -1034,7 +1094,7 @@ class Orchestrator:
         primary_source = candidates[0] if candidates else asset_source
         requires_video = primary_source in {"pexels", "ai-video", "ai-t2v"}
         min_video_shots = (
-            int(getattr(self.settings, "visual_qa_min_video_shots", 4))
+            min(len(task.shots), int(getattr(self.settings, "visual_qa_min_video_shots", 4)))
             if requires_video else 0
         )
         qa_report = visual_qa.verify_task_visuals(
@@ -1311,6 +1371,31 @@ class Orchestrator:
             )
         return report
 
+    def _asset_selection_key(self, task, shot: Shot, payload: dict, context: dict, candidates: tuple, reference: str) -> str:
+        source = candidates[0]
+        if source not in FRAME_REQUIRED_PROVIDERS | STRICT_ASSET_SOURCES | {"ai-image", "cloud-t2i", "pexels", "pixabay", "stock"}:
+            return ""
+        hashes = []
+        for name in (reference, task.input.subject_reference_path, payload.get("reference_image_path") or ""):
+            path = Path(name)
+            if name and path.is_file():
+                with path.open("rb") as stream:
+                    hashes.append(hashlib.file_digest(stream, "sha256").hexdigest())
+            else:
+                hashes.append("")
+        selection = {
+            "source": candidates, "city": task.input.city, "landmark": task.input.landmark,
+            "style": task.input.style, "size": task.input.output_resolution,
+            "image": [self.settings.image_base_url, self.settings.image_model, self.settings.image_size],
+            "video": [self.settings.video_base_url, self.settings.video_model, self.settings.video_resolution],
+            "entity": payload.get("entity_id"), "shot_tag": payload.get("shot_tag"),
+            "prompt": consistency.compose_prompt(shot.visual_prompt, context, shot=payload, index=shot.order),
+            "negative": consistency.negative_prompt(context), "anchor": shot.intent_anchors,
+            "avoid": shot.must_avoid, "subject_reference": hashes, "title": shot.title,
+            "query": payload.get("search_query"), "duration": round(shot.duration_sec, 3),
+        }
+        return hashlib.sha256(json.dumps(selection, ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()
+
     @staticmethod
     def _prompt_matches(existing: AssetRecord, shot: Shot) -> bool:
         """改完脚本再跑时，画面描述变了的镜头不能沿用旧素材。
@@ -1441,13 +1526,18 @@ class Orchestrator:
         try:
             for candidate in chain:
                 try:
+                    target_dir = directory
+                    key = payload.get("selection_key")
+                    if key and candidate in FRAME_REQUIRED_PROVIDERS | STRICT_ASSET_SOURCES | {"ai-image", "cloud-t2i"}:
+                        target_dir = directory / key[:24]
+                        target_dir.mkdir(parents=True, exist_ok=True)
                     if candidate in FRAME_REQUIRED_PROVIDERS:
                         # 首帧按需生成：文生视频自己出画面，先做一次文生图纯属多付一次钱。
                         frame = self._ensure_first_frame(
                             task,
                             shot,
                             payload,
-                            directory,
+                            target_dir,
                             knowledge,
                             style_ctx,
                             allow_offline=not strict_dynamic,
@@ -1455,10 +1545,6 @@ class Orchestrator:
                         if not frame:
                             raise RuntimeError("没有可用的首帧图片（图生视频必须有首帧）")
                         payload["first_frame_path"] = frame
-                    target_dir = directory
-                    if shot.subject_group and candidate in FRAME_REQUIRED_PROVIDERS and payload.get("selection_key"):
-                        target_dir = directory / payload["selection_key"][:24]
-                        target_dir.mkdir(parents=True, exist_ok=True)
                     with billing_scope(lambda event: self.update(task, event={**event, "shot_id": shot.id})):
                         asset = self.registry.generate_asset(candidate, task.id, payload, target_dir, style_ctx)
                     if target_dir != directory:
@@ -1547,6 +1633,14 @@ class Orchestrator:
             )
         )
 
+    @staticmethod
+    def _scenic_reference(task: Task, shot: Shot, payload: dict) -> str:
+        entity = zhejiang_kb.get_entity(str(payload.get("entity_id") or ""), city=task.input.city)
+        return reference_images.find_reference(
+            city=task.input.city, spot=str((entity or {}).get("name") or ""),
+            shot_tag=str(payload.get("shot_tag") or shot.shot_tag), seed=shot.id,
+        ) or ""
+
     def _ensure_first_frame(
         self,
         task: Task,
@@ -1570,15 +1664,7 @@ class Orchestrator:
             # 参考图：优先用同城市同点位的小红书采集图，让构图/机位/质感贴近实景。
             # 参考图只作为图生图的输入，不会被输出或入库——原图不会进成片。
             # Shot 上没有 spot 字段，用 entity_id 反查实体名，它与图片索引的 spot 同口径。
-            entity_id = str(payload.get("entity_id") or "")
-            entity = zhejiang_kb.get_entity(entity_id, city=task.input.city) if entity_id else None
-            spot_name = str((entity or {}).get("name") or "")
-            reference = reference_images.find_reference(
-                city=task.input.city,
-                spot=spot_name,
-                shot_tag=str(payload.get("shot_tag") or shot.shot_tag or ""),
-                seed=shot.id,
-            )
+            reference = payload.get("reference_image_path") or self._scenic_reference(task, shot, payload)
             if reference:
                 payload["reference_image_path"] = reference
                 frame_ctx["reference_image_path"] = reference
@@ -1595,20 +1681,21 @@ class Orchestrator:
                     event={
                         "type": "reference",
                         "shot_id": shot.id,
-                        "status": "used",
+                        "status": "fallback" if acquired.value.get("event", {}).get("reference_fallback") else "used",
                         "file": Path(reference).name,
                         "note": "reference-only：仅作图生图输入，不输出原图",
                     },
                 )
         except Exception as exc:
             self._note_fallback(task, "asset", "ai-image", True, str(exc))
-            return ""
+            raise RuntimeError(f"首帧图片生成失败：{exc}") from exc
         frame = str(acquired.value.get("local_path") or "")
         self._note_fallback(task, "asset", acquired.provider, acquired.fallback_used, acquired.reason)
         if frame and Path(frame).suffix.lower() in {".mp4", ".mov", ".m4v", ".webm"}:
             return ""
         shot.asset_local_path = frame
         shot.asset_first_frame_path = frame
+        shot.asset_first_frame_key = str(payload.get("selection_key") or "")
         self.update(task, event={"type": "first_frame", "shot_id": shot.id, "status": "ready", "provider": acquired.provider})
         return frame
 
@@ -1658,6 +1745,12 @@ class Orchestrator:
                 output_dir=directory,
             )
 
+        if task.input.visual_usage == "publication" and "offline-synthetic-tone" in str(result.event.get("voice_provider", "")):
+            raise ValueError("正式发布需要真实配音、上传录音或选择无配音。")
+        if result.voice_path:
+            require_narration_fit(result.to_dict()["cues"], [shot.id for shot in task.shots], target)
+        task.audio.pop("timing_block", None)
+
         # 授权曲库或明确授权的上传才可进入成片；技术音调仅限显式开启的预览。
         music_path = ""
         music_provider = "none"
@@ -1674,6 +1767,7 @@ class Orchestrator:
                     track_id=task.input.music_track_id,
                     cloud_enabled=self.settings.cloud_music_enabled,
                     output_dir=directory,
+                    publication=task.input.visual_usage == "publication",
                 )
                 music_path = str(music.path)
                 music_provider = str(getattr(music, "provider", "local-catalog"))
@@ -1717,12 +1811,73 @@ class Orchestrator:
         self._sync_shots_to_audio(task)
         # 镜头时长按 cues 实测（P1 任务3），成片容器锁回用户选择的秒数（三条不能破的指标）。
         task.audio["requested_duration"] = target
+        task.audio["voice_input_fingerprint"] = self._voice_input_fingerprint(task)
         self.update(
             task,
             stage="audio",
             progress=58,
             event={"type": "stage", "stage": "audio", "status": "completed", "duration_sec": task.audio["duration_sec"]},
         )
+
+    def _require_publication_inputs(self, task: Task) -> None:
+        for shot in task.shots:
+            entity = zhejiang_kb.get_entity(shot.entity_id, city=task.input.city)
+            if shot.entity_id and not entity:
+                raise ValueError(f"Shot {shot.order}: publication entity does not belong to the task city.")
+            assets = self.storage.list_library_assets(usage="publication", asset_id=shot.library_asset_id,
+                                                       city=task.input.city) if shot.library_asset_id else []
+            if not entity or not assets or assets[0].get("entity_id") != shot.entity_id or (
+                shot.shot_tag not in (assets[0].get("shot_tags") or [])
+            ):
+                raise ValueError(f"No approved publication asset for shot {shot.order}（缺少与景区及镜头类型匹配的已审素材）")
+        if not task.input.include_ai_label or find_cjk_font() is None:
+            raise ValueError("正式发布需要启用 AIGC 标识，并安装可用的中文字体。")
+
+    def require_current_publication_assets(self, data: dict) -> None:
+        task = self._task_from_dict(data)
+        self._require_publication_inputs(task)
+        assets = {asset.shot_id: asset for asset in task.assets}
+        for shot in task.shots:
+            asset = assets.get(shot.id)
+            current = self.storage.get_library_asset(shot.library_asset_id)
+            if not asset or not current or not self.storage.library_file_matches(current, Path(asset.local_path)):
+                raise ValueError("正式发布素材或授权已变化，请重新渲染并核验。")
+            evidence = library_provenance(current)
+            if any(evidence.get(key) != asset.provenance.get(key) for key in (
+                "library_asset_id", "sha256", "author", "license", "license_evidence", "source_url",
+            )):
+                raise ValueError("正式发布素材的授权记录已变化，请重新渲染并核验。")
+
+    @staticmethod
+    def _voice_input_fingerprint(task: Task) -> str:
+        inputs = [
+            task.input.duration, task.input.voice, task.input.voice_engine, task.input.voice_rate,
+            task.input.voice_pitch, task.input.voice_style, task.input.voice_expressiveness,
+            [(shot.id, shot.narration, shot.subtitle, shot.audio_local_path, shot.voice_style,
+              shot.voice_rate_scale, shot.voice_pitch_offset, shot.voice_pause_after) for shot in task.shots],
+        ]
+        return hashlib.sha256(json.dumps(inputs, ensure_ascii=False).encode("utf-8")).hexdigest()
+
+    @staticmethod
+    def _require_delivery_timing(task: Task) -> None:
+        fingerprint = task.audio.get("voice_input_fingerprint")
+        if fingerprint and fingerprint != Orchestrator._voice_input_fingerprint(task):
+            raise NarrationTimingError("旁白、音色或时长已变更，请从配音阶段重新生成。")
+        if task.audio.get("timing_block"):
+            raise NarrationTimingError("请修正旁白后从配音阶段重新生成。", **{
+                key: value for key, value in task.audio["timing_block"].items() if key != "message"
+            })
+        if task.input.voice != NO_VOICE:
+            if not task.audio.get("voice_path") or not Path(task.audio["voice_path"]).is_file():
+                raise NarrationTimingError("配音文件不可用，请从配音阶段重新生成。")
+            require_narration_fit(task.audio.get("cues") or [], [shot.id for shot in task.shots],
+                                  float(task.input.duration))
+        elapsed_frames = 0
+        target_frames = round(task.input.duration * task.input.fps)
+        for shot in task.shots:
+            if not math.isfinite(shot.duration_sec) or shot.duration_sec <= 0 or elapsed_frames >= target_frames:
+                raise NarrationTimingError(f"第 {shot.order} 镜在成片内没有有效画面区间，请重新调整分镜。")
+            elapsed_frames += max(1, round(shot.duration_sec * task.input.fps))
 
     @staticmethod
     def _sync_shots_to_audio(task: Task) -> None:
@@ -1791,6 +1946,8 @@ class Orchestrator:
                 render_shot["provenance"].update(library_provenance(current))
                 record.provenance = render_shot["provenance"]
         if task.input.visual_usage == "publication":
+            if task.audio.get("music_path") and not publication_authorized(task.audio.get("music_match") or {}):
+                raise ValueError("配乐缺少正式发布许可或凭证，请从配音阶段重新生成。")
             for shot, render_shot in zip(task.shots, render_shots):
                 entity = zhejiang_kb.get_entity(shot.entity_id, city=task.input.city)
                 if shot.entity_id and not entity:
@@ -1864,6 +2021,7 @@ class Orchestrator:
         task.stage = "preview"
         task.progress = 35
         task.error = ""
+        self._refresh_storyboard(task)
         task.updated_at = now_iso()
         self.storage.save_task(task)
         return task.to_dict()
@@ -1973,6 +2131,11 @@ class Orchestrator:
                 value = str(patch[key]).strip()
                 if not value or len(value) > 1000:
                     raise ValueError(f"{key} cannot be empty or longer than 1000 characters")
+                if key == "visual_prompt" and value != shot.visual_prompt:
+                    shot.search_queries = []
+                    task.assets = [asset for asset in task.assets if (
+                        asset.shot_id != shot.id or asset.selection_key or not asset.is_ai_generated
+                    )]
                 setattr(shot, key, value)
         if shot.transition not in TRANSITIONS:
             raise ValueError(f"transition must be one of {TRANSITIONS}")

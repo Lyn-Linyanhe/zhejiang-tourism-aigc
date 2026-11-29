@@ -859,9 +859,11 @@ function visualReviewMarkup(task) {
         <label>结论<select name="status"><option value="">选择结论</option>${Object.entries(SHOT_REVIEW_LABELS).map(([key, label]) => key === "pending" ? "" : `<option value="${key}" ${key === shot.decision.status ? "selected" : ""}>${label}</option>`).join("")}</select></label>
         <label>核验记录<textarea name="note" maxlength="1000" required>${escapeHtml(shot.decision.note || "")}</textarea></label>
         <label>核验人<input name="reviewer" maxlength="80" value="${escapeHtml(shot.decision.reviewer || "")}" /></label>
+        ${task.input?.visual_usage === "publication" ? `<label><input type="checkbox" name="overlays_checked" ${shot.decision.overlays_checked ? "checked" : ""} />已检查该镜头的 AIGC 标识及应显示的字幕</label>` : ""}
         <button class="text-button" type="submit">保存核验</button><span role="status"></span>
       </form>
     </details>`).join("")}
+    ${typeof revisionButtonMarkup === "function" ? revisionButtonMarkup(task) : ""}
   </details>`;
 }
 
@@ -888,7 +890,11 @@ function bindDeliveryForms(task) {
     const values = Object.fromEntries(new FormData(form));
     const shot = form.dataset.reviewShot;
     const suffix = shot ? "visual-review" : "cost";
-    if (shot) Object.assign(values, {shot_id: shot, video_sha256: task.visual_review.video_sha256});
+    if (shot) Object.assign(values, {
+      shot_id: shot, video_sha256: task.visual_review.video_sha256,
+      base_version: task.video_revisions?.current,
+      overlays_checked: values.overlays_checked === "on",
+    });
     const status = form.querySelector('[role="status"]');
     const button = form.querySelector("button");
     button.disabled = true;
@@ -1152,6 +1158,7 @@ function renderTask(task) {
   syncAttachPanels();
   bindVoiceStudio(task);
   bindDeliveryForms(task);
+  if (typeof bindVideoRevisions === "function") bindVideoRevisions(task);
 }
 
 function readFileAsDataUrl(file) {
@@ -1189,7 +1196,8 @@ async function saveDraft(taskId, {refresh = true, notify = true} = {}) {
       grouped[shotId][field.dataset.shotField] = empty ? null : field.type === "number" ? Number(field.value) : field.value;
     });
     const shots = Object.entries(grouped).map(([id, patch]) => ({id, ...patch}));
-    const saved = await api(`/api/tasks/${taskId}`, {method:"PATCH", body:JSON.stringify({...topLevel, input, shots})});
+    const redistribute_shots = input.duration != null && input.duration !== state.activeTask?.input?.duration;
+    const saved = await api(`/api/tasks/${taskId}`, {method:"PATCH", body:JSON.stringify({...topLevel, input, shots, redistribute_shots})});
     state.activeTask = saved;
     if (notify) showToast("修改已保存。确认后才会生成实际视频。");
     if (refresh) renderTask(saved);
@@ -1287,10 +1295,14 @@ async function pollTask(taskId, request, notify) {
 
 async function createTask(event) {
   event.preventDefault();
+  const input = formData();
+  if (input.shot_count && input.duration < input.shot_count * 3) {
+    return showToast(`所选 ${input.shot_count} 镜至少需要 ${input.shot_count * 3} 秒。`);
+  }
   const button = event.target.querySelector("button[type=submit]");
   button.disabled = true;
   button.querySelector("span").textContent = "正在生成脚本...";
-  try { const task = await api("/api/previews", { method: "POST", body: JSON.stringify({ ...formData(), creation_mode: "explore" }) }); stopTaskPolling(); state.recentTaskId = task.id; requestScroll(task.status === "candidates_ready" ? "candidates" : "draft"); renderTask(task); showToast(task.status === "failed" ? task.error : (task.status === "candidates_ready" ? `已生成 ${(task.shot_candidates || []).length} 个镜头方向（计划 ${task.candidate_target || "?"} 镜），请选择并排序。` : "脚本和分镜已生成，请审核后确认。")); } catch (error) { showToast(error.message); } finally { button.disabled = false; button.querySelector("span").textContent = "生成脚本预览"; }
+  try { const task = await api("/api/previews", { method: "POST", body: JSON.stringify({ ...input, creation_mode: "explore" }) }); stopTaskPolling(); state.recentTaskId = task.id; requestScroll(task.status === "candidates_ready" ? "candidates" : "draft"); renderTask(task); showToast(task.status === "failed" ? task.error : (task.status === "candidates_ready" ? `已生成 ${(task.shot_candidates || []).length} 个镜头方向（计划 ${task.candidate_target || "?"} 镜），请选择并排序。` : "脚本和分镜已生成，请审核后确认。")); } catch (error) { showToast(error.message); } finally { button.disabled = false; button.querySelector("span").textContent = "生成脚本预览"; }
 }
 
 async function retryTask(taskId) {
@@ -1301,7 +1313,7 @@ function projectCard(task, trashed = false) {
   const id = escapeHtml(task.id);
   const title = escapeHtml(task.title || task.input.theme);
   const poster = task.render?.cover_url;
-  const busy = ["queued", "running"].includes(task.status)
+  const busy = ["queued", "running"].includes(task.status) || task.video_revisions?.busy
     || (task.status === "draft" && ["preview", "scripting"].includes(task.stage) && task.progress < 35);
   const actions = trashed ? `<button type="button" data-restore-task="${id}">恢复任务</button>` : `
     ${task.render?.video_url ? `<a href="${escapeHtml(task.render.video_url)}" target="_blank" rel="noopener">打开 MP4</a>` : ""}

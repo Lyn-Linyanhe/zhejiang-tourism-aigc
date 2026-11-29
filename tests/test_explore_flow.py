@@ -201,6 +201,11 @@ class DurationTests(unittest.TestCase):
         self.assertAlmostEqual(sum(durations), 30.0, places=2)
         self.assertTrue(all(value >= 1 for value in durations))
 
+    def test_short_weight_still_gets_three_seconds(self):
+        spans = sd.plan_detail_durations([3, 14], 7)
+        self.assertEqual(sum(spans), 7)
+        self.assertGreaterEqual(min(spans), 3)
+
     def test_impossible_split_raises(self):
         with self.assertRaises(ValueError):
             sd.plan_detail_durations([8] * 12, 10)

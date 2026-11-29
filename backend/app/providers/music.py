@@ -25,6 +25,15 @@ def authorized(record: dict[str, Any]) -> bool:
     return all(fields) and not any(term in field.casefold() for field in fields for term in uncertain)
 
 
+def publication_authorized(record: dict[str, Any]) -> bool:
+    evidence = record.get("authorization_ref") or record.get("license_url") or record.get("source_url")
+    license_name = str(record.get("license") or "").casefold()
+    scope = str(record.get("usage_scope") or "").strip().casefold()
+    return bool(authorized(record) and evidence and (
+        "cc0" in license_name or scope in {"publication", "允许公开发布"}
+    ))
+
+
 def _result_from_record(record: dict[str, Any], path: Path, provider: str) -> MusicResult:
     # 手工维护的 catalog 条目常常只写 file 不写 id，缺了就退回文件名，
     # 不然会在 MusicResult.validate() 上炸掉，看起来像"曲目没被选中"。
@@ -86,6 +95,7 @@ def select_music(
     cloud_provider: MusicProviderProtocol | None = None,
     output_dir: Path | None = None,
     track_id: str = "",
+    publication: bool = False,
 ) -> MusicResult:
     """Select one approved track for the whole video in deterministic order.
 
@@ -93,6 +103,7 @@ def select_music(
     不再接受"同情绪的另一首"。找不到或不满足授权/文件条件时退回情绪匹配，
     并在 event 里记 pinned_missing，避免用户以为选错了。
     """
+    eligibility = publication_authorized if publication else authorized
     uploaded = task_audio.get("music_upload")
     if isinstance(uploaded, dict):
         upload_path = Path(str(uploaded.get("path", "")))
@@ -100,16 +111,17 @@ def select_music(
         upload_styles = [str(value) for value in uploaded.get("styles", [])]
         if (
             upload_path.is_file()
-            and authorized(uploaded)
+            and eligibility(uploaded)
             and mood in upload_moods
             and style in upload_styles
         ):
             return _result_from_record(uploaded, upload_path.resolve(), "task-upload")
 
     # 用户指定了具体曲目：精确命中就用它，不受情绪/风格匹配限制。
+    catalog = [entry for entry in load_music_catalog(catalog_path, music_dir) if eligibility(entry)]
     pinned_note = ""
     if track_id:
-        for record in load_music_catalog(catalog_path, music_dir):
+        for record in catalog:
             if str(record.get("id") or "") == track_id or str(record.get("file") or "") == track_id:
                 result = _result_from_record(record, Path(record["resolved_path"]), "local-catalog")
                 result.event = {
@@ -119,13 +131,15 @@ def select_music(
                     "chosen": result.id,
                 }
                 return result
+        if publication:
+            raise RuntimeError("指定曲目缺少正式发布许可凭证，请重新选择配乐")
         pinned_note = f"指定曲目 {track_id} 不在可用曲库（未授权或文件缺失），已按情绪匹配"
 
     # 同情绪多曲时随机选一首：曲库有几十首，固定取第一首会让每支片子配同一段音乐。
     # 选中的曲目 id 会进 MusicResult，manifest 的 music_match 能追到实际用了哪首。
     matches = [
         record
-        for record in load_music_catalog(catalog_path, music_dir)
+        for record in catalog
         if mood in record.get("moods", []) and style in record.get("styles", [])
     ]
     if matches:
@@ -148,7 +162,7 @@ def select_music(
             )
         result = cloud_provider.select(mood, style, duration, output_dir or music_dir)
         result.validate()
-        if not authorized(result.to_dict()):
+        if not eligibility(result.to_dict()):
             raise RuntimeError("音乐许可待确认")
         return result
 

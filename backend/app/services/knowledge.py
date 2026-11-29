@@ -19,6 +19,8 @@
                                     city=task.input.city, landmark=task.input.landmark)
     # 命中返回如 "West Lake Hangzhou; Leifeng Pagoda sunset"，未命中返回 ""
 """
+import hashlib
+from datetime import date
 import json
 import os
 import re
@@ -378,6 +380,12 @@ def build_generation_context(
             header = f"以下是{city or '浙江'}的浙江文旅资料（事实逐条登记来源；许可状态见条目，引用前仍需核对）。"
         else:
             header = f"以下是{city or '浙江'}的浙江文旅资料（来源登记状态见条目；未逐条登记来源的内容仅作背景，不要当作已核实事实引用）。"
+        primary = resolve_entity(landmark, city=city, allow_tags=False)
+        if primary:
+            header += (
+                f" 指定景区是{primary['name']}。其余条目只在主题明确需要时作为城市关联镜头，"
+                "不要用来替换指定景区或冒充景区内的景物。"
+            )
         body = "\n\n".join(blocks)
     else:
         # 未命中具体实体：至少给出城市气质与一个兜底实体，避免参考块为空。
@@ -470,6 +478,41 @@ def topic_entities(city: str, landmark: str = "", theme: str = "", culture: str 
 
 def source_record(entity: dict) -> dict:
     return {key: entity[key] for key in ("id", "name", "type", "facts", "sources", "imagery") if key in entity}
+
+
+def fact_freshness(record: dict, today: date | None = None) -> str:
+    today = today or date.today()
+    try:
+        start = date.fromisoformat(record["valid_from"]) if record.get("valid_from") else None
+        end = date.fromisoformat(record["valid_until"]) if record.get("valid_until") else None
+    except (TypeError, ValueError):
+        return "unverified"
+    if end and end < today:
+        return "expired"
+    if start and start > today:
+        return "not_started"
+    return "current" if end or start else "undated"
+
+
+def narration_evidence(city: str, narration: str) -> list[dict]:
+    normalized = _normalize_fact(narration)
+    matches = []
+    if not normalized:
+        return matches
+    for entity in _city_entities(city):
+        facts = entity.get("facts") or []
+        for record in entity.get("fact_records") or []:
+            index = record.get("fact_index")
+            aliases = [record.get("text", "")]
+            if isinstance(index, int) and 0 <= index < len(facts):
+                aliases.append(facts[index])
+            if not any(len(value) >= 8 and value in normalized for value in map(_normalize_fact, aliases)):
+                continue
+            key = "\n".join((entity["id"], str(record.get("source_url", "")), str(record.get("text", ""))))
+            matches.append({**record, "entity_id": entity["id"], "entity_name": entity["name"],
+                            "fact_record_id": hashlib.sha256(key.encode("utf-8")).hexdigest()[:20],
+                            "freshness": fact_freshness(record)})
+    return matches
 
 
 def shot_references(city: str, shot: dict) -> list[dict]:

@@ -6,6 +6,7 @@ import hmac
 import json
 import mimetypes
 import os
+import re
 import threading
 import traceback
 from dataclasses import replace
@@ -41,7 +42,7 @@ from .services.subject_review import save_reference
 from .services.uploads import validate_audio_upload
 from .services import knowledge
 from .services.task_ledger import cost_ledger, reconcile, task_ledger
-from .services.visual_review import read_review, record_review
+from .services.visual_review import publication_status, read_review
 from .storage import Storage, TaskBusyError
 
 
@@ -171,8 +172,12 @@ class AppHandler(BaseHTTPRequestHandler):
             if path == "/api/tasks":
                 limit = int(parse_qs(parsed.query).get("limit", ["50"])[0])
                 items = storage.list_tasks(limit)
-                for task in items:
+                for index, original in enumerate(items):
+                    task, _ = orchestrator.video_revisions.current(original)
+                    task = orchestrator.video_revisions.with_billing(task)
+                    task["video_revisions"] = orchestrator.video_revisions.summary(original, full=False)
                     task["metrics"] = summarize_task_metrics(task)
+                    items[index] = task
                 self._json(
                     200,
                     {"items": items, "total": len(storage.list_tasks(200))},
@@ -181,20 +186,71 @@ class AppHandler(BaseHTTPRequestHandler):
             if path == "/api/trash":
                 self._json(200, {"items": storage.list_trashed_tasks()})
                 return
+            parts = path.split("/")
+            if len(parts) >= 5 and parts[1:3] == ["api", "tasks"] and parts[4] == "video-revisions":
+                revisions = orchestrator.video_revisions
+                try:
+                    if len(parts) == 5:
+                        task = storage.get_task(parts[3])
+                        if task is None:
+                            raise KeyError("任务不存在")
+                        self._json(200, revisions.summary(task))
+                    elif len(parts) == 7 and parts[6] == "visual-review":
+                        self._json(200, revisions.version_review(parts[3], parts[5]))
+                    else:
+                        self._json(404, {"error": "NOT_FOUND", "message": "修订接口不存在"})
+                except KeyError as exc:
+                    self._json(404, {"error": "NOT_FOUND", "message": exc.args[0]})
+                except ValueError as exc:
+                    self._json(400, {"error": "INVALID_REQUEST", "message": str(exc)})
+                return
             if path.startswith("/api/tasks/") and path.count("/") == 4 and path.endswith(("/ledger", "/cost", "/visual-review")):
                 task_id = path.split("/")[3]
                 task = storage.get_task(task_id)
                 if not task:
                     self._json(404, {"error": "TASK_NOT_FOUND", "message": "Task does not exist"})
                 else:
-                    directory = settings.media_dir / task_id
+                    revisions = orchestrator.video_revisions
+                    original = task
+                    task, directory = revisions.current(original)
                     if path.endswith("/ledger"):
-                        self._send(200, json_bytes(task_ledger(task, directory, orchestrator.settings.music_catalog_path)),
+                        payload = task_ledger(revisions.with_billing(task), revisions.root(task_id),
+                                              orchestrator.settings.music_catalog_path, version_dir=directory,
+                                              video_revisions=revisions.summary(original) if revisions.has_versions(task_id) else None)
+                        self._send(200, json_bytes(payload),
                                    headers={"Content-Disposition": f'attachment; filename="{task_id}-ledger.json"'})
                     elif path.endswith("/visual-review"):
                         self._json(200, read_review(directory) if task.get("status") == "completed" else None)
                     else:
-                        self._json(200, summarize_task_metrics(task))
+                        self._json(200, summarize_task_metrics(revisions.with_billing(task)))
+                return
+            if path.startswith("/api/tasks/") and path.count("/") == 4 and path.endswith("/delivery"):
+                task_id = path.split("/")[3]
+                task = storage.get_task(task_id)
+                if task is None:
+                    self._json(404, {"error": "TASK_NOT_FOUND", "message": "任务不存在"})
+                    return
+                task, directory = orchestrator.video_revisions.current(task)
+                report = read_review(directory)
+                status = publication_status(task, report)
+                if status["status"] != "approved":
+                    self._json(409, {"error": "DELIVERY_NOT_APPROVED", "message": "成片尚未通过正式发布审核",
+                                     "issues": status["issues"]})
+                    return
+                try:
+                    orchestrator.require_current_publication_assets(task)
+                except ValueError as exc:
+                    self._json(409, {"error": "DELIVERY_ASSETS_CHANGED", "message": str(exc)})
+                    return
+                try:
+                    video = (directory / "final.mp4").read_bytes()
+                except OSError:
+                    video = b""
+                if not video or hashlib.sha256(video).hexdigest() != report["video_sha256"]:
+                    self._json(409, {"error": "DELIVERY_CHANGED", "message": "成片已变化，请重新核验"})
+                    return
+                self._send(200, video, "video/mp4",
+                           headers={"Content-Disposition": f'attachment; filename="{task_id}.mp4"'})
                 return
             if path.startswith("/api/tasks/") and path.endswith("/export"):
                 task_id = path.split("/")[3]
@@ -214,6 +270,8 @@ class AppHandler(BaseHTTPRequestHandler):
             if path == "/api/assets":
                 task_id = parse_qs(parsed.query).get("task_id", [""])[0]
                 task = storage.get_task(task_id) if task_id else None
+                if task:
+                    task, _ = orchestrator.video_revisions.current(task)
                 assets = task.get("assets", []) if task else []
                 self._json(200, {"items": assets, "total": len(assets)})
                 return
@@ -237,12 +295,23 @@ class AppHandler(BaseHTTPRequestHandler):
                         {"error": "TASK_NOT_FOUND", "message": "Task does not exist"},
                     )
                 else:
-                    directory = settings.media_dir / task_id
+                    revisions = orchestrator.video_revisions
+                    original = task
+                    with orchestrator._threads_lock:
+                        task, directory = revisions.current(original)
+                        if task.get("status") == "completed":
+                            task["visual_review"] = read_review(directory)
+                            task["video_revisions"] = revisions.summary(original)
+                    task = revisions.with_billing(task)
                     task["metrics"] = summarize_task_metrics(task)
-                    billing = cost_ledger(task, directory)
+                    billing = cost_ledger(task, revisions.root(task_id))
                     task["cost"] = {**summarize_cost(task), "billing": billing}
-                    if task.get("status") == "completed":
-                        task["visual_review"] = read_review(directory)
+                    task["publication"] = publication_status(task, task.get("visual_review"))
+                    if task["publication"]["status"] == "approved":
+                        try:
+                            orchestrator.require_current_publication_assets(task)
+                        except ValueError as exc:
+                            task["publication"] = {"status": "pending", "issues": [str(exc)]}
                     self._json(200, task)
                 return
             if path.startswith("/library-media/"):
@@ -275,7 +344,7 @@ class AppHandler(BaseHTTPRequestHandler):
             if path == "/lake-hero.webp":
                 self._serve_file(FRONTEND_ROOT / "lake-hero.webp", "image/webp")
                 return
-            if path in {"/app.js", "/voice-studio.js", "/wizard.js", "/styles.css"}:
+            if path in {"/app.js", "/voice-studio.js", "/wizard.js", "/video-revisions.js", "/styles.css"}:
                 self._serve_file(
                     FRONTEND_ROOT / path.lstrip("/"),
                     mimetypes.guess_type(path)[0] or "text/plain",
@@ -316,6 +385,26 @@ class AppHandler(BaseHTTPRequestHandler):
 
     def _handle_post(self, path: str) -> None:
         try:
+            parts = path.split("/")
+            if len(parts) >= 5 and parts[1:3] == ["api", "tasks"] and parts[4] == "video-revisions":
+                if not self._allow_provider_settings(write=True):
+                    return
+                revisions = orchestrator.video_revisions
+                task_id = parts[3]
+                payload = self._read_json()
+                if len(parts) == 5:
+                    self._json(202, revisions.submit(task_id, payload))
+                elif parts[5:] == ["plan"]:
+                    self._json(200, revisions.plan(task_id, payload))
+                elif parts[5:] == ["prepare-review"]:
+                    self._json(200, revisions.prepare_review(task_id))
+                elif len(parts) == 7 and parts[6] == "retry":
+                    self._json(202, revisions.retry(task_id, parts[5]))
+                elif len(parts) == 7 and parts[6] == "adopt":
+                    self._json(200, revisions.adopt(task_id, parts[5]))
+                else:
+                    self._json(404, {"error": "NOT_FOUND", "message": "修订接口不存在"})
+                return
             if path.startswith("/api/tasks/") and path.count("/") == 4 and path.endswith(("/visual-review", "/cost")):
                 if not self._allow_provider_settings(write=True):
                     return
@@ -323,14 +412,13 @@ class AppHandler(BaseHTTPRequestHandler):
                 task = storage.get_task(task_id)
                 if task is None:
                     raise KeyError("任务不存在")
-                directory = settings.media_dir / task_id
+                revisions = orchestrator.video_revisions
                 payload = self._read_json()
                 if path.endswith("/cost"):
-                    self._json(200, reconcile(task, directory, payload))
-                elif task.get("status") == "completed":
-                    self._json(200, record_review(directory, payload))
+                    task, _ = revisions.current(task)
+                    self._json(200, reconcile(revisions.with_billing(task), revisions.root(task_id), payload))
                 else:
-                    raise ValueError("请在成片完成后核验")
+                    self._json(200, revisions.save_review(task_id, payload))
                 return
             if path.startswith("/api/tasks/") and path.endswith("/subject-reference"):
                 task_id = path.split("/")[3]
@@ -446,6 +534,8 @@ class AppHandler(BaseHTTPRequestHandler):
                 self._json(201, {"items": observations})
                 return
             self._json(404, {"error": "NOT_FOUND", "message": "Endpoint does not exist"})
+        except TaskBusyError as exc:
+            self._json(409, {"error": "TASK_BUSY", "message": str(exc)})
         except (ValueError, json.JSONDecodeError) as exc:
             self._json(400, {"error": "INVALID_REQUEST", "message": str(exc)})
         except KeyError as exc:
@@ -538,13 +628,60 @@ class AppHandler(BaseHTTPRequestHandler):
         if not target.is_relative_to(root) or not target.is_file():
             self._send(404, b"Not Found", "text/plain; charset=utf-8")
             return
+        parts = target.relative_to(root).parts
+        if path.startswith("/media/") and len(parts) > 1 and parts[1] == "video-revisions":
+            if (len(parts) < 4 or target.suffix.lower() not in {".mp4", ".jpg", ".jpeg", ".png", ".webp", ".srt"}
+                    or not orchestrator.video_revisions.media_ready(parts[0], parts[2])):
+                self._send(404, b"Not Found", "text/plain; charset=utf-8")
+                return
         content_type = mimetypes.guess_type(target.name)[0] or "application/octet-stream"
+        if content_type.startswith("video/"):
+            self._serve_video(target, content_type)
+            return
         self._send(
             200,
             target.read_bytes(),
             content_type,
             headers={"Content-Disposition": f'inline; filename="{target.name}"'},
         )
+
+    def _serve_video(self, target: Path, content_type: str) -> None:
+        size = target.stat().st_size
+        start, end = 0, size - 1
+        requested = self.headers.get("Range")
+        if requested:
+            match = re.fullmatch(r"bytes=(\d{0,20})-(\d{0,20})", requested)
+            if match and match[1]:
+                start = int(match[1])
+                end = min(end, int(match[2])) if match[2] else end
+            elif match and match[2] and int(match[2]):
+                start = max(0, size - int(match[2]))
+            else:
+                start = size
+            if start > end:
+                self._send(416, b"", content_type, headers={"Content-Range": f"bytes */{size}"})
+                return
+        self.send_response(206 if requested else 200)
+        self.send_header("Content-Type", content_type)
+        self.send_header("Content-Disposition", f'inline; filename="{target.name}"')
+        self.send_header("Accept-Ranges", "bytes")
+        self.send_header("Cache-Control", "no-store")
+        self.send_header("Content-Length", str(end - start + 1))
+        if requested:
+            self.send_header("Content-Range", f"bytes {start}-{end}/{size}")
+        self.end_headers()
+        try:
+            with target.open("rb") as file:
+                file.seek(start)
+                remaining = end - start + 1
+                while remaining:
+                    block = file.read(min(remaining, 256 * 1024))
+                    if not block:
+                        break
+                    self.wfile.write(block)
+                    remaining -= len(block)
+        except (BrokenPipeError, ConnectionResetError):
+            pass
 
     @staticmethod
     def _safe_filename(name: str, fallback: str) -> str:

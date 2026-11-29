@@ -8,7 +8,7 @@ from unittest.mock import Mock, patch
 
 from backend.app.config import Settings
 from backend.app.models import Shot, Task, TaskInput, TraceRecord
-from backend.app.providers.contract import AssetResult, AudioResult
+from backend.app.providers.contract import AssetResult, AudioResult, Cue
 from backend.app.providers.registry import _asset_dict_from_any
 from backend.app.services.orchestrator import Orchestrator
 from backend.app.storage import Storage
@@ -61,6 +61,25 @@ class ReviewRegressionTests(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, "approved|authorized"):
                 self.orchestrator._audio(self.task)
         self.assertFalse(self.task.audio.get("music_local_path"))
+
+    def test_overlong_narration_keeps_the_draft_and_stops_before_assets(self):
+        self.task.input.voice = "Windows 系统语音"
+        self.storage.save_task(self.task)
+        audio = AudioResult("voice.wav", "", [Cue("shot_1", 0, 22, "塔景")], 22)
+        with patch.object(self.orchestrator.audio_builder, "build", return_value=audio), \
+                patch.object(self.orchestrator, "_assets") as assets:
+            self.orchestrator._run(self.task.id, "audio")
+        assets.assert_not_called()
+        saved = self.storage.get_task(self.task.id)
+        self.assertEqual(saved["status"], "draft")
+        self.assertEqual(saved["audio"]["timing_block"]["affected_shots"], ["shot_1"])
+        self.assertEqual(saved["audio"]["timing_block"]["overrun_sec"], 7.0)
+        self.assertEqual(saved["execution_runs"][-1]["status"], "blocked")
+        self.assertFalse(saved["render"])
+
+    def test_duration_change_can_explicitly_redistribute_shots(self):
+        saved = self.orchestrator.update_draft(self.task.id, {"input": {"duration": 30}, "redistribute_shots": True})
+        self.assertEqual(saved["shots"][0]["duration_sec"], 30)
 
     def test_shot_entity_name_beats_task_theme(self):
         self.orchestrator._plan_shot(self.task, self.task.shots[0])

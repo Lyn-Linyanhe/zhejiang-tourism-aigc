@@ -2,16 +2,16 @@
 """30 秒离线西湖成片验收（2026-11 重写，走现行产品路径）。
 
 旧版绑死的 tts.build_audio / Orchestrator.apply_audio_durations / 旧
-VideoRenderer.render 签名在三线合并后已不存在（docs/2026-11-23.md 遗留问题 1）。
+VideoRenderer.render 签名在三线合并后已不存在（三线合并时记录的旧版接口）。
 本版不再复刻内部管线，改为驱动与 smoke-test.ps1 完全相同的产品路径：
-Orchestrator.create_task 起全流水线 → 轮询任务 → ffprobe 校验成片。
+创建草稿 → 审核技术样片旁白 → 确认生成 → ffprobe 校验成片。
 
 验收点：
   - 任务 status=completed，无 error
   - final.mp4 / subtitles.srt 落盘在数据目录 media/<task_id>/
   - 容器/视频/音轨时长与所选秒数偏差 <= 0.08s（成片按旁白实测收口）
   - SRT 最后一条结束不超过成片时长 + 0.05s
-  - 配音 provider 如实写进报告（离线默认系统语音；装好 edge-tts 则为 edge）
+  - 配音 provider、最后一条原始旁白结束和六镜有效时间轴均需核验
 
 数据目录隔离在 runtime-accept/，不污染 runtime/。任意工作目录可运行：
 
@@ -36,6 +36,10 @@ if str(ROOT) not in sys.path:
 os.environ.setdefault("DATA_DIR", "runtime-accept")
 os.environ.setdefault("DEFAULT_PROVIDER", "offline")
 os.environ.setdefault("ASSET_PROVIDER", "offline")
+os.environ.setdefault("SUBTITLE_ALIGNMENT", "sentence")
+os.environ.setdefault("ALLOW_SYNTHETIC_AUDIO_FALLBACK", "false")
+if os.name == "nt":
+    os.environ.setdefault("TTS_PROVIDER", "windows-system-speech")
 
 from backend.app.config import Settings  # noqa: E402
 from backend.app.models import TaskInput  # noqa: E402
@@ -53,7 +57,7 @@ def _probe_duration(path: Path, select: str) -> float:
             "ffprobe", "-v", "error",
             "-select_streams", select,
             "-show_entries",
-            "format=duration" if select == "a" else "stream=duration",
+            "stream=duration",
             "-of", "default=noprint_wrappers=1:nokey=1",
             str(path),
         ],
@@ -125,12 +129,25 @@ def main() -> int:
             "include_ai_label": True,
         }
     )
-    task = orchestrator.create_task(task_input)
+    task = orchestrator.create_preview(task_input)
+    if task.status != "draft" or len(task.shots) != 6:
+        return _fail(task.error or "离线脚本未生成六个镜头")
+    narration = (
+        "晨光落在湖面，水波缓缓荡开。", "桥影横过湖面，岸边柳枝轻摇。",
+        "沿湖堤慢走，远山淡入晨雾。", "湖岸人来人往，水声依旧轻柔。",
+        "回头再望一眼，青山依然安静。", "把湖光留在心里，下次再来。",
+    )
+    for shot, line in zip(task.shots, narration):
+        shot.narration = shot.subtitle = line
+    task.narration = "".join(narration)
+    storage.save_task(task)
+    orchestrator.generate(task.id)
 
     deadline = time.monotonic() + POLL_TIMEOUT_SECONDS
     while time.monotonic() < deadline:
         current = storage.get_task(task.id)
-        if current and current.get("status") in {"completed", "failed"}:
+        if current and (current.get("status") in {"completed", "failed"}
+                        or (current.get("audio") or {}).get("timing_block")):
             break
         time.sleep(1.0)
     else:
@@ -143,12 +160,38 @@ def main() -> int:
     if not final_path.is_file() or not srt_path.is_file():
         return _fail(f"成片或字幕缺失：{final_path} / {srt_path}")
 
+    specs = subprocess.run([
+        "ffprobe", "-v", "error",
+        "-show_entries", "stream=codec_type,codec_name,width,height,r_frame_rate,sample_rate,channels",
+        "-of", "json", str(final_path),
+    ], capture_output=True, text=True, check=True)
+    streams = {stream["codec_type"]: stream for stream in json.loads(specs.stdout)["streams"]}
+    video_spec, audio_spec = streams.get("video", {}), streams.get("audio", {})
+    if (video_spec.get("codec_name"), video_spec.get("width"), video_spec.get("height"), video_spec.get("r_frame_rate")) != (
+        "h264", WIDTH, HEIGHT, f"{FPS}/1"
+    ) or (audio_spec.get("codec_name"), audio_spec.get("sample_rate"), audio_spec.get("channels")) != ("aac", "48000", 2):
+        return _fail(f"编码或画面／音频规格不符：{streams}")
+
     target = float(current["input"]["duration"])
     container = _probe_container(final_path)
     video = _probe_duration(final_path, "v:0")
     audio_sec = _probe_duration(final_path, "a:0")
     srt_last = _srt_last_end(srt_path)
     audio = current.get("audio") or {}
+    cues = audio.get("cues") or []
+    timeline = (current.get("render") or {}).get("shot_timeline") or []
+    expected_ids = [shot["id"] for shot in current["shots"]]
+    if not cues or list(dict.fromkeys(cue["shot_id"] for cue in cues)) != expected_ids:
+        return _fail("实测旁白时间戳未覆盖六镜")
+    last_cue = max(float(cue["end"]) for cue in cues)
+    if last_cue > target + 0.001:
+        return _fail(f"末句旁白超出目标时长：{last_cue:.3f}s")
+    if [shot["shot_id"] for shot in timeline] != expected_ids or any(
+        not 0 <= shot["start"] < shot["end"] <= target for shot in timeline
+    ):
+        return _fail("成片镜头时间轴未完整覆盖六镜")
+    if not all(current["render"].get(flag) for flag in ("has_burned_subtitles", "has_burned_aigc_label")):
+        return _fail("成片缺少烧录字幕或 AIGC 标识")
     report = {
         "ok": True,
         "task_id": task.id,
@@ -158,6 +201,8 @@ def main() -> int:
         "video_sec": round(video, 3),
         "audio_sec": round(audio_sec, 3),
         "srt_last_end": srt_last,
+        "last_narration_end": round(last_cue, 3),
+        "streams": streams,
         "voice_provider": audio.get("voice_provider", ""),
         "has_cues": bool(audio.get("cues")),
         "shot_count": len(current.get("shots") or []),
@@ -167,13 +212,13 @@ def main() -> int:
             if event.get("type") == "stage" and event.get("status") == "completed"
         ],
     }
-    print(json.dumps(report, ensure_ascii=False))
     if not all(abs(value - target) <= 0.08 for value in (container, video, audio_sec)):
         return _fail(f"时长偏差超限：container={container} video={video} audio={audio_sec} target={target}")
     if srt_last > target + 0.05:
         return _fail(f"字幕超出成片：srt_last={srt_last} > target={target}")
     if not report["has_cues"]:
         return _fail("配音没有产出实测 cues，无法证明音画对齐")
+    print(json.dumps(report, ensure_ascii=False))
     return 0
 
 

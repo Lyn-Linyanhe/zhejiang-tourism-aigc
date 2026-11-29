@@ -47,6 +47,8 @@ class FrontendStructureTests(unittest.TestCase):
         self.assertEqual(text.count('src="/app.js"'), 1)
         self.assertEqual(text.count('src="/voice-studio.js"'), 1)
         self.assertEqual(text.count('src="/wizard.js"'), 1)
+        self.assertEqual(text.count('src="/video-revisions.js"'), 1)
+        self.assertLess(text.index('src="/video-revisions.js"'), text.index('src="/app.js"'))
         self.assertTrue(text.rstrip().endswith("</html>"))
 
     def test_wizard_defines_five_steps_and_loads_before_app(self):

@@ -17,7 +17,7 @@ TERMINAL_STATUSES = ("completed", "failed")
 # 所以只要保证「每镜 ≥ MIN_SHOT_SECONDS」就能跑。这里改成范围校验，
 # 默认值仍走 15 秒 / 自动镜头数，前端保留快捷档。
 DEFAULT_DURATION = 15
-DURATION_RANGE = (5, 180)
+DURATION_RANGE = (6, 180)
 DURATION_PRESETS = (15, 30, 60)
 SHOT_COUNT_RANGE = (2, 12)
 # 0 表示交给 LLM 按脚本自己定，是默认值。
@@ -117,7 +117,7 @@ class TaskInput:
             self.music_volume = old_music_volume
 
     @classmethod
-    def from_dict(cls, raw: dict[str, Any]) -> "TaskInput":
+    def from_dict(cls, raw: dict[str, Any], *, saved: bool = False) -> "TaskInput":
         values = {
             "city": str(raw.get("city", "")).strip(),
             "landmark": str(raw.get("landmark", "")).strip(),
@@ -182,7 +182,7 @@ class TaskInput:
                 f"{SHOT_COUNT_RANGE[0]}–{SHOT_COUNT_RANGE[1]} 之间的整数"
             )
         duration = values["duration"]
-        if not (DURATION_RANGE[0] <= duration <= DURATION_RANGE[1]):
+        if not ((5 if saved else DURATION_RANGE[0]) <= duration <= DURATION_RANGE[1]):
             raise ValueError(
                 f"duration 必须在 {DURATION_RANGE[0]}–{DURATION_RANGE[1]} 秒之间"
             )
@@ -274,6 +274,8 @@ class Shot:
     must_avoid: list[str] = field(default_factory=list)
     # 详述阶段渲染出的最终 prompt（与生成时同一组合逻辑），供前端预览与追溯。
     composed_prompt: str = ""
+    fact_evidence: list[dict[str, Any]] = field(default_factory=list)
+    asset_first_frame_key: str = ""
 
 
 @dataclass

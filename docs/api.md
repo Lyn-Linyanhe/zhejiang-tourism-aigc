@@ -124,6 +124,10 @@ Returns the complete task, including:
 
 The same `metrics` object is included by `GET /api/tasks?limit=...` and draft PATCH. Legacy `cost` remains as an alias of `metrics.cost`. Cost summaries report only calls that explicitly mark the provider amount as reported. Existing image/video adapters currently default this flag to false because their `cost_per_call` values default to zero and that zero is a placeholder, not a quote. An explicitly reported zero must set `cost_reported: true`.
 
+## `GET /api/tasks/{task_id}/delivery`
+
+Downloads a completed publication-mode MP4 after review of the current video and assets. A preview remains available for reviewers. This endpoint returns 409 until the video passes the tail check and each shot is marked `match` with a reviewer and `overlays_checked: true`. It rechecks the source assets and reviewed video hash before download.
+
 ## `GET /api/tasks/{task_id}/export?format=md|txt|json`
 
 Exports the editable script and storyboard without calling any provider. `format` defaults to `md`; `txt` and `json` are also supported. The download includes title, summary, CTA, full narration, per-shot duration/visual/narration/subtitle/transition, input metadata, and provider/model/fallback. The export reflects the last saved task; save draft edits before exporting. Unknown formats return `400 INVALID_REQUEST`; a missing task returns `404 TASK_NOT_FOUND`.
@@ -172,7 +176,7 @@ Updates draft-level fields and optional shot patches in one atomic save. The tas
 
 `shots` is an optional array of partial shot patches with unique string IDs; omitted shots are retained. All task and shot changes are validated before one save, so an invalid field or binding leaves the stored task unchanged. If the task target duration or any shot duration changes, the resulting shot total must match `input.duration` within 0.01 seconds. Changed shot durations must be between 1 and 20 seconds. Existing positive finite durations measured from audio can be saved unchanged, including values below one second or a measured total different from the requested container duration.
 
-The task returns to draft status until generation is confirmed. The workbench uses this endpoint to save its script and all shot edits together.
+The task returns to draft status until generation is confirmed. The workbench uses this endpoint to save its script and all shot edits together. To change only the target duration and recalculate the nominal timings, send `redistribute_shots: true`.
 
 ## `PATCH /api/tasks/{task_id}/shots/{shot_id}`
 
@@ -282,7 +286,7 @@ The server requires a non-empty `source_url`, author, license and license URL or
 
 `TaskInput.visual_usage` is `preview` by default. `publication` forces the reviewed entity library for every shot, regardless of the configured fallback source. No pending, expired, unrelated or silently substituted media can enter that path; the server rechecks the current city, binding, review and file immediately before rendering, including `retry` from `rendering`.
 
-Task assets and manifest `shots` retain entity, shot tag, library asset ID and `provenance` (source, author, license, allowed usages, dates and SHA-256). Bound previews also recheck the current rejection state, entity/city/tag and file fingerprint before rendering retries. Pexels is a photo-only supplemental search in this version: it records the actual query and original page as an `external-candidate`; AI providers retain `ai-generated`, provider events and remote task receipts. Neither is publication-cleared automatically. The legacy `/api/assets` remains compatible for preview uploads, while the workbench uses `/api/library/assets`.
+Task assets and manifest `shots` retain entity, shot tag, library asset ID and `provenance` (source, author, license, allowed usages, dates and SHA-256). Bound previews also recheck the current rejection state, entity/city/tag and file fingerprint before rendering retries. Pexels supports video-first, video-only and photo-only modes: it records the actual query and original page as an `external-candidate`; AI providers retain `ai-generated`, provider events and remote task receipts. Neither is publication-cleared automatically. The legacy `/api/assets` remains compatible for preview uploads, while the workbench uses `/api/library/assets`.
 
 ## 核验与底账接口
 
@@ -294,3 +298,19 @@ Task assets and manifest `shots` retain entity, shot tag, library asset ID and `
 | POST /api/tasks/{id}/visual-review | 本机同源写入核验。字段为 shot_id、video_sha256、status、note、reviewer。status 可选 match、partial、mismatch、unverifiable |
 | GET /api/tasks/{id}/cost | 读取原成本摘要及 billing 审计明细 |
 | POST /api/tasks/{id}/cost | 本机同源录入账单。字段为 entry_id、currency、amount、reference。amount 建议传十进制字符串，reference 填账单号或凭证链接 |
+
+## 按审核意见修订视频
+
+所有写入接口沿用本机同源校验。修订使用当前版本的镜头 ID、成片摘要及审核意见，原版的版本 ID 为 `original`。
+
+| 方法与路径 | 行为 |
+| --- | --- |
+| GET /api/tasks/{id}/video-revisions | 读取当前版本、历史、进度和缺失资料 |
+| POST /api/tasks/{id}/video-revisions/prepare-review | 为资料齐全且缺少核验报告的当前成片抽帧 |
+| POST /api/tasks/{id}/video-revisions/plan | 提交 `base_version`、`video_sha256` 和 `shot_ids`，按已保存的审核意见返回逐镜建议 |
+| POST /api/tasks/{id}/video-revisions | 提交上述版本标识、唯一 `request_id` 和已确认的 `edits`，返回修订 ID 和处理状态 |
+| POST /api/tasks/{id}/video-revisions/{revision_id}/retry | 继续失败的修订 |
+| POST /api/tasks/{id}/video-revisions/{revision_id}/adopt | 将基于当前版的已完成修订设为当前版 |
+| GET /api/tasks/{id}/video-revisions/{version_id}/visual-review | 查看指定历史版的独立核验报告 |
+
+每条 `edits` 包含 `shot_id`、原审核记录的 `reviewed_at` 和 `action`。可选 `effects` 支持 `zoom`、`crop_x`、`crop_y`、`brightness` 和 `tone`。替换素材（`replace`）时传 `asset_id`，生成镜头（`regenerate`）时传 `provider` 和 `instruction`，视频取段传 `clip_start`。版本变化、审核意见更新或其他修订进行中返回 `409`。历史核验、修订说明和服务调用记录随任务底账留存。

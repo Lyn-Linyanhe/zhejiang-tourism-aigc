@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import math
+
 import hashlib
 import json
 import os
@@ -46,6 +48,46 @@ _TRIM_FILTER = (
 # 为了把旁白压进用户选的秒数，最多把语速提这么多倍。再快就不像人说话了，
 # 宁可留一点裁切，也不要交付一个念得像按了快进的配音。
 MAX_RATE_SCALE = 1.25
+
+
+class NarrationTimingError(ValueError):
+    def __init__(self, message: str, **details: Any) -> None:
+        super().__init__(message)
+        self.details = details
+
+
+def require_narration_fit(
+    cues: list[dict[str, Any]], shot_ids: list[str], target: float
+) -> None:
+    if not cues:
+        raise NarrationTimingError("缺少实测旁白时间戳，请重新生成配音。")
+    seen: list[str] = []
+    previous_end = 0.0
+    for cue in cues:
+        shot_id = str(cue.get("shot_id") or "")
+        start, end = float(cue["start"]), float(cue["end"])
+        if not (math.isfinite(start) and math.isfinite(end) and 0 <= start < end):
+            raise NarrationTimingError("旁白时间戳无效，请重新生成配音。")
+        if start < previous_end - 0.001:
+            raise NarrationTimingError("旁白时间戳重叠，请重新生成配音。")
+        if not seen or seen[-1] != shot_id:
+            seen.append(shot_id)
+        previous_end = end
+    if seen != shot_ids:
+        raise NarrationTimingError("实测旁白与分镜顺序或覆盖范围不一致，请重新生成配音。")
+    if previous_end > target + 0.001:
+        affected = list(dict.fromkeys(
+            str(cue["shot_id"]) for cue in cues if float(cue["end"]) > target + 0.001
+        ))
+        orders = "、".join(str(shot_ids.index(shot_id) + 1) for shot_id in affected)
+        overrun = round(previous_end - target, 3)
+        minimum = math.ceil(previous_end)
+        raise NarrationTimingError(
+            f"旁白超出目标 {overrun:.3f} 秒，涉及第 {orders} 镜。"
+            f"请缩短这些镜头的旁白、替换录音，或将成片时长调整到至少 {minimum} 秒。",
+            affected_shots=affected, overrun_sec=overrun, target_sec=target,
+            last_cue_sec=round(previous_end, 3), suggested_duration=minimum,
+        )
 
 
 def probe_audio(path: Path) -> dict[str, Any]:

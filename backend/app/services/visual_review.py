@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 import subprocess
 import threading
 from pathlib import Path
@@ -11,6 +12,7 @@ from tempfile import NamedTemporaryFile
 from typing import Any
 
 from ..models import now_iso
+from ..providers.music import publication_authorized
 from . import knowledge
 
 _lock = threading.RLock()
@@ -29,7 +31,7 @@ def write_json(path: Path, data: dict[str, Any]) -> None:
         temporary.unlink(missing_ok=True)
 
 
-def _video_digest(path: Path) -> str:
+def video_digest(path: Path) -> str:
     with path.open("rb") as file:
         return hashlib.file_digest(file, "sha256").hexdigest()
 
@@ -96,10 +98,46 @@ def _sample(video: Path, at: float, target: Path) -> dict:
     return {"second": at, "near_black": b"pblack:" in result.stderr}
 
 
-def build_review(task: dict[str, Any], directory: Path) -> dict:
+def check_tail(video: Path, duration: float) -> dict[str, Any]:
+    result = subprocess.run(
+        ["ffmpeg", "-nostdin", "-hide_banner", "-ss", str(max(0, duration - 4)),
+         "-i", str(video), "-an", "-vf", "blackdetect=d=0.35:pix_th=0.10",
+         "-f", "null", "-"],
+        capture_output=True, text=True, errors="replace", timeout=30, check=True,
+    )
+    spans = [float(value) for value in re.findall(r"black_duration:([0-9.]+)", result.stderr)]
+    return {"passed": not spans, "black_seconds": max(spans, default=0.0)}
+
+
+def publication_status(task: dict, report: dict | None) -> dict[str, Any]:
+    if (task.get("input") or {}).get("visual_usage") != "publication":
+        return {"status": "preview", "issues": []}
+    if task.get("status") != "completed":
+        return {"status": "pending", "issues": ["成片尚未完成"]}
+    issues = []
+    render = task.get("render") or {}
+    if not render.get("has_burned_aigc_label"):
+        issues.append("成片缺少 AIGC 标识")
+    if task["input"].get("include_subtitles") and not render.get("has_burned_subtitles"):
+        issues.append("成片缺少烧录字幕")
+    if (task.get("audio") or {}).get("music_path") and not publication_authorized(render.get("music_match") or {}):
+        issues.append("配乐缺少正式发布凭证")
+    if not report or not report.get("tail_check", {}).get("passed"):
+        issues.append("需要通过片尾黑画面检测")
+    if not report or report["summary"]["status"] != "passed" or any(
+        not row["decision"].get("reviewer") or not row["decision"].get("overlays_checked")
+        for row in report["shots"]
+    ):
+        issues.append("需要逐镜确认画面贴合、标识及字幕可见，并记录核验人")
+    return {"status": "pending" if issues else "approved", "issues": issues}
+
+
+def build_review(task: dict[str, Any], directory: Path, *, media_prefix: str | None = None) -> dict:
+    if media_prefix is None:
+        media_prefix = f"/media/{task['id']}"
     video = directory / "final.mp4"
     stamp = _file_stamp(video)
-    digest = _video_digest(video)
+    digest = video_digest(video)
     render = task.get("render") or {}
     shots = task.get("shots") or []
     assets = {a["shot_id"]: a for a in task.get("assets") or []}
@@ -140,7 +178,7 @@ def build_review(task: dict[str, Any], directory: Path) -> dict:
                 target = version / f"{index+1:02d}-{slot}.jpg"
                 try:
                     evidence = _sample(video, at, target)
-                    evidence["url"] = f"/media/{task['id']}/{target.relative_to(directory).as_posix()}"
+                    evidence["url"] = f"{media_prefix}/{target.relative_to(directory).as_posix()}"
                     row["samples"].append(evidence)
                 except (OSError, ValueError, subprocess.SubprocessError):
                     row["technical"] = "sample_error"
@@ -150,6 +188,11 @@ def build_review(task: dict[str, Any], directory: Path) -> dict:
     report = {"version": 1, "task_id": task["id"], "video_sha256": digest,
               "file_stamp": stamp, "generated_at": now_iso(), "shots": rows, "delivery": delivery,
               "timeline_source": "renderer" if timeline else "saved_shot_durations"}
+    if task.get("input", {}).get("visual_usage") == "publication":
+        try:
+            report["tail_check"] = check_tail(video, float(delivery["duration_sec"]))
+        except (OSError, ValueError, KeyError, subprocess.SubprocessError) as exc:
+            report["tail_check"] = {"passed": False, "error": str(exc)}
     with _lock:
         if stamp != _file_stamp(video):
             raise ValueError("成片已变化，请重新抽帧")
@@ -176,13 +219,16 @@ def record_review(directory: Path, data: dict[str, Any]) -> dict:
     with _lock:
         report = read_review(directory)
         if (not report or report["video_sha256"] != data.get("video_sha256")
-                or _video_digest(directory / "final.mp4") != report["video_sha256"]):
+                or video_digest(directory / "final.mp4") != report["video_sha256"]):
             raise ValueError("成片证据已更新，请重新打开核验")
         row = next((item for item in report["shots"] if item["shot_id"] == data.get("shot_id")), None)
         if row is None:
             raise KeyError("镜头不存在")
         if row["decision"]["status"] != "pending":
             row.setdefault("decision_history", []).append(row["decision"])
-        row["decision"] = {"status": status, "note": note, "reviewer": reviewer, "reviewed_at": now_iso()}
+        row["decision"] = {
+            "status": status, "note": note, "reviewer": reviewer,
+            "overlays_checked": data.get("overlays_checked") is True, "reviewed_at": now_iso(),
+        }
         write_json(directory / _FILENAME, _with_summary(report))
     return _with_summary(report)

@@ -1,200 +1,122 @@
 # 浙江文旅 AIGC 短视频系统
 
-这是一个可实际运行的单机 Web 应用，不是静态页面或演示数据。完整流程是：
+「浙里成片」是面向浙江文旅宣传的单机 Web 工作台。输入城市、地标、文化主题、活动和受众后，可直接生成脚本，也可先选镜头方向，再逐镜详述。确认草稿后，系统会生成或选择画面、配音和配乐，通过 FFmpeg 输出视频、字幕及核验底账。
 
-```text
-用户输入 → DeepSeek 生成脚本/分镜 → 用户编辑并确认
-→ 素材 provider / 用户上传素材 / 实体素材库 → TTS / 用户上传音频
-→ FFmpeg 合成字幕、音频和 MP4 → 任务档案与可追溯元数据
-```
+## 当前能力
 
-## 功能总览（三条交付线合并后）
+| 环节 | 已实现 |
+| --- | --- |
+| 文案与分镜 | 城市、景区、文化主题和节庆输入。直接生成或先选镜头再详述。支持编辑逐镜旁白、字幕、构图、锚点和回避项，独立导出宣传文案。 |
+| 画面与配音 | AI 静帧、图生图参考、图生视频、文生视频、在线视频／图片和本地素材。逐镜配音、试听、上传配音和实测时码。 |
+| 配乐与成片 | 自动选配授权音乐、指定曲目、配乐压低和混音。FFmpeg 输出 H.264 MP4、字幕、封面和逐镜清单，支持转场、焦点运镜、调色及 AIGC 标识。 |
+| 核验与版本 | 逐镜抽帧和人工意见。原片局部修订、双播放器按镜对照、手动采用、历史版本回看。正式下载前检查核验结论和当前授权。 |
+| 作品档案 | SQLite 持久化、回收站、阶段重试接口、模型和素材来源追踪，以及费用对账和平台观测登记。 |
 
-- **探索式创作（10 选 4 → 逐镜详述）**：表单选「探索模式」后，AI 先生成 10 个互斥的大方向镜头（按开场/主体/细节/人物/收束配额，每个带 2–4 个可拍摄锚点），用户自由选 4 个并排序；再为所选镜头生成结构化详述（主体材质/环境光线/构图景别/色彩/画面内动态 + 意图锚点 + 本镜回避项），并渲染出实际发给模型的完整 prompt（220–340 字，界面可见可改）。详述有全套校验门：锚点继承、五要素、时段↔光线自洽、长度预算、AI 腔词表、字幕=旁白、旁白字数；不合格只回炉出问题的镜头。`creation_mode=direct` 保留原「一次出脚本」流程。
-- **浙江全省 11 市知识库**：181 实体 / 544 条事实，逐条带来源记录；脚本生成注入经核查的事实，画面检索按城市+实体给英文关键词（`scripts/verify_kb_quotes.py` 可复核引文）。
-- **AI 画面三形态**：图生视频（ai-video，钉首帧控构图）、文生视频（ai-t2v，最快）、AI 静帧（ai-image），走聚合网关；参考图仅作图生图输入，原图不进成片。
-- **视频分辨率协商**：`VIDEO_RESOLUTION` 可填 480P/720P/768P/1080P 作为请求档；网关上的 minimax-h3 实测只接受 768P，其余档由 `negotiate_resolution` 映射到最近支持档，并在 trace 记录 `resolution_requested / resolution_used / resolution_mapped`（不静默失败）。成片输出规格仍按你选的 720×1280 / 1080×1920 渲染。
-- **主体锁定**：`subject_lock` + 每镜参考图（SHA-256 校验），跨镜身份/形制条件逐镜复用。
-- **素材库工作流**：上传素材先入库（SHA-256 去重、审核状态、许可字段齐全才可用）；「正式发布」模式只允许已审核的本地实体素材，Pexels/上传候选仅限技术预览。
-- **客观视觉验收**：`visual_qa.json` 记录视频镜头数、解码后清晰度/对比度/熵、跨镜亮度与色彩漂移；人工逐镜抽帧核验与费用对账走台账（任务底账可下载）。
-- **语义验收（VLM，需配置视觉模型）**：AI 生成的每个镜头抽首/中/尾帧做图文匹配、主体一致性（1–5）、违规元素（现代物闯入/乱码文字/卡通化/地标变形）、地点特征与**意图锚点覆盖率**（`must_include` 命中率，目标 ≥90%）判定，结果写进 `visual_qa.json` 的 `semantic` 段并在任务详情逐镜展示；不通过的镜头按 `SEMANTIC_REGEN_ATTEMPTS` 自动定向修正（缺哪条锚点就点名要求出现、违规项进负向词、换 seed）重生成，仍不过则标红转人工复核，并把失败样本归档到 `media/<task>/qa_failures.json`。未配置 `VISION_MODEL` 时明确记 `unconfigured`，不冒充通过。
-- **图库地域校验**：检索候选下载后抽 1 帧问视觉模型"是否与目标城市/地标特征相符"，不符即换下一个候选，避免"拿别处的湖冒充西湖"。
-- **旁白文风约束**：系统提示词带文风硬规则（禁用 AI 腔词表、按 5 种叙事风格分化语气、few-shot 正反例），输出经词表扫描，命中自动改写一轮；词表外置在 `backend/app/services/copy_banned_terms.json`，评测口径与拦截口径同一份。
-- **画面 prompt 五要素精修**：脚本之后新增「画面精修」阶段，把一句话画面描述升级为含主体材质/环境光线/构图景别/色彩/画面内动态的精确生成 prompt，并产出英文素材检索查询组（`prompt_refine` 阶段；离线/上传素材自动跳过，精修失败保留原 prompt 继续）。
-- **文本质量评测**：`python scripts/copy_quality_eval.py` 一条命令跑 golden 5 主题（生成→精修→词表扫描→五要素校验→可选 LLM judge），报告写 `runtime-eval/`；支持 `--baseline` 新旧对比与 `--task-id` 复检已生成任务。
-- **音频自然度**：逐镜分句合成 + 句间停顿、TTS 首尾静音裁剪、loudnorm −16 LUFS 响度对齐、成片 48 kHz 立体声。
-- **输入自由度**：成片时长 5–180 秒任意填、镜头 2–12 个（每镜 ≥3 秒）、四种画幅按平台用途标注。
-- **指标总览**：作品档案页汇总 provider 成本状态、人工登记账单（分币种）与平台公开帖文观测（分平台分窗口，不跨平台求和）。
+## 安装与启动
 
-## 运行要求
+1. 在 Windows 安装 Python 3.11 或 3.12，勾选加入 PATH。在项目目录运行 `python -m pip install -r requirements.txt`。
+2. 首次配置且当前没有 `.env` 时，将 `.env.example` 复制为 `.env`。填写联网服务参数，或把 `DEFAULT_PROVIDER` 和 `ASSET_PROVIDER` 都设为 `offline` 以使用离线脚本和测试画面。离线配音选 Windows 系统语音或上传音频，配乐选「无音乐」。
+3. 双击 `START.cmd`。启动流程检查本机及项目随附的 FFmpeg 和 FFprobe，并按需准备轻量 Edge TTS 环境。也可通过 `FIRST_SETUP.cmd` 单独执行首次安装。装好依赖后，可用 `python -u .\backend\main.py` 直接启动。
+4. 浏览器打开终端显示的地址。默认地址是 `http://127.0.0.1:8790`，端口可由 `APP_PORT` 调整。更新项目文件后重启后端并刷新浏览器。 [配置模板](.env.example)
 
-- Windows 10/11
-- Python 3.11 或更高版本。Python 3.12 可以直接使用本项目。
-- FFmpeg 和 FFprobe 已加入 PATH（首次启动会自动补下载；离线包已随包提供）
-- Chrome、Edge 或 Firefox
-- DeepSeek API key（真实脚本生成）
-- 若不使用上传素材，需要配置 `PEXELS_API_KEY` 或接受技术测试场景图
-- 若需要背景音乐，需要上传音乐或把授权音乐放入 `MUSIC_DIR`
+`.env` 存放本机配置和服务凭据，保留在本机。换电脑后重新安装 Python 和音频虚拟环境。迁移任务时，需一起保留 `runtime/db/`、`runtime/media/`、`runtime/entity-assets/`、`runtime/music/` 和对应配置，以便数据库仍能找到素材和成片。
 
-## 安装和启动
+## 制作一条短视频
 
-1. 安装 Python 3.11 或 3.12，并将其加入 PATH。
-2. 双击 `START.cmd`。首次启动会联网安装 Edge TTS。若系统和项目目录均未提供 FFmpeg 与 FFprobe，启动流程会下载所需工具。
-3. 服务就绪后打开 [浙里成片](http://127.0.0.1:8790/)。默认配置可用来验证本地创作流程。离线验证时可选 Windows 系统语音或上传配音，并选择「无音乐」。
+1. 在工作台设定城市、地标、主题、节庆活动、风格与受众。支持 6–180 秒、2–12 镜，规划时每镜至少 3 秒。成片可选 720×1280、1080×1920、1920×1080 或 1080×1080，以及不同帧率。
+2. 生成脚本预览。探索式创作会提供开场、主体、细节、人物和收束等候选，例如计划 4 镜时生成 10 个候选。选择并排序后，系统补齐画面主体、光线、构图、色彩、动作、锚点与回避项。保存后会重算组合提示词，回避项随生成请求发送。
+3. 编辑并保存标题、摘要、行动号召和逐镜旁白、字幕、提示词、时长、转场。可查阅旁白事实来源，也可指定静图焦点坐标。保存新目标时长后可重新分配分镜时长。
+4. 选择画面来源与用途，试听配音，设置配乐。确认生成后依次处理音频、画面和渲染。旁白实测超时仍无法适配时，任务保留为可编辑草稿，并提示受影响镜头与超出秒数。
+5. 在作品档案中预览成片，下载字幕、宣传文案（Markdown、TXT 或 JSON）及任务底账。逐镜查阅素材来源、授权、模型、核验状态和调用记录。
+6. 成片有画面问题时，在「逐镜画面核验」保存意见，再点「根据意见修订」。修改方案可调整或跳过指定镜头，确认后开始处理。
 
-使用联网服务时，将 `.env.example` 复制为本地 `.env`，按所选文本、素材、图库和音频服务填写配置。曲库随仓库分发 47 首：项目制作者已确认可用于比赛展示与内部评审（2026-11-23），对外发布前仍需逐首确认授权；也可在系统页导入新的已授权曲目。
+### 审核后的局部修订
 
-[11 月 21 日更新说明](docs/2026-11-21.md) · [11 月 23 日合并与优化说明](docs/2026-11-23.md)
+- 支持对指定镜头调整裁切、缩放、亮度、色调或素材起点，也可换用素材库画面。技术预览可在确认后调用配置好的服务，仅重生成选中的镜头。
+- 修订沿用原片的混合音轨、字幕、镜头顺序和时间轴，更新选中的镜头及相邻转场。修订完成可并排播放，跳到改动镜头对比，确认后手动采用。原版、历史版和审核记录可回看。
+- 局部修订需要逐镜片段、精确时间轴及烧录资料。旧作品缺少资料时，页面列出缺失项并保留原片播放。正式作品采用修订版后需要重新核验。 [修订 API](docs/api.md#按审核意见修订视频)
 
-## 真实创作与素材
+知识库覆盖浙江 11 市，收录 181 个实体和 689 条事实，其中 544 条（约 79%）有逐条来源记录。脚本与素材检索按城市和地标匹配。发布前仍需复核旁白的具体主张、引用出处和时效，尤其是活动日期、等级和排名。 [知识库数据](data_zhejiang_kb/_meta.json) · [历史引文核验](docs/research/kb-quote-audit-2026-11-22.md)
 
-- 本包的 `.env` 不含任何 API key，预设 `DEFAULT_PROVIDER=offline` 和 `ASSET_PROVIDER=offline`。该模式用于验收流程，离线场景图不等同于真实旅游照片。
+## 配置文本与画面服务
 
-## AI 画面与跨镜一致性
+| 用途 | 配置与验证 |
+| --- | --- |
+| 文案与分镜 | DeepSeek 使用 `DEFAULT_PROVIDER=deepseek` 和 `LLM_BASE_URL`、`LLM_API_KEY`、`LLM_MODEL`。真实服务验收时查看 trace 中的 provider、模型和 `fallback_used`。 |
+| AI 画面 | `ai-image` 为静帧，`ai-video` 为首帧图生视频，`ai-t2v` 为文生视频。分别配置 `IMAGE_*`、`VIDEO_*`。网关接受的分辨率可能不同，trace 会记录请求档位及实际档位。 |
+| 在线图库 | 设置 `PEXELS_API_KEY` 或 `PIXABAY_API_KEY`。Pexels 支持 `video-first`、`video-only`、`photo-only`，候选会保留实际素材页和授权线索。 |
+| 实体素材 | 工作台支持逐镜上传、入库、按城市／实体／镜头标签筛选及绑定。正式发布从已审实体库选择。 |
+| 跨镜一致性 | 填写主体锁定描述，可上传主体组参考图；系统记录 SHA-256。库中参考图的 `reference-only` 用途仅限生成输入。 |
 
-- Pexels 现在优先查询 `/videos/search`，返回真实 MP4 时标记 `media_type=video`；只有在允许降级时才回退照片，并明确标记为 `image`。
-- `subject_lock` 会作为统一的身份/形制条件写入每个镜头；启用主体锁定时必须同时提供 `subject_reference_path`。参考图会随请求发送，并用 SHA-256 校验所有镜头引用的是同一张图。只写主体描述会被验收标为 `prompt-only`，不会冒充真正的图像条件锁定；风格词、seed 和调色也不再被当作证明。
-- 素材阶段会写出 `visual_qa.json`，其中包含真实视频镜头数、解码后的对比度/清晰度/熵/裁剪比例、跨镜亮度与色彩漂移。最终 `manifest.json` 会嵌入该报告。
-- 独立验收命令：`py -3.12 scripts/verify_visual_acceptance.py --task-id task_xxx --data-dir runtime`。默认要求至少 4 个可解码视频镜头；纯静图离线 smoke 请显式传 `--min-video-shots 0`。
+如需可选的视觉语义验收，可配置 `VISION_BASE_URL`、`VISION_API_KEY` 和 `VISION_MODEL`，并设置 `SEMANTIC_QA_ENABLED=true`。服务需支持 OpenAI 兼容的 `/chat/completions` 与 `image_url`。填写接口根地址，程序会拼接接口路径。地址和密钥留空时沿用对应的 `LLM_*`，视觉模型 ID 需要单独填写。
 
-## 使用流程
+首次联通时可用 `SEMANTIC_QA_STRICT=false` 与 `SEMANTIC_REGEN_ATTEMPTS=0` 先看报告。AI 镜头按帧检查图文匹配、主体一致性和意图锚点，查看任务详情或 `visual_qa.json` 的 `semantic` 字段。独立检查画面技术指标可运行 `python scripts/verify_visual_acceptance.py --task-id task_xxx --data-dir runtime`，静图样片可加 `--min-video-shots 0`。 [视觉与文本 API](docs/api.md)
 
-1. 在创作工作台填写城市、地标、主题、文化线索、受众、时长、镜头数、风格、配音、音乐和输出规格。
-2. 点击“生成脚本预览”。此时只调用文本 provider，不渲染视频。
-3. 修改标题、摘要、CTA、完整旁白、分镜画面描述、每镜头旁白、字幕、时长、转场和静图运动。焦点 X/Y 留空时自动分析图像细节；需要指定主体时可填 0–1 的归一化坐标。
-4. 选择素材来源：
-   - `使用服务端配置`：使用 `.env` 的 `ASSET_PROVIDER`；
-   - `每个镜头使用上传素材`：每个镜头都必须绑定图片或视频；
-   - `Pexels 在线素材`：需要 `PEXELS_API_KEY`；
-   - `技术测试场景图`：只用于技术验收，不应直接用于正式发布。
-5. 可为任意任务上传配音和音乐。上传音频会覆盖对应 provider。
-6. 点击“保存脚本、分镜和参数修改”。
-7. 点击“确认并生成实际视频”。只有这一步才会执行素材、音频和 FFmpeg 渲染。
+## 配音、字幕与配乐
 
-转场作用在相邻镜头的交界处，以原镜头边界为中心，时长约 0.5 秒；第二个及之后镜头的“转场”选择决定它如何进入。静图按自动识别或手动指定的焦点平滑推近/拉远，视频素材保留原有运动。自动焦点依据画面局部对比度估算，无法识别“塔”“人”等语义，重要主体可手动指定焦点坐标。实际焦点与转场记录在成片目录的 `manifest.json` 中。
-8. 在任务面板检查 MP4、SRT、配音、音乐、素材来源和 trace。
+- **语音来源**可选 Edge TTS、Windows 系统语音、OpenAI 兼容声库、上传或无配音。Edge 需要联网。逐镜上传可覆盖指定镜头；全片采用上传模式时，为每镜绑定录音。
+- **试听与调整**在脚本审核页的声音面板完成。可调全局及逐镜语速、音高、语气和停顿，试听单镜或整轨并下载 WAV。试听用当前编辑快照，点击保存后才进入草稿。音频记录可查实际引擎和音色；历史天依任务在重新生成前需要重选音色。
+- **自有声库**通过 `TTS_BASE_URL`、`TTS_API_KEY`、`TTS_MODEL`、`TTS_VOICE_CATALOG` 配置。目录示例为 `{"guide-zh":"中文导览"}`，键使用服务商的真实音色 ID。本机 Windows 兼容接口需要 `LOCAL_TTS_ENABLED=true`，将地址设为本机服务加 `/v1`，设置本机接口的 `TTS_API_KEY`，模型设为 `windows-sapi`，目录键使用本机 SAPI 音色全名。
+- **运行时与字幕**通过 `scripts/setup-edge-tts.ps1` 安装轻量运行时，或使用 `scripts/setup-audio-runtime.ps1` 和 Python 3.11 准备 WhisperX 等依赖。字幕以实测时间戳为基础，依次尝试 WhisperX、Whisper，并在正文或词界对不上时保留句级结果。
+- **混音**分别设置人声和音乐音量，可选配乐压低、循环、淡入淡出。成片采用 48 kHz 立体声，并在真实峰值约束下以 −16 LUFS 为混音目标。峰值限制可能使成片响度低于目标。混音测量和增益写入 `manifest.json`。
+- **授权选曲**使用 `MUSIC_DIR` 和 `MUSIC_CATALOG_PATH`，也可由系统页导入或在任务中上传。目录记录需包含实存文件、`approved`、作者、许可、使用范围及情绪／风格；正式发布还检查适用的许可凭证。匹配不上时可指定已授权曲目或选「无音乐」。合成测试音只用于技术预览。
 
-## 生产素材和音频
+## 正式发布和作品档案
 
-### Pexels 图片
+1. 上传图片或视频，核对原始来源、作者、许可、适用范围和有效期，再审核通过。新上传素材默认待审。变更授权信息会触发复核，文件内容变动会被 SHA-256 检查识别。
+2. 给每镜绑定对应城市、实体及镜头类型的已审素材，选择「正式发布」。启用 AIGC 标识并安装中文字体，需要配乐时准备正式使用的凭证。
+3. 生成后逐镜看片，确认与分镜贴合，检查 AIGC 标识和应显示的字幕，并填写核验人和具体观察。片尾黑画面检查通过、成片及素材仍有效时，可下载正式 MP4。随后将署名与许可信息随作品保留。
+4. 作品档案提供调用和阶段耗时、费用台账、人工登记账单和公开帖文观测。供应商缺少金额时显示未知或待对账，实付金额按币种汇总。观测记录按平台和统计窗口保留。 [素材审核与正式导出](docs/api.md) · [评测协议](docs/research/evaluation-protocol.md)
+
+## 可选的 MoneyPrinterTurbo 上游
+
+将上游放在项目同级目录，按上游 README 安装依赖（例如在上游目录执行 `uv sync --frozen`）并配置其 `config.toml`。本项目通过子进程调用上游的脚本与关键词功能，视频仍由本项目渲染。未明确指定解释器时会尝试上游虚拟环境；服务失败时的回退受 `ALLOW_PROVIDER_FALLBACK` 控制。
 
 ```dotenv
-ASSET_PROVIDER=pexels
-PEXELS_API_KEY=REPLACE_WITH_PEXELS_KEY
-PEXELS_BASE_URL=https://api.pexels.com/v1
+DEFAULT_PROVIDER=moneyprinterturbo
+MPT_ROOT=..\MoneyPrinterTurbo
+MPT_PYTHON=
+MPT_TIMEOUT_SECONDS=180
 ```
 
-### 上传素材
-
-选择 `每个镜头使用上传素材`，生成预览后逐个选择镜头上传图片或视频。系统会保存 source、license、author 和 usage_scope。
-
-### 配音
-
-配音可选择以下来源：
-
-1. 任务上传的配音；
-2. `.env` 配置的 OpenAI 兼容 TTS；
-3. Edge TTS；
-4. Windows 系统语音。
-
-配音不可用时，任务会记录服务错误。合成音调适用于明确开启的技术自检。
-
-建配音运行时（只装 edge-tts，几 MB，任意 Python 3.9+）：
+## 验收与排障
 
 ```powershell
-.\scripts\setup-edge-tts.ps1
-```
-
-> 换机器后必须重跑：`.venv-audio` 不能跨机器拷贝——venv 会把建立时的 base python 绝对路径写进 `pyvenv.cfg`，换台机器就起不来。要连字级对齐（whisperx）一起装才用 `setup-audio-runtime.ps1`，那个需要 Python 3.11 且要下数 GB。
-
-**Edge TTS 是联网的免费通道**（微软 Edge 朗读接口），不是本地合成；真正的本地兜底是第 4 项 Windows 系统语音，只在 Edge 失败时才用。可选中文音色共 8 个（晓晓/晓伊/小北/小妮/云希/云健/云扬/云夏），旧的"女声""男声"仍作为别名可用。
-
-旁白现在按**完整句子连读**，保留逗号和顿号上下文，由语音引擎生成句内停顿，不再重复插入固定静音。字幕按实测句段时长同步；镜间停顿默认 0.15s，可在片段中调整。
-
-脚本审核页的配音工作台支持服务端声库、Edge、Windows 系统语音和逐镜上传，支持整轨／单段试听。服务端音色使用真实 voice ID，配置见 [配音工作台说明](docs/voice-studio.md)。
-
-素材来源“在线实拍素材”检索 Pixabay 和 Pexels，优先视频并保存出处。服务端可配置 `PIXABAY_API_KEY` 或 `PEXELS_API_KEY`。图生视频可在分镜填相同主体组名，并给组中一个镜头上传参考图；生成结果提供首、中、尾帧对照。运行 `python scripts/accept_offline_30s.py` 可驱动完整离线链路验收杭州西湖 30 秒样片（数据目录隔离在 `runtime-accept/`）。
-
-联网依赖已更新为 `edge-tts==7.3.1`，修复本机旧版本的接口 403 问题；明确选择联网音源时，失败会报错，不静默更换声音。
-
-### 音乐
-
-上传音乐，或者把已获授权的音频文件放到 `runtime/music`。找不到匹配的授权曲目时，成片保留旁白，作品档案显示提示。
-
-**光把文件放进目录还不够。** 情绪匹配走的是 `MUSIC_CATALOG_PATH`（默认 `runtime/music/catalog.json`），一条曲目要同时满足才会被选中：
-
-1. 文件在 `MUSIC_DIR` 下且扩展名受支持；
-2. catalog 里该条 `approved: true`；
-3. 该条的 `moods` 含用户选的音乐情绪，`styles` 含用户选的叙事风格。
-
-```json
-{
-  "tracks": [
-    {
-      "file": "曲子.mp3",
-      "moods": ["舒缓", "雅致"],
-      "styles": ["诗意纪实", "国风雅韵"],
-      "license": "已授权 / 待确认",
-      "author": "作者",
-      "usage_scope": "使用范围",
-      "approved": true
-    }
-  ]
-}
-```
-
-可在作品档案查看实际使用曲目与授权记录。
-
-## 验证
-
-```powershell
-python -m compileall -q backend tests
+python -B -m unittest discover -s tests
 node --check frontend/app.js
-python -m unittest discover -s tests -v
+node --check frontend/wizard.js
+node --check frontend/video-revisions.js
+python -B scripts/accept_offline_30s.py
+python -B scripts/eval_release_baseline.py
 ```
 
-技术 smoke：
+- **30 秒技术成片**已用六镜和 Windows 系统语音实测。容器、画面轨和音轨均为 30.000 秒，画面为 720×1280、25 fps、H.264，音轨为 AAC 48 kHz 立体声。脚本还核查末句旁白、字幕和标识，结果默认写入 `runtime-accept/`。
+- **局部修订回归**覆盖连续两轮修订、原版完整性、字幕、音轨及时间戳、转场、采用后复审和授权撤销。付费单镜重生成使用模拟供应商验收。 [视频修订测试](tests/test_video_revisions.py)
+- **文案和画面历史实测**历史记录中 10 条云端脚本全部通过结构检查，图生视频有真实成片。`eval_release_baseline.py` 对杭州、绍兴、宁波的直接模式、分步模式与知识注入开关运行 12 条离线对照，复审时全部通过脚本结构检查。 [云端脚本验收](docs/research/script-generation-cloud-acceptance.md) · [画面链路验收](docs/research/media-generation-acceptance.md)
+
+原始样片在 `runtime/media/accept_30s/`。隔离冒烟可运行 `scripts/smoke-test.ps1`。检查实际成片规格时，把下列示例路径换成任务文件。
 
 ```powershell
-$env:DEFAULT_PROVIDER = "offline"
-$env:ALLOW_SYNTHETIC_AUDIO_FALLBACK = "true"
-.\scripts\smoke-test.ps1
+ffprobe -v error -show_entries format=duration:stream=codec_name,codec_type,width,height,r_frame_rate,sample_rate,channels -of json "runtime/media/任务ID/final.mp4"
 ```
 
-检查成片：
+生成失败先查看任务报错、阶段和 trace。服务重启会把中断任务标记为可重试。页面可使用当前草稿重试，接口可指定失败阶段。重渲会复验素材与已存配音条件。 [API 与场景验收](docs/api.md) · [实体素材试点](docs/research/entity-assets-pilot.md)
 
-```powershell
-ffprobe -v error `
-  -show_entries format=duration:stream=index,codec_name,codec_type,width,height,channels `
-  -of json `
-  runtime\media\<task_id>\final.mp4
-```
+## 当前交付边界
 
-正式验收必须使用 `DEFAULT_PROVIDER=deepseek`，并确认：
+- 发布质量仍需逐镜人工确认。技术规格通过后，还需整片检查地点贴合度、转场、字幕与标识可见性及尾部静音。30 秒规格验收只覆盖技术出片，正式发布需使用已授权素材并核验实际成片。
+- 正式模式的素材覆盖取决于本机已审文件和许可凭证。配乐目前采用已授权曲目的自动匹配和混音。完整出片的批量成功率、人工生产耗时、实际账单和传播数据按评测协议积累。 [评测协议](docs/research/evaluation-protocol.md)
 
-```text
-trace.provider = openai-compatible
-trace.model = deepseek-chat
-trace.fallback_used = false
-render.has_audio = true
-render.has_burned_subtitles = true
-```
+## 维护和存储
 
-## 关键目录
+| 路径 | 用途 |
+| --- | --- |
+| `backend/app/` | Python HTTP 服务、SQLite、任务调度、模型适配和 FFmpeg 渲染 |
+| `frontend/` | 创作工作台、审核和作品档案 |
+| `data_zhejiang_kb/` | 城市知识库、事实和素材检索线索 |
+| `scripts/`、`tests/` | 启动安装、迁移、验收和回归测试 |
+| `runtime/db/`、`runtime/media/` | 任务、成片、字幕、配音和任务清单 |
+| `runtime/music/`、`runtime/entity-assets/`、`runtime/_xhs_images/` | 曲库、实体素材和生成参考图 |
+| `docs/`、`team/` | API 说明、研究证据、分工和接口契约 |
 
-- `backend/app/models.py`：输入、任务、镜头、素材和 trace 合约
-- `backend/app/main.py`：HTTP API 和静态文件服务
-- `backend/app/services/orchestrator.py`：阶段调度和 provider 组合
-- `backend/app/providers/llm.py`：DeepSeek/OpenAI 兼容文本 provider
-- `backend/app/providers/contract.py`：跨产线接口契约（素材、音频、渲染）
-- `backend/app/providers/media.py`：素材 provider（离线场景图、Pexels、上传）
-- `backend/app/providers/media_ffmpeg.py`：FFmpeg 调用、字幕、音频校验
-- `backend/app/providers/tts.py`：TTS provider 与无凭据兜底实现
-- `backend/app/providers/music.py`：背景音乐匹配与生成
-- `backend/app/providers/stubs/`：契约 stub，供无外部依赖时跑通全链路
-- `backend/app/services/renderer.py`：图片/视频素材、字幕、音频和 MP4 合成
-- `frontend/`：完整创作和审核工作台
-- `runtime/db/app.sqlite3`：任务持久化
-- `runtime/media/<task_id>/`：任务媒体和 manifest
-
-MoneyPrinterTurbo 是可选上游。它和本项目都使用顶层 `app` 包，因此通过子进程隔离调用；详细说明见 `docs/upstream-integration.md`。
+修改数据字段时同时维护前端与 API 说明，变更 provider 时保留 trace，调整 FFmpeg 时重跑成片验收。`.env`、本机数据库、日志、缓存和个人作品遵循本地数据目录隔离。 [跨产线接口契约](team/CONTRACT.md)

@@ -68,7 +68,7 @@ class EntityAssetsTests(unittest.TestCase):
         task = Task(id="task_publication", input=TaskInput.from_dict({
             "city": "杭州市", "theme": "西湖春游", "duration": 15, "visual_usage": "publication",
             "asset_source": "offline", "voice": "无配音", "music_mood": "无音乐",
-            "include_subtitles": False, "include_ai_label": False, **overrides,
+            "include_subtitles": False, "include_ai_label": True, **overrides,
         }), status="draft", stage="preview", trace=TraceRecord("offline", "test", "v1", False))
         task.shots = [Shot("shot_1", 1, 15, "雷峰塔全景", "雷峰塔与远山全景", "雷峰塔立于湖畔。", "雷峰塔立于湖畔。")]
         self.storage.save_task(task)

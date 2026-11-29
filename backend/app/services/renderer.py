@@ -637,6 +637,10 @@ class VideoRenderer:
             "render_provider": "ffmpeg",
             "shots": manifest_shots,
             "focus_points": focus_records,
+            "shot_grade": active_grade,
+            "revision_recipes": {shot["id"]: {"clip_start": float(shot.get("clip_start") or 0), "effects": []}
+                                 for shot in active_shots},
+            "frame_count": locked_frames,
             "transitions": transition_records,
             "shot_timeline": shot_timeline,
             "rendered_at": __import__("datetime").datetime.now(

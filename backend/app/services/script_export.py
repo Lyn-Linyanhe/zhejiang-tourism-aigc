@@ -86,6 +86,11 @@ def _markdown(task: dict[str, Any]) -> str:
                 transition=_cell(shot.get("transition")),
             )
         )
+    evidence = [(shot.get("order"), fact) for shot in shots for fact in shot.get("fact_evidence") or []]
+    if evidence:
+        lines.extend(["", "## 旁白事实来源", ""])
+        for order, fact in evidence:
+            lines.append(f"- 镜头 {order} · {fact['fact_record_id']} · {fact.get('source_url', '')} · {fact.get('reuse_status', '待核查')}")
     lines.extend(["", "## 行动号召", "", _text(task.get("cta")) or "（空）", ""])
     return "\n".join(lines)
 
@@ -140,6 +145,7 @@ def _json_payload(task: dict[str, Any]) -> dict[str, Any]:
                 "transition": _text(shot.get("transition")),
                 "entity_id": _text(shot.get("entity_id")),
                 "shot_tag": _text(shot.get("shot_tag")),
+                "fact_evidence": list(shot.get("fact_evidence") or []),
             }
             for shot in _shots(task)
         ],

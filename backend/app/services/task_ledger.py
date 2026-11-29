@@ -49,16 +49,17 @@ def cost_ledger(task: dict, directory: Path) -> dict:
             entry["provider_reported_cost"] = event["cost"]
 
     for index, event in enumerate(trace, 1):
+        event_id = event.get("revision_event_id") or f"event:{index}"
         if event.get("type") == "billing_call":
-            add(f"event:{index}", event, event["slot"])
+            add(event_id, event, event["slot"])
         elif event.get("type") == "llm":
             if event.get("provider") in _LOCAL or not event.get("billing_instrumented"):
-                add(f"event:{index}", event, "llm", known_local=event.get("provider") in _LOCAL)
+                add(event_id, event, "llm", known_local=event.get("provider") in _LOCAL)
         elif event.get("type") in {"asset", "video", "image", "tts", "music", "render"}:
             provider = event.get("provider")
             if event.get("remote_task_id") or not event.get("billing_instrumented"):
                 slots = {"tts": "audio", "music": "audio", "render": "render"}
-                add(f"event:{index}", event, slots.get(event["type"], "asset"), known_local=provider in _LOCAL)
+                add(event_id, event, slots.get(event["type"], "asset"), known_local=provider in _LOCAL)
 
     for preview in sorted(directory.glob("voice-previews/*/billing.json")):
         for index, event in enumerate(_read_json(preview).get("events", []), 1):
@@ -135,7 +136,8 @@ def reconcile(task: dict, directory: Path, data: dict) -> dict:
     return cost_ledger(task, directory)
 
 
-def task_ledger(task: dict[str, Any], directory: Path, music_catalog: Path | None = None) -> dict:
+def task_ledger(task: dict[str, Any], directory: Path, music_catalog: Path | None = None, *,
+                version_dir: Path | None = None, video_revisions: dict | None = None) -> dict:
     shots = task.get("shots") or []
     audio = task.get("audio") or {}
     task_input = task.get("input") or {}
@@ -184,7 +186,8 @@ def task_ledger(task: dict[str, Any], directory: Path, music_catalog: Path | Non
                                                   "music_provider", "music_match", "music_upload", "cues", "subtitle_alignment")},
         "music_authorization": authorization,
         "render": task.get("render"),
-        "visual_review": read_review(directory) if task.get("status") == "completed" else None,
+        "visual_review": read_review(version_dir or directory) if task.get("status") == "completed" else None,
+        **({"video_revisions": video_revisions} if video_revisions else {}),
         "billing": cost_ledger(task, directory),
         "trace": task.get("trace"), "error": task.get("error", ""),
     }

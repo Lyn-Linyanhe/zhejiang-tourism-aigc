@@ -183,6 +183,12 @@ def _decode_image(payload: dict[str, Any]) -> bytes:
     raise RuntimeError("文生图响应既没有 b64_json 也没有 url")
 
 
+class ImageRequestRejected(RuntimeError):
+    def __init__(self, status: int, detail: str) -> None:
+        super().__init__(f"文生图被拒绝：HTTP {status} {detail}")
+        self.status = status
+
+
 def request_image(endpoint: str, payload: dict[str, Any], api_key: str) -> bytes:
     """发一次生成请求。读超时不自动重试，避免同一张图扣两次费。"""
     headers = {"Content-Type": "application/json"}
@@ -203,7 +209,7 @@ def request_image(endpoint: str, payload: dict[str, Any], api_key: str) -> bytes
                     record_response(billing, response, body)
     except urllib.error.HTTPError as exc:
         detail = exc.read().decode("utf-8", errors="replace")[:300]
-        raise RuntimeError(f"文生图被拒绝：HTTP {exc.code} {detail}") from exc
+        raise ImageRequestRejected(exc.code, detail) from exc
     except urllib.error.URLError as exc:
         raise RuntimeError(f"文生图请求没有完成，未自动重试：{exc.reason}") from exc
     if not isinstance(body, dict):
@@ -285,11 +291,9 @@ class CloudImageProvider:
         reference_fallback = ""
         try:
             raw = request_image(f"{self.base_url}/images/generations", payload, self.api_key)
-        except Exception as exc:
-            # 有些网关不支持在 generations 里带参考图（实测 TokenDance 直接 404）。
-            # 带参考图的请求失败时，退化为纯文生图重试一次：首帧宁可少一张参考，
-            # 也不能让整条 ai-video 因为首帧缺失而失败。
-            if not reference_image:
+        except ImageRequestRejected as exc:
+            # Only an explicit rejection can switch the optional reference route.
+            if not reference_image or exc.status not in {400, 404, 405, 422} or style_ctx.get("subject_lock_required"):
                 raise
             reference_fallback = f"带参考图生成失败，已退化为纯文生图：{exc}"
             payload = build_image_payload(
@@ -325,7 +329,7 @@ class CloudImageProvider:
                 "negative_prompt": negative,
                 "size": payload["size"],
                 "subject_id": subject_lock(style_ctx)["id"],
-                "subject_reference_used": bool(reference_image),
+                "subject_reference_used": bool(reference_image and not reference_fallback),
                 "subject_reference_path": reference_path,
                 **({"reference_fallback": reference_fallback} if reference_fallback else {}),
                 "cost_reported": self.cost_per_call > 0,
@@ -347,10 +351,12 @@ class CloudImageProvider:
         因为网关不接受 multipart 也不接受 http URL。
         """
         style_ctx = style_ctx or {}
+        if self.api_style == "tokendance":
+            return self.generate(shot, output_dir, {**style_ctx, "reference_image_path": str(reference_path)})
         visual = str(shot.get("visual_prompt") or shot.get("prompt") or "").strip()
         if not visual:
             raise RuntimeError("参考图生图缺少 visual_prompt，拒绝发送空提示词")
-        prompt = compose_prompt(visual, style_ctx)
+        prompt = compose_prompt(visual, style_ctx, shot=shot)
         data_url = image_file_to_data_url(reference_path)
         payload = build_edit_payload(
             prompt,

@@ -308,9 +308,10 @@ class OfflineLLMProvider(LLMProvider):
         audience = context.get("audience") or "年轻游客"
         duration = int(context.get("duration", 30))
         style = context.get("style", "诗意纪实")
-        shot_count = int(context.get("shot_count") or (4 if duration <= 15 else 6 if duration <= 30 else 8))
+        shot_count = int(context.get("shot_count") or min(duration // 3, 4 if duration <= 15 else 6 if duration <= 30 else 8))
         total_unit = duration / shot_count
-        entries = kb.topic_entities(city, landmark, theme, culture, context.get("festival", ""))
+        primary = kb.resolve_entity(str(context.get("landmark") or ""), city=city, allow_tags=False)
+        entries = [primary] if primary else kb.topic_entities(city, landmark, theme, culture, context.get("festival", ""))
         evidence = []
         sentences = []
         for i in range(kb.FACTS_PER_ENTITY):
@@ -345,7 +346,7 @@ class OfflineLLMProvider(LLMProvider):
         ]
         shots: list[dict[str, Any]] = []
         for index in range(shot_count):
-            label, visual = visual_templates[index]
+            label, visual = visual_templates[index % len(visual_templates)]
             start = round(index * len(narration) / shot_count)
             end = round((index + 1) * len(narration) / shot_count)
             text = narration[start:end].strip("，。 ") + "。"
