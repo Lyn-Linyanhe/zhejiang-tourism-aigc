@@ -1,0 +1,221 @@
+# 开发指南
+
+> 更新日期：2026-11-29（对应 `main@4cf703a`）
+> 面向要改这个仓库代码的人。运维部署见 `docs/operations.md`，架构见 `docs/architecture.md`。
+
+## 1. 环境准备
+
+### 依赖
+
+运行时**只用 Python 标准库**（`requirements.txt` 只有 `pillow` 一个可选依赖，用于登记图片尺寸）。这样设计是为了离线可验收。
+
+- Windows 10/11
+- Python 3.11+（CI 与本地实测用 3.12）
+- FFmpeg + FFprobe 在 PATH 上（渲染与音频测试需要）
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### 启动
+
+```bash
+# 方式一：双击 START.cmd（会自动补 Edge TTS 和 FFmpeg）
+# 方式二：直接起服务
+python -m backend.app.main
+```
+
+服务默认监听 `127.0.0.1:8790`（`config.py:49` 的 `APP_PORT`）。浏览器打开 <http://127.0.0.1:8790/>。
+
+> **注意端口分工**：8790 是后端应用，8787 是聚合网关。打后端 `/api/*` 的脚本不要指向 8787。
+
+### 环境变量
+
+复制 `.env.example` 为 `.env` 再改。关键项：
+
+| 变量 | 默认 | 作用 |
+|---|---|---|
+| `APP_HOST` / `APP_PORT` | `127.0.0.1` / `8790` | 服务监听地址 |
+| `DATA_DIR` | `runtime` | 数据根目录（SQLite、媒体、缓存） |
+| `DEFAULT_PROVIDER` | `offline` | LLM 默认 provider（`offline` 或 `openai-compatible`） |
+| `ALLOW_PROVIDER_FALLBACK` | `false` | LLM 失败是否降级到 offline |
+| `LLM_BASE_URL` / `LLM_API_KEY` / `LLM_MODEL` | — | OpenAI 兼容文本模型 |
+| `ASSET_PROVIDER` | `ai-video` | 素材来源默认档 |
+| `ASSET_CONCURRENCY` | `4` | 逐镜素材并发生成数 |
+| `IMAGE_*` / `VIDEO_*` | — | 图像/视频 provider 配置 |
+| `VISION_MODEL` | 空 | 视觉验收模型；空则不启用语义验收 |
+| `SEMANTIC_QA_STRICT` | `false` | 语义验收不过时是否让整任务失败 |
+| `MUSIC_DIR` / `MUSIC_CATALOG_PATH` | `runtime/music` | 曲库目录与清单 |
+
+完整清单见 `backend/app/config.py`。
+
+**环境变量优先级**：`config.py` 里写的是 `if name not in os.environ`，即**系统环境变量会盖住 `.env`**。本地调试时如果改了 `.env` 不生效，先查系统环境变量。
+
+## 2. 代码结构
+
+```
+backend/app/
+├── main.py              HTTP 路由与请求处理（无框架，手写分发）
+├── config.py            设置（env → Settings dataclass）
+├── models.py            领域模型：TaskInput / Task / Shot / AssetRecord
+├── storage.py           SQLite 持久化
+├── providers/           外部能力适配（LLM / 图像 / 视频 / TTS / 曲库 / 渲染）
+│   ├── contract.py      跨模块契约（AssetResult / AssetProvenance / SHOT_TAGS）
+│   ├── registry.py      provider 注册表与降级链
+│   └── ...
+└── services/            业务逻辑（编排 / 知识库 / 验收 / 导出 / 台账）
+    ├── orchestrator.py  六阶段流水线总控
+    ├── knowledge.py     知识库查询
+    ├── semantic_qa.py   语义验收
+    └── ...
+frontend/                原生 HTML/CSS/JS，无构建工具
+tests/                   42 个测试文件
+scripts/                 采集、核验、评测、验收脚本
+data_zhejiang_kb/        11 城知识库 JSON
+docs/                    文档
+```
+
+### 两条修改边界
+
+1. **`providers/contract.py` 是全项目唯一耦合点**。改它需要全员同步，且 `CONTRACT_VERSION` 要跟着改。
+2. **素材与音视频按维护职责拆成多个文件**，避免多人改同一个文件：`media.py`（素材检索）、`media_ffmpeg.py`（FFmpeg 调用）、`tts.py`、`music.py`。
+
+## 3. 测试
+
+```bash
+# 全量
+python -m pytest tests/
+
+# 单个文件
+python -m pytest tests/test_knowledge.py
+
+# 单个用例
+python -m pytest tests/test_reference_images.py::ReferenceImageTests::test_cross_city_never_leaks
+```
+
+**当前基线：367 通过 / 1 跳过。**
+
+### 测试分组
+
+| 关注点 | 文件 |
+|---|---|
+| 领域模型与存储 | `test_domain.py`、`test_storage.py` |
+| 知识库 | `test_knowledge.py` |
+| 脚本生成 | `test_script_generation.py`、`test_copy_quality.py` |
+| explore 流程 | `test_explore_flow.py`、`test_explore_http.py` |
+| 素材与参考图 | `test_reference_images.py`、`test_entity_assets.py`、`test_external_assets.py`、`test_asset_reuse.py` |
+| 媒体网关 | `test_media_gateway.py`、`test_cloud_payloads.py`、`test_video_resolution.py` |
+| 音频 | `test_audio_sync.py`、`test_mix_loudness.py`、`test_tts_naturalness.py`、`test_music_coverage.py` |
+| 渲染与字幕 | `test_rendering.py`、`test_subtitles.py`、`test_render_request.py` |
+| 验收 | `test_visual_qa.py`、`test_semantic_qa.py` |
+| API 契约 | `test_api_contracts.py`、`test_library_http.py` |
+| 工程 | `test_pipeline_wiring.py`、`test_restart_recovery.py`、`test_frontend_structure.py` |
+
+### 素材缺失时的跳过
+
+部分测试依赖本地素材文件（曲库 47 首、参考图 322 张）。缺素材时这些用例**跳过并说明原因**，有素材时照常严格断言。这是刻意的：不把「没下载素材」当成代码缺陷。
+
+### CI
+
+`.github/workflows/tests.yml`：windows-latest + Python 3.12 + FFmpeg，push 到 `main` 和 PR 时自动跑全量测试。
+
+> CI 环境的 FFmpeg 与本地版本不同，个别像素级阈值有差异。遇到这类失败先看是不是阈值问题，不要急着改业务代码（参考 `92ccefe` 放宽转场亮度阈值）。
+
+## 4. 常用调试手法
+
+### 看任务状态
+
+```bash
+curl -s http://127.0.0.1:8790/api/tasks/<task_id> | python -m json.tool
+```
+
+关注字段：`status`、`stage`、`progress`、`error`、`trace.events`、`metrics`、`visual_qa`。
+
+### 从某个阶段重跑
+
+```bash
+curl -X POST http://127.0.0.1:8790/api/tasks/<task_id>/retry \
+  -H 'Content-Type: application/json' -d '{"from_stage":"assets"}'
+```
+
+阶段名见 `docs/architecture.md` 的流水线表。
+
+### 只出脚本不生成
+
+```bash
+curl -X POST http://127.0.0.1:8790/api/previews \
+  -H 'Content-Type: application/json' \
+  -d '{"city":"杭州","landmark":"西湖","theme":"春日漫游","duration":15,"shot_count":4}'
+```
+
+### 端到端驱动脚本
+
+`runtime/run_full_ai.py`、`runtime/resume_full_ai.py`、`runtime/run_generation_attempt.py` 会走完整链路。它们读 `APP_BASE` 环境变量（默认 `http://127.0.0.1:8790`）：
+
+```bash
+APP_BASE=http://127.0.0.1:8790 python runtime/run_full_ai.py
+```
+
+### 知识库引文核验
+
+```bash
+# 全部城市
+python scripts/verify_kb_quotes.py
+
+# 指定城市
+python scripts/verify_kb_quotes.py --city 湖州 绍兴
+```
+
+会联网逐条比对 `evidence_quote` 与来源页面，带页面缓存与退避。当前 535/535 通过。
+
+### 文案质量评测
+
+```bash
+python scripts/copy_quality_eval.py
+# 与基线对比
+python scripts/copy_quality_eval.py --baseline runtime-eval/<旧报告>.json
+```
+
+## 5. 常见坑
+
+**改 `.env` 不生效**
+系统环境变量会盖住 `.env`（`config.py` 用 `if name not in os.environ`）。先 `echo $LLM_BASE_URL` 确认。
+
+**视频任务重复计费**
+`providers/video_gateway.py` 的 `submit()` **只发一次不重试**。不要给它加重试逻辑——失败了会重复计费。要重试由调用方人工决定。
+
+**参考图对视频 provider 无效**
+参考图只对 `kind == "image"` 生效。视频 provider 拿到参考图必须忽略走 `generate`，否则整条链会被打断（`test_reference_images.py:123` 锁住）。图生视频的首帧由 `_ensure_first_frame` 单独生成。
+
+**语义验收没跑**
+检查 `VISION_MODEL` 是否配置。未配置时 `visual_qa.semantic.status` 会是 `unconfigured`——这是明确的状态，不是通过。
+
+**素材库发布模式拒绝素材**
+`visual_usage=publication` 要求素材已审核、许可有效、文件未变。渲染前会重新校验城市、绑定、审核状态和 SHA-256。改过文件或改过元数据都会导致拒绝。
+
+**跨城参考图配错**
+`reference_images.find_reference` 不做跨城市兜底，查不到就返回空串退回纯文生图。这是刻意的——配错构图比没有参考更糟。
+
+## 6. 提交前检查
+
+1. `python -m pytest tests/` 全绿
+2. 新增的文档/注释里的 `file:line` 是否还对得上
+3. 如果改了 `providers/contract.py`，同步更新 `team/CONTRACT.md` 和 `CONTRACT_VERSION`
+4. 确认没有把密钥、cookies、会话 token 提交进去：
+
+```bash
+git diff --cached | grep -nE 'agg-[A-Za-z0-9]{20,}|sk-[A-Za-z0-9]{20,}|xsec_token=[A-Za-z0-9_%+=-]{10,}'
+```
+
+5. 知识库改动后跑 `python scripts/verify_kb_quotes.py` 确认引文仍能核对上
+
+## 7. 相关文档
+
+| 文档 | 内容 |
+|---|---|
+| `docs/architecture.md` | 运行拓扑、流水线、provider 回退链、质量闭环 |
+| `docs/api.md` | HTTP 接口契约与错误码 |
+| `docs/data-model.md` | 任务、镜头、素材、知识库的数据结构 |
+| `docs/operations.md` | 部署、验收、恢复、运维 |
+| `docs/需求分析.md` | 需求现状、差距、路线图 |
+| `IMPROVEMENTS.md` | 版本改进记录与已知限制 |

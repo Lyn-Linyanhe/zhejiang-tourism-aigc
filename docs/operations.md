@@ -170,3 +170,67 @@ The adapter uses a subprocess because both projects contain a top-level package 
 - 上传与导入的音乐按用户确认的完整授权口径入账。作者、使用范围和授权凭证可以补填。原始图库许可、AI 服务条款和外部上传图片的授权另以其各自记录为依据。
 - 「费用台账」按调用保留可得到的请求号、远端任务号与用量。账单确认金额按币种汇总。收到供应商账单后，可把账单号或凭证链接及金额录入相应条目。没有历史账单或用量的调用保持待对账状态，缓存复用和本地 FFmpeg 步骤记为无新增外部服务费用。
 - 知识库覆盖浙江 11 个设区市，使用 data_zhejiang_kb 中的代表性景区、非遗、饮食、节庆、传说和人物条目。新增条目在实体级保留来源。脚本参考和素材检索按选定城市匹配。
+
+## 自动化测试与 CI
+
+本地跑全量测试：
+
+```bash
+python -m pytest tests/
+```
+
+当前基线 **367 通过 / 1 跳过**。依赖 FFmpeg 的渲染与音频用例需要 FFmpeg 在 PATH 上；缺素材文件时相关用例会跳过并说明原因。
+
+CI 配置在 `.github/workflows/tests.yml`：windows-latest + Python 3.12 + `choco install ffmpeg`，push 到 `main` 和 PR 时自动触发。CI 环境与本地 FFmpeg 版本不同，个别像素级阈值有差异，遇到这类失败先判断是不是阈值问题。
+
+## 知识库引文核验
+
+```bash
+# 全部城市（联网逐条比对 evidence_quote 与来源页面）
+python scripts/verify_kb_quotes.py
+
+# 指定城市
+python scripts/verify_kb_quotes.py --city 湖州 绍兴
+```
+
+脚本带页面缓存与退避重试。当前 **535/535 通过**（544 条记录中 535 条有 `evidence_quote` + `source_url`，其余 9 条为 `fact_index` 绑定型，无独立引文）。
+
+**改动知识库后必须重跑此项**，否则引文可能已与来源页面不一致。
+
+## 文案质量评测
+
+```bash
+# 跑 golden 5 主题：生成 → 精修 → 词表扫描 → 五要素校验 → 可选 LLM judge
+python scripts/copy_quality_eval.py
+
+# 与旧报告对比
+python scripts/copy_quality_eval.py --baseline runtime-eval/<旧报告>.json
+
+# 复检已生成的任务
+python scripts/copy_quality_eval.py --task-id <task_id>
+```
+
+报告写入 `runtime-eval/`。
+
+## 语义验收（VLM）
+
+语义验收需要配置视觉模型，未配置时 `visual_qa.semantic.status` 为 `unconfigured`（明确状态，不是通过）。
+
+```dotenv
+VISION_BASE_URL=      # 留空则回落 LLM_BASE_URL
+VISION_API_KEY=       # 留空则回落 LLM_API_KEY
+VISION_MODEL=         # 必填，空则不启用
+SEMANTIC_QA_STRICT=false          # true 时验收不过让整任务失败
+SEMANTIC_REGEN_ATTEMPTS=1         # 不通过时的定向重生成轮数
+```
+
+不通过的镜头会按缺哪条锚点点名要求重生成、违规项进负向词、换 seed；仍不过则标红转人工，失败样本归档到 `media/<task_id>/qa_failures.json`。
+
+## 端口分工
+
+| 端口 | 用途 |
+|---|---|
+| **8790** | 后端应用（`APP_PORT`，浏览器打开这个） |
+| 8787 | 聚合网关（`/v1/*`，需要鉴权） |
+
+打后端 `/api/*` 的脚本不要指向 8787——实测会返回 401。`runtime/run_full_ai.py` 等驱动脚本读 `APP_BASE` 环境变量，默认已是 8790。

@@ -294,3 +294,122 @@ Task assets and manifest `shots` retain entity, shot tag, library asset ID and `
 | POST /api/tasks/{id}/visual-review | 本机同源写入核验。字段为 shot_id、video_sha256、status、note、reviewer。status 可选 match、partial、mismatch、unverifiable |
 | GET /api/tasks/{id}/cost | 读取原成本摘要及 billing 审计明细 |
 | POST /api/tasks/{id}/cost | 本机同源录入账单。字段为 entry_id、currency、amount、reference。amount 建议传十进制字符串，reference 填账单号或凭证链接 |
+
+## 任务生命周期
+
+### `POST /api/tasks`
+
+直接新建任务并立即开始后台生成（跳过 draft 预览）。请求体是完整的 `TaskInput`（字段同 `POST /api/previews`）。返回 `202` 和任务对象。
+
+与 `/api/previews` 的区别：previews 只出脚本/分镜供编辑，此端点直接进流水线。
+
+### `POST /api/tasks/{task_id}/retry`
+
+从指定阶段重跑。请求体 `{"from_stage": "scripting"}`，缺省为 `scripting`。返回 `202`。
+
+阶段取值见 `docs/architecture.md` 的生成流水线一节。已完成的阶段不会重跑；从 `rendering` 重试时会重新校验素材库状态与文件指纹。
+
+### `DELETE /api/tasks/{task_id}`
+
+移入回收站（软删除）。返回 `200` 和 `{id, trashed_at}`。
+
+- 任务正在生成时返回 `409 TASK_BUSY`
+- 任务不存在返回 `404 TASK_NOT_FOUND`
+
+### `GET /api/trash` / `POST /api/trash/{task_id}`
+
+列出回收站任务、从回收站恢复。恢复返回 `200 {id}`。
+
+### `GET /api/tasks?limit=50`
+
+任务列表，`limit` 默认 50。返回 `{items, total}`，每条带 `metrics`（成本/账单/执行耗时/传播观测）。
+
+## 配置与曲库
+
+这三个端点**仅限本机同源页面**访问：请求必须来自 loopback，`Host` 必须是本机地址，且带 `Origin` 时须与 `Host` 一致，否则 `403`。写操作还要求 `Content-Type: application/json`，否则 `415`。任务运行中修改配置返回 `409`。
+
+### `GET /api/provider-settings`
+
+返回 `{groups, local_speech}`。密钥字段以掩码形式返回，不返回明文。
+
+### `POST /api/provider-settings`
+
+保存配置。请求体为分组配置对象，body 上限 1024 字节的字段单独校验。失败返回 `400` 和裸 `error` 字段。
+
+### `POST /api/provider-settings/current`
+
+写入当前生效配置并返回**含密钥**的完整 settings。用于本机配置页读取后回写。
+
+### `GET /api/music-library` / `POST /api/music-library`
+
+读取曲库列表 / 导入新曲目。GET 返回 `list_music_library()` 的结果（仅已授权且文件存在的曲目）；POST 返回 `201`。
+
+### `POST /v1/audio/speech`
+
+OpenAI 兼容的本地 TTS 代理，仅在启用本地语音服务（`uses_local_speech`）时挂载。
+
+- 必须来自 `127.0.0.1`，且带 `Authorization: Bearer <tts_api_key>`，否则 `401`
+- 请求体：`input`、`voice`、`model`、`response_format`（`wav`）、`speed`
+- 返回音频字节流
+
+## 语音工作台
+
+### `POST /api/tasks/{task_id}/voice-plan`
+
+只规划不合成。请求体 `{input, shots, shot_id}`。返回逐镜分句与停顿规划。
+
+### `POST /api/tasks/{task_id}/voice-preview`
+
+规划并合成。请求体同上。返回 `{audio_url, duration, traces, warnings}`。
+
+## 主体参考图
+
+### `POST /api/tasks/{task_id}/subject-reference`
+
+上传主体参考图。请求体 `{"data_base64": "..."}`。任务须为 `draft` / `edited` / `failed`。返回 `201 {reference}`。
+
+参考图会以 SHA-256 记录，并在逐镜生成时作为条件图传给图像适配器。
+
+## 选择与详述（POST 别名）
+
+`POST /api/tasks/{task_id}/selection` 与 `PATCH` 同义，见上文 explore 流程。
+
+## 其它查询端点
+
+| 方法与路径 | 内容 |
+| --- | --- |
+| `GET /api/health` | `ok` / `service` / `provider` / `model` / `asset_provider` / `tts_provider` / `contract_version` / `timing` / `pipeline` |
+| `GET /api/config` | 系统配置（`orchestrator.system_config()`），不含密钥 |
+| `GET /api/assets?task_id=` | 某任务的素材列表 `{items, total}` |
+| `GET /api/catalog` | 城市/风格/音色等选项，另含 `entities` 与 `shot_tags` |
+
+## 静态资源与安全边界
+
+| 路由 | 根目录 | 防护 |
+| --- | --- | --- |
+| `/media/{path}` | `settings.media_dir` | `resolve()` + `is_relative_to(media_dir)` + `is_file()` |
+| `/library-media/{path}` | `settings.library_dir` | 同上，根为素材库目录 |
+| `/music/{file}` | `settings.music_dir` | 只取 basename；文件名必须命中 catalog 中 `approved: true` 的条目；再校验 `resolve()` 落在 `music_dir` 内 |
+| `/app.js` `/voice-studio.js` `/wizard.js` `/styles.css` `/lake-hero.webp` `/` `/index.html` | `PROJECT_ROOT` | 白名单文件名 + `is_relative_to(PROJECT_ROOT)` |
+
+所有路径先 `unquote` 再 `resolve()`，`%2e%2e` / `%2f` 解码后仍被 `is_relative_to` 拦截。三者均只服务单文件，无目录列表。`/music` 允许 `MUSIC_DIR` 位于仓库外，因此不套 `PROJECT_ROOT` 限制，改用曲库白名单兜底。
+
+## 错误响应
+
+统一形状：`{"error": "<CODE>", "message": "<detail>"}`。部分端点只返回 `error`。
+
+| 状态 | error 码 | 触发场景 |
+| --- | --- | --- |
+| 400 | `INVALID_REQUEST` | 参数校验失败、JSON 解析失败、body 超限、billing/cost 校验失败 |
+| 401 | `Local speech requires ...` | `/v1/audio/speech` 非本机或 token 不符 |
+| 403 | `此功能仅供本机同源页面访问` | 同源校验失败 |
+| 404 | `TASK_NOT_FOUND` / `NOT_FOUND` | 任务或资源不存在 |
+| 405 | `仅支持本机同源访问` | `OPTIONS` 命中敏感路由 |
+| 409 | `TASK_BUSY` | 删除时任务在生成；配置保存时任务运行中 |
+| 415 | `请通过配置页面提交 JSON` | 写配置时 Content-Type 非 JSON |
+| 500 | `INTERNAL_ERROR` | 未捕获异常，POST 版附 `trace` |
+| 501 | `NOT_IMPLEMENTED` | 任意 `PUT` |
+
+静态资源错误统一返回 `text/plain` 的 `404 Not Found`，不套 JSON。
+
+`OPTIONS` 返回 `204` 与 CORS 头；敏感路由返回 `405`。
