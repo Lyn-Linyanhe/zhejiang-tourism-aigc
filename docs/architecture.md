@@ -63,17 +63,18 @@ flowchart LR
 
 ### 严格来源不降级
 
-`STRICT_ASSET_SOURCES` (orchestrator.py:47) 里的来源**只走第一档**：生成失败直接报错，不退回本地占位图。这是刻意的——用 AI 的意图不能被静默替换成占位图。
+`STRICT_ASSET_SOURCES` (orchestrator.py:46) 里的来源**只走第一档**：生成失败直接报错，不退回本地占位图。这是刻意的——用 AI 的意图不能被静默替换成占位图。
 
 ### `_CloudAssetAdapter` 的三个方法
 
-`_CloudAssetAdapter` 是云 provider 的统一包装，按能力分派：
+`_CloudAssetAdapter` 是云 provider 的统一包装（`registry.py:206`），只有两个对外方法：
 
-- `create_or_find(task_id, shot, ...)` — 首帧生成主路径，内部判断有无参考图
-- `generate(shot, output_dir, ctx)` — 纯文生图/文生视频
-- `edit(shot, reference_path, output_dir, ctx)` — 图生图，仅在 `kind == "image"` 且参考图存在时调用
+- `create_or_find(task_id, shot, ...)`（`registry.py:240`）— 统一入口。内部按 `kind` 分派：`kind == "image"` 且有参考图时调被包装 provider 的 `edit()`，否则调它的 `generate()`，都没有才回落 `create_or_find()`
+- `edit(shot, reference_path, output_dir, ctx)`（`registry.py:284`）— 显式转发图生图。adapter 必须暴露这个方法，否则 `generate_asset` 里的 `hasattr(provider, "edit")` 永远为假，参考图会被静默忽略
 
-**关键约束**：参考图只对静帧生成有意义。视频 provider 必须忽略参考图走 `generate`，否则整条链会被打断（`tests/test_reference_images.py:123` 锁住这点）。
+`generate` 不是 adapter 的方法，是**被包装的 provider** 的能力。
+
+**关键约束**：参考图只对静帧生成有意义。视频 provider 必须忽略参考图走 `generate`，否则整条链会被打断（`tests/test_reference_images.py:140` 的 `test_video_provider_ignores_reference` 锁住这点）。
 
 ## 4. 参考图链路
 
@@ -85,9 +86,11 @@ flowchart LR
 2. 城市 + 点位对上（tag 只作偏好，不强制）
 3. 都对不上 → 返回空串，调用方退回纯文生图
 
-**不做跨城市兜底**：给杭州镜头配绍兴参考图，构图会把人带偏，比没有参考更糟（`test_reference_images.py:32` 锁住）。
+**不做跨城市兜底**：给杭州镜头配绍兴参考图，构图会把人带偏，比没有参考更糟（`test_reference_images.py:47` 的 `test_cross_city_never_leaks` 锁住）。
 
-`seed` 用镜头 id：同一镜重跑挑同一张（可复现），不同镜挑不同张（避免全片雷同）。
+`seed` 用镜头 id：同一进程内同一镜挑同一张、不同镜挑不同张（避免全片雷同）。
+
+> **已知限制**：`reference_images.py:82` 用内置 `hash(seed)`，受 `PYTHONHASHSEED` 随机化影响，**跨进程重跑可能挑到不同图**。需要严格复现时应改用稳定哈希（如 sha256）。
 
 接入点在 `orchestrator._ensure_first_frame` (orchestrator.py:1545)：查到参考图后写入 `payload["reference_image_path"]`，并在 trace 记一条 `reference` 事件，标注「reference-only：仅作图片生图输入，不输出原图」。
 
@@ -100,7 +103,7 @@ flowchart LR
 | 函数 | 作用 |
 |---|---|
 | `stats()` | 覆盖统计：城市数、实体数、事实数 |
-| `canonical_city(name)` | 城市名归一（别名 → 标准名） |
+| `canonical_city(name)` | 去空白与「市」后缀（不做别名映射；`normalize_city` 额外剥离「浙江省」前缀） |
 | `get_entity(entity_id, city=)` | 按 ID 取实体 |
 | `resolve_entity(...)` | 按名称/别名/场景标签解析实体 |
 | `english_query(...)` | 给画面检索的英文关键词 |
@@ -170,7 +173,7 @@ flowchart LR
 - 主体一致性（1–5 分）
 - 违规元素（现代物闯入 / 乱码文字 / 卡通化 / 地标变形）
 - 地点特征
-- 意图锚点覆盖率（`must_include` 命中率，目标 ≥90%）
+- 意图锚点覆盖率（`intent_anchors` 的命中率，默认阈值 80%，由 `SEMANTIC_MIN_COVERAGE` 配置）
 
 结果写进 `visual_qa.json` 的 `semantic` 段。不通过按 `SEMANTIC_REGEN_ATTEMPTS` 定向修正（缺哪条锚点就点名要求、违规项进负向词、换 seed）重生成；仍不过则标红转人工，失败样本归档到 `media/<task>/qa_failures.json`。
 
@@ -196,8 +199,11 @@ flowchart LR
 
 关键字段：
 
-- `tasks.payload` — 完整任务对象（含 `shots`、`trace`、`manifest`、`metrics`、`visual_qa`）
-- 素材表 — `entity_id`、`review_status`、`license_status`、`sha256`、`local_path`
+- `tasks.payload` — 完整任务对象（含 `shots`、`trace`、`render`（渲染 manifest 存这里）、`visual_qa`、`metrics` 快照）
+- `assets` 表 — 只有 `id` / `task_id` / `payload` / `created_at`，代码只做写入与按任务删除，不提供跨任务检索
+- `library_assets` 表 — 素材库，支持按 `asset_type` / `entity_id` / `city` / `shot_tag` / `review_status` / `usage` / 关键词过滤
+
+> `metrics` 不是持久化字段：`Task` dataclass 没有 `metrics`，它在读取时由 `summarize_task_metrics()` 现算（`main.py:175/241`），不写库。
 
 任务对象的关键结构见 `docs/data-model.md`。
 
@@ -205,7 +211,7 @@ flowchart LR
 
 每个阶段开始和结束都持久化状态。异常写入 `task.error` 和 `trace.events`，状态置 `failed`；前端可显示错误并通过 `POST /api/tasks/{id}/retry` 从指定阶段重跑。
 
-**重跑会清掉上次的 `error` 和 `fallback_used`**（orchestrator.py:606-609）——否则任务明明在跑、界面上还挂着旧报错，或者一次完全走主链路的任务被误判成降级产物。历史 `trace.events` 保留不动。
+**重跑会清掉上次的 `error` 和 `fallback_used`**（orchestrator.py:608-610）——否则任务明明在跑、界面上还挂着旧报错，或者一次完全走主链路的任务被误判成降级产物。历史 `trace.events` 保留不动。
 
 **付费调用不自动重试**：可能已计费。视频任务创建只发一次（`providers/video_gateway.py:80`），失败就抛错由调用方决定是否人工重试。
 
@@ -230,14 +236,15 @@ flowchart LR
 | `index.html` | 主工作台 |
 | `app.js` | 主逻辑（表单、轮询、分镜编辑、素材库、台账） |
 | `voice-studio.js` | 配音工作台 |
+| `wizard.js` | 分步向导（探索模式流程） |
 | `styles.css` | 样式 |
 | `lake-hero.webp` | 首页配图 |
 
-服务端只对白名单文件名提供静态服务（`main.py:272-283`），不做目录遍历。
+服务端提供静态服务分两类：前端文件走**白名单文件名**（`main.py:272-281`，含 `index.html` / `lake-hero.webp` / `app.js` / `voice-studio.js` / `wizard.js` / `styles.css`）；媒体与曲库走**路径边界校验**（`/media/`、`/library-media/` 用 `resolve()` + `is_relative_to`，`/music/` 用曲库白名单，详见 `docs/api.md`）。都不做目录遍历。
 
 ## 11. 测试与 CI
 
-- `python -m pytest tests/` — **367 通过 / 1 跳过**
+- `python -m pytest tests/`（或 CI 用的 `python -m unittest discover -s tests -v`，两者等价）— **367 通过 / 1 跳过**
 - 42 个测试文件，覆盖领域模型、存储、知识库、素材、音频、渲染、API 契约、explore 流程、语义验收等
 - CI：`.github/workflows/tests.yml`，windows-latest + Python 3.12 + FFmpeg，push/PR 自动跑
 

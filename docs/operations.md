@@ -176,7 +176,11 @@ The adapter uses a subprocess because both projects contain a top-level package 
 本地跑全量测试：
 
 ```bash
+# 本地（需要 pytest）
 python -m pytest tests/
+
+# 与 CI 完全一致（CI 用 unittest discover）
+python -m unittest discover -s tests -v
 ```
 
 当前基线 **367 通过 / 1 跳过**。依赖 FFmpeg 的渲染与音频用例需要 FFmpeg 在 PATH 上；缺素材文件时相关用例会跳过并说明原因。
@@ -190,10 +194,12 @@ CI 配置在 `.github/workflows/tests.yml`：windows-latest + Python 3.12 + `cho
 python scripts/verify_kb_quotes.py
 
 # 指定城市
-python scripts/verify_kb_quotes.py --city 湖州 绍兴
+python scripts/verify_kb_quotes.py --city huzhou shaoxing
 ```
 
-脚本带页面缓存与退避重试。当前 **535/535 通过**（544 条记录中 535 条有 `evidence_quote` + `source_url`，其余 9 条为 `fact_index` 绑定型，无独立引文）。
+脚本带页面缓存与退避重试。当前 **535/535 通过**（544 条记录中 535 条有 `evidence_quote` + `source_url`；其余 9 条在宁波，只有 `text` + `source_url`，没有原文摘录，脚本会跳过）。
+
+> `--city` 按知识库文件名匹配，**要传拼音**（`huzhou` 不是「湖州」）。传中文会静默跳过、输出 `checked 0 records`。
 
 **改动知识库后必须重跑此项**，否则引文可能已与来源页面不一致。
 
@@ -203,8 +209,8 @@ python scripts/verify_kb_quotes.py --city 湖州 绍兴
 # 跑 golden 5 主题：生成 → 精修 → 词表扫描 → 五要素校验 → 可选 LLM judge
 python scripts/copy_quality_eval.py
 
-# 与旧报告对比
-python scripts/copy_quality_eval.py --baseline runtime-eval/<旧报告>.json
+# 与基线脚本对比（--baseline 要含 shots 的脚本/任务 JSON，不是报告文件）
+python scripts/copy_quality_eval.py --baseline runtime/old_script.json
 
 # 复检已生成的任务
 python scripts/copy_quality_eval.py --task-id <task_id>
@@ -233,4 +239,6 @@ SEMANTIC_REGEN_ATTEMPTS=1         # 不通过时的定向重生成轮数
 | **8790** | 后端应用（`APP_PORT`，浏览器打开这个） |
 | 8787 | 聚合网关（`/v1/*`，需要鉴权） |
 
-打后端 `/api/*` 的脚本不要指向 8787——实测会返回 401。`runtime/run_full_ai.py` 等驱动脚本读 `APP_BASE` 环境变量，默认已是 8790。
+打后端 `/api/*` 的脚本不要指向 8787——实测会返回 401。
+
+> **注意**：`runtime/run_full_ai.py` / `resume_full_ai.py` / `run_generation_attempt.py` 在 `main` 上**硬编码 8787**（`run_full_ai.py:15`），而它们调的是后端 `/api/*`。本地分支 `fix/app-base-port`（`b018d8a`）已改成 8790 并支持 `APP_BASE` 覆盖，尚未合入 `main`。用之前先确认端口，或直接改脚本里的 `BASE` 常量。

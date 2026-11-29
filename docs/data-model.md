@@ -1,6 +1,6 @@
 # 数据模型
 
-> 更新日期：2026-11-29（对应 `main@4cf703a`）
+> 更新日期：2026-11-29（对应 `main` 的 `4cf703a` 代码状态）
 > 本文列出运行时数据结构与知识库 schema。字段定义以 `backend/app/models.py` 为准。
 
 ## 1. 存储布局
@@ -20,7 +20,7 @@
 ### 文件系统（`runtime/media/<task_id>/`）
 
 - 素材文件、首帧、视频片段
-- `cues.json`、`visual_qa.json`、`qa_failures.json`、`review.json`
+- `visual_qa.json`、`qa_failures.json`、`visual-review.json`（cues 不落盘，存在 `task.audio` 里）
 - 成片 `final.mp4`、字幕 `subtitles.srt`
 
 ### 回收站
@@ -107,7 +107,7 @@
 | `title` | str | 镜头标题 |
 | `visual_prompt` | str | 画面描述（精修后为五要素 prompt） |
 | `narration` / `subtitle` | str | 旁白与字幕（必须一致） |
-| `transition` | str | 转场（8 种预设之一） |
+| `transition` | str | 转场（`contract.py` 的 `TRANSITIONS` 定义 10 种，FFmpeg 渲染层映射到 5 种 xfade） |
 | `motion` | str | 运镜 |
 | `focus_x` / `focus_y` | float | 取景锚点 |
 | `asset_url` / `asset_id` / `asset_local_path` | str | 素材定位 |
@@ -133,7 +133,7 @@
 | `why` | 选择理由 |
 | `duration_hint` | 建议时长 |
 
-结构配额 2/4/2/1/1（opening/subject/detail/person/closing）；方向互斥（主体+景别+时段不得重复）；锚点必须可拍摄且地点在所选城市内。
+结构配额 opening/subject/detail/person/closing 比例 0.2/0.4/0.2/0.1/0.1（对应 10 个时的 2/4/2/1/1，按候选总数等比换算）；方向互斥（主体+景别+时段不得重复）；锚点必须可拍摄且地点在所选城市内。
 
 ## 6. AssetRecord — 素材记录
 
@@ -141,10 +141,10 @@
 
 | 字段 | 说明 |
 |---|---|
-| `id` / `shot_id` | 标识与所属镜头 |
-| `kind` | `image` / `video` |
+| `id` / `shot_id` / `task_id` | 标识与归属 |
+| `media_type` | `image` / `video` |
 | `local_path` / `url` | 本地路径与访问 URL |
-| `sha256` | 文件指纹（用于复用判断与完整性校验） |
+| `provenance.sha256` | 文件指纹（在 `provenance` 内，不在顶层） |
 | `provenance` | 来源信息：`classification`（`ai-generated` / `entity-approved` / `external-candidate`）、source、author、license、allowed_usages、日期 |
 | `visual_fingerprint` | 画面指纹（语义验收失败会写成 `semantic-failed:<id>` 强制重生成） |
 | `is_ai_generated` | 是否 AI 生成（语义验收只判这类） |
@@ -166,13 +166,22 @@
 
 ### 发布准入条件
 
-`usage="publication"` 检索时额外要求：
+`usage="publication"` 分两层校验。
 
-1. `review_status == "approved"`
-2. `license_status == "approved"`
-3. `allowed_usages` 含 `publication`
-4. 文件存在且 SHA-256 与登记一致
-5. 许可证据未过期
+**第一层：`_publication_ready`（`storage.py:29`，7 项）**
+
+1. `asset_type` 属于 `MEDIA_TYPES`
+2. `review_status == "approved"`
+3. `license_status == "approved"`
+4. `allowed_usages` 含 `publication`
+5. `license` / `author` / `source_url` 三项均非空
+6. `license_url` 或 `license_evidence` 至少一项非空
+7. `valid_until` 未过期
+
+**第二层：检索时（`storage.py:210`）**
+
+8. 文件真实存在
+9. `sha256` 与登记一致（`library_file_matches`）
 
 任何一项不满足就不进发布候选。修改 entity/source/author/license/usage/有效期会把两个状态重置为 `pending`。
 
@@ -181,7 +190,7 @@
 ```
 {
   "city": "湖州",
-  "city_meta": {
+  "city_meta": {          // 可选，当前仅杭州、绍兴填写
     "aliases": [...],
     "city_dna": "...",
     "slogan": "...",
@@ -254,6 +263,6 @@
 |---|---|
 | 顶层 | 视频镜头数、解码后清晰度/对比度/熵、跨镜亮度与色彩漂移 |
 | `semantic` | 语义验收：逐镜 `matches_shot` / `subject_consistent` / `reference_similarity` / `violations` / `location_plausible` / `present_anchors` / `note` |
-| `semantic.status` | `passed` / `failed` / `skipped` / `unconfigured` |
+| `semantic.status` | `checked` / `failed` / `skipped` / `unconfigured` |
 
-`unconfigured` 表示没配 `VISION_MODEL`——是明确状态，不是通过。
+`unconfigured` 表示没配 `VISION_MODEL`——是明确状态，不是通过。整体是否通过看布尔字段 `semantic.passed`（`status == "checked"` 且无阻断项才为 true）。

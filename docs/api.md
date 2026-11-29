@@ -61,7 +61,7 @@ If the model returns invalid JSON or a script that fails validation, the server 
 
 ### explore 模式（候选池 → 选择 → 详述）
 
-请求体加 `"creation_mode": "explore"` 时，本端点不返回分镜，而是返回 10 个大方向候选：
+请求体加 `"creation_mode": "explore"` 时，本端点不返回分镜，而是返回一批大方向候选。候选总数 = 镜头数 × 2.5（下限 `max(5, 镜头数+2)`，上限 30）。所以 4 镜时是 10 个，6 镜时是 15 个：
 
 ```json
 {
@@ -78,7 +78,7 @@ If the model returns invalid JSON or a script that fails validation, the server 
 - `candidates_arc`：叙事骨架（opening / development / climax / closing）
 - `shot_candidates[]`：`id`、`role`（opening/subject/detail/person/closing）、`title`、`hook`、`imagery[]`（2–4 个可拍摄锚点）、`place`、`time_of_day`、`shot_size`、`motion`、`why`、`duration_hint`
 
-候选生成有三条硬校验，不过会带问题清单重写（最多 2 轮）：结构配额（2/4/2/1/1）、方向互斥（主体+景别+时段不得重复）、锚点可拍摄（不含“美景/氛围/震撼”这类词）与地点在所选城市。
+候选生成有三条硬校验，不过会带问题清单重写（最多 2 轮）：结构配额（10 个时 2/4/2/1/1，按总数等比换算）、方向互斥（主体+景别+时段不得重复）、锚点可拍摄（不含“美景/氛围/震撼”这类词）与地点在所选城市。
 
 ## `PATCH /api/tasks/{task_id}/selection`
 
@@ -88,7 +88,7 @@ If the model returns invalid JSON or a script that fails validation, the server 
 {"selection": [{"candidate_id": "c3", "order": 1}, {"candidate_id": "c1", "order": 2}]}
 ```
 
-- 硬错误返回 400：未知候选、重复选择、数量不在 2–12。
+- 硬错误返回 400：未知候选、重复选择、数量不在 2–min(12, 候选总数)。
 - 缺开场/收束/细节只返回 `warnings`，不阻断（用户自由选择优先）。
 - 成功时任务状态变为 `selected`。
 
@@ -210,14 +210,19 @@ Uploads and binds an image or video to a shot.
 
 Uploads task-level audio. `kind` is `voice` or `music`.
 
+`voice` 必须带 `shot_id`（且必须属于该任务），`music` 必须有合法的 `mood`（取自 `ALLOWED_MUSIC_MOODS` 去掉「无音乐」，缺省回落到任务的 `music_mood`）。
+
 ```json
 {
   "task_id": "draft_xxx",
   "kind": "voice",
+  "shot_id": "shot_1",
   "name": "narration.wav",
   "data_base64": "data:audio/wav;base64,..."
 }
 ```
+
+配乐上传另需授权字段（`author` / `usage_scope` / `license` 等），见 `uploads.py` 的 `upload_music_rights`。
 
 ## Static media
 
@@ -307,7 +312,7 @@ Task assets and manifest `shots` retain entity, shot tag, library asset ID and `
 
 从指定阶段重跑。请求体 `{"from_stage": "scripting"}`，缺省为 `scripting`。返回 `202`。
 
-阶段取值见 `docs/architecture.md` 的生成流水线一节。已完成的阶段不会重跑；从 `rendering` 重试时会重新校验素材库状态与文件指纹。
+阶段取值见 `docs/architecture.md` 的生成流水线一节。**`from_stage` 之前的阶段跳过，其后的阶段（含已完成的）全部重跑**——这是刻意的，下游产物依赖上游输入，只重跑「失败的那个」会留下不一致的产物。从 `rendering` 重试时会重新校验素材库状态与文件指纹。
 
 ### `DELETE /api/tasks/{task_id}`
 
@@ -330,15 +335,15 @@ Task assets and manifest `shots` retain entity, shot tag, library asset ID and `
 
 ### `GET /api/provider-settings`
 
-返回 `{groups, local_speech}`。密钥字段以掩码形式返回，不返回明文。
+返回 `{groups, local_speech}`。密码类字段**只返回 `configured` 布尔**（表示已配置），不返回明文也不返回掩码串。
 
 ### `POST /api/provider-settings`
 
-保存配置。请求体为分组配置对象，body 上限 1024 字节的字段单独校验。失败返回 `400` 和裸 `error` 字段。
+保存配置。请求体为分组配置对象，**body 上限 64 KiB**（`main.py:577`）；单个字段上限 4096 字符（catalog 类 12000，见 `provider_settings.py:151`）。失败返回 `400` 和裸 `error` 字段。
 
 ### `POST /api/provider-settings/current`
 
-写入当前生效配置并返回**含密钥**的完整 settings。用于本机配置页读取后回写。
+写入当前生效配置并返回**含密钥**的完整 settings。用于本机配置页读取后回写。此端点 body 上限 1024 字节（`main.py:301`）。
 
 ### `GET /api/music-library` / `POST /api/music-library`
 
@@ -348,7 +353,7 @@ Task assets and manifest `shots` retain entity, shot tag, library asset ID and `
 
 OpenAI 兼容的本地 TTS 代理，仅在启用本地语音服务（`uses_local_speech`）时挂载。
 
-- 必须来自 `127.0.0.1`，且带 `Authorization: Bearer <tts_api_key>`，否则 `401`
+- 必须来自 `127.0.0.1` 或 `::1`，且带 `Authorization: Bearer <tts_api_key>`，否则 `401`
 - 请求体：`input`、`voice`、`model`、`response_format`（`wav`）、`speed`
 - 返回音频字节流
 
@@ -378,7 +383,7 @@ OpenAI 兼容的本地 TTS 代理，仅在启用本地语音服务（`uses_local
 
 | 方法与路径 | 内容 |
 | --- | --- |
-| `GET /api/health` | `ok` / `service` / `provider` / `model` / `asset_provider` / `tts_provider` / `contract_version` / `timing` / `pipeline` |
+| `GET /api/health` | `ok` / `service` / `provider` / `model` / `asset_provider` / `tts_provider` / `contract_version` / `timing` / `synthetic_audio_fallback` / `pipeline` |
 | `GET /api/config` | 系统配置（`orchestrator.system_config()`），不含密钥 |
 | `GET /api/assets?task_id=` | 某任务的素材列表 `{items, total}` |
 | `GET /api/catalog` | 城市/风格/音色等选项，另含 `entities` 与 `shot_tags` |
@@ -390,7 +395,7 @@ OpenAI 兼容的本地 TTS 代理，仅在启用本地语音服务（`uses_local
 | `/media/{path}` | `settings.media_dir` | `resolve()` + `is_relative_to(media_dir)` + `is_file()` |
 | `/library-media/{path}` | `settings.library_dir` | 同上，根为素材库目录 |
 | `/music/{file}` | `settings.music_dir` | 只取 basename；文件名必须命中 catalog 中 `approved: true` 的条目；再校验 `resolve()` 落在 `music_dir` 内 |
-| `/app.js` `/voice-studio.js` `/wizard.js` `/styles.css` `/lake-hero.webp` `/` `/index.html` | `PROJECT_ROOT` | 白名单文件名 + `is_relative_to(PROJECT_ROOT)` |
+| `/app.js` `/voice-studio.js` `/wizard.js` `/styles.css` `/lake-hero.webp` `/` `/index.html` | `frontend/` | 白名单文件名；包含性校验的根是 `PROJECT_ROOT` |
 
 所有路径先 `unquote` 再 `resolve()`，`%2e%2e` / `%2f` 解码后仍被 `is_relative_to` 拦截。三者均只服务单文件，无目录列表。`/music` 允许 `MUSIC_DIR` 位于仓库外，因此不套 `PROJECT_ROOT` 限制，改用曲库白名单兜底。
 
@@ -405,9 +410,11 @@ OpenAI 兼容的本地 TTS 代理，仅在启用本地语音服务（`uses_local
 | 403 | `此功能仅供本机同源页面访问` | 同源校验失败 |
 | 404 | `TASK_NOT_FOUND` / `NOT_FOUND` | 任务或资源不存在 |
 | 405 | `仅支持本机同源访问` | `OPTIONS` 命中敏感路由 |
-| 409 | `TASK_BUSY` | 删除时任务在生成；配置保存时任务运行中 |
+| 409 | `TASK_BUSY` | 删除时任务正在生成（`main.py:508`） |
+| 409 | （裸 error）`有任务正在运行，请完成后再保存配置。` | 配置保存时任务运行中（`main.py:584`） |
 | 415 | `请通过配置页面提交 JSON` | 写配置时 Content-Type 非 JSON |
 | 500 | `INTERNAL_ERROR` | 未捕获异常，POST 版附 `trace` |
+| 500 | （裸 error）`配置未保存…` | 配置保存失败是例外，不套 `INTERNAL_ERROR`（`main.py:606`） |
 | 501 | `NOT_IMPLEMENTED` | 任意 `PUT` |
 
 静态资源错误统一返回 `text/plain` 的 `404 Not Found`，不套 JSON。
