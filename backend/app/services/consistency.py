@@ -142,6 +142,31 @@ def negative_prompt(style_ctx: dict[str, Any] | None = None) -> str:
     return explicit or DEFAULT_NEGATIVE_PROMPT
 
 
+def negative_prompt_for_shot(
+    style_ctx: dict[str, Any] | None = None,
+    shot: dict[str, Any] | None = None,
+) -> str:
+    """全局负向词 + 本镜 must_avoid。
+
+    详述阶段会为每镜生成 2–5 条"本镜回避"（例如现场不该出现的现代物件）。
+    这些词不能只做校验：图像/视频协议若没有独立的 negative 字段，就必须
+    折进正文，否则用户填的回避项等于没填。这里统一拼一次，两个 provider
+    共用，避免一边生效一边失效。
+    """
+    base = negative_prompt(style_ctx)
+    shot = shot or {}
+    avoid = [
+        str(item).replace("\r", " ").replace("\n", " ").strip()
+        for item in (shot.get("must_avoid") or [])
+        if str(item).strip()
+    ]
+    parts = [base] if base else []
+    for term in avoid:
+        if term and term not in base and term not in parts:
+            parts.append(term)
+    return "，".join(parts)
+
+
 def _subject_reference_path(style_ctx: dict[str, Any]) -> str:
     raw = style_ctx.get("subject_reference_path") or style_ctx.get("reference_image_path")
     return str(raw or "").strip()

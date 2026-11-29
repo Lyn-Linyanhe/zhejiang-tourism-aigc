@@ -147,6 +147,31 @@ class CloudPayloadTests(unittest.TestCase):
             self.assertEqual(result.event["subject_id"], lock["id"])
             self.assertTrue(result.event["subject_reference_used"])
 
+    def test_image_provider_includes_shot_must_avoid_in_negative(self):
+        with tempfile.TemporaryDirectory() as directory:
+            provider = CloudImageProvider(
+                settings={}, base_url="https://example.invalid/v1", model="test-image"
+            )
+            captured: dict = {}
+
+            def _fake_request(url, payload, api_key):
+                captured["payload"] = payload
+                return b"generated-image"
+
+            with patch("backend.app.providers.image.request_image", side_effect=_fake_request):
+                provider.generate(
+                    {
+                        "id": "shot_1",
+                        "order": 1,
+                        "visual_prompt": "断桥侧面，清晨薄雾",
+                        "must_avoid": ["现代广告牌"],
+                    },
+                    directory,
+                    {"size": "1024x1536", "negative_prompt": "文字，水印"},
+                )
+            self.assertIn("文字，水印", captured["payload"]["negative_prompt"])
+            self.assertIn("现代广告牌", captured["payload"]["negative_prompt"])
+
 
 if __name__ == "__main__":
     unittest.main()

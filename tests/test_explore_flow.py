@@ -483,3 +483,36 @@ class BackNavigationTests(unittest.TestCase):
             shot = storage.get_task(task.id)["shots"][0]
             self.assertEqual(shot["intent_anchors"], ["石栏缺口", "薄雾", "远山"])
             self.assertEqual(shot["must_avoid"], ["文字", "现代广告牌"])
+
+    def test_update_shot_recomposes_composed_prompt(self):
+        with tempfile.TemporaryDirectory() as directory:
+            settings = Settings(
+                data_dir=Path(directory), default_provider="offline", asset_provider="offline"
+            )
+            storage = Storage(settings.db_path)
+            orchestrator = Orchestrator(settings, storage)
+            task, chosen = self._flow(settings, orchestrator)
+            shot = storage.get_task(task.id)["shots"][0]
+            before = shot["composed_prompt"]
+            new_body = "青灰石栏与薄雾，中景平视，冷灰色调，雾贴着水面缓慢流动。"
+            orchestrator.update_shot(task.id, shot["id"], {"visual_prompt": new_body})
+            updated = storage.get_task(task.id)["shots"][0]
+            self.assertIn("青灰石栏与薄雾", updated["composed_prompt"])
+            self.assertNotEqual(before, updated["composed_prompt"])
+
+    def test_update_draft_recomposes_after_input_change(self):
+        with tempfile.TemporaryDirectory() as directory:
+            settings = Settings(
+                data_dir=Path(directory), default_provider="offline", asset_provider="offline"
+            )
+            storage = Storage(settings.db_path)
+            orchestrator = Orchestrator(settings, storage)
+            task, chosen = self._flow(settings, orchestrator)
+            orchestrator.update_draft(
+                task.id,
+                {"input": {"subject_lock": "同一座断桥，石栏缺口与青灰石材保持一致"}},
+            )
+            stored = storage.get_task(task.id)
+            self.assertTrue(stored["shots"])
+            for shot in stored["shots"]:
+                self.assertIn("同一座断桥", shot["composed_prompt"])

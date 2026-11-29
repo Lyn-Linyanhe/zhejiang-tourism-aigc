@@ -173,7 +173,7 @@ function stepScriptMarkup(task) {
 function stepPromptMarkup(task) {
   return `<section class="wizard-panel">
     <div class="wizard-head"><span class="section-index">04 / PROMPT</span><h4>审核画面 prompt</h4>
-      <p>每镜的完整 prompt 就是实际发给生成模型的文字。锚点会被语义验收逐条核对覆盖率。</p></div>
+      <p>每镜的完整 prompt 是实际发给生成模型的主要内容；本镜回避会作为负向词一并发送。锚点会被语义验收逐条核对覆盖率。</p></div>
     ${detailGateMarkup(task)}
     ${promptSettingsMarkup(task)}
     <section class="review-block">

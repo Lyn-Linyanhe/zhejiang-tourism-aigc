@@ -116,11 +116,13 @@ class VideoGenerateWiringTests(unittest.TestCase):
                     "task_id": "task_x",
                     "visual_prompt": "断桥晨雾，中景平视",
                     "duration_sec": 5,
+                    "must_avoid": ["现代广告牌"],
                 },
                 Path(directory),
                 {"resolution": "1080p", "ratio": "9:16", "negative_prompt": "文字，水印，畸形手指"},
             )
             self.assertIn("不要出现以下内容：文字，水印，畸形手指", provider.captured["prompt"])
+            self.assertIn("现代广告牌", provider.captured["prompt"], "本镜回避必须进入实际请求")
             self.assertEqual(provider.captured["resolution"], "768p")
 
 

@@ -34,7 +34,12 @@ from pathlib import Path
 from typing import Any
 
 from .contract import MEDIA_TYPE_VIDEO, AssetResult
-from ..services.consistency import compose_prompt, negative_prompt, seed_for_shot, subject_lock
+from ..services.consistency import (
+    compose_prompt,
+    negative_prompt_for_shot,
+    seed_for_shot,
+    subject_lock,
+)
 
 
 PROVIDER_NAME = "cloud-i2v"
@@ -433,12 +438,12 @@ class CloudVideoProvider:
         resolution = normalize_resolution(str(style_ctx.get("resolution") or self.resolution))
         ratio = normalize_ratio(str(style_ctx.get("ratio") or self.ratio))
         image_url = image_to_data_url(frame_path) if frame_path else ""
+        # 视频协议没有独立的 negative 字段：全局负向词和本镜 must_avoid
+        # 都必须折进正文，否则用户填的"本镜回避"整条失效。
+        negative = negative_prompt_for_shot(style_ctx, shot)
+        if negative.strip():
+            prompt = f"{prompt}\n\n不要出现以下内容：{negative}"
         if self.api_style == "tokendance":
-            # 负向词折入正文：TokenDance 视频协议没有 negative 字段，
-            # 不折的话"文字/水印/畸形"这些约束整条失效。
-            negative = negative_prompt(style_ctx)
-            if negative.strip():
-                prompt = f"{prompt}\n\n不要出现以下内容：{negative}"
             used_resolution, mapped, mapping_note = negotiate_resolution(resolution, self.model)
             result = self._generate_tokendance(
                 shot, frame_path, output_dir, prompt, seed, duration, used_resolution, ratio

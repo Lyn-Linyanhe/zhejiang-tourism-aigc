@@ -22,7 +22,12 @@ from pathlib import Path
 from typing import Any
 
 from .contract import MEDIA_TYPE_IMAGE, AssetResult
-from ..services.consistency import compose_prompt, negative_prompt, seed_for_shot, subject_lock
+from ..services.consistency import (
+    compose_prompt,
+    negative_prompt_for_shot,
+    seed_for_shot,
+    subject_lock,
+)
 
 
 PROVIDER_NAME = "cloud-t2i"
@@ -248,7 +253,7 @@ class CloudImageProvider:
         if not visual:
             raise RuntimeError("文生图缺少 visual_prompt，拒绝发送空提示词")
         prompt = compose_prompt(visual, style_ctx, shot=shot)
-        negative = negative_prompt(style_ctx)
+        negative = negative_prompt_for_shot(style_ctx, shot)
         task_id = str(shot.get("task_id") or style_ctx.get("task_id") or "")
         # 语义验收不过时上层带 seed_override 重画：换种子 + 改 prompt 才有新样本，
         # 沿用同一个确定性种子只会得到同一张被判失败的图。

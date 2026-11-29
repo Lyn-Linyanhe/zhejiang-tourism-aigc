@@ -475,6 +475,11 @@ class Orchestrator:
                     raise ValueError("shots must contain unique shot ids")
                 seen.add(shot_patch["id"])
                 self._patch_shot(task, shot_patch["id"], shot_patch)
+        if isinstance(patch.get("input"), dict):
+            # 主体锁定、风格、城市等任务级输入也会进入组合 prompt；只改输入时
+            # 没有镜头补丁，必须在这里统一重算，否则预览仍停留在旧组合。
+            for shot in task.shots:
+                self._recompose_shot_prompt(task, shot)
         changed_duration = any(
             abs(float(shot.duration_sec) - float(original_durations[shot.id])) > 0.000001
             for shot in task.shots
@@ -1863,6 +1868,31 @@ class Orchestrator:
         self.storage.save_task(task)
         return task.to_dict()
 
+    def _recompose_shot_prompt(self, task: Task, shot: Shot) -> None:
+        """保存镜头修改后重算组合 prompt。
+
+        `composed_prompt` 是第 4 步给用户审核的"实际发给模型的文字"。它原先只在
+        generate_detail 里生成一次；用户改完画面描述再保存，界面仍显示旧 prompt，
+        而生成时 provider 用的是新描述——审核的和发出去的不是同一段。
+        这里用与生成完全相同的 compose_prompt 重算，保证预览跟请求一致。
+        """
+        knowledge = task.audio.get("knowledge") if isinstance(task.audio, dict) else {}
+        knowledge = knowledge if isinstance(knowledge, dict) else {}
+        style_ctx = {
+            "task_id": task.id,
+            "city": task.input.city,
+            "landmark": task.input.landmark,
+            "theme": task.input.theme,
+            "style": task.input.style,
+            "color": knowledge.get("color", "#2d6c63"),
+            "accent": knowledge.get("accent", "#d6ad60"),
+            "subject_lock": task.input.subject_lock,
+            "subject_reference_path": task.input.subject_reference_path,
+            "subject_lock_required": bool(task.input.subject_lock),
+        }
+        composed = detail_service.build_composed_prompts([vars(shot)], style_ctx)
+        shot.composed_prompt = composed.get(shot.id, shot.composed_prompt)
+
     def _patch_shot(self, task: Task, shot_id: str, patch: dict[str, Any]) -> None:
         shot = next((item for item in task.shots if item.id == shot_id), None)
         if not shot:
@@ -1970,3 +2000,4 @@ class Orchestrator:
             if not math.isfinite(duration) or duration <= 0 or (duration != original_duration and not 1 <= duration <= 20):
                 raise ValueError("Changed duration_sec must be between 1 and 20")
             shot.duration_sec = duration
+        self._recompose_shot_prompt(task, shot)

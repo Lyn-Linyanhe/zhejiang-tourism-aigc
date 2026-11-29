@@ -66,5 +66,20 @@ class ConsistencyPlanTests(unittest.TestCase):
             self.assertFalse(consistency.validate_plan(plan)["passed"])
 
 
+class ShotNegativePromptTests(unittest.TestCase):
+    def test_must_avoid_is_appended_and_not_duplicated(self):
+        merged = consistency.negative_prompt_for_shot(
+            {}, {"must_avoid": ["现代广告牌", "文字"]}
+        )
+        self.assertIn("现代广告牌", merged)
+        self.assertEqual(merged.count("文字"), 1, "全局负向词已有的词不应重复拼接")
+
+    def test_empty_must_avoid_keeps_the_global_prompt(self):
+        self.assertEqual(
+            consistency.negative_prompt_for_shot({}, {}),
+            consistency.negative_prompt({}),
+        )
+
+
 if __name__ == "__main__":
     unittest.main()
