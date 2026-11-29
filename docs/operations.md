@@ -75,7 +75,7 @@ Use a new output directory for every collection. The script saves Commons metada
 python -I scripts/accept_entity_pilot.py --index runtime/_wire_probe_entity_assets_20261120/downloads-new/index.json
 ```
 
-Keep `ATTRIBUTION.md`, `fact-records.json`, `task.json`, `manifest.json` and `ffprobe.json` with the sample. The input photographs are still images with slow crop/motion, not newly acquired video footage. See `docs/research/entity-assets-pilot.md` for coverage and remaining gaps. Pexels currently supplies photo candidates only; its video-search regression remains a separate task.
+Keep `ATTRIBUTION.md`, `fact-records.json`, `task.json`, `manifest.json` and `ffprobe.json` with the sample. The input photographs are still images with slow crop/motion, not newly acquired video footage. See `docs/research/entity-assets-pilot.md` for coverage and remaining gaps. Pexels supports video-first search (default), with photo-only and video-only modes available.
 
 
 For music, register an authorized file in `runtime/music/catalog.json` with complete license fields and `approved=true`, or upload it with explicit authorization from the task panel. Placing a file in the music directory alone does not approve it. If no approved match is available, choose `无音乐`; the pipeline fails rather than selecting an arbitrary directory file. Synthetic music fallback requires the explicit technical-preview switch and is refused in publication mode.
@@ -120,7 +120,7 @@ ffprobe -v error `
 Expected for the default portrait output:
 
 ```text
-video: h264, 720x1280
+video: h264, 1080x1920
 audio: aac
 runtime/media/<task_id>/subtitles.srt
 runtime/media/<task_id>/manifest.json
@@ -183,7 +183,7 @@ python -m pytest tests/
 python -m unittest discover -s tests -v
 ```
 
-当前基线 **367 通过 / 1 跳过**。依赖 FFmpeg 的渲染与音频用例需要 FFmpeg 在 PATH 上；缺素材文件时相关用例会跳过并说明原因。
+当前基线 **368 通过 / 1 跳过**。依赖 FFmpeg 的渲染与音频用例需要 FFmpeg 在 PATH 上；缺素材文件时相关用例会跳过并说明原因。
 
 CI 配置在 `.github/workflows/tests.yml`：windows-latest + Python 3.12 + `choco install ffmpeg`，push 到 `main` 和 PR 时自动触发。CI 环境与本地 FFmpeg 版本不同，个别像素级阈值有差异，遇到这类失败先判断是不是阈值问题。
 

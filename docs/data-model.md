@@ -107,7 +107,7 @@
 | `title` | str | 镜头标题 |
 | `visual_prompt` | str | 画面描述（精修后为五要素 prompt） |
 | `narration` / `subtitle` | str | 旁白与字幕（必须一致） |
-| `transition` | str | 转场（`contract.py` 的 `TRANSITIONS` 定义 10 种，FFmpeg 渲染层映射到 5 种 xfade） |
+| `transition` | str | 转场（`contract.py` 的 `TRANSITIONS` 定义 10 个名字，FFmpeg 层映射到 8 种不同 xfade preset——`slideleft`/`smoothleft` 共用 `smoothleft`，`slideright`/`smoothright` 共用 `smoothright`） |
 | `motion` | str | 运镜 |
 | `focus_x` / `focus_y` | float | 取景锚点 |
 | `asset_url` / `asset_id` / `asset_local_path` | str | 素材定位 |
@@ -205,7 +205,7 @@
 
 | 字段 | 说明 |
 |---|---|
-| `id` | 唯一 ID（`huzhou-nanxun`） |
+| `id` | 唯一 ID（`huz-nanxun`） |
 | `type` | `scenic` / `intangible` / `cuisine` / `festival` / `legend` / `person` |
 | `name` / `aliases` | 名称与别名（别名用于实体解析） |
 | `level` | 级别（如国家级非遗） |

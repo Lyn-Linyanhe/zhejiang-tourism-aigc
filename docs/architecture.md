@@ -121,7 +121,7 @@ flowchart LR
   "city_meta": { ... },
   "entities": [
     {
-      "id": "huzhou-nanxun",
+      "id": "huz-nanxun",
       "name": "南浔古镇",
       "type": "scenic",
       "aliases": [...],
@@ -244,7 +244,7 @@ flowchart LR
 
 ## 11. 测试与 CI
 
-- `python -m pytest tests/`（或 CI 用的 `python -m unittest discover -s tests -v`，两者等价）— **367 通过 / 1 跳过**
+- `python -m pytest tests/`（或 CI 用的 `python -m unittest discover -s tests -v`，两者等价）— **368 通过 / 1 跳过**
 - 42 个测试文件，覆盖领域模型、存储、知识库、素材、音频、渲染、API 契约、explore 流程、语义验收等
 - CI：`.github/workflows/tests.yml`，windows-latest + Python 3.12 + FFmpeg，push/PR 自动跑
 

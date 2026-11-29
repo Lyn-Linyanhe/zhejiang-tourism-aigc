@@ -96,7 +96,7 @@ python -m pytest tests/test_knowledge.py
 python -m pytest tests/test_reference_images.py::ReferenceImageTests::test_cross_city_never_leaks
 ```
 
-**当前基线：367 通过 / 1 跳过。**
+**当前基线：368 通过 / 1 跳过。**
 
 ### 测试分组
 
@@ -168,7 +168,7 @@ curl -X POST http://127.0.0.1:8790/api/previews \
 python scripts/verify_kb_quotes.py
 
 # 指定城市
-python scripts/verify_kb_quotes.py --city 湖州 绍兴
+python scripts/verify_kb_quotes.py --city huzhou shaoxing
 ```
 
 会联网逐条比对 `evidence_quote` 与来源页面，带页面缓存与退避。当前 633/633 通过（杭州 163、湖州 108 全部核验）。
@@ -178,7 +178,7 @@ python scripts/verify_kb_quotes.py --city 湖州 绍兴
 ```bash
 python scripts/copy_quality_eval.py
 # 与基线对比
-python scripts/copy_quality_eval.py --baseline runtime-eval/<旧报告>.json
+python scripts/copy_quality_eval.py --baseline runtime/old_script.json
 ```
 
 ## 5. 常见坑
