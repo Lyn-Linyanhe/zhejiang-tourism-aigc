@@ -75,7 +75,7 @@ Use a new output directory for every collection. The script saves Commons metada
 python -I scripts/accept_entity_pilot.py --index runtime/_wire_probe_entity_assets_20261120/downloads-new/index.json
 ```
 
-Keep `ATTRIBUTION.md`, `fact-records.json`, `task.json`, `manifest.json` and `ffprobe.json` with the sample. The input photographs are still images with slow crop/motion, not newly acquired video footage. See `docs/research/entity-assets-pilot.md` for coverage and remaining gaps. Pexels currently supplies photo candidates only; its video-search regression remains a separate task.
+Keep `ATTRIBUTION.md`, `fact-records.json`, `task.json`, `manifest.json` and `ffprobe.json` with the sample. The input photographs are still images with slow crop/motion, not newly acquired video footage. See `docs/research/entity-assets-pilot.md` for coverage and remaining gaps. Pexels supports video-first search (default), with photo-only and video-only modes available.
 
 
 For music, register an authorized file in `runtime/music/catalog.json` with complete license fields and `approved=true`, or upload it with explicit authorization from the task panel. Placing a file in the music directory alone does not approve it. If no approved match is available, choose `无音乐`; the pipeline fails rather than selecting an arbitrary directory file. Synthetic music fallback requires the explicit technical-preview switch and is refused in publication mode.
@@ -120,7 +120,7 @@ ffprobe -v error `
 Expected for the default portrait output:
 
 ```text
-video: h264, 720x1280
+video: h264, 1080x1920
 audio: aac
 runtime/media/<task_id>/subtitles.srt
 runtime/media/<task_id>/manifest.json
@@ -170,3 +170,75 @@ The adapter uses a subprocess because both projects contain a top-level package 
 - 上传与导入的音乐按用户确认的完整授权口径入账。作者、使用范围和授权凭证可以补填。原始图库许可、AI 服务条款和外部上传图片的授权另以其各自记录为依据。
 - 「费用台账」按调用保留可得到的请求号、远端任务号与用量。账单确认金额按币种汇总。收到供应商账单后，可把账单号或凭证链接及金额录入相应条目。没有历史账单或用量的调用保持待对账状态，缓存复用和本地 FFmpeg 步骤记为无新增外部服务费用。
 - 知识库覆盖浙江 11 个设区市，使用 data_zhejiang_kb 中的代表性景区、非遗、饮食、节庆、传说和人物条目。新增条目在实体级保留来源。脚本参考和素材检索按选定城市匹配。
+
+## 自动化测试与 CI
+
+本地跑全量测试：
+
+```bash
+# 本地（需要 pytest）
+python -m pytest tests/
+
+# 与 CI 完全一致（CI 用 unittest discover）
+python -m unittest discover -s tests -v
+```
+
+当前基线 **368 通过 / 1 跳过**。依赖 FFmpeg 的渲染与音频用例需要 FFmpeg 在 PATH 上；缺素材文件时相关用例会跳过并说明原因。
+
+CI 配置在 `.github/workflows/tests.yml`：windows-latest + Python 3.12 + `choco install ffmpeg`，push 到 `main` 和 PR 时自动触发。CI 环境与本地 FFmpeg 版本不同，个别像素级阈值有差异，遇到这类失败先判断是不是阈值问题。
+
+## 知识库引文核验
+
+```bash
+# 全部城市（联网逐条比对 evidence_quote 与来源页面）
+python scripts/verify_kb_quotes.py
+
+# 指定城市
+python scripts/verify_kb_quotes.py --city huzhou shaoxing
+```
+
+脚本带页面缓存与退避重试。当前 **633/633 通过**（642 条记录中 633 条有 `evidence_quote` + `source_url`；其余 9 条在宁波，只有 `text` + `source_url`，没有原文摘录，脚本会跳过）。
+
+> `--city` 按知识库文件名匹配，**要传拼音**（`huzhou` 不是「湖州」）。传中文会静默跳过、输出 `checked 0 records`。
+
+**改动知识库后必须重跑此项**，否则引文可能已与来源页面不一致。
+
+## 文案质量评测
+
+```bash
+# 跑 golden 5 主题：生成 → 精修 → 词表扫描 → 五要素校验 → 可选 LLM judge
+python scripts/copy_quality_eval.py
+
+# 与基线脚本对比（--baseline 要含 shots 的脚本/任务 JSON，不是报告文件）
+python scripts/copy_quality_eval.py --baseline runtime/old_script.json
+
+# 复检已生成的任务
+python scripts/copy_quality_eval.py --task-id <task_id>
+```
+
+报告写入 `runtime-eval/`。
+
+## 语义验收（VLM）
+
+语义验收需要配置视觉模型，未配置时 `visual_qa.semantic.status` 为 `unconfigured`（明确状态，不是通过）。
+
+```dotenv
+VISION_BASE_URL=      # 留空则回落 LLM_BASE_URL
+VISION_API_KEY=       # 留空则回落 LLM_API_KEY
+VISION_MODEL=         # 必填，空则不启用
+SEMANTIC_QA_STRICT=false          # true 时验收不过让整任务失败
+SEMANTIC_REGEN_ATTEMPTS=1         # 不通过时的定向重生成轮数
+```
+
+不通过的镜头会按缺哪条锚点点名要求重生成、违规项进负向词、换 seed；仍不过则标红转人工，失败样本归档到 `media/<task_id>/qa_failures.json`。
+
+## 端口分工
+
+| 端口 | 用途 |
+|---|---|
+| **8790** | 后端应用（`APP_PORT`，浏览器打开这个） |
+| 8787 | 聚合网关（`/v1/*`，需要鉴权） |
+
+打后端 `/api/*` 的脚本不要指向 8787——实测会返回 401。
+
+> **注意**：`runtime/run_full_ai.py` / `resume_full_ai.py` / `run_generation_attempt.py` 在 `main` 上**硬编码 8787**（`run_full_ai.py:15`），而它们调的是后端 `/api/*`。本地分支 `fix/app-base-port`（`b018d8a`）已改成 8790 并支持 `APP_BASE` 覆盖，尚未合入 `main`。用之前先确认端口，或直接改脚本里的 `BASE` 常量。

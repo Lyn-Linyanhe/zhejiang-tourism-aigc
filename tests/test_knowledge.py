@@ -172,15 +172,30 @@ class KnowledgeContextTests(unittest.TestCase):
                                         f"{entity['id']} fact_index 越界")
 
     def test_records_do_not_claim_more_than_they_cover(self):
-        """一条记录只覆盖一条事实时，不能对外声称“逐条登记”。"""
+        """记录数不足以覆盖注入事实时，不能对外声称“逐条登记”。
+
+        杭州 2026-11-29 补齐来源后，西湖已升到 3/3；改用杭罗（2/3）作样本，
+        这样降级分支仍然被测到，不会因为数据变好而失去覆盖。
+        """
+        import json
+        from pathlib import Path
+
+        payload = json.loads((Path(knowledge._DATA_DIR) / "hangzhou.json").read_text(encoding="utf-8"))
+        hangluo = next(e for e in payload["entities"] if e["id"] == "hz-silk")
+        status = knowledge._evidence_status(hangluo, hangluo["facts"])
+        self.assertTrue(status.startswith("部分事实有来源记录"), status)
+        self.assertIn("2/3", status)
+
+    def test_fully_sourced_entity_claims_per_fact_registration(self):
+        """事实全部有记录时应当声称逐条登记——补来源后的正向断言。"""
         import json
         from pathlib import Path
 
         payload = json.loads((Path(knowledge._DATA_DIR) / "hangzhou.json").read_text(encoding="utf-8"))
         xihu = next(e for e in payload["entities"] if e["id"] == "hz-xihu")
         status = knowledge._evidence_status(xihu, xihu["facts"])
-        self.assertTrue(status.startswith("部分事实有来源记录"), status)
-        self.assertIn("1/3", status)
+        self.assertTrue(status.startswith("逐条来源已登记"), status)
+        self.assertIn("3/3", status)
 
     def test_shaoxing_media_candidates_do_not_ship_deletion_requested_images(self):
         """Commons 删除请求中的图片不得标成可预览。"""
@@ -199,10 +214,12 @@ class KnowledgeContextTests(unittest.TestCase):
                 self.assertNotEqual(row["allowed_usages"], "preview")
 
     def test_fact_rule_matches_evidence_quality(self):
-        """证据不足时不得要求模型把事实写进旁白——这是旧 P1 矛盾的根。"""
-        # 西湖：1 条图片描述记录绑定 facts[0]，其余 2 条无来源 → 部分有来源档
+        """证据不足时不得要求模型把事实写进旁白——这是旧 P1 矛盾的根。
+
+        杭罗 2/3 覆盖 → 降级档；西湖 3/3 → 可要求写进旁白。两个方向都测。
+        """
         partial = knowledge.build_generation_context(
-            city="杭州", landmark="西湖", theme="春日城市漫游"
+            city="杭州", landmark="杭罗", theme="杭州丝绸"
         )
         self.assertIn("其余仅作背景", partial)
         self.assertIn("只把「来源状态」为逐条登记的事实写进旁白", partial)
@@ -383,8 +400,13 @@ class KnowledgeContextTests(unittest.TestCase):
         self.assertTrue(len(context) <= knowledge.MAX_CONTEXT_CHARS + 600)
 
     def test_context_does_not_claim_unverified_facts_are_checked(self):
+        """覆盖不全的实体必须带降级提示，不能暗示「已核实」。
+
+        杭州补齐来源后西湖已是 3/3，改用杭罗（2/3）作样本；西湖另有一条
+        正向断言（test_fully_sourced_entity_claims_per_fact_registration）。
+        """
         context = knowledge.build_generation_context(
-            city="杭州", landmark="西湖", theme="春日城市漫游"
+            city="杭州", landmark="杭罗", theme="杭州丝绸"
         )
         self.assertNotIn("已核查，可放心引用", context)
         self.assertIn("来源状态", context)

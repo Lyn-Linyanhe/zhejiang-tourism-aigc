@@ -61,7 +61,7 @@ If the model returns invalid JSON or a script that fails validation, the server 
 
 ### explore 模式（候选池 → 选择 → 详述）
 
-请求体加 `"creation_mode": "explore"` 时，本端点不返回分镜，而是返回 10 个大方向候选：
+请求体加 `"creation_mode": "explore"` 时，本端点不返回分镜，而是返回一批大方向候选。候选总数 = 镜头数 × 2.5（下限 `max(5, 镜头数+2)`，上限 30）。所以 4 镜时是 10 个，6 镜时是 15 个：
 
 ```json
 {
@@ -78,7 +78,7 @@ If the model returns invalid JSON or a script that fails validation, the server 
 - `candidates_arc`：叙事骨架（opening / development / climax / closing）
 - `shot_candidates[]`：`id`、`role`（opening/subject/detail/person/closing）、`title`、`hook`、`imagery[]`（2–4 个可拍摄锚点）、`place`、`time_of_day`、`shot_size`、`motion`、`why`、`duration_hint`
 
-候选生成有三条硬校验，不过会带问题清单重写（最多 2 轮）：结构配额（2/4/2/1/1）、方向互斥（主体+景别+时段不得重复）、锚点可拍摄（不含“美景/氛围/震撼”这类词）与地点在所选城市。
+候选生成有三条硬校验，不过会带问题清单重写（最多 2 轮）：结构配额（10 个时 2/4/2/1/1，按总数等比换算）、方向互斥（主体+景别+时段不得重复）、锚点可拍摄（不含“美景/氛围/震撼”这类词）与地点在所选城市。
 
 ## `PATCH /api/tasks/{task_id}/selection`
 
@@ -88,7 +88,7 @@ If the model returns invalid JSON or a script that fails validation, the server 
 {"selection": [{"candidate_id": "c3", "order": 1}, {"candidate_id": "c1", "order": 2}]}
 ```
 
-- 硬错误返回 400：未知候选、重复选择、数量不在 2–12。
+- 硬错误返回 400：未知候选、重复选择、数量不在 2–min(12, 候选总数)。
 - 缺开场/收束/细节只返回 `warnings`，不阻断（用户自由选择优先）。
 - 成功时任务状态变为 `selected`。
 
@@ -214,14 +214,19 @@ Uploads and binds an image or video to a shot.
 
 Uploads task-level audio. `kind` is `voice` or `music`.
 
+`voice` 必须带 `shot_id`（且必须属于该任务），`music` 必须有合法的 `mood`（取自 `ALLOWED_MUSIC_MOODS` 去掉「无音乐」，缺省回落到任务的 `music_mood`）。
+
 ```json
 {
   "task_id": "draft_xxx",
   "kind": "voice",
+  "shot_id": "shot_1",
   "name": "narration.wav",
   "data_base64": "data:audio/wav;base64,..."
 }
 ```
+
+配乐上传另需授权字段（`author` / `usage_scope` / `license` 等），见 `uploads.py` 的 `upload_music_rights`。
 
 ## Static media
 
@@ -286,7 +291,7 @@ The server requires a non-empty `source_url`, author, license and license URL or
 
 `TaskInput.visual_usage` is `preview` by default. `publication` forces the reviewed entity library for every shot, regardless of the configured fallback source. No pending, expired, unrelated or silently substituted media can enter that path; the server rechecks the current city, binding, review and file immediately before rendering, including `retry` from `rendering`.
 
-Task assets and manifest `shots` retain entity, shot tag, library asset ID and `provenance` (source, author, license, allowed usages, dates and SHA-256). Bound previews also recheck the current rejection state, entity/city/tag and file fingerprint before rendering retries. Pexels supports video-first, video-only and photo-only modes: it records the actual query and original page as an `external-candidate`; AI providers retain `ai-generated`, provider events and remote task receipts. Neither is publication-cleared automatically. The legacy `/api/assets` remains compatible for preview uploads, while the workbench uses `/api/library/assets`.
+Task assets and manifest `shots` retain entity, shot tag, library asset ID and `provenance` (source, author, license, allowed usages, dates and SHA-256). Bound previews also recheck the current rejection state, entity/city/tag and file fingerprint before rendering retries. Pexels supports video-first search (default `video-first`, also `video-only` / `photo-only`): it records the actual query and original page as an `external-candidate`; AI providers retain `ai-generated`, provider events and remote task receipts. Neither is publication-cleared automatically. The legacy `/api/assets` remains compatible for preview uploads, while the workbench uses `/api/library/assets`.
 
 ## 核验与底账接口
 
@@ -298,6 +303,127 @@ Task assets and manifest `shots` retain entity, shot tag, library asset ID and `
 | POST /api/tasks/{id}/visual-review | 本机同源写入核验。字段为 shot_id、video_sha256、status、note、reviewer。status 可选 match、partial、mismatch、unverifiable |
 | GET /api/tasks/{id}/cost | 读取原成本摘要及 billing 审计明细 |
 | POST /api/tasks/{id}/cost | 本机同源录入账单。字段为 entry_id、currency、amount、reference。amount 建议传十进制字符串，reference 填账单号或凭证链接 |
+
+## 任务生命周期
+
+### `POST /api/tasks`
+
+直接新建任务并立即开始后台生成（跳过 draft 预览）。请求体是完整的 `TaskInput`（字段同 `POST /api/previews`）。返回 `202` 和任务对象。
+
+与 `/api/previews` 的区别：previews 只出脚本/分镜供编辑，此端点直接进流水线。
+
+### `POST /api/tasks/{task_id}/retry`
+
+从指定阶段重跑。请求体 `{"from_stage": "scripting"}`，缺省为 `scripting`。返回 `202`。
+
+阶段取值见 `docs/architecture.md` 的生成流水线一节。**`from_stage` 之前的阶段跳过，其后的阶段（含已完成的）全部重跑**——这是刻意的，下游产物依赖上游输入，只重跑「失败的那个」会留下不一致的产物。从 `rendering` 重试时会重新校验素材库状态与文件指纹。
+
+### `DELETE /api/tasks/{task_id}`
+
+移入回收站（软删除）。返回 `200` 和 `{id, trashed_at}`。
+
+- 任务正在生成时返回 `409 TASK_BUSY`
+- 任务不存在返回 `404 TASK_NOT_FOUND`
+
+### `GET /api/trash` / `POST /api/trash/{task_id}`
+
+列出回收站任务、从回收站恢复。恢复返回 `200 {id}`。
+
+### `GET /api/tasks?limit=50`
+
+任务列表，`limit` 默认 50。返回 `{items, total}`，每条带 `metrics`（成本/账单/执行耗时/传播观测）。
+
+## 配置与曲库
+
+这三个端点**仅限本机同源页面**访问：请求必须来自 loopback，`Host` 必须是本机地址，且带 `Origin` 时须与 `Host` 一致，否则 `403`。写操作还要求 `Content-Type: application/json`，否则 `415`。任务运行中修改配置返回 `409`。
+
+### `GET /api/provider-settings`
+
+返回 `{groups, local_speech}`。密码类字段**只返回 `configured` 布尔**（表示已配置），不返回明文也不返回掩码串。
+
+### `POST /api/provider-settings`
+
+保存配置。请求体为分组配置对象，**body 上限 64 KiB**（`main.py:577`）；单个字段上限 4096 字符（catalog 类 12000，见 `provider_settings.py:151`）。失败返回 `400` 和裸 `error` 字段。
+
+### `POST /api/provider-settings/current`
+
+写入当前生效配置并返回**含密钥**的完整 settings。用于本机配置页读取后回写。此端点 body 上限 1024 字节（`main.py:301`）。
+
+### `GET /api/music-library` / `POST /api/music-library`
+
+读取曲库列表 / 导入新曲目。GET 返回 `list_music_library()` 的结果（仅已授权且文件存在的曲目）；POST 返回 `201`。
+
+### `POST /v1/audio/speech`
+
+OpenAI 兼容的本地 TTS 代理，仅在启用本地语音服务（`uses_local_speech`）时挂载。
+
+- 必须来自 `127.0.0.1` 或 `::1`，且带 `Authorization: Bearer <tts_api_key>`，否则 `401`
+- 请求体：`input`、`voice`、`model`、`response_format`（`wav`）、`speed`
+- 返回音频字节流
+
+## 语音工作台
+
+### `POST /api/tasks/{task_id}/voice-plan`
+
+只规划不合成。请求体 `{input, shots, shot_id}`。返回逐镜分句与停顿规划。
+
+### `POST /api/tasks/{task_id}/voice-preview`
+
+规划并合成。请求体同上。返回 `{audio_url, duration, traces, warnings}`。
+
+## 主体参考图
+
+### `POST /api/tasks/{task_id}/subject-reference`
+
+上传主体参考图。请求体 `{"data_base64": "..."}`。任务须为 `draft` / `edited` / `failed`。返回 `201 {reference}`。
+
+参考图会以 SHA-256 记录，并在逐镜生成时作为条件图传给图像适配器。
+
+## 选择与详述（POST 别名）
+
+`POST /api/tasks/{task_id}/selection` 与 `PATCH` 同义，见上文 explore 流程。
+
+## 其它查询端点
+
+| 方法与路径 | 内容 |
+| --- | --- |
+| `GET /api/health` | `ok` / `service` / `provider` / `model` / `asset_provider` / `tts_provider` / `contract_version` / `timing` / `synthetic_audio_fallback` / `pipeline` |
+| `GET /api/config` | 系统配置（`orchestrator.system_config()`），不含密钥 |
+| `GET /api/assets?task_id=` | 某任务的素材列表 `{items, total}` |
+| `GET /api/catalog` | 城市/风格/音色等选项，另含 `entities` 与 `shot_tags` |
+
+## 静态资源与安全边界
+
+| 路由 | 根目录 | 防护 |
+| --- | --- | --- |
+| `/media/{path}` | `settings.media_dir` | `resolve()` + `is_relative_to(media_dir)` + `is_file()` |
+| `/library-media/{path}` | `settings.library_dir` | 同上，根为素材库目录 |
+| `/music/{file}` | `settings.music_dir` | 只取 basename；文件名必须命中 catalog 中 `approved: true` 的条目；再校验 `resolve()` 落在 `music_dir` 内 |
+| `/app.js` `/voice-studio.js` `/wizard.js` `/styles.css` `/lake-hero.webp` `/` `/index.html` | `frontend/` | 白名单文件名；包含性校验的根是 `PROJECT_ROOT` |
+
+所有路径先 `unquote` 再 `resolve()`，`%2e%2e` / `%2f` 解码后仍被 `is_relative_to` 拦截。三者均只服务单文件，无目录列表。`/music` 允许 `MUSIC_DIR` 位于仓库外，因此不套 `PROJECT_ROOT` 限制，改用曲库白名单兜底。
+
+## 错误响应
+
+统一形状：`{"error": "<CODE>", "message": "<detail>"}`。部分端点只返回 `error`。
+
+| 状态 | error 码 | 触发场景 |
+| --- | --- | --- |
+| 400 | `INVALID_REQUEST` | 参数校验失败、JSON 解析失败、body 超限、billing/cost 校验失败 |
+| 401 | `Local speech requires ...` | `/v1/audio/speech` 非本机或 token 不符 |
+| 403 | `此功能仅供本机同源页面访问` | 同源校验失败 |
+| 404 | `TASK_NOT_FOUND` / `NOT_FOUND` | 任务或资源不存在 |
+| 405 | `仅支持本机同源访问` | `OPTIONS` 命中敏感路由 |
+| 409 | `TASK_BUSY` | 删除时任务正在生成（`main.py:508`） |
+| 409 | （裸 error）`有任务正在运行，请完成后再保存配置。` | 配置保存时任务运行中（`main.py:584`） |
+| 415 | `请通过配置页面提交 JSON` | 写配置时 Content-Type 非 JSON |
+| 500 | `INTERNAL_ERROR` | 未捕获异常，POST 版附 `trace` |
+| 500 | （裸 error）`配置未保存…` | 配置保存失败是例外，不套 `INTERNAL_ERROR`（`main.py:606`） |
+| 501 | `NOT_IMPLEMENTED` | 任意 `PUT` |
+
+静态资源错误统一返回 `text/plain` 的 `404 Not Found`，不套 JSON。
+
+`OPTIONS` 返回 `204` 与 CORS 头；敏感路由返回 `405`。
 
 ## 按审核意见修订视频
 
