@@ -18,6 +18,7 @@ from typing import Any
 
 from .consistency import missing_visual_prompt_elements, visual_prompt_elements
 from .copy_quality import scan_text
+from .narration_quality import narration_issues
 
 # —— 长度预算 ——
 # 正文（visual_prompt）：低于下限说明"又是一句话"，高于上限会被生成模型摊薄。
@@ -104,11 +105,18 @@ def build_detail_instruction(
         "不得出现「夜」配「正午顶光」这类矛盾。\n"
         "5. 色彩全片统一：所有镜头同一色温基调，只允许因时段产生的合理偏移（palette.temperature）。\n"
         "6. 画面内不得出现文字、水印、logo、字幕（字幕后期烧录）；must_avoid 要写本镜特有的风险项。\n"
-        "7. 事实只用给定资料：年代、数字、工艺名必须有来源；不确定就不写。\n"
+        "7. 事实只用给定资料：年代、数字、工艺名必须有来源；全片最多 1–2 条事实，"
+        "放在最需要解释画面的镜头，不要每镜都写年代、荣誉称号；不确定就不写。\n"
         f"8. visual_prompt 是 {BODY_MIN_CHARS}–{BODY_MAX_CHARS} 字的连续中文描述，"
         "按 主体→环境光线→构图→色彩→画面内动态 的顺序写，不要分点、不要标题。\n"
-        f"9. 旁白按顺序连读成一篇：每镜首句 ≤12 字，每镜 {floor}–{cap} 字，"
-        f"全片总字数不超过 {total_chars} 字；subtitle 与 narration 逐字对应。\n"
+        f"9. 旁白按顺序连读成一篇：每镜 {floor}–{cap} 字（含标点，这是硬上限，超了直接不合格），"
+        f"全片总字数不超过 {total_chars} 字。每镜最多两个分句："
+        "第一句 6–8 字，只写画面里看得见的一个景物或动作；"
+        "第二句 5–7 字，补一个声音、材质或人的反应；写完数字数，超了就删形容词，"
+        "不要加第三句。例如「雾锁断桥，石栏还湿着。」。"
+        "subtitle 与 narration 逐字对应。"
+        "旁白以画面、动作、声音和人的感受为主，事实是插叙，不是每镜的结尾；"
+        "不要每镜写成一个独立知识点。\n"
         "10. 禁用 AI 腔：绝美/璀璨/邂逅/解锁/天花板/视觉盛宴/心灵之旅/诗与远方/沉浸式体验；"
         "「让我们一起」「在这里，你可以」「不仅…更是…」「仿佛在诉说」「承载着…记忆」。\n"
         f"{knowledge_context}\n"
@@ -209,6 +217,8 @@ def validate_detail(
     """全套校验门。返回逐镜问题与汇总问题，composed 传入组合后的 prompt 以查长度。"""
     per_shot: dict[str, list[str]] = {}
     composed_lengths: dict[str, int] = {}
+    floor = int(narration_budget["per_shot_floor"])
+    cap = int(narration_budget["per_shot_chars"])
     candidate_by_id = {str(row["candidate_id"]): row for row in selected}
     for shot in shots:
         issues: list[str] = []
@@ -293,6 +303,16 @@ def validate_detail(
         # 7. 字幕与旁白逐字对应
         if _caption_key(shot.get("subtitle")) != _caption_key(shot.get("narration")):
             issues.append("subtitle 与 narration 不逐字对应")
+        # 7b. 旁白长度必须达到本镜下限。只卡全片总数时，模型会把字数摊给
+        # 个别镜头，剩下的镜头只剩一句景物短语，听感就是"没介绍完就切了"。
+        # 上限不在这里逐镜卡：单镜略长可由整片语速吸收，逐镜卡会把"两句
+        # 具体描述"误判成废稿；真正的硬上限在全片总数（见第 10 条）。
+        narration_length = len(str(shot.get("narration") or "").strip())
+        if narration_length < floor:
+            issues.append(
+                f"旁白只有 {narration_length} 字，低于本镜下限 {floor} 字"
+                "（成片会留下没有解说的空档）"
+            )
         # 8. 连贯性
         if int(shot.get("order") or 1) > 1 and not _text(continuity.get("relation_to_prev")):
             issues.append("continuity.relation_to_prev 未填写（从第二镜起必填）")
@@ -305,17 +325,39 @@ def validate_detail(
             if full and len(full) > COMPOSED_MAX_CHARS:
                 issues.append(f"组合后 prompt {len(full)} 字，超过 {COMPOSED_MAX_CHARS} 字")
         per_shot[str(shot.get("id"))] = issues
+    # 事实密度与跨镜重复：只回炉含事实的镜头，避免整片重写。
+    max_facts = 2 if int(narration_budget["total_chars"]) <= 260 else 3
+    for shot_id, extra in narration_issues(shots, max_facts=max_facts).items():
+        per_shot.setdefault(shot_id, []).extend(extra)
     problems: list[str] = []
-    for shot_id, issues in per_shot.items():
-        problems.extend(f"{shot_id}: {issue}" for issue in issues)
     # 10. 旁白预算
     total = sum(len(str(shot.get("narration") or "")) for shot in shots)
     total_target = int(narration_budget["total_chars"])
-    min_total = max(len(shots) * int(narration_budget["per_shot_floor"]), int(total_target * 0.85))
-    if total > total_target:
-        problems.append(f"全片旁白 {total} 字，超过预算 {total_target} 字（成片结尾会被裁）")
+    # 下限是每镜 floor 的合计。floor 已经是可交付底线，再乘 0.9 会与
+    # "13–15 字区间"自相矛盾：写到 13 字仍被判全片不足。
+    min_total = len(shots) * floor
+    # 配音构建器会把语速提到 MAX_RATE_SCALE(1.25) 兜住时长；按实测 4.2 字/秒
+    # 反推，旁白最多可到预算的 4.2×1.25÷4.5≈1.17 倍。超过这个值才会真的
+    # 裁掉结尾，所以只有越过硬上限才报错，避免把两句具体描述误判成废稿。
+    hard_limit = int(total_target * 7 / 6)
+    budget_problem = ""
+    if total > hard_limit:
+        budget_problem = (
+            f"全片旁白 {total} 字，超过可交付上限 {hard_limit} 字"
+            f"（预算 {total_target} 字，配音会来不及）"
+        )
     elif total < min_total:
-        problems.append(f"全片旁白 {total} 字，低于下限 {min_total} 字（成片会留空档）")
+        budget_problem = f"全片旁白 {total} 字，低于下限 {min_total} 字（成片会留空档）"
+    if budget_problem:
+        # 选择性重写只读 per_shot；整片字数问题必须挂到镜头上才有回炉目标，
+        # 否则 gate 报错但 rewrite 拿到空列表，旁白就一直短着交付。
+        hint = f"{budget_problem}；请把本镜调整到 {floor}–{cap} 字"
+        for shot_id in per_shot:
+            per_shot[shot_id].append(hint)
+    for shot_id, issues in per_shot.items():
+        problems.extend(f"{shot_id}: {issue}" for issue in issues)
+    if budget_problem:
+        problems.append(budget_problem)
     if theme and not any(theme in str(shot.get("narration") or "") for shot in shots):
         # 只做提醒级别的软校验：主题词不出现不一定是错（可能用同义表达）
         pass
@@ -356,6 +398,14 @@ def build_selective_rewrite_instruction(
         "每个镜头保留原来的 candidate_id，其他字段（subject/environment/lighting/"
         "composition/palette/motion/must_include/must_avoid/continuity/visual_prompt/"
         "narration/subtitle）必须完整；同时保持旁白与前后镜的衔接。"
+        "字段硬要求：subject.details 2–4 条；palette.dominant 至少 2 个主色；"
+        "motion.in_frame 至少 1 条画面内动态（不要自创 subject_motion/environment_motion）；"
+        "environment.time 只能是 清晨/正午/黄昏/夜；visual_prompt 110–180 字。"
+        "旁白以画面、动作、声音和人的感受为主；全片事实最多 1–2 条，"
+        "不要每镜用年份、荣誉称号或“列入…”收尾。"
+        "每镜旁白最多两个分句：第一句 6–8 字写一个具体景物或动作，第二句 5–7 字补声音、"
+        "材质或人的反应；必须落在问题里给出的字数区间内——超了先删形容词，不要加第三句；"
+        "短了补一个具体信息点，不要用重复句、空话或感叹词凑数。"
         "只输出 JSON。"
     )
 
@@ -376,16 +426,38 @@ def merge_rewritten(
     }
     if not by_candidate:
         raise RuntimeError("回炉响应没有可合并的镜头")
+    items = []
+    for shot in shots:
+        original = _shot_to_detail_item(shot)
+        rewrite = by_candidate.get(str(shot.get("candidate_id")))
+        # 回炉模型经常只返回要改的字段。整条替换会把没返回的 subject /
+        # environment 等结构清空，下一次校验反而报"缺字段"——按字段合并，
+        # 只覆盖回炉真正给出的值。
+        items.append(_merge_detail_rewrite(original, rewrite) if rewrite else original)
     merged = normalize_detail(
-        {
-            "shots": [
-                by_candidate.get(str(shot.get("candidate_id")), _shot_to_detail_item(shot))
-                for shot in shots
-            ]
-        },
+        {"shots": items},
         selected=selected,
         per_shot_seconds=per_shot_seconds,
     )
+    return merged
+
+
+def _merge_detail_rewrite(
+    original: dict[str, Any], rewrite: dict[str, Any]
+) -> dict[str, Any]:
+    """把回炉结果覆盖到原镜头上；空值视为"未修改"，不覆盖已有内容。"""
+    merged = dict(original)
+    for key, value in rewrite.items():
+        if key == "candidate_id":
+            continue
+        if isinstance(value, dict) and isinstance(merged.get(key), dict):
+            nested = dict(merged[key])
+            for sub_key, sub_value in value.items():
+                if sub_value not in (None, "", [], {}):
+                    nested[sub_key] = sub_value
+            merged[key] = nested
+        elif value not in (None, "", [], {}):
+            merged[key] = value
     return merged
 
 

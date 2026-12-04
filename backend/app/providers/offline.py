@@ -3,7 +3,7 @@ from __future__ import annotations
 import hashlib
 from typing import Any
 
-from .llm import LLMProvider, LLMResult, plan_narration_budget
+from .llm import LLMProvider, LLMResult, narration_chars_per_second, plan_narration_budget
 from ..services import knowledge as kb
 
 
@@ -183,7 +183,9 @@ class OfflineLLMProvider(LLMProvider):
         per_shot_seconds = [float(value) for value in (context.get("per_shot_seconds") or [])]
         task_input = dict(context.get("task_input") or {})
         duration = int(task_input.get("duration", 30))
-        budget = plan_narration_budget(duration, len(selected))
+        budget = plan_narration_budget(
+            duration, len(selected), narration_chars_per_second(task_input.get("voice_engine", ""))
+        )
         per_chars = int(budget["per_shot_chars"])
         shots = []
         for index, (row, seconds) in enumerate(zip(selected, per_shot_seconds), start=1):

@@ -17,11 +17,11 @@ function voiceStudioMarkup(task) {
       <button type="button" class="voice-card voice-external" data-voice-upload><strong>上传配音音频</strong><small>使用录音或已制作的配音</small><span>按镜头绑定音频</span></button>
     </div>
     <div class="review-settings-grid">
-      <label>声音来源<select data-input-field="voice_engine">${[["configured","跟随服务端配置"],...(input.voice_engine==="reselect" ? [["reselect","请选择新音色"]] : []),...(Object.keys(state.catalog?.bank_voices || {}).length ? [["voicebank","服务端声库"]] : []),["edge","神经音色（联网）"],["windows","Windows 系统语音（本地）"],["upload","上传配音音频"]].map(([key,label])=>`<option value="${key}" ${input.voice_engine===key ? "selected" : ""}>${label}</option>`).join("")}</select></label>
+      <label>声音来源<select data-input-field="voice_engine">${[["configured","跟随服务端配置"],...(input.voice_engine==="reselect" ? [["reselect","请选择新音色"]] : []),...(Object.keys(state.catalog?.bank_voices || {}).length ? [["voicebank","服务端声库"]] : []),...(Object.keys(state.catalog?.minimax_voices || {}).length ? [["minimax","MiniMax 自然语音"]] : []),["edge","神经音色（联网）"],["windows","Windows 系统语音（本地）"],["upload","上传配音音频"]].map(([key,label])=>`<option value="${key}" ${input.voice_engine===key ? "selected" : ""}>${label}</option>`).join("")}</select></label>
       <label>全局语气<select data-input-field="voice_style">${voiceStyleOptions(input.voice_style || "natural")}</select></label>
       <label>自动语气强度<input data-input-field="voice_expressiveness" type="number" min="0" max="1" step="0.1" value="${input.voice_expressiveness ?? 0.5}" /></label>
     </div>
-    <p class="section-note">服务端声库和联网神经音色均可逐镜试听。自动语气规划随引擎能力应用，句内声调由语音模型处理。0 为关闭自动变化，局部手动设置仍生效。</p>
+    <p class="section-note">服务端声库和联网神经音色均可逐镜试听。自动语气规划随引擎能力应用，句内声调由语音模型处理。0 为关闭自动变化，局部手动设置仍生效。旁白改动后，失焦自动更新下方整句参数。</p>
     <div class="voice-source-note" id="voice-source-note"></div>
     <div class="voice-toolbar"><button type="button" data-voice-preview="all">合成整轨试听</button><button type="button" data-voice-preview="selected">试听选中片段</button><button type="button" data-voice-script>下载轨道文本</button><span id="voice-timing">时间轴：分镜预估</span></div>
     <div class="voice-timeline" id="voice-timeline" aria-label="旁白片段时间轴">${task.shots.map(shot=>`<button type="button" data-select-voice="${escapeHtml(shot.id)}" style="flex:${Number(shot.duration_sec)||1}"><small>镜头 ${shot.order}</small><span>${escapeHtml(shot.narration)}</span></button>`).join("")}</div>
@@ -96,7 +96,7 @@ function renderVoicePlan(plan) {
       button.querySelector("span").textContent = clip.phrases.map(p=>p.text).join("");
     }
   }
-  $("#voice-parameter-lane").innerHTML = plan.clips.map(clip=>`<div data-parameter-clip="${escapeHtml(clip.shot_id)}"><small>${clip.uploaded ? "导入音频 · 以下调校不作用于原录音" : "整句参数规划（非实测基频曲线）"}</small><div class="voice-phrase-list">${clip.phrases.map(p=>`<div><span>${escapeHtml(p.text)}</span><b>${p.rate.toFixed(2)}× · ${naturalPitch ? "模型自然语调" : `${p.pitch_hz >= 0 ? "+" : ""}${p.pitch_hz} Hz`}</b><small>${escapeHtml(p.reason)}</small></div>`).join("")}</div></div>`).join("");
+  $("#voice-parameter-lane").innerHTML = plan.clips.map(clip=>`<div data-parameter-clip="${escapeHtml(clip.shot_id)}"><small>${clip.uploaded ? "导入音频 · 以下调校不作用于原录音" : "整句参数（随旁白自动更新）"}</small><div class="voice-phrase-list">${clip.phrases.map(p=>`<div><span>${escapeHtml(p.text)}</span><b>${p.rate.toFixed(2)}× · ${naturalPitch ? "模型自然语调" : `${p.pitch_hz >= 0 ? "+" : ""}${p.pitch_hz} Hz`}</b><small>${escapeHtml(p.reason)}</small></div>`).join("")}</div></div>`).join("");
   selectVoiceClip(voiceStudioSelection);
 }
 
@@ -165,9 +165,18 @@ function bindVoiceStudio(task) {
     clearTimeout(voiceStudioTimer);
     voiceStudioTimer = setTimeout(()=>requestVoicePlan(task.id), 350);
   };
-  // 分步工作台里声音区在 .voice-studio 内，旧的 .draft-editor 容器已不存在；
-  // 绑定到声音面板自身，缺失时跳过（避免整页渲染因一次绑空而报错）。
-  const voicePanel = $(".voice-studio");
+  // 分步工作台里旁白编辑器在 .voice-studio 外面，监听必须挂在整页步骤容器上，
+  // 否则在上面改了逐镜旁白，下面的整句参数不会跟着更新。
+  const voicePanel = $(".wizard-body") || $(".voice-studio");
+  const voiceInputs = ["voice", "voice_rate", "voice_pitch", "voice_volume", "voice_engine", "voice_style", "voice_expressiveness", "duration"];
+  const voicePlanField = (target) => Boolean(
+    voiceInputs.includes(target.dataset.inputField) ||
+    ["narration", "subtitle", "voice_style", "voice_rate_scale", "voice_pitch_offset", "voice_pause_after", "duration_sec"].includes(target.dataset.shotField)
+  );
+  const localChanged = () => {
+    invalidateVoicePreview(); refreshVoiceSource(); syncAttachPanels();
+    clearTimeout(voiceStudioTimer);
+  };
   if (voicePanel) voicePanel.addEventListener("input", event => {
     if (event.target.dataset.inputField === "voice") {
       const engineField = $("[data-input-field='voice_engine']");
@@ -179,7 +188,21 @@ function bindVoiceStudio(task) {
       const match = voice ? Array.from(voice.options).find(option => option.dataset.engine === engine) : null;
       if (match && voice.selectedOptions[0]?.dataset.engine !== engine) voice.value = match.value;
     }
-    if(event.target.matches("[data-input-field], [data-shot-field]")) changed();
+    if (event.target.matches("[data-input-field], [data-shot-field]") && voicePlanField(event.target)) {
+      if (event.target.dataset.shotField === "narration") {
+        syncNarrationFields(event.target.dataset.shotId, event.target.value, event.target);
+      }
+      localChanged();
+    }
+  });
+  if (voicePanel) voicePanel.addEventListener("change", event => {
+    if (event.target.matches("[data-input-field], [data-shot-field]") && voicePlanField(event.target)) {
+      if (event.target.dataset.shotField === "narration") {
+        syncNarrationFields(event.target.dataset.shotId, event.target.value, event.target);
+      }
+      localChanged();
+      requestVoicePlan(task.id);
+    }
   });
   $$("[data-voice-preset]").forEach(el => el.addEventListener("click", ()=>{
     const voiceField = $("[data-input-field='voice']");

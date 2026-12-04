@@ -49,6 +49,39 @@ class ReviewRegressionTests(unittest.TestCase):
             "usage_scope": "Publication with attribution",
         })
 
+    def test_narration_edit_syncs_subtitle_and_task_aggregate(self):
+        self.task.shots = [
+            Shot("shot_1", 1, 7.5, "雷峰塔", "雷峰塔全景", "旧旁白一", "旧旁白一"),
+            Shot("shot_2", 2, 7.5, "雷峰塔", "雷峰塔全景", "旧旁白二", "旧旁白二"),
+        ]
+        self.task.narration = "旧旁白一旧旁白二"
+        self.storage.save_task(self.task)
+
+        saved = self.orchestrator.update_shot(self.task.id, "shot_1", {"narration": "新旁白一"})
+        self.assertEqual(saved["shots"][0]["subtitle"], "新旁白一")
+        self.assertEqual(saved["narration"], "新旁白一旧旁白二")
+        self.assertFalse(
+            any("不逐字" in issue for issue in saved["audio"]["storyboard_check"]["problems"])
+        )
+
+        saved = self.orchestrator.update_draft(self.task.id, {
+            "narration": "整体旁白不应覆盖逐镜",
+            "shots": [{"id": "shot_2", "narration": "新旁白二"}],
+        })
+        self.assertEqual(saved["narration"], "新旁白一新旁白二")
+        self.assertEqual(saved["shots"][1]["subtitle"], "新旁白二")
+
+    def test_refresh_draft_payload_repairs_stale_subtitle(self):
+        self.task.shots[0].narration = "新旁白"
+        self.task.shots[0].subtitle = "旧字幕"
+        self.storage.save_task(self.task)
+        payload = self.orchestrator.refresh_draft_payload(self.task.id)
+        self.assertEqual(payload["shots"][0]["subtitle"], "新旁白")
+        self.assertEqual(payload["narration"], "新旁白")
+        self.assertFalse(
+            any("不逐字" in issue for issue in payload["audio"]["storyboard_check"]["problems"])
+        )
+
     def test_music_failure_does_not_use_unapproved_directory_file(self):
         self.settings.music_dir.mkdir()
         (self.settings.music_dir / "unapproved.wav").write_bytes(b"not a licensed recording")

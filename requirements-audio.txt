@@ -6,7 +6,7 @@ numpy>=2.1,<3
 torch==2.8.0+cu128
 torchaudio==2.8.0+cu128
 torchvision==0.23.0+cu128
-edge-tts==7.3.1
+edge-tts==7.4.2
 pydub==0.25.1
 openai-whisper==20250625
 truststore>=0.10,<1

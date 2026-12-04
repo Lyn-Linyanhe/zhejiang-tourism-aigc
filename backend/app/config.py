@@ -67,6 +67,14 @@ class Settings:
     tts_fallback_providers: tuple[str, ...] = _env_list(
         "TTS_FALLBACK_PROVIDERS", "edge-tts,windows-system-speech,offline-synthetic-tone"
     )
+    # MiniMax Speech-2.8（TokenDance 网关）比 Edge 神经音色更接近真人：
+    # 同一网关的 key 与 IMAGE/VIDEO 共用，MINIMAX_TTS_API_KEY 留空时自动
+    # 回落到这两个 key，不要求用户再配一份。
+    minimax_tts_base_url: str = _env(
+        "MINIMAX_TTS_BASE_URL", "https://tokendance.space/gateway/minimax/v1"
+    )
+    minimax_tts_api_key: str = _env("MINIMAX_TTS_API_KEY")
+    minimax_tts_model: str = _env("MINIMAX_TTS_MODEL", "minimax-speech-2.8-hd")
     # P3 逐镜配音运行时（可选重依赖，缺省 .venv-audio 不存在时回落系统语音）
     audio_python: Path = _project_path(
         "AUDIO_PYTHON", r".venv-audio\Scripts\python.exe"

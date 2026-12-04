@@ -42,11 +42,25 @@ def _resolve_knowledge_context(context: dict[str, Any]) -> str:
 
 
 # 中文配音实测约 4.2~4.5 字/秒（edge-tts 晓晓、rate=1.0、不含句间停顿）。
-# 预算按 4.2 算：带内部空格/顿号的旁白实际会慢到约 4.0 字/秒，超出的部分由
-# 配音阶段提速兜住（MAX_RATE_SCALE），比反过来留一大段没人说话的空档好。
+# 预算按 4.5 算：旧值 4.2 会把每镜压到一句孤立短句，旁白读起来像字幕而不是
+# 解说。配音阶段本来就有 MAX_RATE_SCALE=1.25 的提速兜底，超出预算的部分会被
+# 自动提语速，比反过来留一大段没人说话的空档好。
 # 注意：这个值必须按"裁掉引擎静音之后"的测量来定。旧值 3.8 是按含 0.2~0.6 秒
 # 引擎内边距的时长标的，裁剪上线后沿用旧值会让成片尾部空出 2~8 秒。
-NARRATION_CHARS_PER_SECOND = 4.2
+NARRATION_CHARS_PER_SECOND = 4.5
+
+# MiniMax Speech-2.8 实测（speed=1.0、裁掉首尾静音）约 5.1 字/秒，比 Edge 快
+# 约 15%。预算不按引擎调，MiniMax 会把 13–15 字读成 2.5 秒，5 秒镜头留一半
+# 空白，听感反而更"短"。按 5.0 留一点余量。
+MINIMAX_NARRATION_CHARS_PER_SECOND = 5.0
+
+
+def narration_chars_per_second(engine: str = "") -> float:
+    return (
+        MINIMAX_NARRATION_CHARS_PER_SECOND
+        if str(engine or "").strip().lower() in {"minimax", "minimax-tts"}
+        else NARRATION_CHARS_PER_SECOND
+    )
 
 # 字数兜底的改写轮数。一轮实测不总能落进区间，两轮封顶。
 NARRATION_REWRITE_ATTEMPTS = 2
@@ -75,8 +89,12 @@ COPY_STYLE_RULES = (
     "绝美、璀璨、邂逅、解锁、天花板、出片圣地、视觉盛宴、心灵之旅、诗与远方、沉浸式体验；"
     "「让我们一起」「在这里，你可以」「不仅…更是…」「仿佛在诉说」「承载着…记忆」「一幅流动的水墨画」。\n"
     "2. 抽象套话必须换成具体名词：写得出材质、颜色、声音、动作、数字的细节。\n"
-    "3. 每镜第一句不超过 12 个字，一句话只说一件事。\n"
+    "3. 每镜首句不超过 12 个字；每镜至少两个分句：先写画面里看得见的具体景物或动作，"
+    "再补声音、材质、光线变化或人的反应。不要只交一句孤立的名词短语或写景短句。\n"
     "4. 像去过当地的人讲的，可以有观点和体温，不要靠感叹词凑数。\n"
+    "5. 不要写成百科词条：禁止每镜用年份、荣誉称号或“列入…”“得名于…”“始建于…”收尾；"
+    "事实只在能解释画面时用。\n"
+    "6. summary 写这条片子的观看体验，不要写成知识点清单。\n"
 )
 
 FEWSHOT_EXAMPLES = (
@@ -150,7 +168,9 @@ def _caption_key(value: Any) -> str:
     return _CAPTION_NOISE.sub("", str(value or "")).casefold()
 
 
-def plan_narration_budget(duration: int, shot_count: int) -> dict[str, float]:
+def plan_narration_budget(
+    duration: int, shot_count: int, chars_per_second: float = NARRATION_CHARS_PER_SECOND
+) -> dict[str, float]:
     """把成片时长拆成每镜的字数预算。
 
     逐镜配音在镜头之间留一段静音（services.audio_sync.SHOT_GAP_TTS_SEC，
@@ -164,7 +184,7 @@ def plan_narration_budget(duration: int, shot_count: int) -> dict[str, float]:
         SHOT_GAP_TTS_SEC = 0.300
     silence_total = SHOT_GAP_TTS_SEC * max(0, shot_count - 1)
     usable = max(1.0, float(duration) - silence_total)
-    total_chars = max(shot_count * 6, int(usable * NARRATION_CHARS_PER_SECOND))
+    total_chars = max(shot_count * 6, int(usable * chars_per_second))
     # 向下取整，不用 round：每镜上限回乘镜头数必须仍不超过总预算，
     # 否则 8 镜时 round 出来的上限会反超总预算，旁白又超长被裁。
     per_shot_chars = max(6, total_chars // shot_count)
@@ -173,6 +193,7 @@ def plan_narration_budget(duration: int, shot_count: int) -> dict[str, float]:
         "per_shot_seconds": usable / shot_count,
         "total_chars": total_chars,
         "per_shot_chars": per_shot_chars,
+        "chars_per_second": float(chars_per_second),
         # 下限留 2 字余量。旁白偏短和偏长一样是废片：短了成片会剩下没有解说、
         # 只有静止画面的空档（画面锁在用户选的秒数，配音补不满就只能冻最后一帧）。
         "per_shot_floor": max(4, per_shot_chars - 2),
@@ -218,7 +239,9 @@ class OpenAICompatibleLLMProvider(LLMProvider):
         shot_count = int(context.get("shot_count") or min(auto_shots, duration // 3))
         # 每镜旁白要和它的配音时长对得上：中文配音约每秒 4 字。旁白超出镜头时长时，
         # 渲染器会把成片锁回用户选择的秒数，多出来的部分只能被裁掉。
-        budget = plan_narration_budget(duration, shot_count)
+        budget = plan_narration_budget(
+            duration, shot_count, narration_chars_per_second(context.get("voice_engine", ""))
+        )
         per_shot_seconds = budget["per_shot_seconds"]
         per_shot_chars = budget["per_shot_chars"]
         per_shot_floor = budget["per_shot_floor"]
@@ -251,7 +274,9 @@ class OpenAICompatibleLLMProvider(LLMProvider):
         # 和"每镜 7 字"（成片后半段没有解说、只剩静止画面）两种偏差，方向还相反。
         # 旁白总字数直接决定成片有没有长时间空档，所以按实际字数兜一次改写。
         # 只多打一次文本模型，比让整条视频作废便宜得多。
-        min_total = max(shot_count * per_shot_floor, int(total_chars * 0.85))
+        # 下限就是"每镜最低字数"相加，不再额外乘 0.85/0.9：floor 已经是
+        # 可交付的底线，再按总预算打折会把"13–15 字写满 13 字"判成不合格。
+        min_total = shot_count * per_shot_floor
         total = self._narration_total(shots)
         attempts = 0
         # 实测一轮改写不一定能落进区间（29 字改成 42 字，仍偏低），所以给两轮。
@@ -271,7 +296,8 @@ class OpenAICompatibleLLMProvider(LLMProvider):
                         f"（全片约 {total_chars} 字，不得少于 {min_total} 字，不得多于 {total_chars} 字）。"
                         "保留同样的分镜结构、主体锁定、画面描述和事实依据；"
                         "每镜多写一个具体的景物、动作或可核实的细节来补足字数，"
-                        "不要用重复句、空话或感叹词凑数。"
+                        "每镜至少两个短分句（景物 + 声音/动作/人的反应），但总字数必须落在区间内；"
+                        "超了先删形容词，不要用重复句、空话或感叹词凑数。"
                         "subtitle 与改写后的 narration 逐字对应。重新输出完整 JSON。"
                     ),
                 }
@@ -346,6 +372,7 @@ class OpenAICompatibleLLMProvider(LLMProvider):
         per_shot_chars = budget["per_shot_chars"]
         per_shot_floor = budget["per_shot_floor"]
         total_chars = budget["total_chars"]
+        fact_budget = 1 if duration <= 20 else 2
         style = str(context.get("style", "")).strip()
         style_voice = STYLE_VOICES.get(style, STYLE_VOICE_DEFAULT)
         schema = (
@@ -365,13 +392,18 @@ class OpenAICompatibleLLMProvider(LLMProvider):
             "你是浙江文旅竖屏短视频总编导。请根据用户输入生成可直接用于视频制作的 JSON。"
             f"本次叙事风格是「{style or '未指定'}」，旁白语气要求：{style_voice}\n"
             f"{COPY_STYLE_RULES}"
-            "旁白取材硬约束：每个镜头的 narration 与 visual_prompt 都必须用到知识库条目里的"
-            "「画面提示」短语或「可用事实」中的具体名词（名称、数字、材质、年份）至少一处；"
-            "资料块为空时，改为从用户输入的城市、地标、主题里取具体细节。\n"
+            "画面描述必须用到知识库条目里的「画面提示」短语或具体物象；"
+            "旁白要具体、可拍，但不要求每镜引用事实。"
+            f"全片事实最多 {fact_budget} 条，放在最需要解释画面的位置；"
+            "不要把旁白写成百科词条，也不要用年份、荣誉称号或“列入…”给每镜收尾。"
+            "资料块为空时，从用户输入的城市、地标、主题里取具体细节。\n"
             f"必须生成 {shot_count} 个镜头，镜头时长总和必须等于 {duration} 秒。"
-            f"每镜约 {per_shot_seconds:.1f} 秒，中文配音约每秒 {NARRATION_CHARS_PER_SECOND} 字，"
+            f"每镜约 {per_shot_seconds:.1f} 秒，中文配音约每秒 {budget['chars_per_second']:.1f} 字，"
             f"该镜的 narration 应写满 {per_shot_floor}~{per_shot_chars} 个汉字——"
             f"这是目标区间，不是上限。"
+            "每镜至少两个短分句：第一句落在具体景物或动作上，第二句补声音、材质、光线变化"
+            "或人的反应；但总字数必须守住上面的区间——超了先删形容词和修饰，不要加第三个分句，"
+            "也不要只写一句孤立的写景短句。"
             f"全片旁白合计不得超过 {total_chars} 个汉字，这是硬约束："
             f"配音时长 = 总字数 ÷ {NARRATION_CHARS_PER_SECOND} + 镜头间的停顿，超过用户选的 {duration} 秒，"
             "最后一句的结尾就会被裁掉。镜头多或少都要先把总字数守住。"
@@ -411,8 +443,10 @@ class OpenAICompatibleLLMProvider(LLMProvider):
             "1) 全部去掉命中的词与句式，也不要换成同义套话；"
             "2) 抽象形容词换成具体名词——景物、动作、声音、材质、数字；"
             f"3) 每镜字数保持在 {per_shot_floor}~{per_shot_chars} 字，全片不超过 {total_chars} 字；"
+            "每镜至少两个分句，先写具体景物或动作，再补声音、材质或人的反应；"
             "4) subtitle 与改写后的 narration 逐字对应；"
-            "5) 保留分镜结构、主体锁定、visual_prompt 与事实依据。重新输出完整 JSON。"
+            "5) 保留分镜结构、主体锁定、visual_prompt 与事实依据；"
+            "6) 不要把事实逐镜罗列，全片事实最多 1–2 条。重新输出完整 JSON。"
         )
 
     # 五要素校验的打回轮数。与词表改写同一哲学：一轮收敛不了就如实报告，
@@ -600,7 +634,11 @@ class OpenAICompatibleLLMProvider(LLMProvider):
         style_ctx = dict(context.get("style_ctx") or {})
         if not selected or len(selected) != len(per_shot_seconds):
             raise RuntimeError("详述上下文缺少选择的镜头或时长")
-        budget = plan_narration_budget(int(task_input.get("duration", 30)), len(selected))
+        budget = plan_narration_budget(
+            int(task_input.get("duration", 30)),
+            len(selected),
+            narration_chars_per_second(task_input.get("voice_engine", "")),
+        )
         knowledge_context = _resolve_knowledge_context(task_input)
         messages = [
             {"role": "system", "content": "你是严谨的浙江文旅分镜摄影师，只输出合法 JSON。"},

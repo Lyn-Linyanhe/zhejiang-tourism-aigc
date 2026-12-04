@@ -58,7 +58,7 @@ def _valid_candidates():
     ]
 
 
-def _detail_item(candidate_id, *, anchors, narration_len=29, body_pad="", time="清晨"):
+def _detail_item(candidate_id, *, anchors, narration_len=31, body_pad="", time="清晨"):
     body = (
         "青灰石拱与石栏，栏内侧缺口与雨痕清楚可见；"
         "清晨薄雾，低角度散射光从右上方来，明暗过渡平缓；"
@@ -268,6 +268,54 @@ class DetailGateTests(unittest.TestCase):
         gate = sd.validate_detail(normalized, selected=selected, city="杭州", narration_budget=self._budget())
         self.assertTrue(any("矛盾" in item for item in gate.problems), gate.problems)
 
+    def test_fact_heavy_narration_fails(self):
+        selected = self._selected()
+        shots = [
+            _detail_item(f"c{i}", anchors=[f"锚点A{i}", f"锚点B{i}", f"补充{i}"])
+            for i in range(1, 5)
+        ]
+        facts = [
+            "雾醒断桥，石栏轮廓浮出水面。2011年，西湖文化景观列入世界遗产名录。",
+            "柳浪初醒，莺声穿行新绿间。西湖十景得名于南宋，题名成景。",
+            "苏堤春晓，桃红柳绿里行人缓步。三潭石塔立于北宋元祐五年。",
+        ]
+        for shot, narration in zip(shots, facts):
+            shot["narration"] = narration
+            shot["subtitle"] = narration
+        normalized = sd.normalize_detail({"shots": shots}, selected=selected, per_shot_seconds=[7.5] * 4)
+        gate = sd.validate_detail(
+            normalized, selected=selected, city="杭州", narration_budget=self._budget(),
+            composed=sd.build_composed_prompts(normalized, {"city": "杭州", "landmark": "西湖"}),
+        )
+        self.assertFalse(gate.ok)
+        self.assertTrue(any("事实" in item for item in gate.problems), gate.problems)
+
+    def test_per_shot_short_narration_is_flagged_for_rewrite(self):
+        selected = self._selected()
+        shots = [
+            _detail_item(f"c{i}", anchors=[f"锚点A{i}", f"锚点B{i}", f"补充{i}"])
+            for i in range(1, 5)
+        ]
+        # 第 2 镜只剩一句写景短句：全片总数可能还够，但这一镜配音会留下空档。
+        shots[1]["narration"] = "断桥晨雾。"
+        shots[1]["subtitle"] = "断桥晨雾。"
+        normalized = sd.normalize_detail({"shots": shots}, selected=selected, per_shot_seconds=[7.5] * 4)
+        gate = sd.validate_detail(normalized, selected=selected, city="杭州", narration_budget=self._budget())
+        self.assertFalse(gate.ok)
+        shot_two = gate.per_shot["shot_2"]
+        self.assertTrue(any("本镜下限" in item for item in shot_two), gate.per_shot)
+        # 整片字数不足也必须落到 per_shot，否则选择性重写拿不到回炉目标。
+        self.assertTrue(any("全片旁白" in item for item in shot_two), gate.per_shot)
+
+    def test_minimax_budget_uses_faster_speech_rate(self):
+        from backend.app.providers.llm import narration_chars_per_second
+
+        edge = plan_narration_budget(15, 4)
+        minimax = plan_narration_budget(15, 4, narration_chars_per_second("minimax"))
+        # MiniMax 语速更快，同样秒数能容纳更多字；预算不跟着提，成片会留白。
+        self.assertGreater(minimax["total_chars"], edge["total_chars"])
+        self.assertGreater(minimax["chars_per_second"], edge["chars_per_second"])
+
     def test_banned_words_fail(self):
         selected = self._selected()
         shots = [
@@ -330,6 +378,26 @@ class RewriteLoopTests(unittest.TestCase):
         self.assertTrue(outcome["gate"]["ok"], outcome["gate"]["problems"])
         self.assertEqual([shot["candidate_id"] for shot in outcome["shots"]], ["c1", "c2", "c3", "c4"])
         self.assertEqual(outcome["event"]["rewrite_attempts"], 1)
+
+    def test_selective_rewrite_keeps_omitted_structure_fields(self):
+        selected = [
+            {"candidate_id": f"c{i}", "imagery": [f"锚点A{i}", f"锚点B{i}"], "place": "杭州西湖"}
+            for i in range(1, 5)
+        ]
+        shots = [
+            _detail_item(f"c{i}", anchors=[f"锚点A{i}", f"锚点B{i}", f"补充{i}"])
+            for i in range(1, 5)
+        ]
+        normalized = sd.normalize_detail({"shots": shots}, selected=selected, per_shot_seconds=[7.5] * 4)
+        merged = sd.merge_rewritten(
+            normalized,
+            {"shots": [{"candidate_id": "c1", "narration": "雾锁断桥，石栏湿着。", "subtitle": "雾锁断桥，石栏湿着。"}]},
+            selected=selected,
+            per_shot_seconds=[7.5] * 4,
+        )
+        # 回炉只给了旁白：原本的 subject/environment 等规格不能被清空。
+        self.assertEqual(merged[0]["prompt_spec"]["subject"]["name"], "断桥石拱")
+        self.assertEqual(merged[0]["narration"], "雾锁断桥，石栏湿着。")
 
 
 class OfflineExploreTests(unittest.TestCase):

@@ -18,12 +18,15 @@ const WIZARD_STEPS = [
 
 function wizardStepFor(task) {
   if (!task || !task.id) return 1;
-  if (["queued", "running", "completed"].includes(task.status)) return 5;
+  if (["queued", "running"].includes(task.status)) return 5;
   if (task.status === "candidates_ready" || task.status === "selected") return 2;
   if (!Array.isArray(task.shots) || !task.shots.length) return 2;
   // 2–5 都允许：草稿态也能回退到"选镜头"重选（下游保留并标记过期）。
-  // 未显式指定时默认落在 3（审核脚本）。
-  const desired = Number(state.wizardStep) || 3;
+  // 已完成任务默认落在 5，但用户点了顶部步骤就必须停在那一页——否则
+  // 每次点击都被拉回生成页，看起来像"点回上一步却跳到下一步"。
+  const explicit = Number(state.wizardStep);
+  if (task.status === "completed" && !explicit) return 5;
+  const desired = explicit || 3;
   return Math.min(5, Math.max(1, desired));
 }
 
@@ -60,7 +63,13 @@ function wizardNavMarkup(task, current) {
   } else if (current === 3) {
     next = `<button type="button" class="primary-button" data-wizard-next="4">下一步：审核 prompt<b>→</b></button>`;
   } else if (current === 4) {
-    next = `<button type="button" class="primary-button" data-wizard-next="5">下一步：生成验收<b>→</b></button>`;
+    // 这一步不再放"下一步：生成验收"这种带"生成"字样的导航按钮：
+    // 想看生成页走顶部步骤或"仅查看"，要重新生成必须点真正的生成按钮。
+    const canGenerate = ["draft", "edited", "failed"].includes(task.status) && (task.shots || []).length > 0;
+    next = canGenerate
+      ? `<button type="button" class="text-button" data-wizard-next="5">仅查看生成页</button>`
+        + `<button type="button" class="primary-button" data-generate-task="${escapeHtml(task.id)}">保存并生成实际视频<b>→</b></button>`
+      : `<span class="wizard-nav-hint">${task.status === "completed" ? "任务已完成：脚本与画面只读；需要改片请用生成页的视频修订，或新建任务。" : "先生成分镜脚本后才能生成视频。"}</span>`;
   } else if (current === 5) {
     const running = ["queued", "running"].includes(task.status);
     const canGenerate = ["draft", "edited", "failed"].includes(task.status) && (task.shots || []).length > 0;
@@ -154,26 +163,41 @@ function promptSettingsMarkup(task) {
 }
 
 function stepScriptMarkup(task) {
-  return `<section class="wizard-panel">
+  const fullNarration = (task.shots || []).map((shot) => shot.narration).join("") || task.narration;
+  const locked = task.status === "completed";
+  const perShot = task.shots?.length ? Number(task.input.duration) / task.shots.length : 0;
+  // 旁白长度由"镜头秒数 × 中文语速"决定，不是模型偷懒。MiniMax 实测约
+  // 5.0 字/秒，Edge 约 4.5；镜头切得太碎时每镜只剩一句的空间，这里直接
+  // 告诉用户该加时长还是减镜头。
+  const charsPerSecond = task.input?.voice_engine === "minimax" ? 5.0 : 4.5;
+  const shotCap = Math.max(4, Math.floor(perShot * charsPerSecond));
+  const capacity = perShot && perShot < 5
+    ? `<p class="section-note">当前每镜约 ${perShot.toFixed(1)} 秒，旁白空间约 ${Math.max(4, shotCap - 2)}–${shotCap} 字。想要更完整的介绍，可加时长或减少镜头数。</p>`
+    : "";
+  return `<section class="wizard-panel"${locked ? " inert" : ""}>
     <div class="wizard-head"><span class="section-index">03 / SCRIPT</span><h4>审核脚本与声音</h4>
-      <p>改完点「保存修改」。旁白决定配音时长，字幕必须与旁白逐字对应。</p></div>
-    <label>标题<input class="draft-title" value="${escapeHtml(task.title)}" /></label>
-    <label>摘要<textarea class="draft-summary">${escapeHtml(task.summary)}</textarea></label>
-    <label>CTA<textarea class="draft-cta">${escapeHtml(task.cta)}</textarea></label>
-    <label>完整旁白<textarea class="draft-narration">${escapeHtml(task.narration)}</textarea></label>
-    <label>目标时长（秒）<input type="number" min="6" max="180" step="1" data-input-field="duration" value="${Number(task.input.duration)}" /></label>
+      <p>改完点「保存修改」。旁白决定配音时长；字幕自动跟随旁白，无需单独改。</p></div>
+    ${capacity}
+    <label>标题<input class="draft-title" value="${escapeHtml(task.title)}" ${locked ? "disabled" : ""} /></label>
+    <label>摘要<textarea class="draft-summary" ${locked ? "disabled" : ""}>${escapeHtml(task.summary)}</textarea></label>
+    <label>CTA<textarea class="draft-cta" ${locked ? "disabled" : ""}>${escapeHtml(task.cta)}</textarea></label>
+    <label>完整旁白（自动汇总）<textarea class="draft-narration" readonly>${escapeHtml(fullNarration)}</textarea><small class="field-note">按下方逐镜旁白自动汇总；修改请直接改逐镜旁白。</small></label>
+    <label>目标时长（秒）<input type="number" min="6" max="180" step="1" data-input-field="duration" value="${Number(task.input.duration)}" ${locked ? "disabled" : ""} /></label>
     ${task.audio?.timing_block ? `<p class="error-box" role="alert">${escapeHtml(task.audio.timing_block.message)}</p>` : ""}
     ${scriptSoundMarkup(task)}
     <section class="review-block">
       <div class="review-block-head"><span class="section-index">03 / SHOTS</span><h5>逐镜要念的、要拍的</h5></div>
       <div class="shot-editor-grid">${shotScriptEditors(task)}</div>
     </section>
-    <button class="text-button" data-save-draft="${escapeHtml(task.id)}">保存脚本与声音修改</button>
+    ${locked
+      ? '<p class="section-note" role="status">任务已完成，脚本只读。需要改词请用生成页的视频修订，或新建任务。</p>'
+      : `<button class="text-button" data-save-draft="${escapeHtml(task.id)}">保存脚本与声音修改</button>`}
   </section>`;
 }
 
 function stepPromptMarkup(task) {
-  return `<section class="wizard-panel">
+  const locked = task.status === "completed";
+  return `<section class="wizard-panel"${locked ? " inert" : ""}>
     <div class="wizard-head"><span class="section-index">04 / PROMPT</span><h4>审核画面 prompt</h4>
       <p>每镜的完整 prompt 是实际发给生成模型的主要内容；本镜回避会作为负向词一并发送。锚点会被语义验收逐条核对覆盖率。</p></div>
     ${detailGateMarkup(task)}
@@ -185,10 +209,12 @@ function stepPromptMarkup(task) {
       <div class="shot-editor-grid">${shotPromptEditors(task)}</div>
     </section>
     ${libraryPanelMarkup(task)}
-    <div class="wizard-actions">
+    ${locked
+      ? '<p class="section-note" role="status">任务已完成，画面 prompt 只读。需要重做请用生成页的视频修订，或新建任务。</p>'
+      : `<div class="wizard-actions">
       <button class="text-button" data-regenerate-detail="${escapeHtml(task.id)}">重新生成全部 prompt</button>
       <button class="text-button" data-save-draft="${escapeHtml(task.id)}">保存修改</button>
-    </div>
+    </div>`}
   </section>`;
 }
 
@@ -243,7 +269,7 @@ function shotScriptEditors(task) {
     <label>镜头标题<input data-shot-field="title" data-shot-id="${escapeHtml(shot.id)}" value="${escapeHtml(shot.title)}" /></label>
     <label>旁白<textarea data-shot-field="narration" data-shot-id="${escapeHtml(shot.id)}">${escapeHtml(shot.narration)}</textarea></label>
     ${(shot.fact_evidence || []).map(fact => `<p class="field-note">${escapeHtml(fact.entity_name)} · <a href="${escapeHtml(fact.source_url)}" target="_blank" rel="noopener">事实来源</a> · ${escapeHtml(fact.fact_record_id)}${fact.reuse_status?.includes("pending") ? " · 复用许可待核" : ""}${fact.freshness === "expired" ? " · 已过期" : ""}</p>`).join("")}
-    <label>字幕<textarea data-shot-field="subtitle" data-shot-id="${escapeHtml(shot.id)}">${escapeHtml(shot.subtitle)}</textarea></label>
+    <label>字幕（跟随旁白）<textarea data-shot-field="subtitle" data-shot-id="${escapeHtml(shot.id)}" readonly>${escapeHtml(shot.narration)}</textarea></label>
     <div class="shot-editor-row">
       <label>进入转场<select data-shot-field="transition" data-shot-id="${escapeHtml(shot.id)}">${[["fade","淡变"],["dissolve","叠化"],["smoothleft","平滑左移"],["smoothright","平滑右移"],["circleopen","圆形展开"],["wipeleft","向左划像"],["wiperight","向右划像"],["zoom","推近"],["slideleft","左移（兼容）"],["slideright","右移（兼容）"]].map(([value, label]) => `<option value="${value}" ${shot.transition === value ? "selected" : ""}>${label}</option>`).join("")}</select></label>
       <label>时长（秒）<input type="number" min="1" max="20" step="0.1" data-shot-field="duration_sec" data-shot-id="${escapeHtml(shot.id)}" value="${shot.duration_sec}" /></label>
@@ -280,6 +306,32 @@ function shotPromptEditors(task) {
     ${composedPromptMarkup(shot)}
     ${specSummaryMarkup(shot)}
   </article>`).join("");
+}
+
+function syncNarrationFields(shotId, value, source) {
+  // 镜头旁白是唯一源：同镜头的其他旁白框、字幕和“完整旁白”汇总都跟着走。
+  // 程序化赋值不会触发 input 事件，因此不会形成回环。
+  const escapedId = CSS.escape(shotId);
+  document.querySelectorAll(`[data-shot-field="narration"][data-shot-id="${escapedId}"]`).forEach((field) => {
+    if (field !== source && field.value !== value) field.value = value;
+  });
+  document.querySelectorAll(`[data-shot-field="subtitle"][data-shot-id="${escapedId}"]`).forEach((field) => {
+    if (field.value !== value) field.value = value;
+  });
+  const task = state.activeTask;
+  if (!task?.shots) return;
+  const shot = task.shots.find((item) => item.id === shotId);
+  if (shot) {
+    shot.narration = value;
+    shot.subtitle = value;
+  }
+  const aggregate = document.querySelector(".draft-narration");
+  if (aggregate) {
+    aggregate.value = task.shots
+      .map((item) => (item.id === shotId ? value : item.narration))
+      .join("");
+    task.narration = aggregate.value;
+  }
 }
 
 function bindWizard(task) {

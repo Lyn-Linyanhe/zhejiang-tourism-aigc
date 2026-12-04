@@ -178,9 +178,11 @@ Updates draft-level fields and optional shot patches in one atomic save. The tas
 
 The task returns to draft status until generation is confirmed. The workbench uses this endpoint to save its script and all shot edits together. To change only the target duration and recalculate the nominal timings, send `redistribute_shots: true`.
 
+When the task already has shots, `narration` is a derived aggregate: the server ignores a top-level `narration` in the request and rebuilds it from `shots[].narration`. `shots[].subtitle` always follows `shots[].narration`; an independently supplied subtitle is overwritten. Edit narration per shot, not through the aggregate.
+
 ## `PATCH /api/tasks/{task_id}/shots/{shot_id}`
 
-Updates `title`, `visual_prompt`, `narration`, `subtitle`, `transition`, `duration_sec`, `entity_id`, `shot_tag` and `library_asset_id`. Entities must belong to the task city; a bound asset must match the selected entity and shot tag. `library_asset_id: null` clears a library binding and its reusable file. Empty entity/tag values request automatic planning.
+Updates `title`, `visual_prompt`, `narration`, `subtitle`, `transition`, `duration_sec`, `entity_id`, `shot_tag` and `library_asset_id`. Entities must belong to the task city; a bound asset must match the selected entity and shot tag. `library_asset_id: null` clears a library binding and its reusable file. Empty entity/tag values request automatic planning. `subtitle` is derived: changing `narration` rewrites the shot subtitle, and the task-level narration aggregate is recalculated.
 
 When this request changes a duration, the resulting total must match the task duration within 0.01 seconds and the changed value must be between 1 and 20 seconds. Unchanged measured durations remain editable with other fields. Use the batch `shots` array on the task endpoint to balance changes across several shots in one save.
 

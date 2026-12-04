@@ -216,19 +216,21 @@ class KnowledgeContextTests(unittest.TestCase):
     def test_fact_rule_matches_evidence_quality(self):
         """证据不足时不得要求模型把事实写进旁白——这是旧 P1 矛盾的根。
 
-        杭罗 2/3 覆盖 → 降级档；西湖 3/3 → 可要求写进旁白。两个方向都测。
+        杭罗 2/3 覆盖 → 降级档；西湖 3/3 → 可要求写进旁白，但仍有总量上限。
         """
         partial = knowledge.build_generation_context(
             city="杭州", landmark="杭罗", theme="杭州丝绸"
         )
         self.assertIn("其余仅作背景", partial)
         self.assertIn("只把「来源状态」为逐条登记的事实写进旁白", partial)
+        self.assertIn("整片最多 1 条", partial)
         self.assertNotIn("必须真正用进旁白", partial)
-        # 兰亭：3/3 全部登记 → 可以要求写进旁白
+        # 兰亭：3/3 全部登记 → 可以要求写进旁白，但最多 2 条
         sourced = knowledge.build_generation_context(
             city="绍兴", landmark="兰亭", theme="书法与曲水流觞"
         )
-        self.assertIn("写进不同镜头的旁白", sourced)
+        self.assertIn("整片最多挑 2 条", sourced)
+        self.assertNotIn("写进不同镜头的旁白", sourced)
         self.assertNotIn("仅作背景与用词参考", sourced)
 
     def test_fact_rule_background_only_when_nothing_is_sourced(self):
@@ -239,17 +241,17 @@ class KnowledgeContextTests(unittest.TestCase):
             ["部分事实有来源记录（1/3），其余仅作背景"], 3))
 
     def test_fact_rule_never_asks_for_more_facts_than_injected(self):
-        """单实体单事实时不能要求挑 3 条；总量够 3 条时才提 3。"""
+        """事实预算最多 2 条，不能因为注入事实多就要求每镜都写。"""
         sourced = ["逐条来源已登记（1/1），许可待核"]
-        self.assertIn("挑 1 条", knowledge._fact_rule(sourced, 1))
-        self.assertIn("挑 2 条", knowledge._fact_rule(sourced, 2))
-        self.assertIn("挑 3 条", knowledge._fact_rule(sourced, 9))
+        self.assertIn("最多挑 1 条", knowledge._fact_rule(sourced, 1))
+        self.assertIn("最多挑 2 条", knowledge._fact_rule(sourced, 2))
+        self.assertIn("最多挑 2 条", knowledge._fact_rule(sourced, 9))
         # 只有一条事实的实体，注入块里也不该出现“挑 3 条”
         context = knowledge.build_generation_context(
             city="宁波", landmark="宁海十里红妆婚俗", theme="非遗体验"
         )
         rule = next(line for line in context.splitlines() if line.startswith("1."))
-        self.assertIn("挑 3 条", rule)  # 9 个实体 × 1 条，总量足够
+        self.assertIn("最多挑 2 条", rule)
 
     def test_license_pending_does_not_misfire_on_preview(self):
         """'preview' 含 'review'，不能因此判成待核。"""

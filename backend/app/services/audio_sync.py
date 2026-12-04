@@ -19,6 +19,7 @@ from ..providers.media_ffmpeg import run_ffmpeg, validate_audio_file
 from ..providers.tts import (
     OpenAICompatibleTTSProvider,
     generate_edge_tts,
+    generate_minimax_tts,
     generate_system_speech,
     edge_voice_name,
 )
@@ -232,8 +233,20 @@ class PerShotAudioBuilder:
             raise ValueError("原声库已停用，请重新选择音色后合成")
         if preference == "voicebank" and voice not in bank_voices(self.settings):
             raise ValueError("该音色已从服务端声库移除，请重新选择")
+        minimax_key = (
+            self.settings.minimax_tts_api_key
+            or self.settings.image_api_key
+            or self.settings.video_api_key
+        )
         if preference in {"windows", "windows-system-speech"}:
             attempts.append(("windows-system-speech", "installed-system-voice"))
+        elif preference in {"minimax", "minimax-tts"}:
+            if not self.settings.minimax_tts_base_url or not minimax_key:
+                raise RuntimeError(
+                    "MiniMax 语音未配置：需要 MINIMAX_TTS_API_KEY，"
+                    "或同网关的 IMAGE_API_KEY / VIDEO_API_KEY"
+                )
+            attempts.append(("minimax-tts", self.settings.minimax_tts_model))
         elif preference in {"voicebank", "openai", "openai-compatible-tts"}:
             if not self.settings.tts_base_url or not self.settings.tts_api_key:
                 raise RuntimeError("TTS_PROVIDER=openai requires TTS_BASE_URL and TTS_API_KEY")
@@ -258,7 +271,13 @@ class PerShotAudioBuilder:
         errors: list[str] = []
         self.cache_dir.mkdir(parents=True, exist_ok=True)
         for provider, model in attempts:
-            cache_model = f"{self.settings.tts_base_url}|{model}|voice-id-v2" if provider == "openai-compatible-tts" else model
+            cache_model = (
+                f"{self.settings.tts_base_url}|{model}|voice-id-v2"
+                if provider == "openai-compatible-tts"
+                else f"{self.settings.minimax_tts_base_url}|{model}|voice-id-v2"
+                if provider == "minimax-tts"
+                else model
+            )
             key = self._cache_key(provider, cache_model, voice, rate, text, pitch)
             cached = self.cache_dir / f"{key}.wav"
             metadata = cached.with_suffix(".json")
@@ -278,9 +297,10 @@ class PerShotAudioBuilder:
                 except Exception:
                     cached.unlink(missing_ok=True)
 
-            raw_suffix = ".mp3" if provider == "edge-tts" else ".wav"
+            raw_suffix = ".mp3" if provider in {"edge-tts", "minimax-tts"} else ".wav"
             raw = self.cache_dir / f"{key}.raw{raw_suffix}"
             billing = {}
+            voice_id = voice
             try:
                 if provider == "openai-compatible-tts":
                     result = OpenAICompatibleTTSProvider(
@@ -290,6 +310,16 @@ class PerShotAudioBuilder:
                     ).synthesize(text, raw, voice if preference == "voicebank" else {"女声": "alloy", "男声": "onyx"}.get(voice, voice), rate=rate)
                     model = result.model
                     billing = {key: result.event.get(key) for key in ("request_id", "billing_instrumented")}
+                elif provider == "minimax-tts":
+                    speech = generate_minimax_tts(
+                        text, raw, voice, rate,
+                        base_url=self.settings.minimax_tts_base_url,
+                        api_key=minimax_key,
+                        model=model,
+                    )
+                    model = str(speech.get("model", model))
+                    voice_id = str(speech.get("voice_id") or voice)
+                    billing = {"request_id": speech.get("request_id")}
                 elif provider == "edge-tts":
                     edge = generate_edge_tts(
                         text, raw, voice, rate, self.runtime, pitch_hz=pitch
@@ -301,7 +331,7 @@ class PerShotAudioBuilder:
                 info = _atomic_normalize(raw, cached)
                 raw.unlink(missing_ok=True)
                 details = {"model": model, "pitch_applied": provider == "edge-tts"}
-                details["voice_id"] = voice
+                details["voice_id"] = voice_id
                 metadata.write_text(json.dumps(details, ensure_ascii=False), encoding="utf-8")
                 return cached, {
                     "provider": provider,

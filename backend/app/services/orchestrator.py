@@ -14,7 +14,7 @@ from typing import Any, Callable
 from ..config import Settings
 from ..models import AssetRecord, Shot, ShotCandidate, Task, TaskInput, TraceRecord, now_iso, new_id
 from ..providers.audio_runtime import AudioRuntimeClient
-from ..providers.llm import plan_narration_budget
+from ..providers.llm import narration_chars_per_second, plan_narration_budget
 from ..providers.media_ffmpeg import find_cjk_font, validate_audio_file
 from ..providers.music import publication_authorized, select_music
 from ..providers.registry import ProviderRegistry, build_provider_registry, invoke_create_or_find
@@ -469,12 +469,19 @@ class Orchestrator:
             merged_input = task.input.__dict__.copy()
             merged_input.update(patch["input"])
             task.input = TaskInput.from_dict(merged_input)
-        for key in ("title", "summary", "cta", "narration"):
+        for key in ("title", "summary", "cta"):
             if key in patch:
                 value = str(patch[key]).strip()
                 if not value or len(value) > 5000:
                     raise ValueError(f"{key} cannot be empty or longer than 5000 characters")
                 setattr(task, key, value)
+        # 有镜头时 Task.narration 是汇总字段，不接受独立写入；由 _sync_narration
+        # 在刷新分镜时从 Shot.narration 重算。
+        if "narration" in patch and not task.shots:
+            value = str(patch["narration"]).strip()
+            if not value or len(value) > 5000:
+                raise ValueError("narration cannot be empty or longer than 5000 characters")
+            task.narration = value
         if "tags" in patch:
             if not isinstance(patch["tags"], list):
                 raise ValueError("tags must be a list")
@@ -545,6 +552,20 @@ class Orchestrator:
             raise ValueError("Unsupported retry stage")
         self.start(task_id, from_stage)
         return {"task_id": task_id, "from_stage": from_stage, "accepted": True}
+
+    def refresh_draft_payload(self, task_id: str) -> dict[str, Any]:
+        """Return a draft with derived narration/subtitle and checks recalculated.
+
+        Draft GET is the moment the user re-opens an old draft; without this,
+        a subtitle field edited before the single-source rule existed would keep
+        showing the stale "subtitle 与 narration 不逐字对应" block until the next
+        save. The response is normalized in memory only; saving still persists it.
+        """
+        task = self._load(task_id)
+        if task.status not in ("draft", "edited", "failed"):
+            return self.storage.get_task(task_id) or task.to_dict()
+        self._refresh_storyboard(task)
+        return task.to_dict()
 
     def _load(self, task_id: str) -> Task:
         data = self.storage.get_task(task_id)
@@ -903,7 +924,21 @@ class Orchestrator:
         style_ctx["grade"] = consistency.grade(style_ctx)
         return style_ctx
 
+    def _sync_narration(self, task: Task) -> None:
+        """镜头旁白是唯一源：字幕逐字跟随，任务级旁白只做汇总。
+
+        旧版把 Task.narration、Shot.narration、Shot.subtitle 当三个独立字段，
+        用户只改一处就会在 prompt 审核阶段报“字幕与旁白不逐字对应”。这里在每次
+        刷新分镜前统一收口，任何编辑入口（整体/逐镜/配音工作台/API）都走同一条规则。
+        """
+        if not task.shots:
+            return
+        for shot in task.shots:
+            shot.subtitle = shot.narration
+        task.narration = "".join(shot.narration for shot in task.shots)
+
     def _refresh_storyboard(self, task: Task) -> None:
+        self._sync_narration(task)
         context = self._asset_style(task)
         shots = [vars(shot) for shot in task.shots]
         composed = detail_service.build_composed_prompts(shots, context)
@@ -930,11 +965,19 @@ class Orchestrator:
                 problems.append("候选选择已经变化，请重新生成逐镜详述")
             gate = detail_service.validate_detail(
                 shots, selected=selected, city=task.input.city,
-                narration_budget=plan_narration_budget(task.input.duration, len(shots)), composed=composed,
+                narration_budget=plan_narration_budget(
+                    task.input.duration, len(shots),
+                    narration_chars_per_second(task.input.voice_engine),
+                ), composed=composed,
             )
             for issue in gate.problems:
                 if any(term in issue for term in ("未继承候选锚点", "不逐字对应", "矛盾", "不在所选城市", "visual_prompt 为空")):
                     problems.append(issue)
+                elif "全片旁白事实" in issue:
+                    # 同一总量问题会按镜头重复报；面板只留一条，避免刷屏。
+                    message = issue.split(": ", 1)[-1]
+                    if message not in warnings:
+                        warnings.append(message)
                 else:
                     warnings.append(issue)
         task.audio["storyboard_check"] = {"ok": not problems, "problems": problems, "warnings": warnings}

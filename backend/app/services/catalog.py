@@ -3,7 +3,7 @@ from __future__ import annotations
 from typing import Any
 
 from ..providers.offline import CITY_KNOWLEDGE
-from ..providers.tts import EDGE_VOICE_CHOICES
+from ..providers.tts import EDGE_VOICE_CHOICES, MINIMAX_VOICES
 from . import knowledge as zhejiang_kb
 from .voice_studio import STYLES, VOICE_LIBRARY
 import json
@@ -20,6 +20,10 @@ def bank_voices(config=settings):
 
 
 def get_catalog(config=settings) -> dict[str, Any]:
+    minimax_ready = bool(
+        config.minimax_tts_base_url
+        and (config.minimax_tts_api_key or config.image_api_key or config.video_api_key)
+    )
     return {
         "cities": [
             {
@@ -38,6 +42,10 @@ def get_catalog(config=settings) -> dict[str, Any]:
         "voice_library": VOICE_LIBRARY,
         "voice_styles": STYLES,
         "bank_voices": bank_voices(config),
+        # 有网关 key 才把 MiniMax 自然音色放进下拉；否则前端展示一组点不响
+        # 的选项，用户会以为配音坏了。
+        "minimax_voices": dict(MINIMAX_VOICES) if minimax_ready else {},
+        "minimax_ready": minimax_ready,
         "music_moods": ["舒缓", "热烈", "雅致", "轻快", "无音乐"],
         # 旁白出现时 BGM 的处理方式，默认不压低
         "music_ducking": ["不压低", "轻微", "标准"],

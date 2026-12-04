@@ -289,6 +289,11 @@ class AppHandler(BaseHTTPRequestHandler):
             if path.startswith("/api/tasks/"):
                 task_id = path.split("/")[3]
                 task = storage.get_task(task_id)
+                if task and task.get("status") in ("draft", "edited", "failed"):
+                    try:
+                        task = orchestrator.refresh_draft_payload(task_id)
+                    except Exception:
+                        pass
                 if not task:
                     self._json(
                         404,

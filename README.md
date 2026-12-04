@@ -54,7 +54,7 @@
 
 ## 配音、字幕与配乐
 
-- **语音来源**可选 Edge TTS、Windows 系统语音、OpenAI 兼容声库、上传或无配音。Edge 需要联网。逐镜上传可覆盖指定镜头；全片采用上传模式时，为每镜绑定录音。
+- **语音来源**可选 MiniMax 自然语音、Edge TTS、Windows 系统语音、OpenAI 兼容声库、上传或无配音。MiniMax Speech-2.8 走 TokenDance 网关，句间呼吸和语气更接近真人；`MINIMAX_TTS_API_KEY` 留空时复用同网关的 `IMAGE_API_KEY` / `VIDEO_API_KEY`。Edge 需要联网。逐镜上传可覆盖指定镜头；全片采用上传模式时，为每镜绑定录音。
 - **试听与调整**在脚本审核页的声音面板完成。可调全局及逐镜语速、音高、语气和停顿，试听单镜或整轨并下载 WAV。试听用当前编辑快照，点击保存后才进入草稿。音频记录可查实际引擎和音色；历史天依任务在重新生成前需要重选音色。
 - **自有声库**通过 `TTS_BASE_URL`、`TTS_API_KEY`、`TTS_MODEL`、`TTS_VOICE_CATALOG` 配置。目录示例为 `{"guide-zh":"中文导览"}`，键使用服务商的真实音色 ID。本机 Windows 兼容接口需要 `LOCAL_TTS_ENABLED=true`，将地址设为本机服务加 `/v1`，设置本机接口的 `TTS_API_KEY`，模型设为 `windows-sapi`，目录键使用本机 SAPI 音色全名。
 - **运行时与字幕**通过 `scripts/setup-edge-tts.ps1` 安装轻量运行时，或使用 `scripts/setup-audio-runtime.ps1` 和 Python 3.11 准备 WhisperX 等依赖。字幕以实测时间戳为基础，依次尝试 WhisperX、Whisper，并在正文或词界对不上时保留句级结果。

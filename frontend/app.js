@@ -60,6 +60,10 @@ function createChoiceValue(name) {
 
 function voiceChoiceOptions(selected) {
   const voices = [
+    // MiniMax 放在最前：这是目前最接近真人、且不用自己配 key 的一组音色
+    // （复用 TokenDance 网关的 IMAGE/VIDEO key）。Engine 必须跟着 voice
+    // 一起走，否则只改音色不改来源，合成时会退回旧引擎。
+    ...Object.keys(state.catalog?.minimax_voices || {}).map(voice => ({voice, label:voice, engine:"minimax"})),
     ...Object.entries(state.catalog?.bank_voices || {}).map(([voice,label]) => ({voice,label,engine:"voicebank"})),
     ...(state.catalog?.voices || ["晓晓·温暖女声", "无配音"]).filter(voice => voice !== "无配音").map(voice => ({voice, label:voice, engine:"edge"})),
     {voice:"Windows 系统语音", label:"Windows 系统语音（本地）", engine:"windows"},
@@ -75,7 +79,7 @@ function syncCreateVoice() {
   const form = $("#create-form");
   const engine = form.elements.voice.selectedOptions[0]?.dataset.engine || "configured";
   form.elements.voice_pitch.disabled = engine !== "edge";
-  $("#create-voice-note").textContent = engine === "voicebank" ? "使用服务端配置的声库音色。" : engine === "upload" ? "生成脚本后，在配音工作台按镜头上传音频。" : engine === "windows" ? "使用本机系统语音。" : form.elements.voice.value === "无配音" ? "仅保留画面和所选背景音乐。" : "联网神经音色，可在脚本预览后试听和调校。";
+  $("#create-voice-note").textContent = engine === "minimax" ? "MiniMax 自然语音：句间呼吸和语气由声学模型生成，比 Edge 更接近真人；可先试听再调语速。" : engine === "voicebank" ? "使用服务端配置的声库音色。" : engine === "upload" ? "生成脚本后，在配音工作台按镜头上传音频。" : engine === "windows" ? "使用本机系统语音。" : form.elements.voice.value === "无配音" ? "仅保留画面和所选背景音乐。" : "联网神经音色，可在脚本预览后试听和调校。";
 }
 
 function updateCityPreview() {
@@ -801,7 +805,7 @@ const RECORD_FIELDS = [
   ["fps", "帧率", value => `${value} fps`],
   ["voice", "配音音色", value => state.catalog?.bank_voices?.[value] || value],
   ["voice_engine", "声音来源", value => ({
-    edge: "Edge 神经音色", windows: "Windows 系统语音", upload: "上传配音音频", xstudio: "X Studio 导入",
+    edge: "Edge 神经音色", minimax: "MiniMax 自然语音", windows: "Windows 系统语音", upload: "上传配音音频", xstudio: "X Studio 导入",
     configured: "跟随服务端配置", voicebank: "服务端声库", tianyi: "历史天依声库", reselect: "请选择新音色",
   })[value] || value],
   ["voice_rate", "配音语速", value => `${value} 倍`], ["voice_pitch", "配音音高", value => `${value} Hz`],
@@ -1174,7 +1178,7 @@ async function saveDraft(taskId, {refresh = true, notify = true} = {}) {
   try {
     // 分步工作台里不同步骤只渲染部分字段：只提交当前页面存在的，缺的字段服务端保持原值
     const topLevel = {};
-    for (const [selector, key] of [[".draft-title", "title"], [".draft-summary", "summary"], [".draft-cta", "cta"], [".draft-narration", "narration"]]) {
+    for (const [selector, key] of [[".draft-title", "title"], [".draft-summary", "summary"], [".draft-cta", "cta"]]) {
       const field = $(selector);
       if (field) topLevel[key] = field.value;
     }

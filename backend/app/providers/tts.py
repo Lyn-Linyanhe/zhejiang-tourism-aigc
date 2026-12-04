@@ -41,6 +41,38 @@ EDGE_VOICE_CHOICES: tuple[str, ...] = (
     "云夏·少年男声",
 )
 
+# MiniMax Speech-2.8（TokenDance 网关）的中文系统音色。比 Edge 的神经音色
+# 更接近真人：句间呼吸、语气词和情绪起伏由声学模型自己生成，不需要后期
+# 拼静音。key 与同网关的 IMAGE/VIDEO 共用。
+MINIMAX_VOICES: dict[str, str] = {
+    "MiniMax·温暖女声": "Chinese (Mandarin)_Warm_Girl",
+    "MiniMax·柔和女声": "Chinese (Mandarin)_Soft_Girl",
+    "MiniMax·抒情女声": "Chinese (Mandarin)_Lyrical_Voice",
+    "MiniMax·电台女声": "Chinese (Mandarin)_Radio_Host",
+    "MiniMax·成熟女声": "Chinese (Mandarin)_Mature_Woman",
+    "MiniMax·播报女声": "Chinese (Mandarin)_News_Anchor",
+    "MiniMax·温润男声": "Chinese (Mandarin)_Gentleman",
+    "MiniMax·清亮男声": "Chinese (Mandarin)_Pure-hearted_Boy",
+    "MiniMax·青年男声": "male-qn-qingse",
+}
+MINIMAX_VOICE_CHOICES: tuple[str, ...] = tuple(MINIMAX_VOICES)
+MINIMAX_DEFAULT_VOICE = "MiniMax·温暖女声"
+
+
+def minimax_voice_id(voice: str) -> str:
+    """把工作台里的中文音色名翻成 MiniMax 的 voice_id。
+
+    认不出的值（例如切引擎时残留的 Edge 音色）回落到默认温暖女声：
+    用户既然选了 MiniMax 引擎，给他一个能出声的自然音色，比直接报
+    "voice_id 无效" 更有用；实际使用的 voice_id 会写进 trace。
+    """
+    value = str(voice or "").strip()
+    if value in MINIMAX_VOICES:
+        return MINIMAX_VOICES[value]
+    if value.startswith(("Chinese (Mandarin)_", "male-qn-", "female-")):
+        return value
+    return MINIMAX_VOICES[MINIMAX_DEFAULT_VOICE]
+
 
 def edge_voice_name(voice: str) -> str:
     """把用户选的音色名翻成 edge 的 ShortName。未知值原样返回。"""
@@ -220,9 +252,83 @@ def generate_edge_tts(
     # edge 的音高按赫兹偏移给，0 表示不变调。神经音色做音高偏移容易发假，
     # 所以默认 0，只在用户显式调整时才动。
     pitch_arg = f"{round(float(pitch_hz)):+d}Hz"
-    if runtime is not None and runtime.available():
-        return runtime.synthesize_edge_tts(text, output_path, voice_name, rate_arg, pitch_arg)
-    return _edge_tts_in_process(text, output_path, voice_name, rate_arg, pitch_arg)
+    try:
+        if runtime is not None and runtime.available():
+            return runtime.synthesize_edge_tts(text, output_path, voice_name, rate_arg, pitch_arg)
+        return _edge_tts_in_process(text, output_path, voice_name, rate_arg, pitch_arg)
+    except Exception as exc:
+        detail = str(exc)
+        if "403" in detail or "Invalid response status" in detail:
+            raise RuntimeError(
+                "Edge TTS 403：当前 edge-tts 版本可能已过期，或网络被拒绝。"
+                "请升级：python -m pip install -U edge-tts==7.4.2；"
+                "也可以在页面把声音来源改成 Windows 系统语音或上传配音。"
+            ) from exc
+        raise
+
+
+def generate_minimax_tts(
+    text: str,
+    output_path: Path,
+    voice: str,
+    rate: float = 1.0,
+    *,
+    base_url: str = "",
+    api_key: str = "",
+    model: str = "minimax-speech-2.8-hd",
+) -> dict[str, Any]:
+    """MiniMax T2A v2（TokenDance 网关）同步合成。
+
+    走非流式：一次返回整段 mp3 的 hex。逐镜旁白很短，流式的额外复杂度
+    换不来收益；音频交给 audio_sync 统一转 48 kHz 单声道 wav 后再切句。
+    """
+    if not text.strip():
+        raise ValueError("speech text cannot be empty")
+    if not base_url or not api_key:
+        raise RuntimeError(
+            "MiniMax 语音未配置：需要 MINIMAX_TTS_API_KEY，"
+            "或同网关的 IMAGE_API_KEY / VIDEO_API_KEY"
+        )
+    voice_id = minimax_voice_id(voice)
+    # MiniMax 的 speed 是倍率，官方范围 0.5–2.0。超出范围直接夹住，
+    # 避免上游 400 让整条配音线失败。
+    speed = min(2.0, max(0.5, float(rate or 1.0)))
+    body = {
+        "model": model,
+        "text": text,
+        "voice_setting": {"voice_id": voice_id, "speed": round(speed, 3), "vol": 1, "pitch": 0},
+        "audio_setting": {"sample_rate": 32000, "bitrate": 128000, "format": "mp3", "channel": 1},
+        "output_format": "hex",
+    }
+    request = urllib.request.Request(
+        f"{base_url.rstrip('/')}/t2a_v2",
+        data=json.dumps(body, ensure_ascii=False).encode("utf-8"),
+        headers={"Content-Type": "application/json", "Authorization": f"Bearer {api_key}"},
+        method="POST",
+    )
+    with provider_call("audio", "minimax-tts", model) as billing:
+        billing["usage"] = {"input_characters": len(text)}
+        with urllib.request.urlopen(request, timeout=90) as response:
+            payload = json.loads(response.read().decode("utf-8"))
+    base_resp = payload.get("base_resp") or {}
+    status_code = int(base_resp.get("status_code") or 0)
+    if status_code != 0:
+        raise RuntimeError(
+            f"MiniMax TTS 失败（{status_code}）：{base_resp.get('status_msg') or 'unknown error'}"
+        )
+    audio_hex = (payload.get("data") or {}).get("audio")
+    if not isinstance(audio_hex, str) or len(audio_hex) < 64:
+        raise RuntimeError("MiniMax TTS 没有返回音频数据")
+    output_path.write_bytes(bytes.fromhex(audio_hex))
+    extra = payload.get("extra_info") or {}
+    return {
+        "path": str(output_path),
+        "provider": "minimax-tts",
+        "model": model,
+        "voice_id": voice_id,
+        "usage_characters": extra.get("usage_characters") or len(text),
+        "request_id": payload.get("request_id") or base_resp.get("session_id"),
+    }
 
 
 def generate_system_speech(

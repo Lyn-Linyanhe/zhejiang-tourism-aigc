@@ -23,7 +23,7 @@ if (-not (Test-Path -LiteralPath $venvPython)) {
 }
 
 & $venvPython -m pip install --quiet --upgrade pip
-& $venvPython -m pip install --quiet edge-tts==7.3.1
+& $venvPython -m pip install --quiet edge-tts==7.4.2
 if ($LASTEXITCODE -ne 0) { throw "安装 edge-tts 失败，检查网络或代理" }
 
 Write-Host "配音运行时已就绪：$venvPython" -ForegroundColor Green

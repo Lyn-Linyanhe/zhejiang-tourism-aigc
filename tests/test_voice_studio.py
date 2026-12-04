@@ -87,6 +87,41 @@ class VoiceStudioTests(unittest.TestCase):
                 self.assertFalse(first['cache_hit'])
                 self.assertEqual(probe_audio(path)['sample_rate'],48000)
 
+    def test_minimax_engine_reuses_gateway_key_and_persists_voice_id(self):
+        def synthesize(text, path, voice, rate, **kwargs):
+            self.assertEqual(voice, "MiniMax·温暖女声")
+            self.assertEqual(kwargs["api_key"], "gateway-key")
+            self.assertEqual(kwargs["base_url"], "https://gateway.example/minimax/v1")
+            self.assertEqual(kwargs["model"], "minimax-speech-2.8-hd")
+            subprocess.run(
+                ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-f", "lavfi",
+                 "-i", "sine=frequency=440:sample_rate=32000", "-t", "0.3", str(path)],
+                check=True,
+            )
+            return {"model": kwargs["model"], "voice_id": "Chinese (Mandarin)_Warm_Girl"}
+
+        with tempfile.TemporaryDirectory() as directory:
+            # 只配 IMAGE_API_KEY：MiniMax 应复用它，不要求另配一份 key。
+            cfg = replace(
+                settings, data_dir=Path(directory),
+                minimax_tts_api_key="", minimax_tts_base_url="https://gateway.example/minimax/v1",
+                minimax_tts_model="minimax-speech-2.8-hd", image_api_key="gateway-key",
+            )
+            builder = PerShotAudioBuilder(cfg, None)
+            with patch("backend.app.services.audio_sync.generate_minimax_tts", side_effect=synthesize):
+                path, info = builder._synthesize_cached("西湖的清晨。", "MiniMax·温暖女声", 1, "minimax")
+            self.assertEqual(info["provider"], "minimax-tts")
+            self.assertEqual(info["voice_id"], "Chinese (Mandarin)_Warm_Girl")
+            self.assertEqual(probe_audio(path)["sample_rate"], 48000)
+
+    def test_minimax_voice_names_map_to_ids_and_unknown_falls_back(self):
+        from backend.app.providers.tts import MINIMAX_DEFAULT_VOICE, MINIMAX_VOICES, minimax_voice_id
+
+        self.assertEqual(minimax_voice_id("MiniMax·温润男声"), MINIMAX_VOICES["MiniMax·温润男声"])
+        self.assertEqual(minimax_voice_id("Chinese (Mandarin)_Radio_Host"), "Chinese (Mandarin)_Radio_Host")
+        # 切引擎时残留的 Edge 音色不能让整条配音线报错。
+        self.assertEqual(minimax_voice_id("晓晓·温暖女声"), MINIMAX_VOICES[MINIMAX_DEFAULT_VOICE])
+
     def test_existing_mono_tts_cache_is_upgraded_without_resynthesis(self):
         with tempfile.TemporaryDirectory() as directory:
             config = replace(settings, data_dir=Path(directory), tts_provider='windows')
@@ -102,9 +137,9 @@ class VoiceStudioTests(unittest.TestCase):
             with patch('backend.app.services.audio_sync.generate_system_speech') as synthesize:
                 path, trace = builder._synthesize_cached('测试。', '女声', 1, 'windows')
             synthesize.assert_not_called()
-            self.assertTrue(trace['cache_hit'])
+            self.assertTrue(trace['cache_hit'])
             # 合并后逐段保持 48kHz 单声道（PR #3 响度口径），立体声在拼接层统一转换；
-            # mono 旧缓存必须能直接命中，不允许重新计费合成。
+            # mono 旧缓存必须能直接命中，不允许重新计费合成。
             self.assertEqual(probe_audio(path)['channels'], 1)
 
     def test_upload_never_silently_substitutes_voice(self):
