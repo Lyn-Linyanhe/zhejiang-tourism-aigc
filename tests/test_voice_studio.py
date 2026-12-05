@@ -114,10 +114,70 @@ class VoiceStudioTests(unittest.TestCase):
             self.assertEqual(info["voice_id"], "Chinese (Mandarin)_Warm_Girl")
             self.assertEqual(probe_audio(path)["sample_rate"], 48000)
 
+    def test_gateway_voice_engines_survive_task_input_validation(self):
+        # 回归：白名单漏掉新引擎时，选 MiniMax 的任务保存会报"未知的配音来源"。
+        for engine in ("minimax", "minimax-turbo", "doubao", "qwen", "mimo", "kling"):
+            with self.subTest(engine=engine):
+                value = TaskInput.from_dict({
+                    "city": "杭州", "theme": "漫游", "voice_engine": engine, "voice": "测试音色",
+                })
+                self.assertEqual(value.voice_engine, engine)
+
+    def test_voice_engine_groups_expose_gateway_providers(self):
+        from backend.app.services.catalog import get_catalog
+
+        # 本机 .env 可能配了 Seed-TTS；这组断言只关心网关引擎，先把 seed 清掉。
+        cfg = replace(
+            settings, image_api_key="gateway-key", kling_tts_voices="{}", seed_tts_api_key=""
+        )
+        groups = {group["engine"]: group for group in get_catalog(cfg)["voice_groups"]}
+        self.assertEqual(
+            set(groups), {"minimax", "minimax-turbo", "doubao", "qwen", "mimo"}
+        )
+        self.assertNotIn("kling", groups)
+        cfg = replace(cfg, kling_tts_voices='{"可灵·女声":"voice_abc"}')
+        groups = {group["engine"]: group for group in get_catalog(cfg)["voice_groups"]}
+        self.assertEqual(groups["kling"]["voices"], {"可灵·女声": "voice_abc"})
+
+    def test_gateway_engines_dispatch_to_their_provider(self):
+        cases = [
+            ("doubao", "generate_doubao_tts", "doubao-tts", ".mp3"),
+            ("qwen", "generate_qwen_tts", "qwen-tts", ".mp3"),
+            ("mimo", "generate_mimo_tts", "mimo-tts", ".wav"),
+        ]
+        for engine, patch_name, provider, suffix in cases:
+            with self.subTest(engine=engine), tempfile.TemporaryDirectory() as directory:
+                def synthesize(text, path, voice, rate, **kwargs):
+                    subprocess.run(
+                        ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-f", "lavfi",
+                         "-i", "sine=frequency=440:sample_rate=32000", "-t", "0.3", str(path)],
+                        check=True,
+                    )
+                    return {"model": kwargs.get("model") or kwargs.get("resource_id") or provider,
+                            "voice_id": voice}
+                cfg = replace(
+                    settings, data_dir=Path(directory), image_api_key="gateway-key",
+                    minimax_tts_api_key="",
+                )
+                builder = PerShotAudioBuilder(cfg, None)
+                with patch(f"backend.app.services.audio_sync.{patch_name}", side_effect=synthesize):
+                    path, info = builder._synthesize_cached("西湖的清晨。", "测试音色", 1, engine)
+                self.assertEqual(info["provider"], provider)
+                self.assertEqual(probe_audio(path)["sample_rate"], 48000)
+
     def test_minimax_voice_names_map_to_ids_and_unknown_falls_back(self):
-        from backend.app.providers.tts import MINIMAX_DEFAULT_VOICE, MINIMAX_VOICES, minimax_voice_id
+        from backend.app.providers.tts import (
+            MINIMAX_DEFAULT_VOICE,
+            MINIMAX_TURBO_VOICES,
+            MINIMAX_VOICES,
+            minimax_voice_id,
+        )
 
         self.assertEqual(minimax_voice_id("MiniMax·温润男声"), MINIMAX_VOICES["MiniMax·温润男声"])
+        self.assertEqual(
+            minimax_voice_id("MiniMax Turbo·温润男声"),
+            MINIMAX_TURBO_VOICES["MiniMax Turbo·温润男声"],
+        )
         self.assertEqual(minimax_voice_id("Chinese (Mandarin)_Radio_Host"), "Chinese (Mandarin)_Radio_Host")
         # 切引擎时残留的 Edge 音色不能让整条配音线报错。
         self.assertEqual(minimax_voice_id("晓晓·温暖女声"), MINIMAX_VOICES[MINIMAX_DEFAULT_VOICE])
@@ -187,6 +247,29 @@ class VoiceStudioTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 orchestrator.voice_preview('test',{'shot_id':'missing'},synthesize=False)
 
+    def test_standalone_voice_sample_for_create_page(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            config = replace(settings, data_dir=root)
+            storage = Storage(root/'test.sqlite3')
+            orchestrator = Orchestrator(config, storage)
+            audio = root/'tone.wav'
+            generate_tone(audio,0.5,440,0.1)
+            with patch.object(orchestrator.audio_builder, '_synthesize_cached', return_value=(audio, {'provider':'test-tone','model':'test-only'})):
+                result = orchestrator.voice_sample({'voice':'晓晓·温暖女声','voice_engine':'edge','voice_rate':1.0})
+            self.assertIn('/media/_voice_samples/', result['audio_url'])
+            self.assertGreater(result['duration'], 0)
+            self.assertEqual(result['provider'], 'test-tone')
+            sample_file = config.media_dir / result['audio_url'].removeprefix('/media/')
+            self.assertTrue(sample_file.is_file())
+            self.assertEqual(orchestrator.storage.list_tasks(), [])
+            with self.assertRaisesRegex(ValueError, '无配音'):
+                orchestrator.voice_sample({'voice':'无配音','voice_engine':'configured'})
+            with self.assertRaisesRegex(ValueError, '按镜头绑定'):
+                orchestrator.voice_sample({'voice':'上传配音音频','voice_engine':'upload'})
+            with self.assertRaisesRegex(ValueError, '120'):
+                orchestrator.voice_sample({'voice':'晓晓·温暖女声','voice_engine':'edge','text':'甲' * 121})
+
     def test_explicit_neural_failure_does_not_fall_back(self):
         with tempfile.TemporaryDirectory() as directory:
             builder = PerShotAudioBuilder(replace(settings,data_dir=Path(directory)),None)
@@ -194,6 +277,154 @@ class VoiceStudioTests(unittest.TestCase):
                 with self.assertRaisesRegex(RuntimeError,'network unavailable'):
                     builder._synthesize_cached('测试','晓晓·温暖女声',1,'edge')
                 system.assert_not_called()
+
+    def test_minimax_task_input_draft_and_preview_roundtrip(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            config = replace(settings, data_dir=root, default_provider='offline')
+            storage = Storage(root / 'test.sqlite3')
+            orchestrator = Orchestrator(config, storage)
+            task_input = TaskInput.from_dict({
+                'city': '杭州', 'theme': '西湖漫步',
+                'voice': 'MiniMax·温暖女声', 'voice_engine': 'minimax',
+            })
+            self.assertEqual(task_input.voice_engine, 'minimax')
+            task = Task(
+                id='task_minimax', input=task_input, status='draft',
+                shots=[Shot('shot_1', 1, 15, '断桥', '断桥全景', '晨雾里的断桥。', '晨雾里的断桥。')],
+            )
+            storage.save_task(task)
+            saved = orchestrator.update_draft(task.id, {
+                'input': {'voice_engine': 'minimax', 'voice': 'MiniMax·温润男声'},
+            })
+            self.assertEqual(saved['input']['voice_engine'], 'minimax')
+            audio = root / 'minimax.wav'
+            generate_tone(audio, 0.7, 440, 0.1)
+            with patch.object(
+                orchestrator.audio_builder,
+                '_synthesize_cached',
+                return_value=(audio, {'provider': 'minimax-tts', 'model': 'minimax-speech-2.8-hd'}),
+            ):
+                preview = orchestrator.voice_preview(
+                    task.id, {'input': {'voice_engine': 'minimax', 'voice': 'MiniMax·温暖女声'}}, synthesize=True,
+                )
+            self.assertEqual(preview['provider'], 'minimax-tts')
+            self.assertTrue(any('未应用音高' in note for note in preview['warnings']))
+
+    def test_seed_tts_endpoint_speaker_and_auto_default(self):
+        import base64
+        import json as json_mod
+        from dataclasses import replace as dc_replace
+        from backend.app.providers.tts import (
+            SEED_DEFAULT_VOICE,
+            effective_minimax_api_key,
+            minimax_tts_endpoint,
+            seed_tts_endpoint,
+            seed_voice_id,
+        )
+        from backend.app.services.catalog import get_catalog
+
+        self.assertEqual(
+            seed_tts_endpoint('https://tokendance.space/gateway'),
+            'https://tokendance.space/gateway/ark/v3/tts/unidirectional',
+        )
+        self.assertEqual(
+            minimax_tts_endpoint('https://tokendance.space/gateway'),
+            'https://tokendance.space/gateway/minimax/v1/t2a_v2',
+        )
+        self.assertEqual(seed_voice_id('豆包·灵动女声'), 'zh_female_vv_uranus_bigtts')
+        self.assertEqual(seed_voice_id('晓晓·温暖女声'), 'zh_female_vv_uranus_bigtts')
+        from backend.app.providers.tts import edge_voice_name
+        self.assertEqual(edge_voice_name('豆包·清朗男声'), 'zh-CN-YunxiNeural')
+        self.assertEqual(edge_voice_name('豆包·灵动女声'), 'zh-CN-XiaoxiaoNeural')
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            mp3_sample = root / 'sample.mp3'
+            subprocess.run(
+                ['ffmpeg', '-y', '-hide_banner', '-loglevel', 'error', '-f', 'lavfi',
+                 '-i', 'sine=frequency=440:sample_rate=24000', '-t', '0.4', str(mp3_sample)],
+                check=True,
+            )
+            encoded = base64.b64encode(mp3_sample.read_bytes()).decode('ascii')
+            sse_body = (
+                'event: 352\n'
+                f'data: {json_mod.dumps({"code": 0, "message": "", "data": encoded})}\n\n'
+                'event: 152\n'
+                'data: {"code": 20000000, "message": "OK", "usage": {"text_words": 4}}\n\n'
+            ).encode('utf-8')
+
+            class FakeResponse:
+                headers = {'Content-Type': 'text/event-stream', 'x-request-id': 'req_seed_1'}
+                def read(self):
+                    return sse_body
+                def __enter__(self):
+                    return self
+                def __exit__(self, *args):
+                    return False
+
+            captured_requests = []
+            def fake_urlopen(req, timeout=90):
+                captured_requests.append(req)
+                return FakeResponse()
+
+            cfg = dc_replace(
+                settings,
+                data_dir=root,
+                seed_tts_base_url='https://tokendance.space/gateway',
+                seed_tts_api_key='tokendance-test-key',
+                seed_tts_model='seed-tts-2.0',
+                minimax_tts_api_key='',
+                image_base_url='http://127.0.0.1:8787/v1',
+                image_api_key='local-proxy-key',
+                video_base_url='http://127.0.0.1:8787/v1',
+                video_api_key='local-proxy-key',
+                tts_base_url='',
+                tts_api_key='',
+                tts_provider='auto',
+            )
+            self.assertEqual(effective_minimax_api_key(cfg, allow_loopback=False), '')
+            self.assertEqual(effective_minimax_api_key(cfg, allow_loopback=True), 'local-proxy-key')
+            catalog = get_catalog(cfg)
+            self.assertTrue(catalog['seed_ready'])
+            self.assertEqual(catalog['default_voice_engine'], 'seed')
+            self.assertEqual(catalog['default_voice'], SEED_DEFAULT_VOICE)
+
+            builder = PerShotAudioBuilder(cfg, None)
+            with patch('backend.app.providers.tts.urllib.request.urlopen', side_effect=fake_urlopen):
+                wav_path, info = builder._synthesize_cached('西湖晨光。', SEED_DEFAULT_VOICE, 1.0, '')
+            self.assertEqual(len(captured_requests), 1)
+            self.assertEqual(
+                captured_requests[0].full_url,
+                'https://tokendance.space/gateway/ark/v3/tts/unidirectional',
+            )
+            self.assertEqual(captured_requests[0].get_header('X-api-resource-id'), 'seed-tts-2.0')
+            self.assertEqual(info['provider'], 'seed-tts')
+            self.assertEqual(info['model'], 'seed-tts-2.0')
+            self.assertEqual(info['voice_id'], 'zh_female_vv_uranus_bigtts')
+            self.assertEqual(probe_audio(wav_path)['sample_rate'], 48000)
+
+    def test_registry_marks_inprocess_edge_and_seed_available(self):
+        from dataclasses import replace as dc_replace
+        from backend.app.providers.registry import build_provider_registry
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            cfg = dc_replace(
+                settings,
+                data_dir=root,
+                audio_python=root / 'missing-python.exe',
+                seed_tts_base_url='https://tokendance.space/gateway',
+                seed_tts_api_key='tokendance-key',
+                seed_tts_model='seed-tts-2.0',
+            )
+            storage = Storage(root / 'test.sqlite3')
+            registry = build_provider_registry(cfg, storage)
+            tts_items = {row['name']: row for row in registry.describe()['tts']}
+            self.assertTrue(tts_items['seed-tts']['available'])
+            with patch('backend.app.providers.registry.importlib.util.find_spec', return_value=object()):
+                tts_items_edge = {row['name']: row for row in registry.describe()['tts']}
+                self.assertTrue(tts_items_edge['edge-tts']['available'])
 
 
 if __name__ == '__main__':

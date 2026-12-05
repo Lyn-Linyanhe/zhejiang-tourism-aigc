@@ -38,6 +38,21 @@ GROUPS = (
         Field("VIDEO_API_STYLE", "接口协议", "select", ("auto", "volcengine", "tokendance")),
         Field("VIDEO_API_KEY", "API KEY", "password"),
     )),
+    ("视觉语义验收（VLM）", (
+        Field("VISION_BASE_URL", "API 基础地址（留空回落文本模型）", "url"),
+        Field("VISION_MODEL", "视觉模型 ID"),
+        Field("VISION_API_KEY", "API KEY（留空回落文本模型）", "password"),
+    )),
+    ("豆包 Seed-TTS 语音", (
+        Field("SEED_TTS_BASE_URL", "API 基础地址", "url"),
+        Field("SEED_TTS_MODEL", "模型 ID", "select", ("seed-tts-2.0", "seed-tts-3.0")),
+        Field("SEED_TTS_API_KEY", "API KEY", "password"),
+    )),
+    ("MiniMax 自然语音", (
+        Field("MINIMAX_TTS_BASE_URL", "API 基础地址", "url"),
+        Field("MINIMAX_TTS_MODEL", "模型 ID"),
+        Field("MINIMAX_TTS_API_KEY", "API KEY（留空复用图像/视频网关）", "password"),
+    )),
     ("配音声库", (
         Field("TTS_BASE_URL", "API 基础地址", "url"),
         Field("TTS_MODEL", "模型 ID"),
@@ -55,6 +70,9 @@ KEYS_BY_URL = {
     "LLM_BASE_URL": "LLM_API_KEY",
     "IMAGE_BASE_URL": "IMAGE_API_KEY",
     "VIDEO_BASE_URL": "VIDEO_API_KEY",
+    "VISION_BASE_URL": "VISION_API_KEY",
+    "SEED_TTS_BASE_URL": "SEED_TTS_API_KEY",
+    "MINIMAX_TTS_BASE_URL": "MINIMAX_TTS_API_KEY",
     "TTS_BASE_URL": "TTS_API_KEY",
     "PEXELS_BASE_URL": "PEXELS_API_KEY",
 }

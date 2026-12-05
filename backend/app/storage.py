@@ -301,7 +301,10 @@ class Storage:
         if not media_root.exists():
             return 0
         for path in media_root.rglob("*"):
-            if "visual-review" in path.relative_to(media_root).parts or not path.is_file() or path.suffix.lower() not in supported:
+            relative_parts = path.relative_to(media_root).parts
+            # 下划线开头是系统工作目录（如 _voice_samples），不是用户素材，
+            # 扫进本地素材库只会让待审列表里多出一堆试听音频。
+            if relative_parts[0].startswith("_") or "visual-review" in relative_parts or not path.is_file() or path.suffix.lower() not in supported:
                 continue
             kind = "audio" if path.suffix.lower() in audio else ("video" if path.suffix.lower() in video else "image")
             relative = path.relative_to(media_root).as_posix()

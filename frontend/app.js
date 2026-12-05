@@ -59,28 +59,150 @@ function createChoiceValue(name) {
 }
 
 function voiceChoiceOptions(selected) {
-  const voices = [
-    // MiniMax 放在最前：这是目前最接近真人、且不用自己配 key 的一组音色
-    // （复用 TokenDance 网关的 IMAGE/VIDEO key）。Engine 必须跟着 voice
-    // 一起走，否则只改音色不改来源，合成时会退回旧引擎。
-    ...Object.keys(state.catalog?.minimax_voices || {}).map(voice => ({voice, label:voice, engine:"minimax"})),
-    ...Object.entries(state.catalog?.bank_voices || {}).map(([voice,label]) => ({voice,label,engine:"voicebank"})),
-    ...(state.catalog?.voices || ["晓晓·温暖女声", "无配音"]).filter(voice => voice !== "无配音").map(voice => ({voice, label:voice, engine:"edge"})),
-    {voice:"Windows 系统语音", label:"Windows 系统语音（本地）", engine:"windows"},
-    {voice:"上传配音音频", label:"上传配音音频（按镜头绑定）", engine:"upload"},
-    {voice:"无配音", label:"无配音", engine:"configured"},
+  const groups = state.catalog?.voice_groups || [];
+  const known = new Set();
+  const blocks = groups.map((group) => {
+    const voices = Object.keys(group.voices || {});
+    voices.forEach((voice) => known.add(voice));
+    return `<optgroup label="${escapeHtml(group.label)}">${voices.map((voice) =>
+      `<option value="${escapeHtml(voice)}" data-engine="${escapeHtml(group.engine)}" ${voice === selected ? "selected" : ""}>${escapeHtml(voice)}</option>`).join("")}</optgroup>`;
+  });
+  if (!groups.length) {
+    // 兼容旧缓存/离线桩：目录没下发 voice_groups 时，退回按音色池分组，
+    // 至少让 Seed / MiniMax 的音色还能选到，而不是只剩 Edge。
+    [["seed", "豆包 Seed-TTS", state.catalog?.seed_voices],
+     ["minimax", "MiniMax 自然语音", state.catalog?.minimax_voices]].forEach(([engine, label, voices]) => {
+      const names = Object.keys(voices || {});
+      if (!names.length) return;
+      names.forEach((voice) => known.add(voice));
+      blocks.push(`<optgroup label="${escapeHtml(label)}">${names.map((voice) =>
+        `<option value="${escapeHtml(voice)}" data-engine="${engine}" ${voice === selected ? "selected" : ""}>${escapeHtml(voice)}</option>`).join("")}</optgroup>`);
+    });
+  }
+  const bank = Object.entries(state.catalog?.bank_voices || {});
+  bank.forEach(([voice]) => known.add(voice));
+  if (bank.length) {
+    blocks.push(`<optgroup label="服务端声库">${bank.map(([voice, label]) =>
+      `<option value="${escapeHtml(voice)}" data-engine="voicebank" ${voice === selected ? "selected" : ""}>${escapeHtml(label)}</option>`).join("")}</optgroup>`);
+  }
+  const edge = (state.catalog?.voices || ["晓晓·温暖女声", "无配音"]).filter((voice) => voice !== "无配音");
+  edge.forEach((voice) => known.add(voice));
+  blocks.push(`<optgroup label="Edge 神经音色">${edge.map((voice) =>
+    `<option value="${escapeHtml(voice)}" data-engine="edge" ${voice === selected ? "selected" : ""}>${escapeHtml(voice)}</option>`).join("")}</optgroup>`);
+  const tail = [
+    { voice: "Windows 系统语音", label: "Windows 系统语音（本地）", engine: "windows" },
+    { voice: "上传配音音频", label: "上传配音音频（按镜头绑定）", engine: "upload" },
+    { voice: "无配音", label: "无配音", engine: "configured" },
   ];
-  if (selected === "请选择新音色") voices.push({voice:selected,label:selected,engine:"reselect"});
-  if (selected && !voices.some(item => item.voice === selected)) voices.push({voice:selected,label:selected,engine:"configured"});
-  return voices.map(item => `<option value="${escapeHtml(item.voice)}" data-engine="${item.engine}" ${item.voice === selected ? "selected" : ""}>${escapeHtml(item.label)}</option>`).join("");
+  // 旧任务里的音色可能已从目录移除：保留一条原值，避免下拉回到第一项。
+  if (selected === "请选择新音色") tail.push({ voice: selected, label: selected, engine: "reselect" });
+  if (selected && !known.has(selected) && !tail.some((item) => item.voice === selected)) {
+    tail.push({ voice: selected, label: selected, engine: "configured" });
+  }
+  blocks.push(tail.map((item) =>
+    `<option value="${escapeHtml(item.voice)}" data-engine="${item.engine}" ${item.voice === selected ? "selected" : ""}>${escapeHtml(item.label)}</option>`).join(""));
+  return blocks.join("");
 }
 
 function syncCreateVoice() {
   const form = $("#create-form");
-  const engine = form.elements.voice.selectedOptions[0]?.dataset.engine || "configured";
-  form.elements.voice_pitch.disabled = engine !== "edge";
-  $("#create-voice-note").textContent = engine === "minimax" ? "MiniMax 自然语音：句间呼吸和语气由声学模型生成，比 Edge 更接近真人；可先试听再调语速。" : engine === "voicebank" ? "使用服务端配置的声库音色。" : engine === "upload" ? "生成脚本后，在配音工作台按镜头上传音频。" : engine === "windows" ? "使用本机系统语音。" : form.elements.voice.value === "无配音" ? "仅保留画面和所选背景音乐。" : "联网神经音色，可在脚本预览后试听和调校。";
+  const select = form.elements.voice;
+  const engine = select.selectedOptions[0]?.dataset.engine || "configured";
+  const silent = select.value === "无配音";
+  // 只有能真正处理音高的引擎才开放输入；豆包/Qwen/可灵的上游协议不收
+  // 赫兹偏移，留着可调就是假选项。
+  form.elements.voice_pitch.disabled = silent || !["edge", "minimax", "minimax-turbo", "mimo"].includes(engine);
+  form.elements.voice_rate.disabled = silent;
+  form.elements.voice_volume.disabled = silent;
+  const engineGroup = (state.catalog?.voice_groups || []).find((group) => group.engine === engine);
+  $("#create-voice-note").textContent = engine === "seed"
+    ? `豆包 Seed-TTS 语音（${state.catalog?.seed_model || "seed-tts-2.0"}）：已设为默认配音，支持语速调校，可点「试听」先听音色。`
+    : engineGroup
+    ? `${engineGroup.label}：句间呼吸和语气由声学模型生成；可先试听，再调语速。`
+    : engine === "voicebank" ? "使用服务端配置的声库音色，可点「试听」先听音色。"
+    : engine === "upload" ? "生成脚本后，在配音工作台按镜头上传音频。"
+    : engine === "windows" ? "使用本机系统语音。"
+    : silent ? "仅保留画面和所选背景音乐。"
+    : "联网神经音色，可点「试听」先听音色，再调语速。";
+  const previewButton = $("#preview-voice");
+  if (previewButton) {
+    const unsupported = silent || engine === "upload";
+    previewButton.disabled = unsupported || createVoicePreviewBusy;
+    previewButton.title = silent ? "当前选择无配音"
+      : engine === "upload" ? "上传配音需在生成脚本后按镜头绑定"
+      : "按当前音色和语速合成一段短试听";
+  }
 }
+
+let createVoicePreview = null;
+let createVoicePreviewBusy = false;
+let createVoicePreviewRevision = 0;
+
+function stopCreateVoicePreview() {
+  createVoicePreviewRevision++;
+  if (createVoicePreview) {
+    createVoicePreview.pause();
+    createVoicePreview.removeAttribute("src");
+    createVoicePreview.load();
+  }
+  const button = $("#preview-voice");
+  if (button && !createVoicePreviewBusy) button.textContent = "试听";
+}
+
+async function previewCreateVoice() {
+  const form = $("#create-form");
+  const button = $("#preview-voice");
+  if (!form || !button) return;
+  if (createVoicePreview && !createVoicePreview.paused) {
+    stopCreateVoicePreview();
+    return;
+  }
+  if (createVoicePreviewBusy) return;
+  const select = form.elements.voice;
+  const voice = select.value;
+  const engine = select.selectedOptions[0]?.dataset.engine || "configured";
+  if (voice === "无配音") { showToast("当前选择无配音，请先选择音色。"); return; }
+  if (voice === "上传配音音频" || engine === "upload") {
+    showToast("上传配音音频需要在生成脚本后按镜头绑定，无法提前试听。");
+    return;
+  }
+  createVoicePreviewBusy = true;
+  const revision = ++createVoicePreviewRevision;
+  button.disabled = true;
+  button.textContent = "合成中…";
+  try {
+    const result = await api("/api/voice-sample", {
+      method: "POST",
+      body: JSON.stringify({
+        voice,
+        voice_engine: engine,
+        voice_rate: Number(form.elements.voice_rate.value) || 1,
+        voice_pitch: Number(form.elements.voice_pitch.value) || 0,
+      }),
+    });
+    if (revision !== createVoicePreviewRevision) return;
+    if (!createVoicePreview) {
+      createVoicePreview = new Audio();
+      createVoicePreview.addEventListener("ended", () => { button.textContent = "试听"; });
+      createVoicePreview.addEventListener("pause", () => { if (!createVoicePreviewBusy) button.textContent = "试听"; });
+      createVoicePreview.addEventListener("error", () => { button.textContent = "试听"; showToast("试听音频加载失败，请重试。"); });
+    }
+    createVoicePreview.src = result.audio_url;
+    await createVoicePreview.play();
+    button.textContent = "停止";
+    if (result.warnings?.length) showToast(result.warnings[0]);
+  } catch (error) {
+    button.textContent = "试听";
+    showToast(`试听失败：${error.message}`);
+  } finally {
+    createVoicePreviewBusy = false;
+    button.disabled = false;
+    if (revision !== createVoicePreviewRevision || !createVoicePreview || createVoicePreview.paused) {
+      button.textContent = "试听";
+    }
+  }
+}
+
 
 function updateCityPreview() {
   const city = createChoiceValue("city");
@@ -111,7 +233,9 @@ async function loadCatalog() {
   // 风格与背景音乐必须是曲库/知识库认识的标准值，不给「自定义…」，
   // 否则手填「国风」这类词会导致选曲失败。
   fillChoice("style", state.catalog.styles, "诗意纪实", false, false);
-  $("#create-form [name='voice']").innerHTML = voiceChoiceOptions($("#create-form [name='voice']").value);
+  const voiceSelect = $("#create-form [name='voice']");
+  const initialVoice = voiceSelect.dataset.userPicked ? voiceSelect.value : (state.catalog.default_voice || voiceSelect.value);
+  voiceSelect.innerHTML = voiceChoiceOptions(initialVoice);
   fillChoice("music_mood", state.catalog.music_moods, "无音乐", false, false);
   fillChoice("culture", state.catalog.cities.flatMap(item => item.culture.split("、")), "", true);
   $$("[data-custom-for]").forEach(custom => {
@@ -125,7 +249,20 @@ async function loadCatalog() {
   });
   $("#city").addEventListener("input", updateCityPreview);
   $("[data-custom-for='city']").addEventListener("input", updateCityPreview);
-  $("#create-form [name='voice']").addEventListener("change", syncCreateVoice);
+  voiceSelect.addEventListener("change", () => {
+    voiceSelect.dataset.userPicked = "1";
+    stopCreateVoicePreview();
+    syncCreateVoice();
+  });
+  ["voice_rate", "voice_pitch"].forEach((name) => {
+    const input = $("#create-form [name='" + name + "']");
+    if (input) input.addEventListener("input", stopCreateVoicePreview);
+  });
+  $("#preview-voice")?.addEventListener("click", (event) => {
+    // 按钮在 <label> 里，阻止默认行为，避免点试听时顺带展开下拉。
+    event.preventDefault();
+    previewCreateVoice();
+  });
   // 时长是自由输入，快捷档只是把常用值填进去，不锁死选项。
   $$("[data-duration-preset]").forEach((button) => {
     button.addEventListener("click", () => {
@@ -351,6 +488,7 @@ function renderProviderSettings(config) {
   $("#provider-settings-fields").innerHTML = config.groups.map(group => `<fieldset>
     <legend>${escapeHtml(group.title)}</legend>
     ${group.fields.map(providerField).join("")}
+    ${group.title === "豆包 Seed-TTS 语音" ? '<p class="section-note">默认采用实测可用的 seed-tts-2.0；TokenDance 网关给 seed-tts-3.0 开放端点后可直接在此切换模型。</p>' : ""}
     ${group.title === "Pixabay" ? '<p class="section-note">使用 Pixabay 官方 API。</p>' : ""}
   </fieldset>`).join("");
   for (const field of config.groups.flatMap(group => group.fields)) {
@@ -804,8 +942,8 @@ const RECORD_FIELDS = [
   ["output_resolution", "输出规格", value => String(value).replace("x", " × ")],
   ["fps", "帧率", value => `${value} fps`],
   ["voice", "配音音色", value => state.catalog?.bank_voices?.[value] || value],
-  ["voice_engine", "声音来源", value => ({
-    edge: "Edge 神经音色", minimax: "MiniMax 自然语音", windows: "Windows 系统语音", upload: "上传配音音频", xstudio: "X Studio 导入",
+  ["voice_engine", "声音来源", value => (state.catalog?.voice_groups || []).find(group => group.engine === value)?.label || ({
+    edge: "Edge 神经音色", windows: "Windows 系统语音", upload: "上传配音音频", xstudio: "X Studio 导入",
     configured: "跟随服务端配置", voicebank: "服务端声库", tianyi: "历史天依声库", reselect: "请选择新音色",
   })[value] || value],
   ["voice_rate", "配音语速", value => `${value} 倍`], ["voice_pitch", "配音音高", value => `${value} Hz`],
@@ -1299,6 +1437,7 @@ async function pollTask(taskId, request, notify) {
 
 async function createTask(event) {
   event.preventDefault();
+  stopCreateVoicePreview();
   const input = formData();
   if (input.shot_count && input.duration < input.shot_count * 3) {
     return showToast(`所选 ${input.shot_count} 镜至少需要 ${input.shot_count * 3} 秒。`);

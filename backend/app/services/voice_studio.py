@@ -17,10 +17,16 @@ STYLES = {
     "neutral": {"label": "原声直读", "rate": 1.0, "pitch": 0},
 }
 VOICE_LIBRARY = [
-    {"voice": "晓晓·温暖女声", "style": "warm", "description": "温柔导览 · 湖山风景"},
-    {"voice": "云希·清朗男声", "style": "natural", "description": "亲切讲述 · 城市漫游"},
-    {"voice": "云健·沉稳男声", "style": "story", "description": "沉稳叙事 · 历史人文"},
-    {"voice": "晓伊·活泼女声", "style": "bright", "description": "轻快明亮 · 青春出游"},
+    {"voice": "晓晓·温暖女声", "engine": "edge", "style": "warm", "description": "温柔导览 · 湖山风景"},
+    {"voice": "云希·清朗男声", "engine": "edge", "style": "natural", "description": "亲切讲述 · 城市漫游"},
+    {"voice": "云健·沉稳男声", "engine": "edge", "style": "story", "description": "沉稳叙事 · 历史人文"},
+    {"voice": "晓伊·活泼女声", "engine": "edge", "style": "bright", "description": "轻快明亮 · 青春出游"},
+]
+SEED_VOICE_LIBRARY = [
+    {"voice": "豆包·灵动女声", "engine": "seed", "style": "natural", "description": "豆包语音 · 灵动自然"},
+    {"voice": "豆包·温柔女声", "engine": "seed", "style": "warm", "description": "豆包语音 · 温暖讲述"},
+    {"voice": "豆包·清朗男声", "engine": "seed", "style": "story", "description": "豆包语音 · 清朗叙事"},
+    {"voice": "豆包·阳光男声", "engine": "seed", "style": "bright", "description": "豆包语音 · 轻快明朗"},
 ]
 
 

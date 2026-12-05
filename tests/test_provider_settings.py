@@ -56,3 +56,42 @@ class ProviderSettingsTests(unittest.TestCase):
                 "# service", 'LLM_MODEL="new-model"', "DATA_DIR=runtime", 'TTS_VOICE_CATALOG="{"guide":"导览"}"',
             ])
             self.assertEqual(list(Path(folder).iterdir()), [path])
+
+    def test_vision_and_minimax_fields_are_editable_and_origin_checked(self):
+        with patch("backend.app.services.provider_settings.INHERITED_ENV", frozenset()):
+            updates = validate_changes(self.settings, {
+                "VISION_MODEL": "glm-4v-plus",
+                "MINIMAX_TTS_API_KEY": "mm-key",
+            })
+            self.assertEqual(updates, {
+                "VISION_MODEL": "glm-4v-plus",
+                "MINIMAX_TTS_API_KEY": "mm-key",
+            })
+            configured = replace(
+                self.settings,
+                vision_base_url="https://vision.one/v1",
+                vision_api_key="old-key",
+            )
+            with self.assertRaises(ValueError):
+                validate_changes(configured, {"VISION_BASE_URL": "https://vision.two/v1"})
+
+    def test_seed_tts_settings_accept_gateway_and_supported_models(self):
+        base = replace(
+            self.settings,
+            seed_tts_base_url="https://old.example/gateway",
+            seed_tts_model="seed-tts-2.0",
+            seed_tts_api_key="",
+        )
+        with patch("backend.app.services.provider_settings.INHERITED_ENV", frozenset()):
+            updates = validate_changes(base, {
+                "SEED_TTS_BASE_URL": "https://tokendance.space/gateway/",
+                "SEED_TTS_MODEL": "seed-tts-3.0",
+                "SEED_TTS_API_KEY": "seed-key",
+            })
+            self.assertEqual(updates, {
+                "SEED_TTS_BASE_URL": "https://tokendance.space/gateway",
+                "SEED_TTS_MODEL": "seed-tts-3.0",
+                "SEED_TTS_API_KEY": "seed-key",
+            })
+            with self.assertRaises(ValueError):
+                validate_changes(base, {"SEED_TTS_MODEL": "invalid-seed-model"})

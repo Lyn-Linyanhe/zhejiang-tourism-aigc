@@ -3,9 +3,24 @@ from __future__ import annotations
 from typing import Any
 
 from ..providers.offline import CITY_KNOWLEDGE
-from ..providers.tts import EDGE_VOICE_CHOICES, MINIMAX_VOICES
+from ..providers.tts import (
+    EDGE_VOICE_CHOICES,
+    MINIMAX_VOICES,
+    SEED_DEFAULT_VOICE,
+    SEED_VOICES,
+    effective_minimax_api_key,
+)
+from ..providers.tts import (
+    DOUBAO_VOICES,
+    EDGE_VOICE_CHOICES,
+    ENGINE_NARRATION_CHARS_PER_SECOND,
+    MINIMAX_TURBO_VOICES,
+    MINIMAX_VOICES,
+    MIMO_VOICES,
+    QWEN_VOICES,
+)
 from . import knowledge as zhejiang_kb
-from .voice_studio import STYLES, VOICE_LIBRARY
+from .voice_studio import SEED_VOICE_LIBRARY, STYLES, VOICE_LIBRARY
 import json
 from ..config import settings
 
@@ -19,11 +34,82 @@ def bank_voices(config=settings):
             if isinstance(key, str) and 0 < len(key) <= 80 and isinstance(label, str) and label.strip()} if isinstance(voices, dict) else {}
 
 
-def get_catalog(config=settings) -> dict[str, Any]:
-    minimax_ready = bool(
-        config.minimax_tts_base_url
-        and (config.minimax_tts_api_key or config.image_api_key or config.video_api_key)
+def default_voice_selection(config=settings) -> tuple[str, str]:
+    seed_ready = bool(getattr(config, "seed_tts_base_url", "") and getattr(config, "seed_tts_api_key", ""))
+    minimax_ready = bool(getattr(config, "minimax_tts_base_url", "") and effective_minimax_api_key(config, allow_loopback=False))
+    pref = str(getattr(config, "tts_provider", "auto") or "auto").strip().lower()
+    if pref in {"seed", "seed-tts", "ark-tts"} or (pref == "auto" and seed_ready):
+        return ("seed", SEED_DEFAULT_VOICE) if seed_ready else ("edge", "晓晓·温暖女声")
+    if pref in {"minimax", "minimax-tts"} or (pref == "auto" and minimax_ready):
+        return ("minimax", "MiniMax·温暖女声") if minimax_ready else ("edge", "晓晓·温暖女声")
+    if pref in {"windows", "windows-system-speech"}:
+        return "windows", "Windows 系统语音"
+    if pref in {"voicebank", "openai", "openai-compatible-tts"}:
+        bank = bank_voices(config)
+        return "voicebank", next(iter(bank), "晓晓·温暖女声")
+    return "edge", "晓晓·温暖女声"
+
+
+def kling_voices(config=settings) -> dict[str, str]:
+    """可灵音色表，格式 {"显示名":"voice_id"}；没配就整组隐藏。"""
+    try:
+        voices = json.loads(config.kling_tts_voices)
+    except (TypeError, ValueError):
+        return {}
+    if not isinstance(voices, dict):
+        return {}
+    return {
+        key: value
+        for key, value in voices.items()
+        if isinstance(key, str) and key.strip() and isinstance(value, str) and value.strip()
+    }
+
+
+def voice_engine_groups(config=settings) -> list[dict[str, Any]]:
+    """所有可选的自然语音引擎及其音色，供前端按引擎分组渲染。
+
+    引擎 key 必须与 models.TaskInput 的 voice_engine 白名单、audio_sync 的
+    provider 分派保持一致；缺一边会出现"选了但保存失败/合成报错"。
+    """
+    gateway_key = (
+        config.minimax_tts_api_key or config.image_api_key or config.video_api_key
     )
+    seed_ready = bool(
+        getattr(config, "seed_tts_base_url", "") and getattr(config, "seed_tts_api_key", "")
+    )
+    if not gateway_key and not seed_ready:
+        return []
+    def group(engine: str, label: str, voices: dict[str, str]) -> dict[str, Any]:
+        return {
+            "engine": engine,
+            "label": label,
+            "voices": dict(voices),
+            "chars_per_second": ENGINE_NARRATION_CHARS_PER_SECOND.get(engine, 4.5),
+        }
+
+    groups = []
+    if seed_ready:
+        # 本地 Seed-TTS 有自己的 key，不依赖图像/视频网关，单独成组。
+        groups.append(group("seed", "豆包 Seed-TTS（默认）", SEED_VOICES))
+    if gateway_key:
+        groups += [
+            group("minimax", "MiniMax Speech-2.8 HD", MINIMAX_VOICES),
+            group("minimax-turbo", "MiniMax Speech-2.8 Turbo", MINIMAX_TURBO_VOICES),
+            group("doubao", "豆包 Seed TTS 2.0", DOUBAO_VOICES),
+            group("qwen", "Qwen-Audio TTS Flash", QWEN_VOICES),
+            group("mimo", "小米 MiMo TTS", MIMO_VOICES),
+        ]
+    kling = kling_voices(config)
+    if kling:
+        groups.append(group("kling", "可灵 TTS", kling))
+    return groups
+
+
+def get_catalog(config=settings) -> dict[str, Any]:
+    groups = voice_engine_groups(config)
+    seed_ready = bool(getattr(config, "seed_tts_base_url", "") and getattr(config, "seed_tts_api_key", ""))
+    minimax_ready = bool(getattr(config, "minimax_tts_base_url", "") and effective_minimax_api_key(config, allow_loopback=False))
+    default_engine, default_voice = default_voice_selection(config)
     return {
         "cities": [
             {
@@ -39,11 +125,19 @@ def get_catalog(config=settings) -> dict[str, Any]:
         ],
         "styles": ["诗意纪实", "城市漫游", "国风雅韵", "青春活力", "节庆热烈"],
         "voices": [*EDGE_VOICE_CHOICES, "无配音"],
-        "voice_library": VOICE_LIBRARY,
+        "voice_library": [*SEED_VOICE_LIBRARY, *VOICE_LIBRARY] if seed_ready else list(VOICE_LIBRARY),
         "voice_styles": STYLES,
         "bank_voices": bank_voices(config),
+        "seed_voices": dict(SEED_VOICES) if seed_ready else {},
+        "seed_ready": seed_ready,
+        "seed_model": getattr(config, "seed_tts_model", "seed-tts-2.0") if seed_ready else "",
+        "default_voice_engine": default_engine,
+        "default_voice": default_voice,
         # 有网关 key 才把 MiniMax 自然音色放进下拉；否则前端展示一组点不响
         # 的选项，用户会以为配音坏了。
+        # 所有自然语音引擎按组下发；前端用 optgroup 渲染，引擎与音色
+        # 一起提交，避免"只换音色不换引擎"。
+        "voice_groups": groups,
         "minimax_voices": dict(MINIMAX_VOICES) if minimax_ready else {},
         "minimax_ready": minimax_ready,
         "music_moods": ["舒缓", "热烈", "雅致", "轻快", "无音乐"],

@@ -436,6 +436,9 @@ class AppHandler(BaseHTTPRequestHandler):
             if path == "/v1/audio/speech" and uses_local_speech(orchestrator.settings):
                 self._local_speech()
                 return
+            if path == "/api/voice-sample":
+                self._json(200, orchestrator.voice_sample(self._read_json()))
+                return
             if path == "/api/previews":
                 body = self._read_json()
                 task_input = TaskInput.from_dict(body)

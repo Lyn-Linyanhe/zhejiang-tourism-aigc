@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import importlib
+import importlib.util
 import json
 import subprocess
 import sys
@@ -18,7 +19,15 @@ from .media_ffmpeg import generate_tone
 from .moneyprinterturbo import MoneyPrinterTurboLLMProvider
 from .music import select_music, load_music_catalog
 from .offline import OfflineLLMProvider
-from .tts import OpenAICompatibleTTSProvider, TTSResult, generate_edge_tts, generate_system_speech
+from .tts import (
+    OpenAICompatibleTTSProvider,
+    TTSResult,
+    effective_minimax_api_key,
+    generate_edge_tts,
+    generate_minimax_tts,
+    generate_seed_tts,
+    generate_system_speech,
+)
 
 
 Factory = Callable[[], Any]
@@ -783,6 +792,20 @@ def build_provider_registry(settings: Any, storage: Any) -> ProviderRegistry:
     registry.register(ProviderSpec("asset", "upload", "逐镜头上传", _RequiredUploadAssetProvider, "要求每个镜头已有上传素材"))
     registry.register(ProviderSpec("asset", "offline", "技术测试场景图", OfflineAssetProvider, "本地生成、需人工审核", ("offline-scene-generator",)))
 
+    registry.register(ProviderSpec(
+        "tts", "seed-tts", "豆包 Seed-TTS 语音",
+        lambda: generate_seed_tts,
+        f"TokenDance Ark 语音（当前默认模型：{getattr(settings, 'seed_tts_model', 'seed-tts-2.0')}）",
+        ("seed", "ark-tts"),
+        lambda: bool(getattr(settings, "seed_tts_base_url", "") and getattr(settings, "seed_tts_api_key", "")),
+    ))
+    registry.register(ProviderSpec(
+        "tts", "minimax-tts", "MiniMax 自然语音",
+        lambda: generate_minimax_tts,
+        f"TokenDance MiniMax（{getattr(settings, 'minimax_tts_model', 'minimax-speech-2.8-hd')}）",
+        ("minimax",),
+        lambda: bool(getattr(settings, "minimax_tts_base_url", "") and effective_minimax_api_key(settings, allow_loopback=False)),
+    ))
     tts_description = "本机 Windows 语音通过兼容接口合成" if settings.local_tts_enabled else "外部语音合成服务"
     registry.register(ProviderSpec(
         "tts", "openai-compatible-tts", "OpenAI 兼容 TTS",
@@ -791,8 +814,8 @@ def build_provider_registry(settings: Any, storage: Any) -> ProviderRegistry:
     ))
     registry.register(ProviderSpec(
         "tts", "edge-tts", "Edge TTS", _EdgeTTSAdapter,
-        "需 .venv-audio 隔离运行时（scripts/setup-audio-runtime.ps1）",
-        available=lambda: settings.audio_python.exists(),
+        "在线微软神经语音（支持主环境直接调用或 .venv-audio 隔离运行时）",
+        available=lambda: settings.audio_python.exists() or importlib.util.find_spec("edge_tts") is not None,
     ))
     registry.register(ProviderSpec("tts", "windows-system-speech", "Windows 系统语音", _WindowsTTSAdapter, "使用系统已安装语音"))
     registry.register(ProviderSpec("tts", "offline-synthetic-tone", "合成测试音", _SyntheticTTSAdapter, "仅用于显式开启的技术测试", available=lambda: bool(settings.allow_synthetic_audio_fallback)))

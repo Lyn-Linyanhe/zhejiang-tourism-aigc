@@ -18,13 +18,19 @@ from ..providers.contract import AudioResult, Cue
 from ..providers.media_ffmpeg import run_ffmpeg, validate_audio_file
 from ..providers.tts import (
     OpenAICompatibleTTSProvider,
+    effective_minimax_api_key,
+    generate_doubao_tts,
     generate_edge_tts,
+    generate_kling_tts,
+    generate_mimo_tts,
     generate_minimax_tts,
+    generate_seed_tts,
+    generate_qwen_tts,
     generate_system_speech,
     edge_voice_name,
 )
 from .voice_studio import plan_segments, phrase_parameters
-from .catalog import bank_voices
+from .catalog import bank_voices, kling_voices
 
 
 SILENCE_BETWEEN_SHOTS = 0.150
@@ -233,38 +239,76 @@ class PerShotAudioBuilder:
             raise ValueError("原声库已停用，请重新选择音色后合成")
         if preference == "voicebank" and voice not in bank_voices(self.settings):
             raise ValueError("该音色已从服务端声库移除，请重新选择")
-        minimax_key = (
+        minimax_key = effective_minimax_api_key(self.settings)
+        minimax_base = str(getattr(self.settings, "minimax_tts_base_url", "") or "").strip()
+        minimax_model = str(getattr(self.settings, "minimax_tts_model", "minimax-speech-2.8-hd") or "minimax-speech-2.8-hd").strip()
+        seed_base = str(getattr(self.settings, "seed_tts_base_url", "") or "").strip()
+        seed_key = str(getattr(self.settings, "seed_tts_api_key", "") or "").strip()
+        seed_model = str(getattr(self.settings, "seed_tts_model", "seed-tts-2.0") or "seed-tts-2.0").strip()
+        tts_base = str(getattr(self.settings, "tts_base_url", "") or "").strip()
+        tts_key = str(getattr(self.settings, "tts_api_key", "") or "").strip()
+        tts_model = str(getattr(self.settings, "tts_model", "") or "").strip()
+        gateway_key = (
             self.settings.minimax_tts_api_key
             or self.settings.image_api_key
             or self.settings.video_api_key
         )
+        # 引擎 → (provider, model, base_url)。新增引擎时三处要同步：
+        # 这里、models.py 的 voice_engine 白名单、catalog.voice_engine_groups。
+        gateway_engines: dict[str, tuple[str, str, str]] = {
+            "minimax": ("minimax-tts", self.settings.minimax_tts_model, self.settings.minimax_tts_base_url),
+            "minimax-tts": ("minimax-tts", self.settings.minimax_tts_model, self.settings.minimax_tts_base_url),
+            "minimax-turbo": ("minimax-tts", "minimax-speech-2.8-turbo", self.settings.minimax_tts_base_url),
+            "doubao": ("doubao-tts", self.settings.doubao_tts_resource_id, self.settings.doubao_tts_base_url),
+            "qwen": ("qwen-tts", "qwen-audio-3.1-tts-flash", self.settings.qwen_tts_ws_url),
+            "mimo": ("mimo-tts", "mimo-v2.5-tts", self.settings.mimo_tts_base_url),
+            "kling": ("kling-tts", "kling-tts", self.settings.kling_tts_base_url),
+        }
         if preference in {"windows", "windows-system-speech"}:
             attempts.append(("windows-system-speech", "installed-system-voice"))
-        elif preference in {"minimax", "minimax-tts"}:
-            if not self.settings.minimax_tts_base_url or not minimax_key:
+        elif preference in {"seed", "seed-tts", "ark-tts"}:
+            if not seed_base or not seed_key:
+                raise RuntimeError("Seed TTS 未配置：需要 SEED_TTS_BASE_URL 和 SEED_TTS_API_KEY")
+            attempts.append(("seed-tts", seed_model))
+        elif preference in gateway_engines:
+            provider_name, model_name, base_url = gateway_engines[preference]
+            # MiniMax 走 effective key（允许本机网关的环回默认值），其余引擎共用网关 key。
+            engine_key = minimax_key if provider_name == "minimax-tts" else gateway_key
+            if not engine_key:
                 raise RuntimeError(
-                    "MiniMax 语音未配置：需要 MINIMAX_TTS_API_KEY，"
+                    "联网语音未配置：需要 MINIMAX_TTS_API_KEY，"
                     "或同网关的 IMAGE_API_KEY / VIDEO_API_KEY"
                 )
-            attempts.append(("minimax-tts", self.settings.minimax_tts_model))
+            if not base_url:
+                raise RuntimeError(f"{preference} 语音缺少服务地址")
+            if provider_name == "kling-tts" and not kling_voices(self.settings):
+                raise RuntimeError(
+                    "可灵语音需要先在 KLING_TTS_VOICES 里配置 voice_id"
+                    "（从可灵官方音色试听表获取）"
+                )
+            attempts.append((provider_name, model_name))
         elif preference in {"voicebank", "openai", "openai-compatible-tts"}:
-            if not self.settings.tts_base_url or not self.settings.tts_api_key:
+            if not tts_base or not tts_key:
                 raise RuntimeError("TTS_PROVIDER=openai requires TTS_BASE_URL and TTS_API_KEY")
-            attempts.append(("openai-compatible-tts", self.settings.tts_model))
+            attempts.append(("openai-compatible-tts", tts_model))
         elif preference == "edge":
             edge_voice = edge_voice_name(voice)
+            attempts.append(("edge-tts", edge_voice))
+        elif preference == "auto":
+            auto_minimax_key = effective_minimax_api_key(self.settings, allow_loopback=False)
+            if tts_base and tts_key:
+                attempts.append(("openai-compatible-tts", tts_model))
+            elif seed_base and seed_key:
+                attempts.append(("seed-tts", seed_model))
+            elif minimax_base and auto_minimax_key:
+                minimax_key = auto_minimax_key
+                attempts.append(("minimax-tts", minimax_model))
             attempts.extend(
                 [
-                    ("edge-tts", edge_voice),
+                    ("edge-tts", edge_voice_name(voice)),
                     ("windows-system-speech", "installed-system-voice"),
                 ]
             )
-        elif preference == "auto":
-            if self.settings.tts_base_url and self.settings.tts_api_key:
-                attempts.append(("openai-compatible-tts", self.settings.tts_model))
-            else:
-                attempts.append(("edge-tts", edge_voice_name(voice)))
-                attempts.append(("windows-system-speech", "installed-system-voice"))
         else:
             raise ValueError(f"Unsupported TTS_PROVIDER: {preference}")
 
@@ -272,10 +316,12 @@ class PerShotAudioBuilder:
         self.cache_dir.mkdir(parents=True, exist_ok=True)
         for provider, model in attempts:
             cache_model = (
-                f"{self.settings.tts_base_url}|{model}|voice-id-v2"
+                f"{tts_base}|{model}|voice-id-v2"
                 if provider == "openai-compatible-tts"
-                else f"{self.settings.minimax_tts_base_url}|{model}|voice-id-v2"
-                if provider == "minimax-tts"
+                else f"{seed_base}|{model}|voice-id-v1"
+                if provider == "seed-tts"
+                else f"{gateway_engines.get(preference, ('', '', ''))[2]}|{model}|voice-id-v2"
+                if provider in {"minimax-tts", "doubao-tts", "qwen-tts", "mimo-tts", "kling-tts"}
                 else model
             )
             key = self._cache_key(provider, cache_model, voice, rate, text, pitch)
@@ -297,28 +343,88 @@ class PerShotAudioBuilder:
                 except Exception:
                     cached.unlink(missing_ok=True)
 
-            raw_suffix = ".mp3" if provider in {"edge-tts", "minimax-tts"} else ".wav"
+            raw_suffix = (
+                ".mp3"
+                if provider in {"edge-tts", "minimax-tts", "seed-tts", "doubao-tts", "qwen-tts", "kling-tts"}
+                else ".wav"
+            )
             raw = self.cache_dir / f"{key}.raw{raw_suffix}"
             billing = {}
             voice_id = voice
             try:
                 if provider == "openai-compatible-tts":
                     result = OpenAICompatibleTTSProvider(
-                        self.settings.tts_base_url,
-                        self.settings.tts_api_key,
-                        self.settings.tts_model,
+                        tts_base,
+                        tts_key,
+                        tts_model,
                     ).synthesize(text, raw, voice if preference == "voicebank" else {"女声": "alloy", "男声": "onyx"}.get(voice, voice), rate=rate)
                     model = result.model
                     billing = {key: result.event.get(key) for key in ("request_id", "billing_instrumented")}
-                elif provider == "minimax-tts":
-                    speech = generate_minimax_tts(
+                elif provider == "seed-tts":
+                    speech = generate_seed_tts(
                         text, raw, voice, rate,
-                        base_url=self.settings.minimax_tts_base_url,
-                        api_key=minimax_key,
+                        base_url=seed_base,
+                        api_key=seed_key,
                         model=model,
                     )
                     model = str(speech.get("model", model))
                     voice_id = str(speech.get("voice_id") or voice)
+                    billing = {"request_id": speech.get("request_id")}
+                elif provider == "minimax-tts":
+                    speech = generate_minimax_tts(
+                        text, raw, voice, rate,
+                        base_url=minimax_base,
+                        api_key=minimax_key,
+                        model=model,
+                        pitch_hz=pitch,
+                    )
+                    model = str(speech.get("model", model))
+                    voice_id = str(speech.get("voice_id") or voice)
+                    billing = {"request_id": speech.get("request_id")}
+                    if speech.get("pitch_semitone") is not None:
+                        billing["pitch_semitone"] = speech["pitch_semitone"]
+                elif provider == "doubao-tts":
+                    speech = generate_doubao_tts(
+                        text, raw, voice, rate,
+                        base_url=self.settings.doubao_tts_base_url,
+                        api_key=gateway_key,
+                        resource_id=model,
+                    )
+                    model = str(speech.get("model", model))
+                    voice_id = str(speech.get("voice_id") or voice)
+                elif provider == "qwen-tts":
+                    speech = generate_qwen_tts(
+                        text, raw, voice, rate,
+                        ws_url=self.settings.qwen_tts_ws_url,
+                        api_key=gateway_key,
+                        model=model,
+                    )
+                    model = str(speech.get("model", model))
+                    voice_id = str(speech.get("voice_id") or voice)
+                    billing = {"request_id": speech.get("request_id")}
+                elif provider == "mimo-tts":
+                    speech = generate_mimo_tts(
+                        text, raw, voice, rate,
+                        base_url=self.settings.mimo_tts_base_url,
+                        api_key=gateway_key,
+                        model=model,
+                        pitch_hz=pitch,
+                    )
+                    model = str(speech.get("model", model))
+                    voice_id = str(speech.get("voice_id") or voice)
+                    billing = {"request_id": speech.get("request_id")}
+                elif provider == "kling-tts":
+                    voice_map = kling_voices(self.settings)
+                    resolved = voice_map.get(voice) or (voice if voice in voice_map.values() else "")
+                    if not resolved:
+                        raise RuntimeError("可灵音色不在 KLING_TTS_VOICES 配置里")
+                    speech = generate_kling_tts(
+                        text, raw, resolved, rate,
+                        base_url=self.settings.kling_tts_base_url,
+                        api_key=gateway_key,
+                    )
+                    model = str(speech.get("model", model))
+                    voice_id = str(speech.get("voice_id") or resolved)
                     billing = {"request_id": speech.get("request_id")}
                 elif provider == "edge-tts":
                     edge = generate_edge_tts(
@@ -330,7 +436,10 @@ class PerShotAudioBuilder:
                     model = str(windows.get("model", model))
                 info = _atomic_normalize(raw, cached)
                 raw.unlink(missing_ok=True)
-                details = {"model": model, "pitch_applied": provider == "edge-tts"}
+                details = {
+                    "model": model,
+                    "pitch_applied": provider in {"edge-tts", "minimax-tts", "mimo-tts"},
+                }
                 details["voice_id"] = voice_id
                 metadata.write_text(json.dumps(details, ensure_ascii=False), encoding="utf-8")
                 return cached, {
