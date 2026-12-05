@@ -20,6 +20,7 @@
     # 命中返回如 "West Lake Hangzhou; Leifeng Pagoda sunset"，未命中返回 ""
 """
 import hashlib
+from collections import Counter
 from datetime import date
 import json
 import os
@@ -84,7 +85,14 @@ def stats() -> dict:
         "entities": len(entities),
         "cities": sorted({str(e.get("city")) for e in entities}),
         "facts": sum(len(e.get("facts") or []) for e in entities),
-        "source_linked_entities": sum(bool(e.get("sources")) for e in entities),
+        "fact_records": sum(len(e.get("fact_records") or []) for e in entities),
+        "source_linked_entities": sum(
+            bool(e.get("sources") or e.get("fact_records")) for e in entities
+        ),
+        "tier_counts": dict(Counter(str(e.get("coverage_tier") or "untiered") for e in entities)),
+        "narrative_entities": sum(
+            1 for e in entities if str(e.get("fact_basis") or "") == "narrative"
+        ),
     }
 
 
@@ -128,6 +136,27 @@ def canonical_city(city: str) -> str:
     return str(city or "").strip().removesuffix("市")
 
 
+def place_matches_city(city: str, *places: str) -> bool:
+    """Check whether any place belongs to city (by name or known KB entity)."""
+    target_city = canonical_city(city)
+    cleaned = [str(item or "").strip() for item in places if str(item or "").strip()]
+    if not target_city or not cleaned:
+        return True
+    if any(target_city in place for place in cleaned):
+        return True
+    other_cities = {
+        canonical_city(str(entity.get("city") or ""))
+        for entity in _entities()
+        if canonical_city(str(entity.get("city") or ""))
+    } - {target_city}
+    if any(other in place for place in cleaned for other in other_cities):
+        return False
+    return any(
+        resolve_entity(place, city=target_city, allow_tags=False) is not None
+        for place in cleaned
+    )
+
+
 def _city_entities(city: str) -> list[dict]:
     city = canonical_city(city)
     return [entity for entity in _entities() if not city or entity.get("city") == city]
@@ -168,6 +197,27 @@ def _type_label(entity_type: str) -> str:
         "legend": "传说故事",
         "person": "历史人物",
     }.get(str(entity_type or "").strip(), "文旅条目")
+
+
+# 质量加权：同等相关度下优先选有叙事深度、等级高的条目。
+# 只在已经文本命中（score>0）的候选上加分，不制造无中生有的命中。
+_TIER_BONUS = {"A": 0.35, "B": 0.15, "C": 0.0}
+_LEVEL_BONUS = {"5A": 0.10, "4A": 0.06, "国家级": 0.05, "世界遗产": 0.05}
+
+
+def _quality_bonus(entity: dict) -> float:
+    """Ranking bonus from coverage_tier / fact_basis / level_tier.
+
+    扩库后同一城市可能有几百个条目，纯文本匹配会让只有一行名录事实的
+    3A 景区和写满 4-6 条叙事事实的 5A 景区同分。这里用数据本身的质检字段
+    做次级排序：A 级叙事条目优先，row（名录行）事实的条目降权。
+    """
+    tier = str(entity.get("coverage_tier") or "").strip().upper()
+    bonus = _TIER_BONUS.get(tier, 0.0)
+    if str(entity.get("fact_basis") or "").strip().lower() == "row":
+        bonus -= 0.08
+    bonus += _LEVEL_BONUS.get(str(entity.get("level_tier") or "").strip(), 0.0)
+    return bonus
 
 
 _PUNCT_RE = re.compile(r"[\s，。；、：（）()《》“”\"'·—\-–~!？?,.;:]+")
@@ -336,6 +386,7 @@ def build_generation_context(
             if hit:
                 score = hit / (hit + 10)
         if score:
+            score += _quality_bonus(entity)
             scored.append((score, entity))
     scored.sort(key=lambda item: (-item[0], str(item[1].get("name", ""))))
 
@@ -350,15 +401,36 @@ def build_generation_context(
         for _score, entity in scored:
             facts = [str(f).strip() for f in (entity.get("facts") or []) if str(f).strip()]
             imagery = [str(i).strip() for i in (entity.get("imagery") or []) if str(i).strip()]
-            lines = [f"### {entity.get('name')}（{_type_label(entity.get('type'))}）"]
+            level = str(entity.get("level") or "").strip()
+            heading = f"### {entity.get('name')}（{_type_label(entity.get('type'))}"
+            heading += f" · {level}）" if level else "）"
+            lines = [heading]
+            location = str(entity.get("location") or "").strip()
+            if location:
+                lines.append(f"- 位置：{location}")
+            season = str(entity.get("best_season") or "").strip()
+            if season:
+                lines.append(f"- 最佳季节：{season}")
             significance = str(entity.get("cultural_significance") or "").strip()
             if significance:
                 lines.append(f"- 文化定位：{significance}")
+            if entity.get("multi_city"):
+                lines.append("- 备注：该项目在省内多市共享，叙述时不要写成某一市独有。")
             if facts:
                 lines.append("- 可用事实：" + "；".join(fact.rstrip("。") for fact in facts[:FACTS_PER_ENTITY]))
             sources = entity.get("sources") or []
             if sources:
                 lines.append("- 核对来源：" + "、".join(source["title"] for source in sources))
+            else:
+                # 新扩库实体没有 sources 汇总字段，来源在 fact_records 里逐条登记
+                titles = [
+                    str(record.get("source_title") or "").strip()
+                    for record in (entity.get("fact_records") or [])
+                    if isinstance(record, dict)
+                ]
+                titles = [title for title in dict.fromkeys(titles) if title][:3]
+                if titles:
+                    lines.append("- 核对来源：" + "、".join(titles))
             if imagery:
                 lines.append("- 画面提示：" + "、".join(imagery[:4]))
             hook = str(entity.get("micro_drama_hook") or "").strip()
@@ -392,10 +464,10 @@ def build_generation_context(
     else:
         # 未命中具体实体：至少给出城市气质与一个兜底实体，避免参考块为空。
         # 池为空（该城市尚无语料）时不硬凑事实，只交出使用规则供调用方降级判断。
-        fallback = next(
-            (e for e in pool if e.get("type") == "scenic"),
-            pool[0] if pool else None,
-        )
+        # 未命中具体实体：优先用质量最高的景区兜底，而不是池子里第一个
+        scenic_pool = [e for e in pool if e.get("type") == "scenic"]
+        fallback = max(scenic_pool, key=lambda e: (_quality_bonus(e), str(e.get("name", ""))), default=None) \
+            if scenic_pool else (pool[0] if pool else None)
         lines = []
         statuses = []
         injected_facts = 0
@@ -474,10 +546,13 @@ def topic_entities(city: str, landmark: str = "", theme: str = "", culture: str 
             if hit:
                 score = hit / (hit + 10)
         if score:
+            score += _quality_bonus(entity)
             scored.append((score, entity))
     scored.sort(key=lambda item: (-item[0], str(item[1].get("name", ""))))
     matched = [entity for _, entity in scored]
-    fallback = next((e for e in pool if e.get("type") == "scenic"), None)
+    scenic_pool = [e for e in pool if e.get("type") == "scenic"]
+    fallback = max(scenic_pool, key=lambda e: (_quality_bonus(e), str(e.get("name", ""))), default=None) \
+        if scenic_pool else (pool[0] if pool else None)
     return matched or ([fallback] if fallback else [])
 
 
@@ -485,7 +560,17 @@ def source_record(entity: dict) -> dict:
     return {key: entity[key] for key in ("id", "name", "type", "facts", "sources", "imagery") if key in entity}
 
 
+_TIME_SENSITIVE_TYPES = {"event", "festival", "venue", "transport", "economy"}
+
+
 def fact_freshness(record: dict, today: date | None = None) -> str:
+    """判断一条事实的时效状态。
+
+    只有带valid_from/valid_until的记录才谈得上"过期"；历史类事实（建置年代、
+    非遗批次、地理区位）本来就没有有效期，返回 historical 而不是 undated，
+    否则整个库看起来都"未标注日期"。事件/节庆/场馆这类时效性内容若没写日期，
+    返回 undated，正是需要补日期的那批。
+    """
     today = today or date.today()
     try:
         start = date.fromisoformat(record["valid_from"]) if record.get("valid_from") else None
@@ -496,7 +581,9 @@ def fact_freshness(record: dict, today: date | None = None) -> str:
         return "expired"
     if start and start > today:
         return "not_started"
-    return "current" if end or start else "undated"
+    if end or start:
+        return "current"
+    return "undated" if str(record.get("fact_type") or "") in _TIME_SENSITIVE_TYPES else "historical"
 
 
 def narration_evidence(city: str, narration: str) -> list[dict]:

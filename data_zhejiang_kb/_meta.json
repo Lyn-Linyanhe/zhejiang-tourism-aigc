@@ -1,385 +1,474 @@
 {
-  "dataset": "浙江文旅知识库（Zhejiang Culture & Tourism Knowledge Base）",
-  "version": "0.9.0",
-  "created": "2026-09-11",
-  "description": "面向 AIGC 文旅短视频生成的结构化浙江文旅语料库。为脚本生成提供可核对的事实依据，为素材检索提供精准英文关键词，为分镜引擎提供画面意象描述。",
-  "schema_version": 1,
-  "entity_types": {
-    "scenic": "景区/景观/地标",
-    "intangible": "非物质文化遗产",
-    "cuisine": "地方美食",
-    "festival": "节庆活动/文旅演艺",
-    "legend": "传说/民间文学",
-    "person": "历史人物"
+ "dataset": "浙江文旅知识库（Zhejiang Culture & Tourism Knowledge Base）",
+ "version": "1.0.0",
+ "created": "2026-09-11",
+ "description": "面向 AIGC 文旅短视频生成的结构化浙江文旅语料库。为脚本生成提供可核对的事实依据，为素材检索提供精准英文关键词，为分镜引擎提供画面意象描述。",
+ "schema_version": 2,
+ "entity_types": {
+  "scenic": "景区/景观/地标",
+  "intangible": "非物质文化遗产",
+  "cuisine": "地方美食",
+  "festival": "节庆活动/文旅演艺",
+  "legend": "传说/民间文学",
+  "person": "历史人物"
+ },
+ "field_contract": {
+  "id": "全局唯一标识，建议格式 城市缩写-类型-名称",
+  "type": "六类实体之一，决定下游 prompt 模板",
+  "name": "实体标准名称",
+  "aliases": "别名与英文名，用于检索精确匹配",
+  "level": "等级/称号（5A、国家级非遗、世界遗产等），可选",
+  "location": "行政区与具体位置，可选",
+  "facts": "可核对的事实列表。下游脚本生成的事实依据，要求含具体年份、数字、专名",
+  "cultural_significance": "文化意义概括，用于视频文案升华段落",
+  "keywords_en": "英文检索词，用于素材源检索（关键：这是修正画面贴题问题的核心字段）",
+  "imagery": "画面意象描述列表，供分镜引擎选择镜头内容",
+  "best_season": "最佳游览/拍摄季节，可选",
+  "micro_drama_hook": "微短剧式叙事钩子，用于视频开场或情绪落点，呼应‘跟着微短剧去旅行’创作计划",
+  "scenario_tags": "主题场景标签列表，供场景化检索（如“杭州亲子游”“非遗体验”）。检索时命中场景标签的实体优先级高于仅靠全文匹配偶然命中的条目。",
+  "fact_records": "事实级来源记录列表，包含短事实、来源 URL、发布机构、核查日期和许可状态；不替代 facts 字符串列表",
+  "external_ids": "外部知识库或名录标识，可选；必须与对应来源和许可一起核验",
+  "coverage_tier": "A=≥4 条叙事事实且有文化意义；B=2 条以上事实；C=仅 1 条名录事实。下游选材按此优先。",
+  "fact_basis": "row=事实全部来自名录行（等级/位置等结构化字段）；narrative=含叙事事实。选材时应偏好 narrative。",
+  "level_tier": "由 level 归一化出的等级：5A/4A/3A/2A/1A/国家级/省级/市级/世界遗产/名录/空。",
+  "multi_city": "同名实体在多个城市出现（如越剧、东湖），为共享遗产，不合并；下游展示需带城市限定。",
+  "sources": "实体级来源清单，由 fact_records 聚合出的 {title,url,publisher}，供注入块的“核对来源”行与台账使用。"
+ },
+ "cities": {
+  "杭州": {
+   "file": "hangzhou.json",
+   "entities": 455,
+   "facts": 1282,
+   "fact_records": 1282,
+   "types_covered": [
+    "cuisine",
+    "festival",
+    "intangible",
+    "legend",
+    "person",
+    "scenic"
+   ],
+   "entities_with_keywords_en": 59,
+   "entities_with_sources": 455,
+   "tiers": {
+    "A": 25,
+    "B": 366,
+    "C": 64
+   }
   },
-  "field_contract": {
-    "id": "全局唯一标识，建议格式 城市缩写-类型-名称",
-    "type": "六类实体之一，决定下游 prompt 模板",
-    "name": "实体标准名称",
-    "aliases": "别名与英文名，用于检索精确匹配",
-    "level": "等级/称号（5A、国家级非遗、世界遗产等），可选",
-    "location": "行政区与具体位置，可选",
-    "facts": "可核对的事实列表。下游脚本生成的事实依据，要求含具体年份、数字、专名",
-    "cultural_significance": "文化意义概括，用于视频文案升华段落",
-    "keywords_en": "英文检索词，用于素材源检索（关键：这是修正画面贴题问题的核心字段）",
-    "imagery": "画面意象描述列表，供分镜引擎选择镜头内容",
-    "best_season": "最佳游览/拍摄季节，可选",
-    "micro_drama_hook": "微短剧式叙事钩子，用于视频开场或情绪落点，呼应‘跟着微短剧去旅行’创作计划",
-    "scenario_tags": "主题场景标签列表，供场景化检索（如“杭州亲子游”“非遗体验”）。检索时命中场景标签的实体优先级高于仅靠全文匹配偶然命中的条目。",
-    "fact_records": "事实级来源记录列表，包含短事实、来源 URL、发布机构、核查日期和许可状态；不替代 facts 字符串列表",
-    "external_ids": "外部知识库或名录标识，可选；必须与对应来源和许可一起核验"
+  "湖州": {
+   "file": "huzhou.json",
+   "entities": 244,
+   "facts": 751,
+   "fact_records": 751,
+   "types_covered": [
+    "cuisine",
+    "festival",
+    "intangible",
+    "legend",
+    "person",
+    "scenic"
+   ],
+   "entities_with_keywords_en": 51,
+   "entities_with_sources": 244,
+   "tiers": {
+    "A": 19,
+    "B": 178,
+    "C": 47
+   }
   },
-  "cities": {
-    "杭州": {
-      "file": "hangzhou.json",
-      "entities": 46,
-      "facts": 209,
-      "types_covered": [
-        "cuisine",
-        "festival",
-        "intangible",
-        "legend",
-        "person",
-        "scenic"
-      ],
-      "scenario_tags_total": 192,
-      "status": "完整样板：46 实体覆盖景区/非遗/美食/节庆/传说/名人六类，163 条 fact_records。杭州 209 条事实中 163 条已绑定来源记录，其余 46 条为维基条目未覆盖的细节（已在实体上标注）。全部引文经 verify_kb_quotes.py 联网核验通过。来源以维基百科为主（CC BY-SA 4.0），另有非遗网与景区官网。",
-      "fact_records": 163,
-      "entities_with_records": 46
-    },
-    "宁波": {
-      "file": "ningbo.json",
-      "entities": 12,
-      "facts": 22,
-      "types_covered": [
-        "intangible",
-        "scenic"
-      ],
-      "scenario_tags_total": 46,
-      "status": "小规模试点：9 个非遗实体 + 3 个景区实体（天一阁·月湖、老外滩、东钱湖）。非遗事实来自宁波市非遗保护中心在线名录；天一阁事实来自博物院官网 meta 描述；月湖/老外滩/东钱湖仅有维基百科来源，标 CC BY-SA 4.0，商业使用需评估相同方式共享义务。整体不应作为已获授权的数据集发布",
-      "fact_records": 22,
-      "entities_with_records": 12
-    },
-    "绍兴": {
-      "file": "shaoxing.json",
-      "entities": 10,
-      "facts": 29,
-      "types_covered": [
-        "intangible",
-        "scenic"
-      ],
-      "scenario_tags_total": 53,
-      "status": "小规模采集试点；10 个实体覆盖景区、非遗与农业遗产，事实逐条绑定官方或权威媒体来源；官网/媒体/非遗网页未见开放数据再分发许可，不应作为已获授权数据集发布",
-      "fact_records": 29,
-      "entities_with_records": 10
-    },
-    "湖州": {
-      "file": "huzhou.json",
-      "entities": 27,
-      "facts": 108,
-      "fact_records": 108,
-      "entities_with_records": 27,
-      "types_covered": [
-        "cuisine",
-        "intangible",
-        "person",
-        "scenic"
-      ],
-      "scenario_tags_total": 112,
-      "status": "27 个实体、108 条事实、108 条记录，覆盖景区/非遗/美食/人物四类。景区官网（南浔/莫干山/太湖/安吉各景区）与湖州市文广旅局均无法取得正文，全部以维基百科为来源（CC BY-SA 4.0），商业使用需评估相同方式共享。108 条引文已通过 verify_kb_quotes.py 联网逐条核验。"
-    },
-    "嘉兴": {
-      "file": "jiaxing.json",
-      "entities": 12,
-      "facts": 41,
-      "fact_records": 41,
-      "entities_with_records": 12,
-      "types_covered": [
-        "cuisine",
-        "festival",
-        "intangible",
-        "person",
-        "scenic"
-      ],
-      "scenario_tags_total": 48,
-      "status": "12 个实体、41 条事实、41 条记录，覆盖景区/非遗/美食/节庆/人物五类（乌镇、南湖、西塘三点位 + 硖石灯彩/海宁皮影戏/嘉善田歌/网船会非遗 + 茅盾、金庸）。来源同上，引文核验 0 问题。"
-    },
-    "温州": {
-      "file": "wenzhou.json",
-      "entities": 13,
-      "facts": 52,
-      "fact_records": 52,
-      "entities_with_records": 13,
-      "types_covered": [
-        "cuisine",
-        "intangible",
-        "person",
-        "scenic"
-      ],
-      "scenario_tags_total": 52,
-      "status": "13 个实体、52 条事实、52 条记录，覆盖景区/非遗/美食/人物四类（雁荡山、楠溪江、江心屿三点位 + 温州鼓词/瓯绣/乐清黄杨木雕非遗 + 泰顺廊桥、南麂列岛等）。来源为维基百科（CC BY-SA 4.0）与中国非遗网（待核许可）。86 条引文经 verify_kb_quotes.py 联网核验 0 问题。"
-    },
-    "金华": {
-      "file": "jinhua.json",
-      "entities": 12,
-      "facts": 44,
-      "fact_records": 44,
-      "entities_with_records": 12,
-      "types_covered": [
-        "cuisine",
-        "intangible",
-        "legend",
-        "person",
-        "scenic"
-      ],
-      "scenario_tags_total": 48,
-      "status": "12 个实体、44 条事实、44 条记录，覆盖景区/非遗/美食/传说/人物五类（双龙洞、横店影视城、诸葛八卦村三点位 + 婺剧/东阳木雕/浦江剪纸非遗 + 黄大仙传说、艾青、骆宾王）。来源同上，引文核验 0 问题。"
-    },
-    "衢州": {
-      "file": "quzhou.json",
-      "entities": 13,
-      "facts": 44,
-      "fact_records": 44,
-      "entities_with_records": 13,
-      "types_covered": [
-        "cuisine",
-        "intangible",
-        "legend",
-        "person",
-        "scenic"
-      ],
-      "scenario_tags_total": 52,
-      "status": "13 个实体、44 条事实、44 条记录，覆盖景区/非遗/美食/传说/人物五类（廿八都古镇、江郎山、龙游石窟三点位 + 西安高腔/喝彩歌谣/婺州窑非遗 + 孔氏南宗家庙、烂柯山、清漾村）。来源同上，引文核验 0 问题。"
-    },
-    "舟山": {
-      "file": "zhoushan.json",
-      "entities": 11,
-      "facts": 41,
-      "fact_records": 41,
-      "entities_with_records": 11,
-      "types_covered": [
-        "cuisine",
-        "intangible",
-        "legend",
-        "person",
-        "scenic"
-      ],
-      "scenario_tags_total": 44,
-      "status": "11 个实体、41 条事实、41 条记录，覆盖景区/非遗/美食/传说/人物五类（普陀山、东极岛、朱家尖三点位 + 观音传说/舟山锣鼓/渔民号子非遗 + 沈家门渔港、三毛）。来源同上，引文核验 0 问题。"
-    },
-    "台州": {
-      "file": "taizhou.json",
-      "entities": 12,
-      "facts": 47,
-      "fact_records": 47,
-      "entities_with_records": 12,
-      "types_covered": [
-        "cuisine",
-        "intangible",
-        "legend",
-        "person",
-        "scenic"
-      ],
-      "scenario_tags_total": 48,
-      "status": "12 个实体、47 条事实、47 条记录，覆盖景区/非遗/美食/传说/人物五类（台州府城墙、石塘、神仙居三点位 + 仙居花灯/翻簧竹雕非遗 + 天台山、刘阮传说、王士性）。来源同上，引文核验 0 问题。"
-    },
-    "丽水": {
-      "file": "lishui.json",
-      "entities": 13,
-      "facts": 51,
-      "fact_records": 51,
-      "entities_with_records": 13,
-      "types_covered": [
-        "cuisine",
-        "intangible",
-        "person",
-        "scenic"
-      ],
-      "scenario_tags_total": 52,
-      "status": "13 个实体、51 条事实、51 条记录，覆盖景区/非遗/美食/人物四类（云和梯田、仙都、松阳古村落三点位 + 青田石雕/龙泉青瓷/龙泉宝剑/松阳高腔/畲族民歌非遗 + 通济堰、青田稻鱼共生、缙云烧饼、汤显祖）。来源同上，引文核验 0 问题。"
-    }
+  "嘉兴": {
+   "file": "jiaxing.json",
+   "entities": 186,
+   "facts": 601,
+   "fact_records": 601,
+   "types_covered": [
+    "cuisine",
+    "festival",
+    "intangible",
+    "legend",
+    "person",
+    "scenic"
+   ],
+   "entities_with_keywords_en": 30,
+   "entities_with_sources": 186,
+   "tiers": {
+    "A": 19,
+    "B": 154,
+    "C": 13
+   }
   },
-  "planned_cities": [],
-  "data_sources": [
-    {
-      "name": "中国非物质文化遗产网",
-      "url": "https://www.ihchina.cn",
-      "usage": "国家级非遗项目名录（按省份筛选），浙江列入国家级非遗 241 项，居全国第一",
-      "accessed": "2026-09"
-    },
-    {
-      "name": "浙江省文化和旅游厅",
-      "url": "https://ct.zj.gov.cn",
-      "usage": "A 级旅游景区名录、示范级文化和旅游 IP 名单（两批共 30 个）",
-      "accessed": "2026-09"
-    },
-    {
-      "name": "浙江省人民政府门户网站",
-      "url": "https://www.zj.gov.cn",
-      "usage": "浙江概况（非遗数量、文化标识等公开数据）",
-      "accessed": "2026-09"
-    },
-    {
-      "name": "UNESCO 世界遗产名录",
-      "url": "https://whc.unesco.org",
-      "usage": "西湖文化景观（2011）、大运河（2014）、良渚古城遗址（2019）列入年份与标准",
-      "accessed": "2026-09"
-    },
-    {
-      "name": "绍兴兰亭景区官网",
-      "url": "https://www.sxlanting.com/",
-      "usage": "兰亭得名、王羲之曲水流觞与《兰亭集序》、现存兰亭重建年代；仅摘短事实并保留链接",
-      "accessed": "2026-11-21"
-    },
-    {
-      "name": "绍兴鲁迅故里·沈园景区官网",
-      "url": "http://sxlxmuseum.com/",
-      "usage": "鲁迅故里 5A 级景区、沈园宋代园林与占地规模；仅摘短事实并保留链接",
-      "accessed": "2026-11-21"
-    },
-    {
-      "name": "绍兴大禹陵景区官网",
-      "url": "https://www.sxdayuling.com/",
-      "usage": "大禹陵组成与文物保护级别、大禹陵祭典国家级非遗与谷雨祭、会稽山得名；仅摘短事实并保留链接",
-      "accessed": "2026-11-21"
-    },
-    {
-      "name": "新华网、人民日报海外版、社科在线",
-      "url": "https://www.news.cn/",
-      "usage": "安昌古镇、仓桥直街、乌篷船制作技艺的权威报道；仅摘短事实并保留具体文章链接",
-      "accessed": "2026-11-21"
-    },
-    {
-      "name": "联合国粮农组织 GIAHS",
-      "url": "https://www.fao.org/giahs/around-the-world/detail/china-kuaijishan/zh",
-      "usage": "会稽山古香榧群 2013 年认定、古树树龄与农林复合系统价值；仅摘短事实并保留链接",
-      "accessed": "2026-11-21"
-    }
-  ],
-  "quality_rules": [
-    "facts 中每条应包含可查证的具体信息（年份、数字、正式名称），避免‘非常美丽’类主观描述",
-    "keywords_en 用于素材检索，须为 2-4 个英文词，包含地名以提高命中精度",
-    "imagery 描述可视画面，不写抽象概念",
-    "禁止编造未见于公开可靠来源的事实；存疑内容不得进入语料"
-  ],
-  "license_note": "本数据集由参赛团队基于上述公开来源整理，仅用于竞赛演示与教学用途。事实性内容版权归原始来源方所有，引用时保留来源标注。",
-  "scenario_tag_vocabulary": [
-    "亲子",
-    "人文",
-    "传说",
-    "伴手礼",
-    "养生",
-    "历史",
-    "历史名人",
-    "古建",
-    "夜景",
-    "夜游",
-    "宋韵",
-    "小吃",
-    "市井",
-    "徒步",
-    "摄影",
-    "早餐",
-    "春季节庆",
-    "杭帮菜",
-    "民俗",
-    "水上活动",
-    "演艺",
-    "爱国教育",
-    "爱情",
-    "甜品",
-    "登高",
-    "研学",
-    "祈福",
-    "秋日",
-    "经典必游",
-    "美食",
-    "老字号",
-    "考古",
-    "自然",
-    "自然奇观",
-    "艺术",
-    "茶文化",
-    "观潮",
-    "诗词",
-    "购物",
-    "赏花",
-    "近代史",
-    "避暑",
-    "雪景",
-    "非遗体验",
-    "书法",
-    "古镇",
-    "水乡",
-    "黄酒",
-    "戏曲",
-    "曲艺",
-    "农业遗产"
-  ],
-  "updated": "2026-11-22",
-  "quality_assurance": {
-    "entity_media_pilot": {
-      "checked_at": "2026-11-20",
-      "entities": [
-        "hz-xihu",
-        "hz-duanqiao",
-        "hz-leifengta",
-        "hz-lingyinsi",
-        "hz-longjing"
-      ],
-      "fact_records_added": 5,
-      "method": "3 条短事实绑定官方正文，2 条仅描述已经目视核实的照片；不覆盖既有 facts；图片来源与许可独立存素材库。",
-      "scope": "每实体 1 张实拍照片，4 个全景与 1 个茶汤细节；尚未覆盖每实体 2–3 类镜头、宁波非遗授权画面或动态实拍视频。",
-      "manifest": "docs/research/entity-assets-pilot.md"
-    },
-    "ningbo_pilot": {
-      "checked_at": "2026-11-20",
-      "source": "宁波市文化馆（宁波市非物质文化遗产保护中心）在线非遗名录与项目详情页",
-      "source_url": "https://www.ihningbo.cn/directory",
-      "entities": 9,
-      "facts": 9,
-      "license_status": "未发现明确允许商业再分发的独立开放数据许可；仅保留短目录事实，需确认授权后方可用于正式发布",
-      "method": "逐条记录项目正式名称、所属级别、批次、门类、地区；不复制详情页叙述文本；每条事实绑定官方目录详情页 URL。"
-    },
-    "shaoxing_pilot": {
-      "checked_at": "2026-11-21",
-      "entities": 10,
-      "facts": 29,
-      "sources": [
-        "https://www.sxlanting.com/",
-        "http://sxlxmuseum.com/",
-        "https://www.sxdayuling.com/",
-        "https://www.ihchina.cn/",
-        "https://www.news.cn/",
-        "http://paper.people.com.cn/",
-        "https://skzx.zjol.com.cn/",
-        "https://www.fao.org/giahs/"
-      ],
-      "method": "每条 facts 与 fact_records 一一对应；只摘短事实并保留来源 URL、发布机构、原文短引与核查日；不复制官网/媒体叙述全文。",
-      "license_status": "官方景区、非遗网、权威媒体与 FAO 页面均未发现开放数据再分发许可；全部标为 fact-only-pending-license-review，不能当作已获授权数据集发布。",
-      "media": "docs/research/shaoxing-entity-media-candidates.csv；9 个实体有 Wikimedia Commons 候选，莲花落未找到开放许可演出影像；CC BY-SA 候选仅限预览并需评估相同方式共享义务。",
-      "gaps": [
-        "兰亭未取得全景/曲水流觞开放许可图，仅有鹅池碑亭与御碑细节",
-        "大禹陵仅有 1930 年历史照片，不能当现状",
-        "仓桥直街仅有巷弄/街角建筑，缺少河街全景",
-        "香榧仅有炒制果实细节，缺少古树/林下环境",
-        "绍兴莲花落无开放许可演出影像",
-        "绍兴仅覆盖 10 个实体，尚未覆盖美食、节庆、人物等类型"
-      ]
-    },
-    "fact_check": {
-      "method": "对含年份/数字/绝对表述的 89 条高风险事实，逐条联网核查（权威来源：政府网站、UNESCO、中国非遗网、维基百科、主流媒体）",
-      "date": "2026-09-12",
-      "corrections": 21,
-      "notable_fixes": [
-        "白居易修白堤 → 白堤实为早已存在的白沙堤（《咬文嚼字》点名的常见差错），已改述",
-        "钱塘江观潮 国家级非遗 → 实为浙江省级非遗（2009）",
-        "王星记扇 2011 → 2008（第二批扩展）",
-        "越剧彩色片归属 上海越剧院 → 上海电影制片厂摄制、华东越剧实验剧团演出",
-        "于谦谥号 成化谥忠肃 → 弘治谥肃愍、万历改谥忠肃",
-        "印象西湖 主题曲《忆江南》 → 演出名称取自《忆江南》，主题曲为《印象西湖雨》",
-        "良渚 第一个新石器世遗 → 官方口径为填补东亚新石器时代城市遗址空白"
-      ]
-    }
+  "金华": {
+   "file": "jinhua.json",
+   "entities": 387,
+   "facts": 1115,
+   "fact_records": 1115,
+   "types_covered": [
+    "cuisine",
+    "festival",
+    "intangible",
+    "legend",
+    "person",
+    "scenic"
+   ],
+   "entities_with_keywords_en": 40,
+   "entities_with_sources": 387,
+   "tiers": {
+    "B": 328,
+    "A": 9,
+    "C": 50
+   }
+  },
+  "丽水": {
+   "file": "lishui.json",
+   "entities": 570,
+   "facts": 1605,
+   "fact_records": 1605,
+   "types_covered": [
+    "cuisine",
+    "festival",
+    "intangible",
+    "legend",
+    "person",
+    "scenic"
+   ],
+   "entities_with_keywords_en": 40,
+   "entities_with_sources": 570,
+   "tiers": {
+    "B": 431,
+    "A": 15,
+    "C": 124
+   }
+  },
+  "宁波": {
+   "file": "ningbo.json",
+   "entities": 253,
+   "facts": 785,
+   "fact_records": 785,
+   "types_covered": [
+    "cuisine",
+    "festival",
+    "intangible",
+    "legend",
+    "person",
+    "scenic"
+   ],
+   "entities_with_keywords_en": 47,
+   "entities_with_sources": 253,
+   "tiers": {
+    "B": 195,
+    "C": 45,
+    "A": 13
+   }
+  },
+  "衢州": {
+   "file": "quzhou.json",
+   "entities": 274,
+   "facts": 742,
+   "fact_records": 742,
+   "types_covered": [
+    "cuisine",
+    "festival",
+    "intangible",
+    "legend",
+    "person",
+    "scenic"
+   ],
+   "entities_with_keywords_en": 24,
+   "entities_with_sources": 274,
+   "tiers": {
+    "A": 14,
+    "B": 189,
+    "C": 71
+   }
+  },
+  "绍兴": {
+   "file": "shaoxing.json",
+   "entities": 259,
+   "facts": 736,
+   "fact_records": 736,
+   "types_covered": [
+    "cuisine",
+    "festival",
+    "intangible",
+    "legend",
+    "person",
+    "scenic"
+   ],
+   "entities_with_keywords_en": 32,
+   "entities_with_sources": 259,
+   "tiers": {
+    "A": 16,
+    "B": 194,
+    "C": 49
+   }
+  },
+  "台州": {
+   "file": "taizhou.json",
+   "entities": 345,
+   "facts": 1003,
+   "fact_records": 1003,
+   "types_covered": [
+    "cuisine",
+    "festival",
+    "intangible",
+    "legend",
+    "person",
+    "scenic"
+   ],
+   "entities_with_keywords_en": 35,
+   "entities_with_sources": 345,
+   "tiers": {
+    "A": 11,
+    "B": 279,
+    "C": 55
+   }
+  },
+  "温州": {
+   "file": "wenzhou.json",
+   "entities": 343,
+   "facts": 1008,
+   "fact_records": 1008,
+   "types_covered": [
+    "cuisine",
+    "festival",
+    "intangible",
+    "legend",
+    "person",
+    "scenic"
+   ],
+   "entities_with_keywords_en": 42,
+   "entities_with_sources": 343,
+   "tiers": {
+    "A": 27,
+    "B": 252,
+    "C": 64
+   }
+  },
+  "舟山": {
+   "file": "zhoushan.json",
+   "entities": 102,
+   "facts": 305,
+   "fact_records": 305,
+   "types_covered": [
+    "cuisine",
+    "festival",
+    "intangible",
+    "legend",
+    "person",
+    "scenic"
+   ],
+   "entities_with_keywords_en": 16,
+   "entities_with_sources": 102,
+   "tiers": {
+    "A": 9,
+    "B": 76,
+    "C": 17
+   }
   }
+ },
+ "planned_cities": [],
+ "data_sources": [
+  {
+   "name": "中国非物质文化遗产网",
+   "url": "https://www.ihchina.cn",
+   "usage": "国家级非遗项目名录（按省份筛选），浙江列入国家级非遗 241 项，居全国第一",
+   "accessed": "2026-09"
+  },
+  {
+   "name": "浙江省文化和旅游厅",
+   "url": "https://ct.zj.gov.cn",
+   "usage": "A 级旅游景区名录、示范级文化和旅游 IP 名单（两批共 30 个）",
+   "accessed": "2026-09"
+  },
+  {
+   "name": "浙江省人民政府门户网站",
+   "url": "https://www.zj.gov.cn",
+   "usage": "浙江概况（非遗数量、文化标识等公开数据）",
+   "accessed": "2026-09"
+  },
+  {
+   "name": "UNESCO 世界遗产名录",
+   "url": "https://whc.unesco.org",
+   "usage": "西湖文化景观（2011）、大运河（2014）、良渚古城遗址（2019）列入年份与标准",
+   "accessed": "2026-09"
+  },
+  {
+   "name": "绍兴兰亭景区官网",
+   "url": "https://www.sxlanting.com/",
+   "usage": "兰亭得名、王羲之曲水流觞与《兰亭集序》、现存兰亭重建年代；仅摘短事实并保留链接",
+   "accessed": "2026-11-21"
+  },
+  {
+   "name": "绍兴鲁迅故里·沈园景区官网",
+   "url": "http://sxlxmuseum.com/",
+   "usage": "鲁迅故里 5A 级景区、沈园宋代园林与占地规模；仅摘短事实并保留链接",
+   "accessed": "2026-11-21"
+  },
+  {
+   "name": "绍兴大禹陵景区官网",
+   "url": "https://www.sxdayuling.com/",
+   "usage": "大禹陵组成与文物保护级别、大禹陵祭典国家级非遗与谷雨祭、会稽山得名；仅摘短事实并保留链接",
+   "accessed": "2026-11-21"
+  },
+  {
+   "name": "新华网、人民日报海外版、社科在线",
+   "url": "https://www.news.cn/",
+   "usage": "安昌古镇、仓桥直街、乌篷船制作技艺的权威报道；仅摘短事实并保留具体文章链接",
+   "accessed": "2026-11-21"
+  },
+  {
+   "name": "联合国粮农组织 GIAHS",
+   "url": "https://www.fao.org/giahs/around-the-world/detail/china-kuaijishan/zh",
+   "usage": "会稽山古香榧群 2013 年认定、古树树龄与农林复合系统价值；仅摘短事实并保留链接",
+   "accessed": "2026-11-21"
+  },
+  {
+   "name": "浙江省文化和旅游厅 A 级旅游景区名录（截至2024年底）",
+   "url": "https://ct.zj.gov.cn/art/2025/1/21/art_1229678763_5447295.html",
+   "usage": "5A/4A/3A/2A/1A 景区全量，814 条（xlsx 附件解析）",
+   "accessed": "2026-12-05"
+  },
+  {
+   "name": "住房和城乡建设部 中国传统村落名录（1-6 批）",
+   "url": "https://www.mohurd.gov.cn",
+   "usage": "浙江 661 个中国传统村落（doc/docx 附件解析）",
+   "accessed": "2026-12-05"
+  },
+  {
+   "name": "浙江省住房和城乡建设厅 省级传统村落名单（第一批）",
+   "url": "https://jst.zj.gov.cn",
+   "usage": "402 条省级传统村落（xls 附件解析）",
+   "accessed": "2026-12-05"
+  }
+ ],
+ "quality_rules": [
+  "facts 中每条应包含可查证的具体信息（年份、数字、正式名称），避免‘非常美丽’类主观描述",
+  "keywords_en 用于素材检索，须为 2-4 个英文词，包含地名以提高命中精度",
+  "imagery 描述可视画面，不写抽象概念",
+  "禁止编造未见于公开可靠来源的事实；存疑内容不得进入语料",
+  "每条 fact_record 的 evidence_quote 必须逐字出现在 source_url 页面（去空白后子串匹配）；退化为“实体名出现在来源中”的记录要写进 notes。",
+  "名录行派生的事实（等级、所在区县）允许共用同一行原文，但 fact_type 只能是 designation/geography。",
+  "keywords_en 必须是 2-4 个英文词并带地名，供素材检索；无英文条目的实体宁可留空，不要机翻。"
+ ],
+ "license_note": "本数据集由参赛团队基于上述公开来源整理，仅用于竞赛演示与教学用途。事实性内容版权归原始来源方所有，引用时保留来源标注。",
+ "scenario_tag_vocabulary": [
+  "亲子",
+  "人文",
+  "传说",
+  "伴手礼",
+  "养生",
+  "历史",
+  "历史名人",
+  "古建",
+  "夜景",
+  "夜游",
+  "宋韵",
+  "小吃",
+  "市井",
+  "徒步",
+  "摄影",
+  "早餐",
+  "春季节庆",
+  "杭帮菜",
+  "民俗",
+  "水上活动",
+  "演艺",
+  "爱国教育",
+  "爱情",
+  "甜品",
+  "登高",
+  "研学",
+  "祈福",
+  "秋日",
+  "经典必游",
+  "美食",
+  "老字号",
+  "考古",
+  "自然",
+  "自然奇观",
+  "艺术",
+  "茶文化",
+  "观潮",
+  "诗词",
+  "购物",
+  "赏花",
+  "近代史",
+  "避暑",
+  "雪景",
+  "非遗体验",
+  "书法",
+  "古镇",
+  "水乡",
+  "黄酒",
+  "戏曲",
+  "曲艺",
+  "农业遗产"
+ ],
+ "updated": "2026-11-22",
+ "quality_assurance": {
+  "entity_media_pilot": {
+   "checked_at": "2026-11-20",
+   "entities": [
+    "hz-xihu",
+    "hz-duanqiao",
+    "hz-leifengta",
+    "hz-lingyinsi",
+    "hz-longjing"
+   ],
+   "fact_records_added": 5,
+   "method": "3 条短事实绑定官方正文，2 条仅描述已经目视核实的照片；不覆盖既有 facts；图片来源与许可独立存素材库。",
+   "scope": "每实体 1 张实拍照片，4 个全景与 1 个茶汤细节；尚未覆盖每实体 2–3 类镜头、宁波非遗授权画面或动态实拍视频。",
+   "manifest": "docs/research/entity-assets-pilot.md"
+  },
+  "ningbo_pilot": {
+   "checked_at": "2026-11-20",
+   "source": "宁波市文化馆（宁波市非物质文化遗产保护中心）在线非遗名录与项目详情页",
+   "source_url": "https://www.ihningbo.cn/directory",
+   "entities": 9,
+   "facts": 9,
+   "license_status": "未发现明确允许商业再分发的独立开放数据许可；仅保留短目录事实，需确认授权后方可用于正式发布",
+   "method": "逐条记录项目正式名称、所属级别、批次、门类、地区；不复制详情页叙述文本；每条事实绑定官方目录详情页 URL。"
+  },
+  "shaoxing_pilot": {
+   "checked_at": "2026-11-21",
+   "entities": 10,
+   "facts": 29,
+   "sources": [
+    "https://www.sxlanting.com/",
+    "http://sxlxmuseum.com/",
+    "https://www.sxdayuling.com/",
+    "https://www.ihchina.cn/",
+    "https://www.news.cn/",
+    "http://paper.people.com.cn/",
+    "https://skzx.zjol.com.cn/",
+    "https://www.fao.org/giahs/"
+   ],
+   "method": "每条 facts 与 fact_records 一一对应；只摘短事实并保留来源 URL、发布机构、原文短引与核查日；不复制官网/媒体叙述全文。",
+   "license_status": "官方景区、非遗网、权威媒体与 FAO 页面均未发现开放数据再分发许可；全部标为 fact-only-pending-license-review，不能当作已获授权数据集发布。",
+   "media": "docs/research/shaoxing-entity-media-candidates.csv；9 个实体有 Wikimedia Commons 候选，莲花落未找到开放许可演出影像；CC BY-SA 候选仅限预览并需评估相同方式共享义务。",
+   "gaps": [
+    "兰亭未取得全景/曲水流觞开放许可图，仅有鹅池碑亭与御碑细节",
+    "大禹陵仅有 1930 年历史照片，不能当现状",
+    "仓桥直街仅有巷弄/街角建筑，缺少河街全景",
+    "香榧仅有炒制果实细节，缺少古树/林下环境",
+    "绍兴莲花落无开放许可演出影像",
+    "绍兴仅覆盖 10 个实体，尚未覆盖美食、节庆、人物等类型"
+   ]
+  },
+  "fact_check": {
+   "method": "对含年份/数字/绝对表述的 89 条高风险事实，逐条联网核查（权威来源：政府网站、UNESCO、中国非遗网、维基百科、主流媒体）",
+   "date": "2026-09-12",
+   "corrections": 21,
+   "notable_fixes": [
+    "白居易修白堤 → 白堤实为早已存在的白沙堤（《咬文嚼字》点名的常见差错），已改述",
+    "钱塘江观潮 国家级非遗 → 实为浙江省级非遗（2009）",
+    "王星记扇 2011 → 2008（第二批扩展）",
+    "越剧彩色片归属 上海越剧院 → 上海电影制片厂摄制、华东越剧实验剧团演出",
+    "于谦谥号 成化谥忠肃 → 弘治谥肃愍、万历改谥忠肃",
+    "印象西湖 主题曲《忆江南》 → 演出名称取自《忆江南》，主题曲为《印象西湖雨》",
+    "良渚 第一个新石器世遗 → 官方口径为填补东亚新石器时代城市遗址空白"
+   ]
+  }
+ }
 }
