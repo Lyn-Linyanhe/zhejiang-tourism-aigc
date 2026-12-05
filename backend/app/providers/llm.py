@@ -10,9 +10,15 @@ from typing import Any
 from .contract import TRANSITIONS
 
 
-from ..services.consistency import missing_visual_prompt_elements
-from ..services.copy_quality import format_hit_fields, hit_terms, scan_script
+from ..services.consistency import framing_spec, missing_visual_prompt_elements
+from ..services.copy_quality import (
+    format_banned_terms_summary,
+    format_hit_fields,
+    hit_terms,
+    scan_script,
+)
 from ..services.cost import provider_call, record_response
+from ..services.narration_quality import narration_issues
 from ..services import shot_candidates as candidate_service
 from ..services import shot_detail as detail_service
 
@@ -49,18 +55,13 @@ def _resolve_knowledge_context(context: dict[str, Any]) -> str:
 # 引擎内边距的时长标的，裁剪上线后沿用旧值会让成片尾部空出 2~8 秒。
 NARRATION_CHARS_PER_SECOND = 4.5
 
-# MiniMax Speech-2.8 实测（speed=1.0、裁掉首尾静音）约 5.1 字/秒，比 Edge 快
-# 约 15%。预算不按引擎调，MiniMax 会把 13–15 字读成 2.5 秒，5 秒镜头留一半
-# 空白，听感反而更"短"。按 5.0 留一点余量。
-MINIMAX_NARRATION_CHARS_PER_SECOND = 5.0
 
-
+# MiniMax / 豆包 / Qwen / MiMo 的实测语速不同，预算按引擎取；未知引擎
+# 退回 Edge 的 4.5。映射只在 tts.py 维护一份，避免两边漂移。
 def narration_chars_per_second(engine: str = "") -> float:
-    return (
-        MINIMAX_NARRATION_CHARS_PER_SECOND
-        if str(engine or "").strip().lower() in {"minimax", "minimax-tts"}
-        else NARRATION_CHARS_PER_SECOND
-    )
+    from .tts import ENGINE_NARRATION_CHARS_PER_SECOND
+
+    return ENGINE_NARRATION_CHARS_PER_SECOND.get(str(engine or "").strip().lower(), NARRATION_CHARS_PER_SECOND)
 
 # 字数兜底的改写轮数。一轮实测不总能落进区间，两轮封顶。
 NARRATION_REWRITE_ATTEMPTS = 2
@@ -85,9 +86,7 @@ STYLE_VOICE_DEFAULT = "白描为主，具体名词优先，短句优先；像去
 
 COPY_STYLE_RULES = (
     "文风硬规则（旁白是给人听的口播稿，AI 腔直接废稿）：\n"
-    "1. 禁止使用以下词与句式（评测逐条扫描，命中触发整段改写）："
-    "绝美、璀璨、邂逅、解锁、天花板、出片圣地、视觉盛宴、心灵之旅、诗与远方、沉浸式体验；"
-    "「让我们一起」「在这里，你可以」「不仅…更是…」「仿佛在诉说」「承载着…记忆」「一幅流动的水墨画」。\n"
+    f"1. 禁止使用以下词与句式（评测逐条扫描，命中触发整段改写）：{format_banned_terms_summary()}。\n"
     "2. 抽象套话必须换成具体名词：写得出材质、颜色、声音、动作、数字的细节。\n"
     "3. 每镜首句不超过 12 个字；每镜至少两个分句：先写画面里看得见的具体景物或动作，"
     "再补声音、材质、光线变化或人的反应。不要只交一句孤立的名词短语或写景短句。\n"
@@ -98,11 +97,20 @@ COPY_STYLE_RULES = (
 )
 
 FEWSHOT_EXAMPLES = (
-    "文风示例（照正例的水准写；反例是要避免的写法）：\n"
+    "文风与画面示例（照正例的水准写；反例是要避免的写法）：\n"
     "正例·诗意纪实（杭州西湖）：「晨雾还没散，断桥先醒了。石栏上昨夜的雨珠顺着青灰色石缝滑下去，"
     "桥面留着一道没扫到的雪线。」\n"
     "正例·城市漫游（绍兴黄酒）：「巷口酒旗先晃过来，酱香跟着人走。老师傅不开口，木耙在酒饭里翻三下，"
     "抬眼看你——意思是，急不得。」\n"
+    "正例·国风雅韵（宁波天一阁）：「推开黑漆竹丝门，墨香混着樟木味扑面。青瓦飞檐切开斜阳，"
+    "八万卷古籍在暗室里静立四百年。」\n"
+    "正例·青春活力（舟山海岛）：「五点半冲上东沙堤坝，风把卫衣帽子吹鼓。第一缕金光刚劈开海雾，"
+    "礁石滩上的蟹钳先反了光。」\n"
+    "正例·节庆热烈（嘉兴古镇）：「长街锣鼓刚敲三声，赤膊舞龙的汉子拐过石桥。红灯笼顺着水巷点成串，"
+    "糖画勺子在青石板旁转出甜香。」\n"
+    "正例·visual_prompt（110–180字五要素规范）：「杭州西湖断桥青灰花岗岩拱桥与石栏，桥面刻槽留有昨夜水痕；"
+    "清晨薄雾笼罩湖面，低角度柔光从东侧水面斜射，明暗过渡平缓；中景平视，桥拱置于画面下三分之二，上方留白；"
+    "冷灰蓝为主色调、点缀暖金晨光；薄雾贴湖水缓慢东流，柳枝轻拂水面泛起细碎涟漪。」\n"
     "反例（不要这样写）：「走进绍兴，仿佛走进了一幅水墨画卷。这里不仅有千年古城的厚重底蕴，"
     "更是黄酒文化的璀璨明珠。让我们一起来邂逅这场微醺之旅吧！」"
     "——问题：「仿佛走进」「不仅…更是…」「璀璨」「邂逅」「让我们」全是套话，通篇没有一个能拍进画面的具体细节。\n"
@@ -113,7 +121,15 @@ REFINE_SYSTEM_PROMPT = "你是浙江文旅短视频的摄影指导，只输出�
 
 
 def _refine_instruction(
-    shots: list[dict[str, Any]], style: str, subject_lock: str
+    shots: list[dict[str, Any]],
+    style: str,
+    subject_lock: str,
+    *,
+    knowledge_context: str = "",
+    city: str = "",
+    landmark: str = "",
+    theme: str = "",
+    output_resolution: str = "",
 ) -> str:
     payload = json.dumps(
         [
@@ -127,17 +143,35 @@ def _refine_instruction(
         ],
         ensure_ascii=False,
     )
+    place_line = "；".join(
+        part
+        for part in (
+            f"城市={city}" if city else "",
+            f"核心地标={landmark}" if landmark else "",
+            f"主题={theme}" if theme else "",
+        )
+    )
+    place_prefix = f"{place_line}。" if place_line else ""
+    framing = framing_spec({"output_resolution": output_resolution})
+    kb_block = (
+        f"\n参考资料（从中选取真实物象、材质、工艺与景观细节融入画面，禁止编造未覆盖事实）：\n{knowledge_context}\n"
+        if knowledge_context
+        else ""
+    )
     return (
         "把下面每个镜头的画面描述升级为可直接发给图像/视频生成模型的精确 prompt。\n"
-        f"全片叙事风格「{style or '未指定'}」。全片主体锁定：{subject_lock}"
+        f"{place_prefix}全片叙事风格「{style or '未指定'}」，画幅与构图「{framing['composition']}（{framing['ratio']}）」。"
+        f"全片主体锁定：{subject_lock}"
         "——每个镜头的主体必须与锁定一致，只改变机位、景别、动作、时段与光线。\n"
-        "每个 visual_prompt 必须包含五要素，缺一不可：\n"
+        "每个 visual_prompt 控制在 110–180 字连续中文描写（不要分点、不要标题），必须包含五要素，缺一不可：\n"
         "1) 主体：是什么 + 材质/外观/状态细节；\n"
         "2) 环境与光线：时段（晨/午/黄昏/夜）、天气、光源方向；\n"
-        "3) 构图与景别：远景/全景/中景/近景/特写、机位高度或角度、前后景关系；\n"
+        f"3) 构图与景别：体现{framing['composition']}，写清远景/全景/中景/近景/特写、机位高度或角度、前后景关系；\n"
         "4) 色彩：色温与主色（全片统一）；\n"
         "5) 画面内动态：画面里在动的东西（人物动作、水面、旗帜、树叶）；"
-        "只写画面内运动，不要写镜头运动。\n"
+        "只写画面内动态，不要把镜头推拉摇移写进正文；不要写文字、水印或字幕。\n"
+        f"6) 禁用 AI 腔虚词（{format_banned_terms_summary()}）与“美景/震撼/氛围感”等不可拍摄形容词。\n"
+        f"{kb_block}"
         "同时为每个镜头给出一组英文素材检索查询 search_queries："
         "1 条主查询 + 2 条备选，具体到「地名 + 景观/活动」，"
         "供图库（Pexels/Pixabay）检索使用，不要用单词泛词。\n"
@@ -242,10 +276,10 @@ class OpenAICompatibleLLMProvider(LLMProvider):
         budget = plan_narration_budget(
             duration, shot_count, narration_chars_per_second(context.get("voice_engine", ""))
         )
-        per_shot_seconds = budget["per_shot_seconds"]
-        per_shot_chars = budget["per_shot_chars"]
-        per_shot_floor = budget["per_shot_floor"]
-        total_chars = budget["total_chars"]
+        per_shot_chars = int(budget["per_shot_chars"])
+        per_shot_floor = int(budget["per_shot_floor"])
+        total_chars = int(budget["total_chars"])
+        fact_budget = 1 if duration <= 20 else 2
         custom_brief = str(context.get("custom_brief", "")).strip()
         subject_lock = str(context.get("subject_lock", "")).strip()
         if not subject_lock:
@@ -277,40 +311,22 @@ class OpenAICompatibleLLMProvider(LLMProvider):
         # 下限就是"每镜最低字数"相加，不再额外乘 0.85/0.9：floor 已经是
         # 可交付的底线，再按总预算打折会把"13–15 字写满 13 字"判成不合格。
         min_total = shot_count * per_shot_floor
-        total = self._narration_total(shots)
-        attempts = 0
-        # 实测一轮改写不一定能落进区间（29 字改成 42 字，仍偏低），所以给两轮。
-        # 文本模型一次调用远比让整条视频带着空档或断句交付便宜。
-        while attempts < NARRATION_REWRITE_ATTEMPTS and not min_total <= total <= total_chars:
-            messages.append(
-                {"role": "assistant", "content": json.dumps(result, ensure_ascii=False)}
-            )
-            messages.append(
-                {
-                    "role": "user",
-                    "content": (
-                        f"你上一版每镜旁白分别是 "
-                        f"{'、'.join(str(len(str(s.get('narration', '')))) for s in shots)} 字，"
-                        f"全片 {total} 字。"
-                        f"请把每镜 narration 改写成正好 {per_shot_chars} 字左右"
-                        f"（全片约 {total_chars} 字，不得少于 {min_total} 字，不得多于 {total_chars} 字）。"
-                        "保留同样的分镜结构、主体锁定、画面描述和事实依据；"
-                        "每镜多写一个具体的景物、动作或可核实的细节来补足字数，"
-                        "每镜至少两个短分句（景物 + 声音/动作/人的反应），但总字数必须落在区间内；"
-                        "超了先删形容词，不要用重复句、空话或感叹词凑数。"
-                        "subtitle 与改写后的 narration 逐字对应。重新输出完整 JSON。"
-                    ),
-                }
-            )
-            result, shots = self._generate_validated(messages, shot_count)
-            total = self._narration_total(shots)
-            attempts += 1
+        result, shots, total, attempts = self._fit_narration_budget(
+            messages,
+            result,
+            shots,
+            shot_count=shot_count,
+            min_total=min_total,
+            total_chars=total_chars,
+            per_shot_chars=per_shot_chars,
+            max_attempts=NARRATION_REWRITE_ATTEMPTS,
+        )
 
-        # AI 腔词表扫描：命中触发一轮整体改写（见 COPY_REWRITE_ATTEMPTS 注释）。
-        # 改写后仍命中不再追加轮次，剩余命中如实写进 event，供评测与人工复核。
+        # AI 腔词表与事实密度扫描：命中触发一轮整体改写；改写后若把字数带偏，再兜底校正一次。
         copy_scan = scan_script(result)
+        fact_problems = narration_issues(shots, max_facts=fact_budget)
         copy_attempts = 0
-        while copy_attempts < COPY_REWRITE_ATTEMPTS and not copy_scan["ok"]:
+        while copy_attempts < COPY_REWRITE_ATTEMPTS and (not copy_scan["ok"] or fact_problems):
             messages.append(
                 {"role": "assistant", "content": json.dumps(result, ensure_ascii=False)}
             )
@@ -319,15 +335,34 @@ class OpenAICompatibleLLMProvider(LLMProvider):
                     "role": "user",
                     "content": self._copy_rewrite_instruction(
                         copy_scan["hits"],
+                        fact_issues=fact_problems,
                         per_shot_floor=per_shot_floor,
                         per_shot_chars=per_shot_chars,
                         total_chars=total_chars,
+                        fact_budget=fact_budget,
                     ),
                 }
             )
             result, shots = self._generate_validated(messages, shot_count)
             copy_scan = scan_script(result)
+            fact_problems = narration_issues(shots, max_facts=fact_budget)
             copy_attempts += 1
+
+        if copy_attempts > 0 and not (min_total <= self._narration_total(shots) <= total_chars):
+            post_attempts = max(1, NARRATION_REWRITE_ATTEMPTS - attempts)
+            result, shots, total, extra_attempts = self._fit_narration_budget(
+                messages,
+                result,
+                shots,
+                shot_count=shot_count,
+                min_total=min_total,
+                total_chars=total_chars,
+                per_shot_chars=per_shot_chars,
+                max_attempts=post_attempts,
+            )
+            attempts += extra_attempts
+            copy_scan = scan_script(result)
+            fact_problems = narration_issues(shots, max_facts=fact_budget)
 
         return LLMResult(
             data=result,
@@ -352,8 +387,88 @@ class OpenAICompatibleLLMProvider(LLMProvider):
                     "terms": hit_terms(copy_scan["hits"]),
                     "rewrite_attempts": copy_attempts,
                 },
+                "narration_issues": {
+                    "ok": not fact_problems,
+                    "issue_count": sum(len(items) for items in fact_problems.values()),
+                    "shots": list(fact_problems),
+                },
             },
         )
+
+    def _fit_narration_budget(
+        self,
+        messages: list[dict[str, str]],
+        result: dict[str, Any],
+        shots: list[dict[str, Any]],
+        *,
+        shot_count: int,
+        min_total: int,
+        total_chars: int,
+        per_shot_chars: int,
+        max_attempts: int,
+    ) -> tuple[dict[str, Any], list[dict[str, Any]], int, int]:
+        total = self._narration_total(shots)
+        attempts = 0
+        while attempts < max_attempts and not (min_total <= total <= total_chars):
+            messages.append(
+                {"role": "assistant", "content": json.dumps(result, ensure_ascii=False)}
+            )
+            messages.append(
+                {
+                    "role": "user",
+                    "content": (
+                        f"你上一版每镜旁白分别是 "
+                        f"{'、'.join(str(len(str(s.get('narration', '')))) for s in shots)} 字，"
+                        f"全片 {total} 字。"
+                        f"请把每镜 narration 改写成正好 {per_shot_chars} 字左右"
+                        f"（全片约 {total_chars} 字，不得少于 {min_total} 字，不得多于 {total_chars} 字）。"
+                        "保留同样的分镜结构、主体锁定、画面描述和事实依据；"
+                        "每镜多写一个具体的景物、动作或可核实的细节来补足字数，"
+                        "每镜至少两个短分句（景物 + 声音/动作/人的反应），但总字数必须落在区间内；"
+                        "超了先删形容词，不要用重复句、空话或感叹词凑数。"
+                        "subtitle 与改写后的 narration 逐字对应。重新输出完整 JSON。"
+                    ),
+                }
+            )
+            result, shots = self._generate_validated(messages, shot_count)
+            total = self._narration_total(shots)
+            attempts += 1
+        return result, shots, total, attempts
+
+    @staticmethod
+    def _format_creative_brief(prompt: str, context: dict[str, Any]) -> str:
+        """提炼与创作强相关的需求字段，过滤配音/音轨等内部技术开关噪声。"""
+        merged: dict[str, Any] = {}
+        extra_text = ""
+        raw = str(prompt or "").strip()
+        if raw:
+            try:
+                parsed = json.loads(raw)
+                if isinstance(parsed, dict):
+                    merged.update(parsed)
+                else:
+                    extra_text = raw
+            except (json.JSONDecodeError, TypeError, ValueError):
+                extra_text = raw
+        merged.update({k: v for k, v in context.items() if v not in (None, "")})
+        labels = (
+            ("city", "城市"),
+            ("landmark", "核心地标"),
+            ("theme", "主题"),
+            ("culture", "文化线索"),
+            ("festival", "节庆"),
+            ("audience", "受众"),
+            ("style", "叙事风格"),
+            ("output_resolution", "成片规格"),
+        )
+        parts = [
+            f"{label}={merged[key]}"
+            for key, label in labels
+            if str(merged.get(key) or "").strip()
+        ]
+        if extra_text:
+            parts.append(f"补充需求={extra_text}")
+        return "；".join(parts) or "浙江文旅短片"
 
     @staticmethod
     def _build_instruction(
@@ -372,9 +487,12 @@ class OpenAICompatibleLLMProvider(LLMProvider):
         per_shot_chars = budget["per_shot_chars"]
         per_shot_floor = budget["per_shot_floor"]
         total_chars = budget["total_chars"]
+        chars_per_second = budget["chars_per_second"]
         fact_budget = 1 if duration <= 20 else 2
         style = str(context.get("style", "")).strip()
         style_voice = STYLE_VOICES.get(style, STYLE_VOICE_DEFAULT)
+        framing = framing_spec(context)
+        creative_brief = OpenAICompatibleLLMProvider._format_creative_brief(prompt, context)
         schema = (
             '{"title":"string","summary":"string","cta":"string",'
             '"tags":["string"],"narration":"string",'
@@ -388,44 +506,51 @@ class OpenAICompatibleLLMProvider(LLMProvider):
             if not knowledge_context
             else "实时价格、活动日期、交通班次、荣誉等资料未覆盖的信息不得编造。"
         )
-        return (
-            "你是浙江文旅竖屏短视频总编导。请根据用户输入生成可直接用于视频制作的 JSON。"
-            f"本次叙事风格是「{style or '未指定'}」，旁白语气要求：{style_voice}\n"
-            f"{COPY_STYLE_RULES}"
-            "画面描述必须用到知识库条目里的「画面提示」短语或具体物象；"
-            "旁白要具体、可拍，但不要求每镜引用事实。"
-            f"全片事实最多 {fact_budget} 条，放在最需要解释画面的位置；"
-            "不要把旁白写成百科词条，也不要用年份、荣誉称号或“列入…”给每镜收尾。"
-            "资料块为空时，从用户输入的城市、地标、主题里取具体细节。\n"
-            f"必须生成 {shot_count} 个镜头，镜头时长总和必须等于 {duration} 秒。"
-            f"每镜约 {per_shot_seconds:.1f} 秒，中文配音约每秒 {budget['chars_per_second']:.1f} 字，"
-            f"该镜的 narration 应写满 {per_shot_floor}~{per_shot_chars} 个汉字——"
-            f"这是目标区间，不是上限。"
-            "每镜至少两个短分句：第一句落在具体景物或动作上，第二句补声音、材质、光线变化"
-            "或人的反应；但总字数必须守住上面的区间——超了先删形容词和修饰，不要加第三个分句，"
-            "也不要只写一句孤立的写景短句。"
-            f"全片旁白合计不得超过 {total_chars} 个汉字，这是硬约束："
-            f"配音时长 = 总字数 ÷ {NARRATION_CHARS_PER_SECOND} + 镜头间的停顿，超过用户选的 {duration} 秒，"
-            "最后一句的结尾就会被裁掉。镜头多或少都要先把总字数守住。"
-            "旁白太短会在成片里留下没有解说、只有静止画面的空档，太长则结尾被裁掉。"
-            "按目标字数写满，不要靠重复句或空话凑数。"
-            "subtitle 是烧进画面给观众看的字幕，必须与同一镜 narration 逐字对应"
-            f"（可用空格代替逗号、去掉句末标点），长度不超过 {per_shot_chars} 字；"
-            "不要另起一个短标题，观众读到的字必须和听到的话一致。"
-            "每个镜头必须有具体可视化画面、旁白和字幕，不能使用空字符串、占位符或泛泛的“风景”。"
-            f"全片必须锁定同一主体：{subject_lock}。"
-            "每个 visual_prompt 都要明确写出这个主体如何出现，并只改变机位、景别、动作、时间和光线；"
-            "不得在不同镜头重新设计主体，也不要用风格形容词代替主体描述。"
-            "visual_prompt 的推荐结构是：主体及其固定外观 + 本镜场景/动作 + 景别与机位 + 光线；"
-            "不要写抽象空话，不要指定文字、水印或画面内字幕。"
-            f"{fallback_rule}"
-            f"{knowledge_context}"
-            + FEWSHOT_EXAMPLES
-            + "只输出 JSON，不要 Markdown，不要解释。JSON 结构必须符合："
-            f"{schema}"
-            f"用户补充要求：{custom_brief or '无'}。"
-            f"用户输入：{prompt}"
-        )
+        sections = [
+            (
+                f"你是浙江文旅{framing['orientation']}（{framing['ratio']}）短视频总编导。请根据用户输入生成可直接用于视频制作的 JSON。\n"
+                f"本次叙事风格是「{style or '未指定'}」，旁白语气要求：{style_voice}\n"
+                f"{COPY_STYLE_RULES}"
+            ),
+            (
+                "画面描述必须用到知识库条目里的「画面提示」短语或具体物象；"
+                "旁白要具体、可拍，但不要求每镜引用事实。\n"
+                f"全片事实最多 {fact_budget} 条，放在最需要解释画面的位置；"
+                "不要把旁白写成百科词条，也不要用年份、荣誉称号或“列入…”给每镜收尾。"
+                "资料块为空时，从用户输入的城市、地标、主题里取具体细节。\n"
+                f"必须生成 {shot_count} 个镜头，镜头时长总和必须等于 {duration} 秒。"
+                f"每镜约 {per_shot_seconds:.1f} 秒，中文配音按每秒 {chars_per_second:.1f} 字计算，"
+                f"该镜的 narration 应写满 {per_shot_floor}~{per_shot_chars} 个汉字（目标区间，不是上限）。\n"
+                "每镜至少两个短分句：第一句落在具体景物或动作上，第二句补声音、材质、光线变化"
+                "或人的反应；但总字数必须守住上面的区间——超了先删形容词和修饰，不要加第三个分句，"
+                "也不要只写一句孤立的写景短句。\n"
+                f"全片旁白合计不得超过 {total_chars} 个汉字，这是硬约束："
+                f"配音时长 ≈ 总字数 ÷ {chars_per_second:.1f} + 镜头间的停顿，超过用户选的 {duration} 秒，"
+                "最后一句的结尾就会被裁掉。按目标字数写满，不要靠重复句或空话凑数。\n"
+                "subtitle 是烧进画面给观众看的字幕，必须与同一镜 narration 逐字对应"
+                f"（可用空格代替逗号、去掉句末标点），长度不超过 {per_shot_chars} 字；"
+                "不要另起一个短标题，观众读到的字必须和听到的话一致。"
+            ),
+            (
+                "每个镜头必须有具体可视化画面、旁白和字幕，不能使用空字符串、占位符或泛泛的“风景”。\n"
+                f"全片必须锁定同一主体：{subject_lock}。\n"
+                "每个 visual_prompt 都要明确写出这个主体如何出现，并只改变机位、景别、动作、时间和光线；"
+                "不得在不同镜头重新设计主体，也不要用风格形容词代替主体描述。\n"
+                f"visual_prompt 建议控制在 110–180 字连续中文描写，体现{framing['composition']}，"
+                "按 主体及其固定外观 + 环境与光线 + 构图与景别 + 色彩 + 画面内动态 组织；"
+                "不要写镜头推拉摇移，不要写抽象空话，不要指定文字、水印或画面内字幕。\n"
+                f"{fallback_rule}"
+            ),
+            knowledge_context.strip() if knowledge_context.strip() else "",
+            FEWSHOT_EXAMPLES.strip(),
+            (
+                "只输出 JSON，不要 Markdown，不要解释。JSON 结构必须符合：\n"
+                f"{schema}\n"
+                f"创作需求：{creative_brief}。\n"
+                f"用户补充要求：{custom_brief or '无'}。"
+            ),
+        ]
+        return "\n\n".join(part for part in sections if part)
 
     @staticmethod
     def _copy_rewrite_instruction(
@@ -434,19 +559,30 @@ class OpenAICompatibleLLMProvider(LLMProvider):
         per_shot_floor: int,
         per_shot_chars: int,
         total_chars: int,
+        fact_issues: dict[str, list[str]] | None = None,
+        fact_budget: int = 2,
     ) -> str:
-        terms = "、".join(hit_terms(hits))
-        fields = format_hit_fields(hits)
+        problems: list[str] = []
+        if hits:
+            terms = "、".join(hit_terms(hits))
+            fields = format_hit_fields(hits)
+            problems.append(f"命中了 AI 腔词表：{terms}（{fields}）")
+        if fact_issues:
+            summary = "；".join(
+                f"{sid}：{'、'.join(items)}" for sid, items in fact_issues.items()
+            )
+            problems.append(f"旁白事实密度或跨镜重复问题：{summary}")
         return (
-            f"你上一版文案命中了 AI 腔词表：{terms}（{fields}）。"
+            f"你上一版文案存在以下问题：{'；'.join(problems)}。"
             "请整体改写 narration 与 subtitle："
-            "1) 全部去掉命中的词与句式，也不要换成同义套话；"
+            "1) 全部去掉命中的 AI 腔词与句式，也不要换成同义套话；"
             "2) 抽象形容词换成具体名词——景物、动作、声音、材质、数字；"
-            f"3) 每镜字数保持在 {per_shot_floor}~{per_shot_chars} 字，全片不超过 {total_chars} 字；"
+            f"3) 每镜字数保持在 {per_shot_floor}~{per_shot_chars} 字，全片不超过 {total_chars} 字"
+            f"（且每镜不少于 {per_shot_floor} 字）；"
             "每镜至少两个分句，先写具体景物或动作，再补声音、材质或人的反应；"
             "4) subtitle 与改写后的 narration 逐字对应；"
             "5) 保留分镜结构、主体锁定、visual_prompt 与事实依据；"
-            "6) 不要把事实逐镜罗列，全片事实最多 1–2 条。重新输出完整 JSON。"
+            f"6) 不要把事实逐镜罗列或跨镜重复，全片事实最多 {fact_budget} 条。重新输出完整 JSON。"
         )
 
     # 五要素校验的打回轮数。与词表改写同一哲学：一轮收敛不了就如实报告，
@@ -469,20 +605,42 @@ class OpenAICompatibleLLMProvider(LLMProvider):
             place = f"{context.get('city', '')}{context.get('landmark', '')}".strip()
             subject_lock = f"{place or '核心景点'}的可辨识主体、轮廓、材质和标志性细节"
         style = str(context.get("style", "")).strip()
+        knowledge_context = _resolve_knowledge_context(context)
         messages = [
             {"role": "system", "content": REFINE_SYSTEM_PROMPT},
-            {"role": "user", "content": _refine_instruction(shots, style, subject_lock)},
+            {
+                "role": "user",
+                "content": _refine_instruction(
+                    shots,
+                    style,
+                    subject_lock,
+                    knowledge_context=knowledge_context,
+                    city=str(context.get("city") or "").strip(),
+                    landmark=str(context.get("landmark") or "").strip(),
+                    theme=str(context.get("theme") or "").strip(),
+                    output_resolution=str(context.get("output_resolution") or "").strip(),
+                ),
+            },
         ]
         result = self._chat(messages)
         refined = self._validated_refined(result, shots)
         missing_map = self._missing_elements(refined)
+        ai_map = self._refine_ai_hits(refined)
         attempts = 0
-        while attempts < self.REFINE_ELEMENT_REWRITE_ATTEMPTS and any(missing_map.values()):
-            report = "；".join(
-                f"{shot_id} 缺：{'、'.join(missing)}"
-                for shot_id, missing in missing_map.items()
-                if missing
-            )
+        while attempts < self.REFINE_ELEMENT_REWRITE_ATTEMPTS and (
+            any(missing_map.values()) or any(ai_map.values())
+        ):
+            issues_by_shot: list[str] = []
+            for item in refined:
+                shot_id = str(item.get("id", ""))
+                parts: list[str] = []
+                if missing_map.get(shot_id):
+                    parts.append("缺：" + "、".join(missing_map[shot_id]))
+                if ai_map.get(shot_id):
+                    parts.append("含 AI 腔禁词：" + "、".join(ai_map[shot_id]))
+                if parts:
+                    issues_by_shot.append(f"{shot_id}（{'；'.join(parts)}）")
+            report = "；".join(issues_by_shot)
             messages.append(
                 {"role": "assistant", "content": json.dumps(result, ensure_ascii=False)}
             )
@@ -490,27 +648,40 @@ class OpenAICompatibleLLMProvider(LLMProvider):
                 {
                     "role": "user",
                     "content": (
-                        f"以下镜头的 visual_prompt 五要素不完整：{report}。"
-                        "请补全缺失要素后重新输出完整 JSON；已合格的镜头原样保留。"
+                        f"以下镜头的 visual_prompt 未达标：{report}。"
+                        "请补全缺失要素并去掉 AI 腔禁词后重新输出完整 JSON（110–180 字）；已合格的镜头原样保留。"
                     ),
                 }
             )
             result = self._chat(messages)
             refined = self._validated_refined(result, shots)
             missing_map = self._missing_elements(refined)
+            ai_map = self._refine_ai_hits(refined)
             attempts += 1
         total = len(refined)
         passed = sum(1 for missing in missing_map.values() if not missing)
         event = {
             "type": "prompt_refine",
-            "ok": passed == total,
+            "ok": passed == total and not any(ai_map.values()),
             "refined": total,
             "five_element_pass": passed,
             "five_element_total": total,
             "five_element_pass_rate": round(passed / total, 4) if total else 0.0,
             "element_rewrite_attempts": attempts,
+            "ai_tone_hits": {k: v for k, v in ai_map.items() if v},
         }
         return {"refined": refined, "event": event}
+
+    @staticmethod
+    def _refine_ai_hits(refined: list[dict[str, Any]]) -> dict[str, list[str]]:
+        from ..services.copy_quality import scan_text
+
+        return {
+            str(item.get("id", "")): sorted(
+                {hit["term"] for hit in scan_text(item.get("visual_prompt", ""))}
+            )
+            for item in refined
+        }
 
     @staticmethod
     def _missing_elements(refined: list[dict[str, Any]]) -> dict[str, list[str]]:
@@ -579,6 +750,7 @@ class OpenAICompatibleLLMProvider(LLMProvider):
             knowledge_context=knowledge_context,
             total=total,
             roles=roles,
+            output_resolution=_field("output_resolution"),
         )
         messages = [
             {"role": "system", "content": "你是严谨的浙江文旅分镜策划，只输出合法 JSON。"},

@@ -196,7 +196,7 @@ class Orchestrator:
             self.update(task, event={"type": "error", "message": str(exc)})
         return task
 
-    # —— 候选池流程（explore 模式：10 选 4 → 逐镜详述 → 生成）——
+    # —— 候选池流程（explore 模式：候选自由选择 → 逐镜详述 → 生成）——
     def create_candidates(self, task_input: TaskInput) -> Task:
         """生成 10 个候选方向，等用户选择。不消耗素材与渲染。"""
         task = Task(
@@ -293,17 +293,24 @@ class Orchestrator:
             )
         except ValueError as exc:
             raise ValueError(str(exc)) from exc
+        knowledge = task.audio.get("knowledge") if isinstance(task.audio, dict) else {}
+        knowledge = knowledge if isinstance(knowledge, dict) else {}
         style_ctx = {
             "task_id": task.id,
             "city": task.input.city,
             "landmark": task.input.landmark,
             "theme": task.input.theme,
+            "culture": task.input.culture,
             "style": task.input.style,
-            "color": "#2d6c63",
-            "accent": "#d6ad60",
+            "color": knowledge.get("color", "#2d6c63"),
+            "accent": knowledge.get("accent", "#d6ad60"),
             "subject_lock": task.input.subject_lock,
             "subject_reference_path": task.input.subject_reference_path,
             "subject_lock_required": bool(task.input.subject_lock),
+            "output_resolution": task.input.output_resolution,
+            **consistency.output_spec(
+                task.input.output_resolution, fallback_size=self.settings.image_size
+            ),
         }
         outcome = self._call_llm_method(
             task,
@@ -922,6 +929,8 @@ class Orchestrator:
             ]
             shot.search_queries = queries[:3]
             applied += 1
+        if applied:
+            self._refresh_storyboard(task)
         event = dict(outcome.get("event") or {})
         event.update({"status": "completed", "applied": applied, "prompt_pairs": pairs})
         self.update(
@@ -1357,7 +1366,8 @@ class Orchestrator:
                 plan = self._plan_shot(task, shot)
                 payload = dict(plan["payload"])
                 payload["visual_prompt"] = (
-                    f"{shot.visual_prompt}\n\n{semantic_qa.regeneration_clause(verdict)}"
+                    f"{shot.visual_prompt}\n\n"
+                    f"{semantic_qa.regeneration_clause(verdict, min_subject_score=min_score)}"
                 )
                 payload["seed_override"] = int(shot.asset_seed or 0) + 7919 * attempt
                 payload["selection_key"] = ""
@@ -1494,13 +1504,18 @@ class Orchestrator:
                     hashes.append(hashlib.file_digest(stream, "sha256").hexdigest())
             else:
                 hashes.append("")
+        modality = (
+            "i2v"
+            if source in FRAME_REQUIRED_PROVIDERS
+            else ("t2v" if source == "ai-t2v" else ("image" if source in {"ai-image", "cloud-t2i"} else "video"))
+        )
         selection = {
             "source": candidates, "city": task.input.city, "landmark": task.input.landmark,
             "style": task.input.style, "size": task.input.output_resolution,
             "image": [self.settings.image_base_url, self.settings.image_model, self.settings.image_size],
             "video": [self.settings.video_base_url, self.settings.video_model, self.settings.video_resolution],
             "entity": payload.get("entity_id"), "shot_tag": payload.get("shot_tag"),
-            "prompt": consistency.compose_prompt(shot.visual_prompt, context, shot=payload, index=shot.order),
+            "prompt": consistency.compose_prompt(shot.visual_prompt, context, shot=payload, index=shot.order, modality=modality),
             "negative": consistency.negative_prompt(context), "anchor": shot.intent_anchors,
             "avoid": shot.must_avoid, "subject_reference": hashes, "title": shot.title,
             "query": payload.get("search_query"), "duration": round(shot.duration_sec, 3),
@@ -2158,20 +2173,7 @@ class Orchestrator:
         而生成时 provider 用的是新描述——审核的和发出去的不是同一段。
         这里用与生成完全相同的 compose_prompt 重算，保证预览跟请求一致。
         """
-        knowledge = task.audio.get("knowledge") if isinstance(task.audio, dict) else {}
-        knowledge = knowledge if isinstance(knowledge, dict) else {}
-        style_ctx = {
-            "task_id": task.id,
-            "city": task.input.city,
-            "landmark": task.input.landmark,
-            "theme": task.input.theme,
-            "style": task.input.style,
-            "color": knowledge.get("color", "#2d6c63"),
-            "accent": knowledge.get("accent", "#d6ad60"),
-            "subject_lock": task.input.subject_lock,
-            "subject_reference_path": task.input.subject_reference_path,
-            "subject_lock_required": bool(task.input.subject_lock),
-        }
+        style_ctx = self._asset_style(task)
         composed = detail_service.build_composed_prompts([vars(shot)], style_ctx)
         shot.composed_prompt = composed.get(shot.id, shot.composed_prompt)
 

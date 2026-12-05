@@ -53,6 +53,14 @@ class ReferenceImageTests(unittest.TestCase):
         b = ri.find_reference(city="绍兴", spot="兰亭", shot_tag="landmark", seed="shot_1")
         self.assertEqual(a, b, "同一镜重跑必须挑到同一张参考，否则不可复现")
 
+    def test_seed_does_not_depend_on_python_hash(self):
+        from unittest.mock import patch
+
+        with patch("builtins.hash", side_effect=AssertionError("must not call built-in hash()")):
+            a = ri.find_reference(city="杭州", spot="西湖", shot_tag="season", seed="shot_1")
+            b = ri.find_reference(city="杭州", spot="西湖", shot_tag="season", seed="shot_1")
+        self.assertEqual(a, b)
+
     @unittest.skipUnless(_has_images(), NO_IMAGES)
     def test_different_seeds_spread(self):
         """不同镜头应挑到不同参考图，避免整片雷同。"""

@@ -24,10 +24,11 @@ SHOT_COUNT = 6
 SEED_MODULUS = 2_147_483_647
 
 # 缺省前缀只描述可复用的摄影基线，不强行把每一种选题都压成水墨风。
-DEFAULT_STYLE_PREFIX = (
+DEFAULT_STYLE_BASE = (
     "浙江地域文旅纪实短片，统一的自然光与环境色，真实材质与比例，"
-    "克制电影级调色，竖屏构图，单镜画面稳定"
+    "克制电影级调色，单镜画面稳定"
 )
+DEFAULT_STYLE_PREFIX = f"{DEFAULT_STYLE_BASE}，竖屏构图"
 
 DEFAULT_NEGATIVE_PROMPT = (
     "文字，水印，logo，边框，畸形手指，多余肢体，"
@@ -37,7 +38,7 @@ DEFAULT_NEGATIVE_PROMPT = (
 )
 
 SUBJECT_LOCK_VERSION = "subject-lock-v1"
-PROMPT_VERSION = "zj-tourism-prompt-v2"
+PROMPT_VERSION = "zj-tourism-prompt-v3"
 
 # 对应 P4 的 eq=saturation:contrast:brightness。数值克制，避免六镜之间色调跳。
 DEFAULT_GRADE = {
@@ -70,6 +71,34 @@ def output_spec(resolution: str, fallback_size: str = "") -> dict[str, str]:
     if spec:
         return dict(spec)
     return {"size": fallback_size} if fallback_size else {}
+
+
+def framing_spec(style_ctx: dict[str, Any] | None = None) -> dict[str, str]:
+    """根据分辨率或画幅比解析构图提示口径，避免横屏/方屏仍被写死成竖屏。"""
+    ctx = style_ctx or {}
+    ratio = str(ctx.get("ratio") or "").strip().lower()
+    res = str(ctx.get("output_resolution") or ctx.get("resolution") or "").strip().lower()
+    size = str(ctx.get("size") or "").strip().lower()
+    if ratio == "16:9" or res == "1920x1080" or size == "2560x1440":
+        return {
+            "ratio": "16:9",
+            "orientation": "横屏",
+            "composition": "16:9 横屏宽幅构图",
+            "frame": "单张横屏纪实定格画面",
+        }
+    if ratio == "1:1" or res == "1080x1080" or size == "2048x2048":
+        return {
+            "ratio": "1:1",
+            "orientation": "方屏",
+            "composition": "1:1 方形均衡构图",
+            "frame": "单张方形纪实定格画面",
+        }
+    return {
+        "ratio": "9:16",
+        "orientation": "竖屏",
+        "composition": "竖屏构图",
+        "frame": "单张竖屏纪实定格画面",
+    }
 
 
 def task_seed_base(task_id: str, style_ctx: dict[str, Any] | None = None) -> int:
@@ -129,7 +158,8 @@ def style_prefix(style_ctx: dict[str, Any] | None = None) -> str:
     accent = str(style_ctx.get("accent") or "").strip()
     if color or accent:
         parts.append(f"主色{color or '未指定'}，点缀{accent or '未指定'}")
-    parts.append(DEFAULT_STYLE_PREFIX)
+    framing = framing_spec(style_ctx)
+    parts.append(f"{DEFAULT_STYLE_BASE}，{framing['composition']}")
     return "，".join(parts)
 
 
@@ -233,8 +263,7 @@ def subject_prompt(style_ctx: dict[str, Any] | None = None, compact: bool = Fals
         # 结构化详述已经写清主体材质与痕迹，这里只保留身份锚点。
         # 完整版（约 110 字）会把 220–340 字的组合上限挤爆。
         return (
-            f"主体锁定[{lock['id']}]：{lock['descriptor']}{ref}；"
-            "全片同一主体，不得替换或变形"
+            f"主体锁定[{lock['id']}]：{lock['descriptor']}{ref}；保持外观一致"
         )
     return (
         f"全片主体锁定[{lock['id']}]：{lock['descriptor']}{ref}。"
@@ -243,7 +272,38 @@ def subject_prompt(style_ctx: dict[str, Any] | None = None, compact: bool = Fals
     )
 
 
-def shot_constraints(shot: dict[str, Any] | None = None) -> str:
+def _i2v_motion_hint(shot: dict[str, Any] | None = None) -> str:
+    shot = shot or {}
+    hints: list[str] = []
+    spec = shot.get("prompt_spec") if isinstance(shot.get("prompt_spec"), dict) else {}
+    motion = spec.get("motion") if isinstance(spec.get("motion"), dict) else {}
+    camera = str(motion.get("camera") or "").strip()
+    if camera and camera != "静止":
+        hints.append(f"运镜{camera}")
+    elif str(shot.get("motion") or "").strip().lower() in {"push", "pull", "gentle"}:
+        hints.append(
+            {
+                "push": "镜头缓慢推近",
+                "pull": "镜头缓慢拉远",
+                "gentle": "镜头轻微平稳移动",
+            }[str(shot.get("motion")).strip().lower()]
+        )
+    in_frame = [str(item).strip() for item in (motion.get("in_frame") or []) if str(item).strip()]
+    if in_frame:
+        hints.append("、".join(in_frame[:3]))
+    continuity = spec.get("continuity") if isinstance(spec.get("continuity"), dict) else {}
+    relation = str(continuity.get("relation_to_prev") or "").strip()
+    if relation:
+        hints.append(relation)
+    return "；".join(hints)
+
+
+def shot_constraints(
+    shot: dict[str, Any] | None = None,
+    *,
+    modality: str = "video",
+    style_ctx: dict[str, Any] | None = None,
+) -> str:
     shot = shot or {}
     motion = str(shot.get("motion") or "auto").strip().lower()
     motion_text = {
@@ -251,9 +311,21 @@ def shot_constraints(shot: dict[str, Any] | None = None) -> str:
         "pull": "缓慢拉远，运动连续",
         "gentle": "轻微稳定运动，不晃镜",
     }.get(motion, "机位运动克制且连续")
+    mode = str(modality or "video").strip().lower()
+    framing = framing_spec(style_ctx)
+    if mode == "image":
+        return (
+            f"生成约束：{framing['frame']}，主体轮廓、结构与材质比例准确自然；"
+            "无文字与水印"
+        )
+    if mode == "i2v":
+        return (
+            f"生成约束：以首帧画面为视觉基准，严格保持主体外观、材质与构图比例延续首帧，"
+            f"重点执行{motion_text}与画面内自然动态；不切镜、不叠化、不突变风格"
+        )
     return (
-        f"生成约束：单镜连续画面，{motion_text}；主体比例、朝向和标志性细节跨帧稳定；"
-        "不切镜、不叠化、不新增无依据的主要人物或地标；不做风格突变"
+        f"生成约束：单镜连续画面，{motion_text}；"
+        "主体与结构跨帧稳定，不切镜、不叠化、不突变风格"
     )
 
 
@@ -262,44 +334,110 @@ def compose_prompt(
     style_ctx: dict[str, Any] | None = None,
     shot: dict[str, Any] | None = None,
     index: int = 1,
+    *,
+    modality: str = "video",
 ) -> str:
     """组装可验收的分层 prompt：风格 → 主体锁定 → 本镜内容 → 生成约束。
 
-    结构化详述（shot.prompt_spec 存在）改用紧凑版：正文已写清主体材质、光线、
-    构图与色彩，再叠一整段通用风格前缀和完整主体锁定会把有效信息稀释掉，
-    长度也会超预算（实测完整版组合后 321 字）。
+    - 结构化详述（shot.prompt_spec 存在）或已精修的完整五要素描述采用紧凑主体锁定，避免冗余模板稀释；
+    - image 模态去掉视频时间线约束；i2v 模态把首帧延续与画面动态提前。
     """
     body = str(visual_prompt or "").strip()
     style_ctx = style_ctx or {}
     shot = shot or {}
+    mode = str(modality or "video").strip().lower()
     has_spec = isinstance(shot, dict) and bool(shot.get("prompt_spec"))
+    trimmed = body.rstrip("。；;，, ")
+    refined_body = len(trimmed) >= 100 and all(visual_prompt_elements(trimmed).values())
+    framing = framing_spec(style_ctx)
+    style_name = str(style_ctx.get("style") or "").strip()
+
     if has_spec:
-        prefix = str(style_ctx.get("style_prefix") or "").strip() or "浙江文旅纪实竖屏"
-        lock = subject_prompt(style_ctx, compact=True)
-        constraints = shot_constraints(shot or {"order": index})
-        # 正文常以句号结尾，去掉尾标点避免拼出「。。」
-        trimmed = body.rstrip("。；;，, ")
-        parts = [part for part in (prefix, lock, f"本镜画面：{trimmed}" if trimmed else "", constraints) if part]
-        return "。".join(parts)
-    prefix = style_prefix(style_ctx)
-    lock = subject_prompt(style_ctx)
-    constraints = shot_constraints(shot or {"order": index})
-    parts = [part for part in (prefix, lock, f"本镜画面：{body}" if body else "", constraints) if part]
+        explicit = str(style_ctx.get("style_prefix") or "").strip()
+        if explicit:
+            prefix = explicit
+        else:
+            parts = [part for part in (style_name, f"浙江文旅纪实{framing['orientation']}") if part]
+            prefix = "，".join(parts)
+    elif mode == "i2v":
+        prefix = str(style_ctx.get("style_prefix") or "").strip() or (
+            f"{style_name}，浙江文旅纪实延续首帧" if style_name else "浙江文旅纪实延续首帧"
+        )
+    else:
+        prefix = style_prefix(style_ctx)
+
+    use_compact_lock = has_spec or mode == "i2v" or refined_body
+    lock = subject_prompt(style_ctx, compact=use_compact_lock)
+    constraints = shot_constraints(shot or {"order": index}, modality=mode, style_ctx=style_ctx)
+
+    scene_body = trimmed if (has_spec or mode == "i2v") else body
+    if mode == "i2v":
+        motion_hint = _i2v_motion_hint(shot)
+        if motion_hint and motion_hint not in scene_body:
+            scene_body = f"{motion_hint}；{scene_body}" if scene_body else motion_hint
+
+    parts = [
+        part
+        for part in (prefix, lock, f"本镜画面：{scene_body}" if scene_body else "", constraints)
+        if part
+    ]
     return "。".join(parts)
+
+
+def truncate_prompt(prompt: str, max_chars: int = 1800) -> str:
+    """守住网关字符上限，优先保留前段主体画面、必要时裁剪过长负面约束后缀。"""
+    text = str(prompt or "").strip()
+    if max_chars <= 0 or len(text) <= max_chars:
+        return text
+    marker = "\n\n不要出现以下内容："
+    if marker in text:
+        head, tail = text.split(marker, 1)
+        budget_tail = max_chars - len(head) - len(marker) - 1
+        if budget_tail >= 40:
+            kept = tail[:budget_tail].rsplit("，", 1)[0].strip() or tail[:budget_tail].strip()
+            return f"{head}{marker}{kept}"
+    return text[: max_chars - 1].rstrip() + "…"
 
 
 # 画面 prompt 五要素的启发式标记词。这是概率性完备性门（和知识库注入同一
 # 性质），不是语义理解：缺元素直接打回重写，命中标记词只说明"写了这类内容"。
 # 标记词按"文旅画面描述里出现即代表该要素被表达过"挑选，避免生僻匹配。
 VISUAL_PROMPT_ELEMENT_MARKERS: dict[str, tuple[str, ...]] = {
-    # 光线/时段/天气：晨、夕、夜、阴晴雨雾、光源方向
-    "light": ("光", "晨", "夕", "黄昏", "暮", "夜", "阴", "晴", "雨", "雾", "灯", "影", "月光", "逆光", "顺光", "薄雾", "天色"),
-    # 构图/景别/机位
-    "composition": ("远景", "全景", "中景", "近景", "特写", "航拍", "俯", "仰", "平视", "机位", "构图", "前景", "背景", "留白", "景别", "侧看", "对岸"),
-    # 色彩
-    "color": ("色", "暖", "冷", "青", "灰", "金", "蓝", "绿", "红", "白", "黛", "水墨", "彩"),
-    # 画面内动态（不含镜头运动——镜头运动由 shot_constraints 统一给出）
-    "motion": ("推", "拉", "摇", "移", "跟", "环绕", "飘", "摇曳", "流动", "涌", "荡", "泛起", "闪", "走", "落", "垂", "晃", "翻"),
+    # 光线/时段/天气：避开「风光/时光」之类对单字「光」的误命中
+    "light": (
+        "光线", "光影", "光斑", "光柱", "波光", "阳光", "日光", "晨光", "暮光", "夕照",
+        "月光", "灯光", "火光", "烛光", "逆光", "顺光", "侧光", "散射光", "漫射光", "顶光",
+        "硬光", "柔光", "柔和光线", "自然光", "冷光", "暖光", "高光", "反光", "背光", "微光",
+        "斜阳", "余晖", "霞光", "曙光", "灯影", "低照度", "光源", "清晨", "早晨", "晨雾",
+        "薄雾", "正午", "黄昏", "傍晚", "暮色", "夜色", "夜晚", "蓝调时刻", "细雨", "小雨",
+        "落雨", "降雪", "天色", "天光", "明暗", "晴朗", "阴天",
+    ),
+    # 构图/景别/机位：避开与机位无关的单字动词误匹配
+    "composition": (
+        "远景", "全景", "中景", "近景", "特写", "广角", "长焦", "微距", "航拍", "俯拍",
+        "俯视", "俯瞰", "俯角", "仰拍", "仰视", "仰角", "平视", "低机位", "高机位", "低角度",
+        "高角度", "机位", "构图", "前景", "后景", "背景", "留白", "景别", "景深", "虚化",
+        "侧看", "侧拍", "斜侧", "对岸", "居中", "三分", "对称", "对角线", "框式",
+    ),
+    # 色彩：避开「特色/景色」对单字「色」及非色彩用词对单字的误命中
+    "color": (
+        "色调", "色温", "主色", "暖色", "冷色", "暖调", "冷调", "冷灰", "冷白", "灰调",
+        "暖黄", "暖金", "暖褐", "金色", "金黄", "鎏金", "古铜", "铜绿", "青灰", "青石",
+        "青砖", "青黑", "玄黑", "黑漆", "黛青", "黛瓦", "竹青", "白墙", "米白", "乳白",
+        "灰白", "白砂", "原木", "墨绿", "翠绿", "苍翠", "碧绿", "浅绿", "深绿", "茶绿",
+        "松绿", "绿色", "深蓝", "湛蓝", "靛蓝", "蓝调", "蓝色", "朱红", "暗红", "赭红",
+        "赭石", "砖红", "绯红", "绛红", "红灯", "红色", "粉白", "雾白", "素白", "雪白",
+        "灰瓦", "灰褐", "褐石", "乌黑", "琥珀", "水墨", "彩色", "高饱和", "低饱和",
+    ),
+    # 画面内动态：避开「推荐/走过路过」之类对单字的误命中
+    "motion": (
+        "流动", "涌动", "翻涌", "荡漾", "泛起", "泛光", "水波", "涟漪", "起伏", "掠过",
+        "飞掠", "飘散", "飘动", "飘过", "飘落", "飘拂", "摇曳", "轻摇", "摆动", "轻拂",
+        "吹拂", "吹动", "闪烁", "晃动", "滑落", "垂落", "翻飞", "升腾", "升起", "升空",
+        "浮起", "沉浮", "袅袅", "流淌", "漫过", "拍岸", "游动", "漫步", "行走", "缓步",
+        "穿梭", "微动", "随风", "缓慢变化", "缓缓移动", "缓缓", "缓慢推进", "推近", "拉远",
+        "划过", "划破", "旋转", "倒映",
+    ),
 }
 
 

@@ -157,7 +157,7 @@ class AppHandler(BaseHTTPRequestHandler):
                 self._json(200, knowledge.stats())
                 return
             if path == "/api/catalog":
-                payload = get_catalog()
+                payload = get_catalog(orchestrator.settings)
                 payload["entities"] = list_entities()
                 payload["shot_tags"] = SHOT_TAGS
                 self._json(200, payload)
@@ -442,7 +442,7 @@ class AppHandler(BaseHTTPRequestHandler):
             if path == "/api/previews":
                 body = self._read_json()
                 task_input = TaskInput.from_dict(body)
-                # creation_mode=explore：先生成 10 个候选方向（10 选 4），
+                # creation_mode=explore：先生成一组候选方向（默认计划镜数 ×2.5），
                 # 不直接出分镜；direct 保持原有"一次出脚本"的流程。
                 if str(body.get("creation_mode") or "direct").lower() == "explore":
                     task = orchestrator.create_candidates(task_input)
@@ -717,7 +717,7 @@ class AppHandler(BaseHTTPRequestHandler):
         return True
 
     def _save_provider_settings(self) -> None:
-        global orchestrator
+        global orchestrator, settings
         try:
             if not 0 < int(self.headers.get("Content-Length", "0")) <= 65_536:
                 raise ValueError("配置数据长度无效")
@@ -743,6 +743,7 @@ class AppHandler(BaseHTTPRequestHandler):
                                 os.environ[name] = value
                         raise
                     orchestrator = replacement
+                    settings = new_settings
                 result = public_settings(orchestrator.settings)
             self._json(200, result)
         except ValueError as exc:

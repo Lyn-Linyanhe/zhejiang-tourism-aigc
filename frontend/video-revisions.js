@@ -231,7 +231,8 @@ function bindVideoRevisions(task) {
     const second = Number(event.currentTarget.dataset.revisionSeek);
     root.querySelectorAll("[data-revision-comparison] video").forEach(video => {
       video.pause();
-      video.currentTime = second;
+      if (video.readyState >= 1) video.currentTime = second;
+      else video.addEventListener("loadedmetadata", () => { video.currentTime = second; }, { once: true });
     });
   });
   on("[data-revision-notes]", "click", event => {
@@ -315,7 +316,7 @@ function bindRevisionEdit(task, fieldset, message) {
     try {
       const response = await api("/api/library/assets?" + query);
       assets = response.items.filter(item => item.review_status !== "rejected" && item.license_status !== "rejected"
-        && item.entity_id === shot.entity_id);
+        && (!shot.entity_id || item.entity_id === shot.entity_id));
       asset.innerHTML = `<option value="">${assets.length ? "请选择匹配素材" : "没有匹配的可用素材"}</option>` +
         assets.map(item => `<option value="${revisionEsc(item.id)}" data-type="${revisionEsc(item.asset_type)}">
           ${revisionEsc(item.name)} · ${item.asset_type === "video" ? "视频" : "图片"}</option>`).join("");

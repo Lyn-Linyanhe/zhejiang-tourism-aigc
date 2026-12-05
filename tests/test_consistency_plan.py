@@ -81,5 +81,30 @@ class ShotNegativePromptTests(unittest.TestCase):
         )
 
 
+class PromptFramingAndMarkerTests(unittest.TestCase):
+    def test_landscape_and_square_framing_override_vertical_defaults(self):
+        landscape_ctx = {"style": "国风雅韵", "output_resolution": "1920x1080"}
+        shot_with_spec = {"id": "shot_1", "order": 1, "prompt_spec": {"motion": {"camera": "静止"}}}
+        composed = consistency.compose_prompt("湖岸石阶特写", landscape_ctx, shot=shot_with_spec, modality="video")
+        self.assertIn("国风雅韵", composed)
+        self.assertIn("横屏", composed)
+        self.assertNotIn("竖屏", composed)
+
+        img_prompt = consistency.compose_prompt("湖岸石阶特写", {"output_resolution": "1080x1080"}, modality="image")
+        self.assertIn("方形纪实定格画面", img_prompt)
+        self.assertIn("1:1 方形均衡构图", img_prompt)
+
+    def test_expanded_markers_and_truncate_prompt(self):
+        rich = "古宅黑漆木门与原木立柱，自然光漫射光从广角低角度斜照，竹枝微动。"
+        elements = consistency.visual_prompt_elements(rich)
+        self.assertTrue(all(elements.values()), elements)
+
+        long_prompt = "画面主体描写" * 280 + "\n\n不要出现以下内容：" + "，".join(f"禁词{i}" for i in range(60))
+        clipped = consistency.truncate_prompt(long_prompt, max_chars=1800)
+        self.assertLessEqual(len(clipped), 1800)
+        self.assertTrue(clipped.startswith("画面主体描写"))
+        self.assertIn("不要出现以下内容：", clipped)
+
+
 if __name__ == "__main__":
     unittest.main()

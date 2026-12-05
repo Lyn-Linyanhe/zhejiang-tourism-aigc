@@ -27,6 +27,7 @@ from ..services.consistency import (
     negative_prompt_for_shot,
     seed_for_shot,
     subject_lock,
+    truncate_prompt,
 )
 
 
@@ -104,6 +105,7 @@ def build_image_payload(
         text = prompt
         if negative.strip():
             text = f"{prompt}\n\n不要出现以下内容：{negative}"
+        text = truncate_prompt(text)
         payload = {"model": model, "prompt": text, "size": size, "response_format": "url", "output_format": "png", "watermark": False}
         if reference_image and reference_field:
             payload[reference_field] = reference_image
@@ -134,6 +136,7 @@ def build_edit_payload(
     model: str,
     image_data_url: str,
     quality: str = "high",
+    negative: str = "",
 ) -> dict[str, Any]:
     """图生图（images/edits）请求体。
 
@@ -143,7 +146,11 @@ def build_edit_payload(
     """
     if not image_data_url.startswith("data:image/"):
         raise ValueError("图生图的 image 必须是 data URI（data:image/...;base64,...）")
-    return {"model": model, "prompt": prompt, "image": image_data_url, "quality": quality}
+    text = str(prompt or "").strip()
+    if str(negative or "").strip():
+        text = f"{text}\n\n不要出现以下内容：{negative.strip()}"
+    text = truncate_prompt(text)
+    return {"model": model, "prompt": text, "image": image_data_url, "quality": quality}
 
 
 def image_file_to_data_url(path: Any) -> str:
@@ -258,7 +265,7 @@ class CloudImageProvider:
         visual = str(shot.get("visual_prompt") or shot.get("prompt") or "").strip()
         if not visual:
             raise RuntimeError("文生图缺少 visual_prompt，拒绝发送空提示词")
-        prompt = compose_prompt(visual, style_ctx, shot=shot)
+        prompt = compose_prompt(visual, style_ctx, shot=shot, modality="image")
         negative = negative_prompt_for_shot(style_ctx, shot)
         task_id = str(shot.get("task_id") or style_ctx.get("task_id") or "")
         # 语义验收不过时上层带 seed_override 重画：换种子 + 改 prompt 才有新样本，
@@ -356,13 +363,15 @@ class CloudImageProvider:
         visual = str(shot.get("visual_prompt") or shot.get("prompt") or "").strip()
         if not visual:
             raise RuntimeError("参考图生图缺少 visual_prompt，拒绝发送空提示词")
-        prompt = compose_prompt(visual, style_ctx, shot=shot)
+        prompt = compose_prompt(visual, style_ctx, shot=shot, modality="image")
+        negative = negative_prompt_for_shot(style_ctx, shot)
         data_url = image_file_to_data_url(reference_path)
         payload = build_edit_payload(
             prompt,
             model=self.model,
             image_data_url=data_url,
             quality=str(style_ctx.get("quality") or "high"),
+            negative=negative,
         )
         raw = request_image(f"{self.base_url}/images/edits", payload, self.api_key)
         target = Path(output_dir)
@@ -378,12 +387,13 @@ class CloudImageProvider:
             source=f"{self.name}-edit",
             model=self.model,
             seed=0,
-            prompt=prompt,
+            prompt=payload["prompt"],
             cost=float(self.cost_per_call),
             event={
                 "type": "image",
                 "provider": f"{self.name}-edit",
                 "reference": str(reference_path),
+                "negative_prompt": negative,
                 "quality": payload["quality"],
                 "cost_reported": self.cost_per_call > 0,
             },

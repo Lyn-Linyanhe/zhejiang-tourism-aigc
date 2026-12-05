@@ -17,8 +17,8 @@
 from __future__ import annotations
 
 import csv
+import hashlib
 import pathlib
-import random
 from typing import Any
 
 ROOT = pathlib.Path(__file__).resolve().parents[3]
@@ -77,9 +77,13 @@ def find_reference(
         return ""
     preferred = [r for r in candidates if (r.get("shot_tag") or "") == shot_tag] if shot_tag else []
     pool = preferred or candidates
-    # 按文件名排序后取模，保证同 seed 稳定、不同 seed 分散
+    # 按文件名排序后取模，用稳定 SHA-256 保证跨进程可复现、不同 seed 分散
     ordered = sorted(pool, key=lambda r: (r["note_id"], r["image_index"]))
-    index = (hash(seed) % len(ordered)) if seed else 0
+    if seed:
+        digest = hashlib.sha256(str(seed).encode("utf-8")).digest()
+        index = int.from_bytes(digest[:8], "big") % len(ordered)
+    else:
+        index = 0
     return str(ROOT / ordered[index]["file"])
 
 

@@ -148,6 +148,20 @@ class ExploreHttpTests(unittest.TestCase):
         self.assertEqual(status, 400)
         self.assertIn("未知候选", body.get("message", ""))
 
+    def test_catalog_reflects_live_orchestrator_settings(self):
+        live = Settings(
+            data_dir=Path(self.temp.name),
+            audio_model_cache=Path(self.temp.name) / "models",
+            default_provider="offline",
+            minimax_tts_api_key="live-mm-key",
+            tts_voice_catalog='{"guide-live":"实时音色"}',
+        )
+        with patch.object(self.app, "orchestrator", Orchestrator(live, self.storage)):
+            status, catalog = self.request("GET", "/api/catalog")
+        self.assertEqual(status, 200)
+        self.assertTrue(catalog["minimax_ready"])
+        self.assertEqual(catalog["bank_voices"], {"guide-live": "实时音色"})
+
 
 if __name__ == "__main__":
     unittest.main()

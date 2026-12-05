@@ -45,7 +45,11 @@ def load_banned_terms(path: Path | None = None) -> dict[str, Any]:
         if isinstance(item, str):
             entry = {"pattern": item, "label": "AI 腔句式"}
         elif isinstance(item, dict):
-            entry = {"pattern": str(item.get("pattern", "")).strip(), "label": str(item.get("label") or "AI 腔句式")}
+            entry = {
+                "pattern": str(item.get("pattern", "")).strip(),
+                "label": str(item.get("label") or "AI 腔句式"),
+                "display": str(item.get("display") or "").strip(),
+            }
         else:
             continue
         if not entry["pattern"]:
@@ -146,3 +150,15 @@ def format_hit_fields(hits: list[dict[str, Any]], limit: int = 6) -> str:
         field = hit.get("field") or f"shot_{hit.get('shot', '?')}.{hit.get('field')}"
         parts.append(f"{field}「{hit.get('excerpt', '')}」")
     return "；".join(parts)
+
+
+def format_banned_terms_summary(terms: dict[str, Any] | None = None) -> str:
+    """格式化当前启用的 AI 腔禁词与禁句式，供提示词单一信源复用。"""
+    data = terms or load_banned_terms()
+    words = "、".join(data.get("words") or [])
+    patterns = "、".join(
+        f"「{item.get('display') or item.get('pattern')}」"
+        for item in (data.get("patterns") or [])
+        if item.get("display") or item.get("pattern")
+    )
+    return "；".join(part for part in (words, patterns) if part)

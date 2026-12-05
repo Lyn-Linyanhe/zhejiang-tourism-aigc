@@ -39,6 +39,7 @@ from ..services.consistency import (
     negative_prompt_for_shot,
     seed_for_shot,
     subject_lock,
+    truncate_prompt,
 )
 
 
@@ -428,7 +429,8 @@ class CloudVideoProvider:
             raise RuntimeError("视频生成缺少 visual_prompt")
         # 首帧负责锁定可见身份，文字负责约束运动与跨帧稳定。只重复风格词或
         # seed 并不能锁住主体，因此提示词必须带同一主体锚点和生成约束。
-        prompt = compose_prompt(visual, style_ctx, shot=shot)
+        video_modality = "i2v" if frame_path else "t2v"
+        prompt = compose_prompt(visual, style_ctx, shot=shot, modality=video_modality)
         task_id = str(shot.get("task_id") or style_ctx.get("task_id") or "")
         # 语义验收不过时的重生成会带 seed_override：换种子才可能得到不同样本。
         seed = int(shot.get("seed_override") or 0) or seed_for_shot(task_id, shot, style_ctx)
@@ -443,6 +445,7 @@ class CloudVideoProvider:
         negative = negative_prompt_for_shot(style_ctx, shot)
         if negative.strip():
             prompt = f"{prompt}\n\n不要出现以下内容：{negative}"
+        prompt = truncate_prompt(prompt)
         if self.api_style == "tokendance":
             used_resolution, mapped, mapping_note = negotiate_resolution(resolution, self.model)
             result = self._generate_tokendance(

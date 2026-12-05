@@ -143,6 +143,19 @@ class CandidateValidationTests(unittest.TestCase):
         )
         self.assertTrue(any("方向重复" in item for item in problems), problems)
 
+    def test_reordered_modifier_duplicate_direction_fails(self):
+        total, roles = _plan(4)
+        payload = _valid_candidates()
+        payload[0]["title"] = "清晨航拍断桥"
+        payload[1]["title"] = "断桥远眺清晨"
+        payload[1]["time_of_day"] = payload[0]["time_of_day"]
+        payload[1]["shot_size"] = payload[0]["shot_size"]
+        _, candidates = sc.normalize_candidates({"candidates": payload})
+        problems = sc.validate_candidates(
+            candidates, city="杭州", expected_total=total, roles=roles
+        )
+        self.assertTrue(any("方向重复" in item for item in problems), problems)
+
     def test_unshootable_anchor_fails(self):
         total, roles = _plan(4)
         payload = _valid_candidates()
@@ -162,6 +175,16 @@ class CandidateValidationTests(unittest.TestCase):
             candidates, city="杭州", expected_total=total, roles=roles
         )
         self.assertTrue(any("不在所选城市" in item for item in problems), problems)
+
+    def test_known_landmark_in_city_passes_without_city_prefix(self):
+        total, roles = _plan(4)
+        payload = _valid_candidates()
+        payload[0]["place"] = "灵隐寺"
+        _, candidates = sc.normalize_candidates({"candidates": payload})
+        self.assertEqual(
+            sc.validate_candidates(candidates, city="杭州", expected_total=total, roles=roles),
+            [],
+        )
 
 
 class SelectionTests(unittest.TestCase):
@@ -316,6 +339,21 @@ class DetailGateTests(unittest.TestCase):
         self.assertGreater(minimax["total_chars"], edge["total_chars"])
         self.assertGreater(minimax["chars_per_second"], edge["chars_per_second"])
 
+    def test_detail_instruction_carries_brief_context(self):
+        instruction = sd.build_detail_instruction(
+            selected=[{"candidate_id": "c1", "imagery": ["断桥石栏"], "place": "杭州西湖"}],
+            task_input={
+                "city": "杭州", "landmark": "西湖", "duration": 15, "style": "城市漫游",
+                "audience": "亲子家庭", "theme": "春日漫游", "culture": "江南水乡",
+                "festival": "春季文旅推广",
+            },
+            knowledge_context="",
+            narration_budget=plan_narration_budget(15, 1),
+            per_shot_seconds=[15],
+        )
+        for expected in ("春日漫游", "江南水乡", "春季文旅推广", "亲子家庭"):
+            self.assertIn(expected, instruction)
+
     def test_banned_words_fail(self):
         selected = self._selected()
         shots = [
@@ -327,6 +365,59 @@ class DetailGateTests(unittest.TestCase):
         normalized = sd.normalize_detail({"shots": shots}, selected=selected, per_shot_seconds=[7.5] * 4)
         gate = sd.validate_detail(normalized, selected=selected, city="杭州", narration_budget=self._budget())
         self.assertTrue(any("AI 腔词表" in item for item in gate.problems), gate.problems)
+
+    def test_schema_matches_body_max_chars_and_checks_light_compat_and_size(self):
+        parsed_schema = json.loads(sd.DETAIL_SCHEMA)
+        self.assertIn("shots", parsed_schema)
+        self.assertIn(f"正文{sd.BODY_MIN_CHARS}-{sd.BODY_MAX_CHARS}字", sd.DETAIL_SCHEMA)
+        selected = self._selected()
+        shots = [
+            _detail_item(f"c{i}", anchors=[f"锚点A{i}", f"锚点B{i}", f"补充{i}"])
+            for i in range(1, 5)
+        ]
+        shots[0]["lighting"] = {"direction": "正侧面", "quality": "高反差聚光", "contrast": "高"}
+        shots[1]["composition"]["shot_size"] = "特写"
+        normalized = sd.normalize_detail({"shots": shots}, selected=selected, per_shot_seconds=[7.5] * 4)
+        gate = sd.validate_detail(normalized, selected=selected, city="杭州", narration_budget=self._budget())
+        self.assertTrue(any("缺少匹配的光线描述" in item for item in gate.per_shot["shot_1"]), gate.per_shot)
+        self.assertTrue(any("特写" in item for item in gate.per_shot["shot_2"]), gate.per_shot)
+
+    def test_detail_instruction_carries_user_brief_lock_and_landscape_framing(self):
+        prompt = sd.build_detail_instruction(
+            selected=[{"candidate_id": "c1", "imagery": ["石栏缺口", "晨雾"]}],
+            task_input={
+                "city": "杭州",
+                "landmark": "西湖断桥",
+                "theme": "晨雾游记",
+                "culture": "宋韵",
+                "style": "国风雅韵",
+                "audience": "摄影爱好者",
+                "custom_brief": "不要游客正脸入镜",
+                "subject_lock": "同一座青灰花岗岩断桥",
+                "output_resolution": "1920x1080",
+            },
+            knowledge_context="",
+            narration_budget={"total_chars": 280, "per_shot_floor": 12, "per_shot_chars": 15},
+            per_shot_seconds=[6.0],
+        )
+        for expected in (
+            "杭州",
+            "西湖断桥",
+            "晨雾游记",
+            "宋韵",
+            "不要游客正脸入镜",
+            "同一座青灰花岗岩断桥",
+            "16:9 横屏宽幅构图",
+            "最多 1–3 条事实",
+        ):
+            self.assertIn(expected, prompt)
+
+    def test_detail_preserves_search_queries(self):
+        selected = self._selected()[:1]
+        item = _detail_item("c1", anchors=["锚点A1", "锚点B1", "补充1"])
+        item["search_queries"] = ["West Lake morning mist", "Hangzhou stone bridge", "q3", "q4"]
+        normalized = sd.normalize_detail({"shots": [item]}, selected=selected, per_shot_seconds=[7.5])
+        self.assertEqual(len(normalized[0]["search_queries"]), 3)
 
 
 class _StubChat(OpenAICompatibleLLMProvider):

@@ -137,10 +137,10 @@ def build_shot_instruction(
     return (
         f"这是文旅短片第 {order} 镜的三帧（按时间顺序）。请逐项判定并只输出 JSON：\n"
         f"镜头画面要求：{visual_prompt}\n"
-        f"该镜旁白：{narration}\n"
+        f"该镜旁白（仅供主题参考；旁白里的声音、年份或心理感受不作为画面缺失依据）：{narration}\n"
         f"全片主体锁定：{subject_lock}\n"
         "判定项：\n"
-        "1) matches_shot：三帧画面是否就是这个镜头要求的内容（true/false）；\n"
+        "1) matches_shot：仅以「镜头画面要求」判断三帧画面是否呈现了该镜头要求的可见内容（true/false）；\n"
         "2) subject_consistent：三帧之间主体是否一致、未变形（1-5 整数，5=完全一致）；\n"
         "3) reference_similarity：无参考图时填 0；有参考图时三帧主体与参考图的相似度（1-5）；\n"
         "4) violations：数组，从下列取值中选（没有就填空数组 []）：\n"
@@ -287,7 +287,9 @@ def judge_shot(
     return verdict
 
 
-def regeneration_clause(verdict: dict[str, Any]) -> str:
+def regeneration_clause(
+    verdict: dict[str, Any], *, min_subject_score: float = 3.0
+) -> str:
     """把判定失败原因改写成可注入 prompt 的返工要求。
 
     写具体的"不要什么/必须出现什么"而不是"注意质量"：生成模型对具体条目更服从。
@@ -302,7 +304,7 @@ def regeneration_clause(verdict: dict[str, Any]) -> str:
         parts.append(f"严禁出现{label}")
     if not verdict.get("matches_shot", True):
         parts.append("画面必须直接呈现本镜描述的主体与动作，不要换成其他场景")
-    if float(verdict.get("subject_consistent", 5)) < 3:
+    if float(verdict.get("subject_consistent", 5)) < float(min_subject_score):
         parts.append("同一主体在整段画面中保持外形、材质与比例不变")
     if not verdict.get("location_plausible", True):
         parts.append("环境必须是目标地点的真实自然与建筑特征，不要出现其他城市的标志物")

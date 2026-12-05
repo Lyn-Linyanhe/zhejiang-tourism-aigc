@@ -16,8 +16,8 @@ import re
 from dataclasses import dataclass
 from typing import Any
 
-from .consistency import missing_visual_prompt_elements, visual_prompt_elements
-from .copy_quality import scan_text
+from .consistency import framing_spec, missing_visual_prompt_elements, visual_prompt_elements
+from .copy_quality import format_banned_terms_summary, scan_text
 from .narration_quality import narration_issues
 
 # —— 长度预算 ——
@@ -44,10 +44,10 @@ SIZES = ("远景", "全景", "中景", "近景", "特写")
 
 # 时段与光线的自洽表：某时段下允许出现的光线关键词。
 LIGHT_COMPAT: dict[str, tuple[str, ...]] = {
-    "清晨": ("晨", "低角度", "散射", "柔", "薄雾", "冷", "逆光", "侧光"),
-    "正午": ("顶光", "硬光", "强烈", "直射", "高对比", "短影"),
-    "黄昏": ("夕", "暖", "侧光", "逆光", "低角度", "金色", "长影"),
-    "夜": ("夜", "月光", "灯", "低照度", "暗", "蓝调", "暖光点"),
+    "清晨": ("晨", "低角度", "散射", "柔", "薄雾", "冷", "逆光", "侧光", "朝", "微光", "自然"),
+    "正午": ("顶光", "硬光", "强烈", "直射", "高对比", "短影", "烈日", "明亮", "日光"),
+    "黄昏": ("夕", "暖", "侧光", "逆光", "低角度", "金色", "长影", "落日", "暮", "余晖"),
+    "夜": ("夜", "月光", "灯", "低照度", "暗", "蓝调", "暖光点", "霓虹", "烛", "火光"),
 }
 # 明显冲突的组合：出现即判不自洽。
 LIGHT_CONFLICTS: dict[str, tuple[str, ...]] = {
@@ -67,8 +67,10 @@ DETAIL_SCHEMA = (
     '"palette":{"temperature":"冷|中性|暖","dominant":["主色1","主色2"]},'
     '"motion":{"in_frame":["1-3条画面内动态"],"camera":"静止|缓慢推近|缓慢拉远|横向平移"},'
     '"must_include":["3-5条"],"must_avoid":["2-5条"],'
+    '"search_queries":["1-3条英文检索词"],'
     '"continuity":{"same_subject":true,"same_palette":true,"relation_to_prev":""},'
-    '"visual_prompt":"正文110-190字","narration":"string","subtitle":"string"}]}'
+    f'"visual_prompt":"正文{BODY_MIN_CHARS}-{BODY_MAX_CHARS}字","narration":"string","subtitle":"string"}}]'
+    + "}"
 )
 
 
@@ -83,15 +85,34 @@ def build_detail_instruction(
     """详述指令：逐镜给候选信息与配额，要求输出结构化规格 + 连贯旁白。"""
     payload = json.dumps(selected, ensure_ascii=False)
     durations = "、".join(f"{value:.1f}" for value in per_shot_seconds)
+    city = str(task_input.get("city") or "未指定")
+    landmark = str(task_input.get("landmark") or "未指定")
+    theme = str(task_input.get("theme") or "未指定")
+    culture = str(task_input.get("culture") or "").strip()
+    festival = str(task_input.get("festival") or "").strip()
     style = str(task_input.get("style") or "未指定")
     audience = str(task_input.get("audience") or "未指定")
+    custom_brief = str(task_input.get("custom_brief") or "").strip()
+    subject_lock = str(task_input.get("subject_lock") or "").strip()
+    framing = framing_spec(task_input)
     total_chars = int(narration_budget["total_chars"])
     floor = int(narration_budget["per_shot_floor"])
     cap = int(narration_budget["per_shot_chars"])
+    max_facts = 2 if total_chars <= 260 else 3
+    extra_lines = "".join(
+        part
+        for part in (
+            f"文化线索：{culture}；" if culture else "",
+            f"节庆节点：{festival}；" if festival else "",
+            f"\n全片主体锁定：{subject_lock}（每镜均需保持同一主体外观、材质与标志性细节）。" if subject_lock else "",
+            f"\n用户补充要求：{custom_brief}。" if custom_brief else "",
+        )
+    )
     return (
         "为已选定的镜头写「可直接发给生成模型」的完整画面规格，并按用户选择的顺序写连贯旁白。\n"
-        f"全片风格：{style}；受众：{audience}；镜头数 {len(selected)}，"
-        f"各镜时长依次为 {durations} 秒（旁白按此时长写）。\n"
+        f"创作主题：城市={city}；核心地标={landmark}；主题={theme}；{extra_lines}\n"
+        f"全片风格：{style}；受众：{audience}；画幅与构图：{framing['composition']}（{framing['ratio']}）；"
+        f"镜头数 {len(selected)}，各镜时长依次为 {durations} 秒（旁白按此时长写）。\n"
         f"用户选择的镜头（顺序即成片顺序）：{payload}\n\n"
         "必须遵守（任何一条不满足都会被打回重写）：\n"
         "1. 继承锚点：每镜的 must_include 必须包含该候选 imagery 的全部锚点，"
@@ -105,10 +126,12 @@ def build_detail_instruction(
         "不得出现「夜」配「正午顶光」这类矛盾。\n"
         "5. 色彩全片统一：所有镜头同一色温基调，只允许因时段产生的合理偏移（palette.temperature）。\n"
         "6. 画面内不得出现文字、水印、logo、字幕（字幕后期烧录）；must_avoid 要写本镜特有的风险项。\n"
-        "7. 事实只用给定资料：年代、数字、工艺名必须有来源；全片最多 1–2 条事实，"
+        f"7. 事实只用给定资料：年代、数字、工艺名必须有来源；全片最多 1–{max_facts} 条事实，"
         "放在最需要解释画面的镜头，不要每镜都写年代、荣誉称号；不确定就不写。\n"
         f"8. visual_prompt 是 {BODY_MIN_CHARS}–{BODY_MAX_CHARS} 字的连续中文描述，"
-        "按 主体→环境光线→构图→色彩→画面内动态 的顺序写，不要分点、不要标题。\n"
+        f"体现 {framing['composition']}，按 主体→环境光线→构图→色彩→画面内动态（来自 motion.in_frame）顺序写，"
+        "不要分点、不要标题，也不要把镜头推拉摇移写进正文（运镜单独填在 motion.camera）。"
+        "同时提供 1–3 条英文图库检索词 search_queries（地名+景观/动作）。\n"
         f"9. 旁白按顺序连读成一篇：每镜 {floor}–{cap} 字（含标点，这是硬上限，超了直接不合格），"
         f"全片总字数不超过 {total_chars} 字。每镜最多两个分句："
         "第一句 6–8 字，只写画面里看得见的一个景物或动作；"
@@ -117,8 +140,7 @@ def build_detail_instruction(
         "subtitle 与 narration 逐字对应。"
         "旁白以画面、动作、声音和人的感受为主，事实是插叙，不是每镜的结尾；"
         "不要每镜写成一个独立知识点。\n"
-        "10. 禁用 AI 腔：绝美/璀璨/邂逅/解锁/天花板/视觉盛宴/心灵之旅/诗与远方/沉浸式体验；"
-        "「让我们一起」「在这里，你可以」「不仅…更是…」「仿佛在诉说」「承载着…记忆」。\n"
+        f"10. 禁用 AI 腔：{format_banned_terms_summary()}。\n"
         f"{knowledge_context}\n"
         "只输出 JSON，不要 Markdown，不要解释。结构必须符合："
         f"{DETAIL_SCHEMA}"
@@ -183,6 +205,7 @@ def normalize_detail(
             spec["continuity"]["relation_to_prev"] = _text(item["continuity"])
         include = item.get("must_include")
         avoid = item.get("must_avoid")
+        queries = item.get("search_queries")
         shots.append(
             {
                 "id": f"shot_{index}",
@@ -200,6 +223,9 @@ def normalize_detail(
                 "must_avoid": [
                     _text(anchor) for anchor in (avoid if isinstance(avoid, list) else []) if _text(anchor)
                 ],
+                "search_queries": [
+                    _text(query) for query in (queries if isinstance(queries, list) else []) if _text(query)
+                ][:3],
             }
         )
     return shots
@@ -258,6 +284,13 @@ def validate_detail(
             issues.append(f"environment.time 必须是 {'/'.join(TIMES)}")
         if str(composition.get("shot_size") or "") and composition["shot_size"] not in SIZES:
             issues.append(f"composition.shot_size 必须是 {'/'.join(SIZES)}")
+        shot_size_val = _text(composition.get("shot_size"))
+        if shot_size_val in SIZES and body and shot_size_val not in body:
+            conflicting_sizes = [other for other in SIZES if other != shot_size_val and other in body]
+            if conflicting_sizes:
+                issues.append(
+                    f"composition.shot_size 为「{shot_size_val}」，但 visual_prompt 写了「{'/'.join(conflicting_sizes)}」"
+                )
         # 2. 锚点继承
         anchors = [str(value) for value in (shot.get("intent_anchors") or [])]
         for imagery in candidate.get("imagery") or []:
@@ -286,13 +319,24 @@ def validate_detail(
         # 4. 时段↔光线自洽
         time_value = str(environment.get("time") or "")
         light_blob = f"{lighting.get('direction','')}{lighting.get('quality','')}{lighting.get('contrast','')}"
+        had_conflict = False
         for conflict in LIGHT_CONFLICTS.get(time_value, ()):
             if conflict in light_blob:
                 issues.append(f"时段「{time_value}」与光线「{conflict}」矛盾")
+                had_conflict = True
+        if not had_conflict and time_value in LIGHT_COMPAT and light_blob.strip():
+            compat_terms = LIGHT_COMPAT[time_value]
+            if not any(term in light_blob for term in compat_terms):
+                issues.append(
+                    f"时段「{time_value}」缺少匹配的光线描述（建议体现 {'/'.join(compat_terms[:4])} 等特征）"
+                )
         # 5. 地点与城市
         place = str(environment.get("place") or "")
-        if city and place and city not in place and city not in str(candidate.get("place") or ""):
-            issues.append(f"地点「{place}」不在所选城市 {city}")
+        if city and (place or str(candidate.get("place") or "").strip()):
+            from .knowledge import place_matches_city
+
+            if not place_matches_city(city, place, str(candidate.get("place") or "")):
+                issues.append(f"地点「{place}」不在所选城市 {city}")
         # 6. 禁词（旁白/字幕/正文）
         for label, value in (("旁白", shot.get("narration")), ("字幕", shot.get("subtitle")),
                              ("画面描述", body)):
@@ -336,10 +380,11 @@ def validate_detail(
     # 下限是每镜 floor 的合计。floor 已经是可交付底线，再乘 0.9 会与
     # "13–15 字区间"自相矛盾：写到 13 字仍被判全片不足。
     min_total = len(shots) * floor
-    # 配音构建器会把语速提到 MAX_RATE_SCALE(1.25) 兜住时长；按实测 4.2 字/秒
-    # 反推，旁白最多可到预算的 4.2×1.25÷4.5≈1.17 倍。超过这个值才会真的
-    # 裁掉结尾，所以只有越过硬上限才报错，避免把两句具体描述误判成废稿。
-    hard_limit = int(total_target * 7 / 6)
+    # 配音构建器会把语速提到 MAX_RATE_SCALE(1.25) 兜住时长；按当前引擎基准语速
+    # 动态换算可吸收的最高字数比，避免高语速引擎仍按旧 4.5 系数硬算。
+    rate = float(narration_budget.get("chars_per_second") or 4.5)
+    headroom = 6 / 5 if rate >= 4.9 else 7 / 6
+    hard_limit = int(total_target * headroom)
     budget_problem = ""
     if total > hard_limit:
         budget_problem = (
@@ -401,7 +446,7 @@ def build_selective_rewrite_instruction(
         "字段硬要求：subject.details 2–4 条；palette.dominant 至少 2 个主色；"
         "motion.in_frame 至少 1 条画面内动态（不要自创 subject_motion/environment_motion）；"
         "environment.time 只能是 清晨/正午/黄昏/夜；visual_prompt 110–180 字。"
-        "旁白以画面、动作、声音和人的感受为主；全片事实最多 1–2 条，"
+        "旁白以画面、动作、声音和人的感受为主，全片事实最多 1–3 条，"
         "不要每镜用年份、荣誉称号或“列入…”收尾。"
         "每镜旁白最多两个分句：第一句 6–8 字写一个具体景物或动作，第二句 5–7 字补声音、"
         "材质或人的反应；必须落在问题里给出的字数区间内——超了先删形容词，不要加第三句；"
@@ -471,6 +516,7 @@ def _shot_to_detail_item(shot: dict[str, Any]) -> dict[str, Any]:
         "subtitle": shot.get("subtitle"),
         "must_include": shot.get("intent_anchors") or [],
         "must_avoid": shot.get("must_avoid") or [],
+        "search_queries": shot.get("search_queries") or [],
         **spec,
     }
 

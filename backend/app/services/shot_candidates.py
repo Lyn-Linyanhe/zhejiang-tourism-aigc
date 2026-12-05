@@ -13,9 +13,11 @@
 from __future__ import annotations
 
 import json
+import re
 from typing import Any
 
 from ..models import ShotCandidate
+from .consistency import framing_spec
 
 # 候选总数按用户选的镜头数放大：默认 2.5 倍，避免"想拍 8 镜却只给 10 个"。
 # 下限给 target+2 个备选，上限 30 个（再多就该拆成两支片子了）。
@@ -101,14 +103,16 @@ def build_candidates_instruction(
     knowledge_context: str,
     total: int = 0,
     roles: dict[str, int] | None = None,
+    output_resolution: str = "",
 ) -> str:
     total = int(total or 10)
     roles = roles or candidate_plan(4)[1]
+    framing = framing_spec({"output_resolution": output_resolution})
     quota = "、".join(
         f"{ROLE_LABELS[role]} {count} 个" for role, count in roles.items()
     )
     return (
-        f"你是浙江文旅竖屏短片的分镜策划。为给定主题生成 {total} 个「可独立成镜」的大方向镜头，"
+        f"你是浙江文旅{framing['orientation']}（{framing['ratio']}）短片的分镜策划。为给定主题生成 {total} 个「可独立成镜」的大方向镜头，"
         "供用户挑选并排序。\n"
         f"用户输入：城市={city or '未指定'}；核心地标={landmark or '未指定'}；"
         f"主题={theme}；文化线索={culture or '未指定'}；节庆={festival or '未指定'}；"
@@ -171,6 +175,16 @@ def normalize_candidates(payload: dict[str, Any]) -> tuple[dict[str, str], list[
     return arc, candidates
 
 
+_SUBJECT_MODIFIER_RE = re.compile(
+    r"(?:清晨|正午|黄昏|傍晚|夜晚|夜色|清晨看|远眺|俯瞰|航拍|漫步|走进|远景|全景|中景|近景|特写|镜头|视角|的|里|中)"
+)
+
+
+def _candidate_subject_key(candidate: ShotCandidate) -> str:
+    core = _SUBJECT_MODIFIER_RE.sub("", candidate.title or "").strip()
+    return (core[:6] or candidate.title[:6] or candidate.place).strip()
+
+
 def validate_candidates(
     candidates: list[ShotCandidate],
     *,
@@ -201,10 +215,10 @@ def validate_candidates(
         unknown_roles = sorted(set(counts) - set(ROLE_WEIGHTS))
     if unknown_roles:
         problems.append("出现未定义的角色：" + "、".join(unknown_roles))
-    # 方向互斥：主体 + 景别 + 时段 三元组不得重复（用标题前 6 字粗粒度识别"同一主体"）
+    # 方向互斥：主体 + 景别 + 时段 三元组不得重复（先剥去时段/景别/视角修饰词再判主体）
     seen: dict[tuple[str, str, str], str] = {}
     for candidate in candidates:
-        subject_key = candidate.title[:6] or candidate.place
+        subject_key = _candidate_subject_key(candidate)
         key = (subject_key, candidate.shot_size, candidate.time_of_day)
         if key in seen:
             problems.append(
@@ -231,8 +245,11 @@ def validate_candidates(
             problems.append(f"{label} 的 time_of_day 必须是 {'/'.join(ALLOWED_TIMES)}")
         if candidate.shot_size and candidate.shot_size not in ALLOWED_SIZES:
             problems.append(f"{label} 的 shot_size 必须是 {'/'.join(ALLOWED_SIZES)}")
-        if city and candidate.place and city not in candidate.place:
-            problems.append(f"{label} 的地点「{candidate.place}」不在所选城市 {city}")
+        if city and candidate.place:
+            from .knowledge import place_matches_city
+
+            if not place_matches_city(city, candidate.place):
+                problems.append(f"{label} 的地点「{candidate.place}」不在所选城市 {city}")
     return problems
 
 

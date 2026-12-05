@@ -20,6 +20,7 @@ from backend.app.providers.llm import (
     STYLE_VOICES,
     OpenAICompatibleLLMProvider,
     _refine_instruction,
+    narration_chars_per_second,
     plan_narration_budget,
 )
 from backend.app.services import copy_quality
@@ -106,6 +107,12 @@ class FiveElementTests(unittest.TestCase):
         elements = visual_prompt_elements("")
         self.assertFalse(elements["subject"])
 
+    def test_ambiguous_words_do_not_falsely_pass_five_elements(self):
+        elements = visual_prompt_elements("杭州风光景色值得推荐，走过桥面。")
+        self.assertFalse(elements["light"], elements)
+        self.assertFalse(elements["color"], elements)
+        self.assertFalse(elements["motion"], elements)
+
 
 class StyleRulesTests(unittest.TestCase):
     def test_style_voices_cover_frontend_options(self):
@@ -117,6 +124,50 @@ class StyleRulesTests(unittest.TestCase):
         self.assertIn("让我们一起", COPY_STYLE_RULES)
         self.assertIn("反例", FEWSHOT_EXAMPLES)
         self.assertIn("正例", FEWSHOT_EXAMPLES)
+
+    def test_banned_terms_stay_synced_with_rules_and_detail_prompt(self):
+        from backend.app.services import shot_detail as sd
+
+        terms = copy_quality.load_banned_terms()
+        detail_prompt = sd.build_detail_instruction(
+            selected=[{"candidate_id": "c1", "imagery": ["石栏", "晨雾"]}],
+            task_input={"style": "诗意纪实", "audience": "年轻游客"},
+            knowledge_context="",
+            narration_budget={"total_chars": 60, "per_shot_floor": 10, "per_shot_chars": 15},
+            per_shot_seconds=[5.0],
+        )
+        for word in terms["words"]:
+            self.assertIn(word, COPY_STYLE_RULES)
+            self.assertIn(word, detail_prompt)
+        for entry in terms["patterns"]:
+            label_or_display = entry.get("display") or entry["pattern"]
+            self.assertIn(label_or_display, COPY_STYLE_RULES)
+            self.assertIn(label_or_display, detail_prompt)
+
+    def test_fewshot_covers_all_five_styles_and_visual_prompt(self):
+        for style in ("诗意纪实", "城市漫游", "国风雅韵", "青春活力", "节庆热烈", "visual_prompt"):
+            self.assertIn(style, FEWSHOT_EXAMPLES)
+
+    def test_brief_fields_reach_the_script_instruction(self):
+        # 第一步的每个"内容型"选项都必须能影响脚本，不做假选项。
+        budget = plan_narration_budget(15, 4, narration_chars_per_second("minimax"))
+        instruction = OpenAICompatibleLLMProvider._build_instruction(
+            "杭州西湖，春日漫游",
+            {
+                "city": "杭州", "landmark": "西湖", "theme": "春日漫游",
+                "culture": "江南水乡", "festival": "春季文旅推广", "audience": "亲子家庭",
+                "style": "诗意纪实",
+            },
+            shot_count=4,
+            duration=15,
+            budget=budget,
+            subject_lock="同一座断桥的青灰石栏",
+            knowledge_context="",
+            custom_brief="开场先出橹声",
+        )
+        for expected in ("亲子家庭", "江南水乡", "春季文旅推广", "开场先出橹声", "同一座断桥的青灰石栏"):
+            self.assertIn(expected, instruction)
+        self.assertIn("5.0 字", instruction)
 
 
 class _StubChatProvider(OpenAICompatibleLLMProvider):
@@ -183,6 +234,32 @@ class CopyRewriteLoopTests(unittest.TestCase):
         self.assertEqual(provider.calls, 1)
         self.assertTrue(result.event["copy_scan"]["ok"])
 
+    def test_post_copy_rewrite_repairs_budget_and_fact_density(self):
+        budget = plan_narration_budget(20, 3)
+        per_shot = int(budget["per_shot_chars"])
+        dirty_and_fact_heavy = _script_payload([
+            ("绝美西湖，2011年列入遗产。" + "风" * max(0, per_shot - 14))[:per_shot],
+            ("南宋题名成景。" + "水" * max(0, per_shot - 7))[:per_shot],
+            ("苏堤春晓风缓行。" + "柳" * max(0, per_shot - 8))[:per_shot],
+        ])
+        clean_but_too_short = _script_payload(["断桥。", "湖水。", "柳梢。"])
+        fixed_all = _script_payload([
+            ("晨雾漫过石栏，" + "波" * max(0, per_shot - 7))[:per_shot],
+            ("柳枝轻扫湖面，" + "水" * max(0, per_shot - 7))[:per_shot],
+            ("行人缓步过桥，" + "影" * max(0, per_shot - 7))[:per_shot],
+        ])
+        provider = _StubChatProvider([
+            json.dumps(dirty_and_fact_heavy, ensure_ascii=False),
+            json.dumps(clean_but_too_short, ensure_ascii=False),
+            json.dumps(fixed_all, ensure_ascii=False),
+        ])
+        result = provider.generate("生成脚本", {"duration": 20, "shot_count": 3, "city": "杭州"})
+        self.assertEqual(provider.calls, 3)
+        self.assertTrue(result.event["copy_scan"]["ok"])
+        self.assertTrue(result.event["narration_issues"]["ok"])
+        self.assertGreaterEqual(result.event["narration_chars"], 3 * int(budget["per_shot_floor"]))
+        self.assertLessEqual(result.event["narration_chars"], int(budget["total_chars"]))
+
 
 class RefineLoopTests(unittest.TestCase):
     def test_validated_refined_passes(self):
@@ -239,10 +316,141 @@ class RefineLoopTests(unittest.TestCase):
             [{"id": "shot_1", "visual_prompt": "断桥", "narration": "n"}],
             "诗意纪实",
             "同一座断桥",
+            knowledge_context="参考事实：西湖石桥",
+            city="杭州",
+            landmark="西湖",
         )
         self.assertIn("主体锁定：同一座断桥", text)
         self.assertIn("五要素", text)
         self.assertIn("search_queries", text)
+        self.assertIn("城市=杭州", text)
+        self.assertIn("参考事实：西湖石桥", text)
+        self.assertIn("绝美", text)
+
+    def test_refine_prompts_injects_kb_and_rejects_ai_cliches(self):
+        seen_prompts: list[str] = []
+        responses = [
+            json.dumps(
+                {
+                    "shots": [
+                        {
+                            "id": "shot_1",
+                            "visual_prompt": (
+                                "杭州西湖断桥绝美晨雾，青灰石栏有水痕，清晨散射光斜照，"
+                                "中景平视居中留白，冷灰色调，晨雾缓慢流动。"
+                            ),
+                            "search_queries": ["West Lake Hangzhou morning fog"],
+                        }
+                    ]
+                },
+                ensure_ascii=False,
+            ),
+            json.dumps(
+                {
+                    "shots": [
+                        {
+                            "id": "shot_1",
+                            "visual_prompt": (
+                                "杭州西湖断桥青灰石栏与水痕，清晨薄雾笼罩湖面，"
+                                "低角度散射光斜照，中景平视居中留白，冷灰主调，晨雾贴水面缓慢流动。"
+                            ),
+                            "search_queries": ["West Lake Broken Bridge morning mist"],
+                        }
+                    ]
+                },
+                ensure_ascii=False,
+            ),
+        ]
+        provider = _StubChatProvider(responses)
+        orig_complete = provider._complete
+
+        def spy_complete(messages):
+            seen_prompts.append(messages[-1]["content"])
+            return orig_complete(messages)
+
+        provider._complete = spy_complete
+        outcome = provider.refine_prompts(
+            [{"id": "shot_1", "visual_prompt": "断桥", "narration": "晨雾"}],
+            {"city": "杭州", "landmark": "西湖", "theme": "西湖春游", "style": "诗意纪实"},
+        )
+        self.assertIn("杭州", seen_prompts[0])
+        self.assertIn("西湖", seen_prompts[0])
+        self.assertEqual(outcome["event"]["element_rewrite_attempts"], 1)
+        self.assertTrue(outcome["event"]["ok"])
+        self.assertEqual(outcome["event"]["ai_tone_hits"], {})
+
+    def test_direct_and_refine_instructions_reflect_engine_rate_and_resolution(self):
+        budget = plan_narration_budget(30, 4, 5.0)
+        direct = OpenAICompatibleLLMProvider._build_instruction(
+            json.dumps(
+                {
+                    "city": "宁波",
+                    "landmark": "天一阁",
+                    "theme": "书香江南",
+                    "voice_engine": "seed-tts",
+                    "music_ducking": True,
+                    "output_resolution": "1920x1080",
+                },
+                ensure_ascii=False,
+            ),
+            {"city": "宁波", "landmark": "天一阁", "theme": "书香江南", "output_resolution": "1920x1080", "style": "国风雅韵"},
+            shot_count=4,
+            duration=30,
+            budget=budget,
+            subject_lock="天一阁黑漆竹丝门",
+            knowledge_context="",
+            custom_brief="多拍藏书阁细节",
+        )
+        self.assertIn("横屏（16:9）", direct)
+        self.assertIn("÷ 5.0 +", direct)
+        self.assertNotIn("music_ducking", direct)
+        self.assertNotIn("voice_engine", direct)
+
+        refine = _refine_instruction(
+            [{"id": "shot_1", "visual_prompt": "书阁庭院", "narration": "推开竹门"}],
+            "国风雅韵",
+            "天一阁黑漆竹丝门",
+            output_resolution="1920x1080",
+        )
+        self.assertIn("16:9 横屏宽幅构图", refine)
+
+    def test_prompt_refine_updates_composed_prompt(self):
+        class _FakeRefineProvider:
+            def refine_prompts(self, shots, context):
+                return {
+                    "refined": [
+                        {
+                            "id": "shot_1",
+                            "visual_prompt": (
+                                "杭州西湖断桥青灰石栏，清晨散射光与薄雾，"
+                                "中景平视构图留白，冷灰色调，雾气缓慢流动。"
+                            ),
+                            "search_queries": ["West Lake Broken Bridge"],
+                        }
+                    ],
+                    "event": {"type": "prompt_refine", "ok": True},
+                }
+
+        with tempfile.TemporaryDirectory() as tmp:
+            settings = Settings(data_dir=Path(tmp), default_provider="fake")
+            storage = Storage(settings.db_path)
+            orchestrator = Orchestrator(settings, storage)
+            orchestrator.registry.create = lambda kind, name: _FakeRefineProvider()
+            task = Task(
+                id="task_refine_refresh",
+                input=TaskInput.from_dict({"city": "杭州", "landmark": "西湖", "theme": "西湖", "duration": 10, "asset_source": "ai-video"}),
+            )
+            task.trace = TraceRecord(provider="fake", model="m", prompt_version="v3", fallback_used=False)
+            task.shots = [
+                Shot(
+                    id="shot_1", order=1, duration_sec=5, title="断桥",
+                    visual_prompt="初稿短句", narration="晨雾还没散", subtitle="晨雾还没散",
+                    composed_prompt="旧组合：初稿短句",
+                )
+            ]
+            orchestrator._prompt_refine(task)
+            self.assertIn("杭州西湖断桥青灰石栏", task.shots[0].composed_prompt)
+            self.assertNotEqual(task.shots[0].composed_prompt, "旧组合：初稿短句")
 
 
 class PipelineWiringTests(unittest.TestCase):

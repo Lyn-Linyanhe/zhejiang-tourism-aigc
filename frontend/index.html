@@ -37,11 +37,11 @@
                   <div class="field-row"><label>城市 <span>*</span><select id="city" name="city" required><option value="杭州">杭州</option></select><input data-custom-for="city" placeholder="请输入自定义内容" aria-label="自定义city" hidden /></label><label>核心地标<select id="landmark" name="landmark"><option value="">未指定</option></select><input data-custom-for="landmark" placeholder="请输入自定义内容" aria-label="自定义landmark" hidden /></label></div>
                   <div class="field-row"><label>传播主题 <span>*</span><input name="theme" value="春日城市漫游" maxlength="80" required placeholder="例如：西湖边的宋韵春天" /></label><label>目标受众<select name="audience"><option value="">未指定</option></select><input data-custom-for="audience" placeholder="请输入自定义内容" aria-label="自定义audience" hidden /></label></div>
                   <div class="field-row"><label>文化线索<select name="culture"><option value="">未指定</option></select><input data-custom-for="culture" placeholder="请输入自定义内容" aria-label="自定义culture" hidden /></label><label>节庆 / 活动<select name="festival"><option value="">未指定</option></select><input data-custom-for="festival" placeholder="请输入自定义内容" aria-label="自定义festival" hidden /></label></div>
-                  <div class="field-row"><label>成片时长 <input name="duration" type="number" min="6" max="180" step="1" value="15" required /><small class="field-note">6–180 秒可任意填；常用 <button type="button" class="link-button" data-duration-preset="15">15</button> / <button type="button" class="link-button" data-duration-preset="30">30</button> / <button type="button" class="link-button" data-duration-preset="60">60</button> 秒</small></label><label>镜头数量 <select name="shot_count"><option value="0" selected>自动（按脚本定）</option><option value="2">2 个</option><option value="3">3 个</option><option value="4">4 个</option><option value="5">5 个</option><option value="6">6 个</option><option value="7">7 个</option><option value="8">8 个</option><option value="9">9 个</option><option value="10">10 个</option><option value="11">11 个</option><option value="12">12 个</option></select><small class="field-note">2–12 个，每镜至少 3 秒</small></label></div>
+                  <div class="field-row"><label>成片时长 <input name="duration" type="number" min="6" max="180" step="1" value="15" required /><small class="field-note">6–180 秒可任意填；常用 <button type="button" class="link-button" data-duration-preset="15">15</button> / <button type="button" class="link-button" data-duration-preset="30">30</button> / <button type="button" class="link-button" data-duration-preset="60">60</button> 秒</small></label><label>计划镜头数 <select name="shot_count"><option value="0" selected>自动（按脚本定）</option><option value="2">2 个</option><option value="3">3 个</option><option value="4">4 个</option><option value="5">5 个</option><option value="6">6 个</option><option value="7">7 个</option><option value="8">8 个</option><option value="9">9 个</option><option value="10">10 个</option><option value="11">11 个</option><option value="12">12 个</option></select><small class="field-note">用来估算候选方向数量；选镜头时可自由增减，成片镜数以你的选择为准（2–12 个，每镜至少 3 秒）</small></label></div>
                   <p class="section-note">提交后先给出一组候选镜头方向，你选完再生成详细画面 prompt。</p>
                   <div class="field-row"><label>叙事风格<select name="style" required><option value="诗意纪实">诗意纪实</option><option value="城市漫游">城市漫游</option><option value="国风雅韵">国风雅韵</option><option value="青春活力">青春活力</option><option value="节庆热烈">节庆热烈</option></select><input data-custom-for="style" placeholder="请输入自定义内容" aria-label="自定义style" hidden /></label><label>素材来源<select name="asset_source"><option value="ai-video" selected>AI 图生视频（默认）</option><option value="ai-t2v">AI 文生视频（最快）</option><option value="ai-image">AI 静帧（画面不动）</option><option value="pexels">Pexels 在线素材</option><option value="local-library">本地素材库</option><option value="offline">离线占位图</option></select><small class="field-note" id="asset-source-hint"></small></label></div>
                   <div class="field-row"><label>输出规格<select name="output_resolution"><option value="720x1280">竖屏 9:16 · 720P（抖音/小红书）</option><option value="1080x1920" selected>竖屏 9:16 · 1080P</option><option value="1920x1080">横屏 16:9 · 1080P（B站/官网）</option><option value="1080x1080">方形 1:1</option></select></label><label>帧率 <select name="fps"><option value="24">24 fps</option><option value="25">25 fps</option><option value="30" selected>30 fps</option><option value="60">60 fps</option></select></label></div>
-                  <div class="field-row"><label>配音<select name="voice" required><option value="晓晓·温暖女声">晓晓·温暖女声</option></select><small class="field-note"><button type="button" id="preview-voice" class="link-button">试听</button> <span id="create-voice-note" aria-live="polite"></span></small></label><label>背景音乐<select name="music_mood" required><option value="无音乐">无音乐</option></select><input type="hidden" name="music_track_id" /><input data-custom-for="music_mood" placeholder="请输入自定义内容" aria-label="自定义music_mood" hidden /><small class="field-note"><button type="button" id="browse-music" class="link-button">浏览曲库（<span id="music-count">…</span> 首）</button><span id="music-track-note"></span></small></label></div>
+                  <div class="field-row"><label>配音<select name="voice" required><option value="晓晓·温暖女声">晓晓·温暖女声</option></select><small class="field-note"><button type="button" id="preview-voice" class="link-button">试听</button> <span id="create-voice-note" aria-live="polite"></span></small></label><label>背景音乐<select name="music_mood" required><option value="无音乐">无音乐</option></select><input type="hidden" name="music_track_id" /><input data-custom-for="music_mood" placeholder="请输入自定义内容" aria-label="自定义music_mood" hidden /><small class="field-note"><button type="button" id="browse-music" class="link-button">浏览曲库（<span id="music-count">…</span> 首）</button> <span id="music-track-note"></span> <button type="button" id="clear-music-track" class="link-button" hidden>取消指定</button></small></label></div>
                   <div class="field-row"><label>配音语速 <input name="voice_rate" type="number" min="0.5" max="2" step="0.1" value="1" /></label><label>配音音高 <input name="voice_pitch" type="number" min="-50" max="50" step="5" value="0" /><small class="field-note">赫兹偏移，0 为不变调；神经音色做音高偏移容易发假，非必要别动。</small></label></div>
                   <div class="field-row"><label>配音音量 <input name="voice_volume" type="number" min="0" max="2" step="0.05" value="1" /></label><label>音乐音量 <input name="music_volume" type="number" min="0" max="1" step="0.01" value="0.18" /></label></div>
                   <div class="field-row"><label>旁白出现时的音乐<select name="music_ducking"><option value="不压低" selected>保持音量不变（推荐）</option><option value="轻微">轻微压低</option><option value="标准">标准压低</option></select></label></div>
@@ -49,7 +49,7 @@
                   <label>主体锁定<textarea name="subject_lock" maxlength="500" placeholder="写明跨镜头不能变化的同一个人/物件/地标，例如：同一座断桥，石栏缺口、桥拱比例与青灰色石材保持一致。"></textarea><small class="field-note">这会逐镜复用为生成条件；风格词、seed 和调色不能替代主体锁定。填写主体锁定时应同时提供参考图。</small></label>
                   <label>主体参考图路径<input name="subject_reference_path" maxlength="1000" placeholder="可选：本地参考图绝对路径，例如 E:\assets\subject.png" /></label>
                   <label>补充要求<textarea name="custom_brief" maxlength="500" placeholder="可以指定开场、镜头节奏、口号、禁用表达、必须出现的内容等。"></textarea></label>
-                  <div class="form-footer"><span>提交后先生成脚本和分镜，不会立即消耗素材或渲染任务。</span><button class="primary-button" type="submit"><span>生成脚本预览</span><b>→</b></button></div>
+                  <div class="form-footer"><span>提交后先生成候选镜头方向，不会立即消耗素材或渲染任务。</span><button class="primary-button" type="submit"><span>生成镜头方向</span><b>→</b></button></div>
                 </form>
               </section>
               <section class="panel insight-panel">
@@ -145,6 +145,67 @@
         <div class="trash-dialog-actions">
           <button id="trash-cancel" value="cancel" autofocus>否（No）</button>
           <button id="trash-confirm" type="button">是（Yes）</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog class="trash-dialog modal-dialog" id="billing-dialog" aria-labelledby="billing-dialog-title">
+      <form id="billing-form" method="dialog">
+        <h2 id="billing-dialog-title">登记实际账单</h2>
+        <p class="field-note">人工登记实际发票或后台账单，与 provider 报告成本分开列示。</p>
+        <div class="dialog-grid">
+          <label>账单金额（不含币种符号）<span>*</span><input id="billing-amount" name="amount" type="number" min="0" step="any" required placeholder="例如 12.34" /></label>
+          <label>币种代码（3 位大写）<span>*</span><input id="billing-currency" name="currency" value="CNY" maxlength="3" minlength="3" pattern="[A-Za-z]{3}" required /></label>
+        </div>
+        <label>账单 / 发票 / 后台记录来源<span>*</span><input id="billing-source" name="source" maxlength="500" required placeholder="例如：火山方舟账单 INV-202612" /></label>
+        <div class="dialog-grid">
+          <label>记录日期<span>*</span><input id="billing-captured-at" name="captured_at" type="date" required /></label>
+          <label>备注<input id="billing-note" name="note" maxlength="1000" placeholder="可选" /></label>
+        </div>
+        <p id="billing-dialog-error" class="trash-dialog-error" role="alert" hidden></p>
+        <div class="trash-dialog-actions">
+          <button id="billing-cancel" type="button">取消</button>
+          <button id="billing-submit" class="dialog-submit" type="submit">保存账单</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog class="trash-dialog modal-dialog" id="observation-dialog" aria-labelledby="observation-dialog-title">
+      <form id="observation-form" method="dialog">
+        <h2 id="observation-dialog-title">记录平台观测</h2>
+        <p class="field-note">仅填写后台实际报告的指标；未显示或未获取的指标请留空，不要填 0。</p>
+        <div class="dialog-grid">
+          <label>发布平台<span>*</span><select id="obs-platform" name="platform" required>
+            <option value="douyin">抖音 (douyin)</option>
+            <option value="xiaohongshu">小红书 (xiaohongshu)</option>
+            <option value="bilibili">哔哩哔哩 (bilibili)</option>
+            <option value="youtube">YouTube (youtube)</option>
+            <option value="weibo">微博 (weibo)</option>
+            <option value="wechat-channels">微信视频号 (wechat-channels)</option>
+            <option value="other">其他 (other)</option>
+          </select></label>
+          <label>观测窗口（发布后天数 1–365）<span>*</span><input id="obs-window-days" name="window_days" type="number" min="1" max="365" step="1" value="7" required /></label>
+        </div>
+        <label>公开帖子 URL<span>*</span><input id="obs-post-url" name="post_url" type="url" required placeholder="https://..." /></label>
+        <div class="dialog-grid">
+          <label>发布日期<span>*</span><input id="obs-published-at" name="published_at" type="date" required /></label>
+          <label>数据抓取日期<span>*</span><input id="obs-observed-at" name="observed_at" type="date" required /></label>
+        </div>
+        <div class="dialog-metrics-grid">
+          <label>播放 / 观看 (views)<input type="number" min="0" step="1" data-obs-metric="views" /></label>
+          <label>触达 (reach)<input type="number" min="0" step="1" data-obs-metric="reach" /></label>
+          <label>曝光 (impressions)<input type="number" min="0" step="1" data-obs-metric="impressions" /></label>
+          <label>点赞 (likes)<input type="number" min="0" step="1" data-obs-metric="likes" /></label>
+          <label>评论 (comments)<input type="number" min="0" step="1" data-obs-metric="comments" /></label>
+          <label>分享 (shares)<input type="number" min="0" step="1" data-obs-metric="shares" /></label>
+          <label>收藏 (saves)<input type="number" min="0" step="1" data-obs-metric="saves" /></label>
+          <label>点击 (clicks)<input type="number" min="0" step="1" data-obs-metric="clicks" /></label>
+          <label>观看时长秒 (watch_time)<input type="number" min="0" step="0.1" data-obs-metric="watch_time_seconds" /></label>
+          <label>新增粉丝 (followers)<input type="number" min="0" step="1" data-obs-metric="followers_gained" /></label>
+        </div>
+        <label>数据来源 / 截图备注<input id="obs-source-note" name="source_note" maxlength="1000" value="手工读取平台公开页面" /></label>
+        <p id="observation-dialog-error" class="trash-dialog-error" role="alert" hidden></p>
+        <div class="trash-dialog-actions">
+          <button id="observation-cancel" type="button">取消</button>
+          <button id="observation-submit" class="dialog-submit" type="submit">保存观测</button>
         </div>
       </form>
     </dialog>

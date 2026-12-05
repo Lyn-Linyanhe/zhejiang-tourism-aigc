@@ -91,7 +91,14 @@ class InstructionTests(unittest.TestCase):
             order=2, visual_prompt="断桥晨雾", narration="晨雾没散",
             city="杭州", landmark="西湖", subject_lock="同一座断桥",
         )
-        for needle in ("杭州西湖", "同一座断桥", "matches_shot", "subject_consistent", "violations"):
+        for needle in (
+            "杭州西湖",
+            "同一座断桥",
+            "matches_shot",
+            "subject_consistent",
+            "violations",
+            "不作为画面缺失依据",
+        ):
             self.assertIn(needle, text)
 
     def test_location_line_skipped_when_disabled(self):
@@ -113,6 +120,16 @@ class InstructionTests(unittest.TestCase):
         self.assertIn("外形、材质与比例不变", clause)
         self.assertIn("不要出现其他城市的标志物", clause)
         self.assertIn("出现现代广告牌", clause)
+
+    def test_regeneration_clause_respects_configured_min_subject_score(self):
+        verdict = semantic_qa.normalize_verdict(
+            {"matches_shot": True, "subject_consistent": 3.0},
+            min_subject_score=4.0,
+        )
+        default_clause = semantic_qa.regeneration_clause(verdict)
+        strict_clause = semantic_qa.regeneration_clause(verdict, min_subject_score=4.0)
+        self.assertNotIn("外形、材质与比例不变", default_clause)
+        self.assertIn("外形、材质与比例不变", strict_clause)
 
 
 class ReportTests(unittest.TestCase):

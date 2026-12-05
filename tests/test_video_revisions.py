@@ -237,6 +237,28 @@ class VideoRevisionTests(unittest.TestCase):
         result = self.item(job)
         self.assertEqual(result["status"], "ready", result.get("error"))
         self.assertEqual(result["events"][0]["remote_task_id"], "fake_1")
+        # 连续二次修订时只保留原始画面基础，不堆叠冲突修订指令
+        self.request("POST", f"{self.revisions}/{job}/adopt", {})
+        active = self.request("GET", self.path)
+        self.note(active, "shot_2", "重新生成，改为黄昏暖照")
+        plan2 = self.plan(active, "shot_2")
+
+        def generate_second(name, task_id, shot, directory, style):
+            self.assertIn("改为黄昏暖照", shot["visual_prompt"])
+            self.assertIn("塔景", shot["visual_prompt"])
+            self.assertNotIn("改为清晨", shot["visual_prompt"])
+            file = directory / "fake2.mp4"
+            self.make_video(file, "color=c=yellow")
+            return {"source": "fake", "id": "fake", "name": "Test output", "url": "", "local_path": str(file),
+                    "model": "fake", "prompt": shot["visual_prompt"], "media_type": "video",
+                    "license": "preview", "author": "test", "usage_scope": "preview", "is_ai_generated": True,
+                    "event": {"remote_task_id": "fake_2"}}
+
+        with patch.object(self.owner.registry, "generate_asset", side_effect=generate_second) as provider2:
+            job2 = self.submit(plan2, "fixture_request_re_rev")
+            self._wait()
+            provider2.assert_called_once()
+        self.assertEqual(self.item(job2)["status"], "ready")
 
     def test_failure_recovery_and_missing_prerequisites(self):
         self.make_work()

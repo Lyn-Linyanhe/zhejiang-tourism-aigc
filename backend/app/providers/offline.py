@@ -5,6 +5,7 @@ from typing import Any
 
 from .llm import LLMProvider, LLMResult, narration_chars_per_second, plan_narration_budget
 from ..services import knowledge as kb
+from ..services.consistency import PROMPT_VERSION, framing_spec
 
 
 CITY_KNOWLEDGE: dict[str, dict[str, Any]] = {
@@ -336,9 +337,11 @@ class OfflineLLMProvider(LLMProvider):
             f"从一杯茶、一味风物，到一段仍在延续的手艺，{city}把过去和今天放在同一条旅行路上。 "
             f"这个{festival}，来{city}走一走，让风景成为记忆，让每一次出发都值得被看见。"
         )
+        framing = framing_spec(context)
+        comp = framing["composition"]
         visual_templates = [
-            ("城市开场", f"{city}城市意象与{landmark}远景，晨雾、柔和日光、竖屏构图、{style}"),
-            ("地标入画", f"{landmark}的代表性景观，水面或山体前景，游客剪影，镜头缓慢推进"),
+            ("城市开场", f"{city}城市意象与{landmark}远景，晨雾、柔和日光、{comp}、{style}"),
+            ("地标入画", f"{landmark}的代表性景观，水面或山体前景，游客剪影，画面节奏平稳"),
             ("文化细节", f"{culture}相关的手作、街巷、器物或生活细节，特写，真实质感"),
             ("风物体验", f"{city}地方风物与市井烟火，摊铺、茶点、手艺，温暖自然光"),
             ("当季活动", f"{festival}氛围中的城市公共空间，灯笼、花事或人群，节奏明快"),
@@ -357,13 +360,13 @@ class OfflineLLMProvider(LLMProvider):
                     entity = evidence[index]
                     label = entity["name"]
                     imagery = entity.get("imagery") or [label]
-                    visual = f"{city}·{label}，{imagery[index % len(imagery)]}，竖屏构图"
+                    visual = f"{city}·{label}，{imagery[index % len(imagery)]}，{comp}"
                     text = sentences[index]
                 else:
                     entry = entries[0]
                     label = entry["name"]
                     imagery = entry.get("imagery") or [label]
-                    visual = f"{city}·{label}，{imagery[index % len(imagery)]}，竖屏构图"
+                    visual = f"{city}·{label}，{imagery[index % len(imagery)]}，{comp}"
                     text = f"沿着{label}，读懂{city}。" if index == shot_count - 1 else f"下一站，走进{city}的{label}。"
             shots.append(
                 {
@@ -396,7 +399,7 @@ class OfflineLLMProvider(LLMProvider):
             "type": "llm",
             "provider": self.name,
             "model": self.model,
-            "prompt_version": "zj-tourism-prompt-v2",
+            "prompt_version": PROMPT_VERSION,
             "prompt_sha256": hashlib.sha256(prompt.encode("utf-8")).hexdigest(),
             "ok": True,
             "cost_basis": "no_external_charge",

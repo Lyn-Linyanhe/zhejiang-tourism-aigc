@@ -171,6 +171,59 @@ class CloudPayloadTests(unittest.TestCase):
                 )
             self.assertIn("文字，水印", captured["payload"]["negative_prompt"])
             self.assertIn("现代广告牌", captured["payload"]["negative_prompt"])
+            self.assertIn("定格画面", captured["payload"]["prompt"])
+            self.assertNotIn("不切镜", captured["payload"]["prompt"])
+
+    def test_image_edit_propagates_negative_and_video_i2v_prioritizes_motion(self):
+        with tempfile.TemporaryDirectory() as directory:
+            ref = Path(directory) / "ref.png"
+            ref.write_bytes(b"\x89PNG\r\n\x1a\nref")
+            img_provider = CloudImageProvider(
+                settings={}, base_url="https://example.invalid/v1", model="test-image"
+            )
+            captured_edit: dict = {}
+
+            def _fake_edit(url, payload, api_key):
+                captured_edit["payload"] = payload
+                return b"edited-image"
+
+            with patch("backend.app.providers.image.request_image", side_effect=_fake_edit):
+                res = img_provider.edit(
+                    {"id": "shot_1", "order": 1, "visual_prompt": "断桥侧面，清晨薄雾", "must_avoid": ["现代车辆"]},
+                    ref,
+                    directory,
+                    {"negative_prompt": "文字，水印"},
+                )
+            self.assertIn("不要出现以下内容：文字，水印，现代车辆", captured_edit["payload"]["prompt"])
+            self.assertIn("现代车辆", res.event["negative_prompt"])
+
+            vid_provider = CloudVideoProvider(
+                settings={}, base_url="https://example.invalid/api/v3", api_key="k", model="m"
+            )
+            captured_vid: dict = {}
+
+            def _reject_submit(tasks_url, payload, api_key):
+                captured_vid["payload"] = payload
+                raise AssertionError("stop")
+
+            with patch("backend.app.providers.video.submit_task", side_effect=_reject_submit):
+                with self.assertRaises(AssertionError):
+                    vid_provider.generate(
+                        {
+                            "id": "shot_1", "order": 1, "task_id": "t_i2v",
+                            "visual_prompt": "断桥石栏清晨薄雾",
+                            "first_frame_path": str(ref),
+                            "prompt_spec": {
+                                "motion": {"camera": "缓慢推近", "in_frame": ["晨雾向东流动"]},
+                                "continuity": {"relation_to_prev": "延续上镜冷灰基调"},
+                            },
+                        },
+                        directory,
+                        {"task_id": "t_i2v"},
+                    )
+            text_prompt = captured_vid["payload"]["content"][0]["text"]
+            self.assertIn("以首帧画面为视觉基准", text_prompt)
+            self.assertLess(text_prompt.index("晨雾向东流动"), text_prompt.index("断桥石栏清晨薄雾"))
 
 
 if __name__ == "__main__":

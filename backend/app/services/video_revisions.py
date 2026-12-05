@@ -474,6 +474,9 @@ class VideoRevisions:
 
     @staticmethod
     def _bind(task: dict, shot: dict, record: dict, library_id: str = "") -> None:
+        # provider 的 event 只用于实时事件流，不进素材档案：AssetRecord 没有该字段，
+        # 二次修订重新加载版本时会因未知关键字崩溃。
+        record = {key: value for key, value in record.items() if key != "event"}
         task["assets"] = [item for item in task["assets"] if item.get("shot_id") != shot["id"]] + [record]
         shot.update(
             asset_id=record["id"], asset_url=record["url"], asset_local_path=record["local_path"],
@@ -492,7 +495,17 @@ class VideoRevisions:
         segment = probe_video(base / f"{shot['id']}.mp4")
         style["duration_sec"] = math.ceil(segment["frames"] / segment["fps"] - 1e-6)
         style["revision_id"] = version_id
-        prompt = f"{shot['visual_prompt']}\n本镜修订要求：{edit['instruction']}"
+        raw_visual = str(shot.get("visual_prompt") or "").strip()
+        if raw_visual.startswith("本镜优先修订：") and "\n原始画面基础：" in raw_visual:
+            base_visual = raw_visual.split("\n原始画面基础：", 1)[1].strip()
+        else:
+            base_visual = re.sub(r"\n+本镜修订要求：[\s\S]*$", "", raw_visual).strip()
+        instruction = str(edit["instruction"]).strip()
+        prompt = (
+            f"本镜优先修订：{instruction}\n原始画面基础：{base_visual}"
+            if base_visual
+            else instruction
+        )
         payload = {**shot, "visual_prompt": prompt, "composed_prompt": "",
                    "seed_override": int(version_id.removeprefix("rev_")[:7], 16)}
         reference = next((candidate.subject_reference for candidate in original.shots

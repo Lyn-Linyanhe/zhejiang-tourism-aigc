@@ -20,12 +20,15 @@ function wizardStepFor(task) {
   if (!task || !task.id) return 1;
   if (["queued", "running"].includes(task.status)) return 5;
   if (task.status === "candidates_ready" || task.status === "selected") return 2;
-  if (!Array.isArray(task.shots) || !task.shots.length) return 2;
-  // 2–5 都允许：草稿态也能回退到"选镜头"重选（下游保留并标记过期）。
-  // 已完成任务默认落在 5，但用户点了顶部步骤就必须停在那一页——否则
-  // 每次点击都被拉回生成页，看起来像"点回上一步却跳到下一步"。
   const explicit = Number(state.wizardStep);
-  if (task.status === "completed" && !explicit) return 5;
+  if (!Array.isArray(task.shots) || !task.shots.length) {
+    return Array.isArray(task.shot_candidates) && task.shot_candidates.length ? 2 : 5;
+  }
+  // 2–5 都允许：草稿态也能回退到"选镜头"重选（下游保留并标记过期）。
+  // 已完成或失败（非旁白超时拦截）任务默认落在 5，但用户点了顶部步骤就必须停在那一页。
+  if ((task.status === "completed" || (task.status === "failed" && !task.audio?.timing_block)) && !explicit) {
+    return 5;
+  }
   const desired = explicit || 3;
   return Math.min(5, Math.max(1, desired));
 }
@@ -33,9 +36,18 @@ function wizardStepFor(task) {
 function wizardStepAvailable(task, step) {
   if (step === 1) return true;
   if (!task || !task.id) return false;
-  if (step === 2) return !["queued", "running", "completed"].includes(task.status);
-  if (step === 3 || step === 4 || step === 5) {
+  if (step === 2) {
+    return task.creation_mode === "explore"
+      && Array.isArray(task.shot_candidates) && task.shot_candidates.length > 0
+      && !["queued", "running", "completed"].includes(task.status);
+  }
+  if (step === 3 || step === 4) {
     return Array.isArray(task.shots) && task.shots.length > 0;
+  }
+  if (step === 5) {
+    return (Array.isArray(task.shots) && task.shots.length > 0)
+      || ["queued", "running", "failed"].includes(task.status)
+      || Boolean(task.error);
   }
   return false;
 }
@@ -106,16 +118,23 @@ function stepBodyMarkup(task, step) {
 
 function stepBriefMarkup(task) {
   const input = task.input || {};
+  const musicLabel = input.music_track_id
+    ? (state.musicLibrary?.tracks?.find((item) => item.id === input.music_track_id)?.name || input.music_track_id)
+    : input.music_mood;
   const rows = [
     ["城市", input.city], ["核心地标", input.landmark || "未指定"], ["主题", input.theme],
-    ["叙事风格", input.style], ["时长", `${input.duration} 秒`],
-    ["镜头数", Number(input.shot_count) ? `${input.shot_count} 个` : "自动"],
-    ["素材来源", input.asset_source], ["配音", input.voice],
-    ["背景音乐", input.music_track_id || input.music_mood],
+    ["目标受众", input.audience || "大众"], ["叙事风格", input.style],
+    ["时长", `${input.duration} 秒`], ["镜头数", Number(input.shot_count) ? `${input.shot_count} 个` : "自动"],
+    ["输出规格", `${input.output_resolution || "720p"} / ${input.fps || 24}fps`],
+    ["素材来源", recordSourceLabel(input.asset_source)], ["配音", input.voice],
+    ["背景音乐", musicLabel],
   ];
+  const briefNote = task.creation_mode === "explore"
+    ? "这组参数已经用于生成候选镜头。改需求会新建一个任务，旧任务保留在作品档案里。"
+    : "这组参数用于本次创作任务。改需求会新建一个任务，旧任务保留在作品档案里。";
   return `<section class="wizard-panel">
     <div class="wizard-head"><span class="section-index">01 / BRIEF</span><h4>需求</h4>
-      <p>这组参数已经用于生成候选镜头。改需求会新建一个任务，旧任务保留在作品档案里。</p></div>
+      <p>${briefNote}</p></div>
     <div class="brief-grid">${rows.map(([label, value]) => `<div><span>${escapeHtml(label)}</span><strong>${escapeHtml(String(value ?? "—"))}</strong></div>`).join("")}</div>
     <div class="wizard-actions"><button type="button" class="text-button" data-brief-restart>修改需求并新建任务</button></div>
   </section>`;
@@ -124,6 +143,10 @@ function stepBriefMarkup(task) {
 function scriptSoundMarkup(task) {
   const input = task.input;
   const draft = (key) => `class="draft-input" data-input-field="${key}"`;
+  const musicLabel = input.music_track_id
+    ? (state.musicLibrary?.tracks?.find((item) => item.id === input.music_track_id)?.name || input.music_track_id)
+    : "";
+  const musicCount = state.musicLibrary ? String(state.musicLibrary.total || 0) : "…";
   return `<section class="review-block">
     <div class="review-block-head"><span class="section-index">03 / VOICE</span><h5>念什么，配什么</h5></div>
     <div class="review-settings-grid">
@@ -131,7 +154,7 @@ function scriptSoundMarkup(task) {
       <label>语速<input ${draft("voice_rate")} type="number" min="0.5" max="2" step="0.1" value="${input.voice_rate}" /></label>
       <label>音高 (Hz)<input ${draft("voice_pitch")} type="number" min="-50" max="50" step="5" value="${input.voice_pitch ?? 0}" /></label>
       <label>配音音量<input ${draft("voice_volume")} type="number" min="0" max="2" step="0.05" value="${input.voice_volume}" /></label>
-      <label>背景音乐<select ${draft("music_mood")}>${choiceOptions(state.catalog?.music_moods || [], input.music_mood)}</select></label>
+      <label>背景音乐<select ${draft("music_mood")}>${choiceOptions(state.catalog?.music_moods || [], input.music_mood)}</select><input type="hidden" ${draft("music_track_id")} value="${escapeHtml(input.music_track_id || "")}" /><small class="field-note"><button type="button" class="link-button" data-browse-music>浏览曲库（<span data-music-count>${escapeHtml(musicCount)}</span> 首）</button> <span id="draft-music-track-note">${musicLabel ? `已选：${escapeHtml(musicLabel)}` : ""}</span> <button type="button" class="link-button" data-clear-music-track ${input.music_track_id ? "" : "hidden"}>取消指定</button></small></label>
       <label>音乐音量<input ${draft("music_volume")} type="number" min="0" max="1" step="0.01" value="${input.music_volume}" /></label>
       <label>旁白出现时<select ${draft("music_ducking")}>${(state.catalog?.music_ducking || ["不压低", "轻微", "标准"]).map((value) => `<option value="${escapeHtml(value)}" ${input.music_ducking === value ? "selected" : ""}>${escapeHtml(value === "不压低" ? "保持音量不变" : value + "压低")}</option>`).join("")}</select></label>
       <label class="toggle-label">烧录字幕<input ${draft("include_subtitles")} type="checkbox" ${input.include_subtitles ? "checked" : ""} /><span class="toggle"></span></label>
@@ -153,7 +176,12 @@ function promptSettingsMarkup(task) {
     <p class="section-note" id="source-note">${escapeHtml(describeSource(input.asset_source))}</p>
     ${assetAttachPanel(task)}
     <div class="review-settings-grid">
-      <label>输出规格<select ${draft("output_resolution")}>${["720x1280", "1080x1920", "1920x1080", "1080x1080"].map((value) => `<option value="${value}" ${input.output_resolution === value ? "selected" : ""}>${value}</option>`).join("")}</select></label>
+      <label>输出规格<select ${draft("output_resolution")}>${(state.catalog?.resolutions || [
+        { value: "720x1280", label: "竖屏 9:16 · 720P（抖音/小红书）" },
+        { value: "1080x1920", label: "竖屏 9:16 · 1080P" },
+        { value: "1920x1080", label: "横屏 16:9 · 1080P（B站/官网）" },
+        { value: "1080x1080", label: "方形 1:1" },
+      ]).map((item) => `<option value="${escapeHtml(item.value)}" ${input.output_resolution === item.value ? "selected" : ""}>${escapeHtml(item.label)}</option>`).join("")}</select></label>
       <label>帧率<select ${draft("fps")}>${[24, 25, 30, 60].map((value) => `<option value="${value}" ${Number(input.fps) === value ? "selected" : ""}>${value} fps</option>`).join("")}</select></label>
     </div>
     <label>主体锁定<textarea ${draft("subject_lock")} placeholder="同一座断桥、同一件器物或同一位人物的固定外观">${escapeHtml(input.subject_lock || "")}</textarea><small class="field-note">逐镜复用主体描述；填写参考图路径时可进一步启用图像条件。</small></label>
@@ -162,22 +190,32 @@ function promptSettingsMarkup(task) {
   </section>`;
 }
 
+function narrationBudgetInfo(task) {
+  const durationInput = document.querySelector(".wizard-body [data-input-field='duration']");
+  const engineInput = document.querySelector(".wizard-body [data-input-field='voice_engine']");
+  const duration = Number(durationInput?.value ?? task.input?.duration) || 15;
+  const rawEngine = engineInput?.value ?? task.input?.voice_engine ?? "configured";
+  const engine = rawEngine === "configured" ? (state.catalog?.default_voice_engine || "edge") : rawEngine;
+  const charsPerSecond = ["minimax", "seed"].includes(engine) ? 5.0 : 4.5;
+  const count = (task.shots || []).length;
+  const perShot = count ? duration / count : 0;
+  return { duration, charsPerSecond, perShot, shotCap: Math.max(4, Math.floor(perShot * charsPerSecond)) };
+}
+
 function stepScriptMarkup(task) {
   const fullNarration = (task.shots || []).map((shot) => shot.narration).join("") || task.narration;
   const locked = task.status === "completed";
-  const perShot = task.shots?.length ? Number(task.input.duration) / task.shots.length : 0;
+  const { perShot, shotCap } = narrationBudgetInfo(task);
   // 旁白长度由"镜头秒数 × 中文语速"决定，不是模型偷懒。MiniMax 实测约
   // 5.0 字/秒，Edge 约 4.5；镜头切得太碎时每镜只剩一句的空间，这里直接
   // 告诉用户该加时长还是减镜头。
-  const charsPerSecond = task.input?.voice_engine === "minimax" ? 5.0 : 4.5;
-  const shotCap = Math.max(4, Math.floor(perShot * charsPerSecond));
   const capacity = perShot && perShot < 5
-    ? `<p class="section-note">当前每镜约 ${perShot.toFixed(1)} 秒，旁白空间约 ${Math.max(4, shotCap - 2)}–${shotCap} 字。想要更完整的介绍，可加时长或减少镜头数。</p>`
+    ? `当前每镜约 ${perShot.toFixed(1)} 秒，旁白空间约 ${Math.max(4, shotCap - 2)}–${shotCap} 字。想要更完整的介绍，可加时长或减少镜头数。`
     : "";
   return `<section class="wizard-panel"${locked ? " inert" : ""}>
     <div class="wizard-head"><span class="section-index">03 / SCRIPT</span><h4>审核脚本与声音</h4>
-      <p>改完点「保存修改」。旁白决定配音时长；字幕自动跟随旁白，无需单独改。</p></div>
-    ${capacity}
+      <p>改完可点「保存脚本与声音修改」，或点「下一步」自动保存。旁白决定配音时长；字幕自动跟随旁白，无需单独改。</p></div>
+    <p class="section-note" id="step-narration-capacity" ${capacity ? "" : "hidden"}>${escapeHtml(capacity)}</p>
     <label>标题<input class="draft-title" value="${escapeHtml(task.title)}" ${locked ? "disabled" : ""} /></label>
     <label>摘要<textarea class="draft-summary" ${locked ? "disabled" : ""}>${escapeHtml(task.summary)}</textarea></label>
     <label>CTA<textarea class="draft-cta" ${locked ? "disabled" : ""}>${escapeHtml(task.cta)}</textarea></label>
@@ -212,7 +250,7 @@ function stepPromptMarkup(task) {
     ${locked
       ? '<p class="section-note" role="status">任务已完成，画面 prompt 只读。需要重做请用生成页的视频修订，或新建任务。</p>'
       : `<div class="wizard-actions">
-      <button class="text-button" data-regenerate-detail="${escapeHtml(task.id)}">重新生成全部 prompt</button>
+      ${task.creation_mode === "explore" && (task.selection || []).length ? `<button class="text-button" data-regenerate-detail="${escapeHtml(task.id)}">重新生成全部 prompt</button>` : ""}
       <button class="text-button" data-save-draft="${escapeHtml(task.id)}">保存修改</button>
     </div>`}
   </section>`;
@@ -229,18 +267,42 @@ function renderRevisionPanel(task) {
   return revisionMarkup(task);
 }
 
+function renderRetryControl(task) {
+  if (!task.error) return "";
+  const blocked = task.audio?.timing_block;
+  let action = "";
+  if (!blocked) {
+    if (task.creation_mode === "explore" && !(task.shots || []).length) {
+      action = `<button type="button" class="text-button" data-brief-restart>修改需求并重新生成候选</button>`;
+    } else {
+      const stages = (state.systemConfig?.pipeline || [
+        { name: "scripting", label: "脚本" }, { name: "prompt_refine", label: "画面精修" },
+        { name: "storyboard", label: "分镜" }, { name: "audio", label: "配音" },
+        { name: "assets", label: "画面" }, { name: "rendering", label: "渲染" },
+      ]).filter((item) => item.name !== "review");
+      const current = stages.some((item) => item.name === task.stage) ? task.stage : "storyboard";
+      action = `<div class="retry-controls">
+        <label>重试起点<select data-retry-stage>${stages.map((item) => `<option value="${escapeHtml(item.name)}" ${item.name === current ? "selected" : ""}>${escapeHtml(item.label)} (${escapeHtml(item.name)})</option>`).join("")}</select></label>
+        <button type="button" class="text-button" data-retry="${escapeHtml(task.id)}">从所选阶段重试</button>
+      </div>`;
+    }
+  }
+  return `<div class="error-box" role="alert"><strong>${blocked ? "旁白需要调整" : "生成未完成"}</strong><p>${escapeHtml(task.error)}</p>${action}</div>`;
+}
+
 function stepRenderMarkup(task) {
   const render = task.status === "completed" ? (task.render || {}) : {};
-  const blocked = task.audio?.timing_block;
-  const error = task.error ? `<div class="error-box" role="alert"><strong>${blocked ? "旁白需要调整" : "生成未完成"}</strong><p>${escapeHtml(task.error)}</p>${blocked ? "" : `<button class="text-button" data-retry="${escapeHtml(task.id)}">使用当前草稿重试</button>`}</div>` : "";
+  const error = renderRetryControl(task);
   const formal = task.input?.visual_usage === "publication";
   const approved = task.publication?.status === "approved";
-  const releaseStatus = formal && render.video_url ? `<p role="status"><strong>${approved ? "已通过正式发布审核" : "待正式发布审核"}</strong> ${escapeHtml((task.publication?.issues || []).join(" · "))}</p>` : "";
+  const releaseStatus = formal && render.video_url ? `<p class="${approved ? "section-note" : "stale-banner"}" role="status"><strong>${approved ? "已通过正式发布审核" : "待正式发布审核"}</strong> ${escapeHtml((task.publication?.issues || []).join(" · "))}${approved ? "" : " · 请在下方「逐镜画面核验」逐镜保存结论并勾选 AIGC/字幕确认"}</p>` : "";
   const download = formal ? (approved ? `<a href="/api/tasks/${encodeURIComponent(task.id)}/delivery" download>下载正式 MP4</a>` : "") : `<a href="${render.video_url}" download>下载预览 MP4</a>`;
   const mediaLinks = render.video_url ? `<a href="${render.video_url}" target="_blank">打开 MP4 预览</a>${download}<a href="${render.subtitle_url}" target="_blank">下载 SRT</a>${task.audio?.voice_url ? `<a href="${task.audio.voice_url}" target="_blank">试听配音</a>` : ""}${task.audio?.music_url ? `<a href="${task.audio.music_url}" target="_blank">试听音乐</a>` : ""}` : "";
+  const musicNotice = task.audio?.music_notice || (task.audio?.music_match?.id ? (task.audio.music_match.title || task.audio.music_match.id) + " · " + task.audio.music_match.license : "");
   return `<section class="wizard-panel">
     <div class="wizard-head"><span class="section-index">05 / RENDER</span><h4>生成与验收</h4>
       <p>${["queued", "running"].includes(task.status) ? "正在生成，下面的进度会实时更新。" : "生成完成后，这里会出现播放器与两层验收结果。"}</p></div>
+    <div class="pipeline">${stageMarkup(task)}</div>
     ${error}
     ${releaseStatus}
     <div class="task-links"><a href="/api/tasks/${encodeURIComponent(task.id)}/export?format=md" download>导出文案</a>${mediaLinks}</div>
@@ -252,29 +314,35 @@ function stepRenderMarkup(task) {
     ${renderRevisionPanel(task)}
     ${billingMarkup(task)}
     ${(task.audio?.subject_reviews || []).map((sheet) => sheet.url ? `<a href="${escapeHtml(sheet.url)}" target="_blank">复核 ${escapeHtml(sheet.group)} · 首中尾帧</a>` : escapeHtml(sheet.error)).join(" ")}
-    ${task.audio?.subtitle_alignment ? '<p>字幕对齐 · ' + task.audio.subtitle_alignment.segments.map((segment) => escapeHtml(segment.shot_id + " " + (segment.source === "sentence" ? "句级（" + segment.reason + "）" : segment.source))).join(" / ") + "</p>" : ""}
-    <p>${escapeHtml(task.audio?.music_notice || (task.audio?.music_match?.id ? (task.audio.music_match.title || task.audio.music_match.id) + " · " + task.audio.music_match.license : ""))}</p>
+    ${task.audio?.subtitle_alignment ? '<p class="section-note">字幕对齐 · ' + task.audio.subtitle_alignment.segments.map((segment) => escapeHtml(segment.shot_id + " " + (segment.source === "sentence" ? "句级（" + segment.reason + "）" : segment.source))).join(" / ") + "</p>" : ""}
+    ${musicNotice ? `<p class="section-note">${escapeHtml(musicNotice)}</p>` : ""}
     <div class="task-links"><a href="/api/tasks/${encodeURIComponent(task.id)}/ledger" download>下载任务底账</a></div>
+    ${taskRecordMarkup(task.input, task.initial_input)}
     <div class="trace-line">文本 provider: ${escapeHtml(task.trace?.provider || "pending")} / 模型: ${escapeHtml(task.trace?.model || "pending")} / fallback: ${String(Boolean(task.trace?.fallback_used))}<br />配音: ${escapeHtml(task.audio?.voice_provider || "pending")} / 音乐: ${escapeHtml(task.audio?.music_provider || "pending")} / 音频: ${render.has_audio ? "有" : "无"} / 烧录字幕: ${render.has_burned_subtitles ? "有" : "无"}<br />${escapeHtml(taskMetricsLabels(task).costLabel)}</div>
   </section>`;
 }
 
 function shotScriptEditors(task) {
-  return (task.shots || []).map((shot) => `<article class="shot-editor">
+  const { charsPerSecond } = narrationBudgetInfo(task);
+  return (task.shots || []).map((shot) => {
+    const cap = Math.max(4, Math.floor((Number(shot.duration_sec) || 3) * charsPerSecond));
+    const len = String(shot.narration || "").trim().length;
+    return `<article class="shot-editor">
     <div class="shot-editor-header"><strong>镜头 ${String(shot.order).padStart(2, "0")}</strong><span>${escapeHtml(shot.id)}</span></div>
     <div class="shot-editor-row">
       <label>知识实体<select data-shot-field="entity_id" data-shot-id="${escapeHtml(shot.id)}">${entityOptions(task.input.city, shot.entity_id)}</select></label>
       <label>镜头意图<select data-shot-field="shot_tag" data-shot-id="${escapeHtml(shot.id)}">${shotTagOptions(shot.shot_tag)}</select></label>
     </div>
     <label>镜头标题<input data-shot-field="title" data-shot-id="${escapeHtml(shot.id)}" value="${escapeHtml(shot.title)}" /></label>
-    <label>旁白<textarea data-shot-field="narration" data-shot-id="${escapeHtml(shot.id)}">${escapeHtml(shot.narration)}</textarea></label>
+    <label>旁白<textarea data-shot-field="narration" data-shot-id="${escapeHtml(shot.id)}">${escapeHtml(shot.narration)}</textarea><small class="field-note narration-meter ${len > cap ? "over" : ""}" data-narration-meter="${escapeHtml(shot.id)}">当前 ${len} 字 · 建议 ≤ ${cap} 字（按 ${charsPerSecond.toFixed(1)} 字/秒）</small></label>
     ${(shot.fact_evidence || []).map(fact => `<p class="field-note">${escapeHtml(fact.entity_name)} · <a href="${escapeHtml(fact.source_url)}" target="_blank" rel="noopener">事实来源</a> · ${escapeHtml(fact.fact_record_id)}${fact.reuse_status?.includes("pending") ? " · 复用许可待核" : ""}${fact.freshness === "expired" ? " · 已过期" : ""}</p>`).join("")}
     <label>字幕（跟随旁白）<textarea data-shot-field="subtitle" data-shot-id="${escapeHtml(shot.id)}" readonly>${escapeHtml(shot.narration)}</textarea></label>
     <div class="shot-editor-row">
       <label>进入转场<select data-shot-field="transition" data-shot-id="${escapeHtml(shot.id)}">${[["fade","淡变"],["dissolve","叠化"],["smoothleft","平滑左移"],["smoothright","平滑右移"],["circleopen","圆形展开"],["wipeleft","向左划像"],["wiperight","向右划像"],["zoom","推近"],["slideleft","左移（兼容）"],["slideright","右移（兼容）"]].map(([value, label]) => `<option value="${value}" ${shot.transition === value ? "selected" : ""}>${label}</option>`).join("")}</select></label>
       <label>时长（秒）<input type="number" min="1" max="20" step="0.1" data-shot-field="duration_sec" data-shot-id="${escapeHtml(shot.id)}" value="${shot.duration_sec}" /></label>
     </div>
-  </article>`).join("");
+  </article>`;
+  }).join("");
 }
 
 function specSummaryMarkup(shot) {
@@ -296,16 +364,48 @@ function specSummaryMarkup(shot) {
   return `<details class="spec-summary"><summary>结构化规格（只读）</summary><div>${rows.map(([label, value]) => `<p><span>${escapeHtml(label)}</span>${escapeHtml(value)}</p>`).join("")}</div></details>`;
 }
 
+function visualPromptMeterClass(len) {
+  if (len > 180) return "is-over";
+  if (len > 0 && len < 110) return "is-warn";
+  return "";
+}
+
 function shotPromptEditors(task) {
-  return (task.shots || []).map((shot) => `<article class="shot-editor">
+  const locked = task.status === "completed";
+  return (task.shots || []).map((shot) => {
+    const tagLabel = state.catalog?.shot_tags?.[shot.shot_tag] || shot.shot_tag || "未指定";
+    const entityMissing = !shot.entity_id || !shot.shot_tag;
+    const promptLen = String(shot.visual_prompt || "").trim().length;
+    return `<article class="shot-editor">
     <div class="shot-editor-header"><strong>镜头 ${String(shot.order).padStart(2, "0")}</strong><span>${escapeHtml(shot.id)}</span></div>
-    <label>画面描述<textarea data-shot-field="visual_prompt" data-shot-id="${escapeHtml(shot.id)}">${escapeHtml(shot.visual_prompt)}</textarea></label>
+    <div class="shot-editor-row">
+      <label>知识实体<select data-shot-field="entity_id" data-shot-id="${escapeHtml(shot.id)}"${locked ? " disabled" : ""}>${entityOptions(task.input.city, shot.entity_id)}</select></label>
+      <label>镜头意图<select data-shot-field="shot_tag" data-shot-id="${escapeHtml(shot.id)}"${locked ? " disabled" : ""}>${shotTagOptions(shot.shot_tag)}</select></label>
+    </div>
+    <p class="field-note" data-shot-meta="${escapeHtml(shot.id)}">实体：${escapeHtml(entityListName(shot.entity_id))} · 意图：${escapeHtml(tagLabel)}${entityMissing ? "（请选择实体与意图，再从素材库绑定或上传）" : ""}</p>
+    <label>画面描述<textarea data-shot-field="visual_prompt" data-shot-id="${escapeHtml(shot.id)}">${escapeHtml(shot.visual_prompt)}</textarea><small class="field-meter ${visualPromptMeterClass(promptLen)}" data-visual-meter="${escapeHtml(shot.id)}">当前 ${promptLen} 字（建议 110–180 字）</small></label>
     <label>意图锚点（顿号分隔）<input data-shot-field="intent_anchors" data-shot-id="${escapeHtml(shot.id)}" value="${escapeHtml((shot.intent_anchors || []).join("、"))}" /></label>
     <label>本镜回避（顿号分隔）<input data-shot-field="must_avoid" data-shot-id="${escapeHtml(shot.id)}" value="${escapeHtml((shot.must_avoid || []).join("、"))}" /></label>
+    <label>素材库绑定<select data-shot-field="library_asset_id" data-shot-id="${escapeHtml(shot.id)}"><option value="">自动选材</option>${libraryAssetOptions(shot, task.input?.visual_usage)}</select></label>
+    <details class="spec-summary"><summary>高级画面条件（焦点坐标 / 分镜主体组参考图）</summary><div>
+      <div class="shot-editor-row">
+        <label>静图焦点 X (0–1)<input type="number" min="0" max="1" step="0.05" placeholder="0.5（留空自动）" data-shot-field="focus_x" data-shot-id="${escapeHtml(shot.id)}" value="${shot.focus_x ?? ""}" /></label>
+        <label>静图焦点 Y (0–1)<input type="number" min="0" max="1" step="0.05" placeholder="0.5（留空自动）" data-shot-field="focus_y" data-shot-id="${escapeHtml(shot.id)}" value="${shot.focus_y ?? ""}" /></label>
+      </div>
+      <div class="shot-editor-row">
+        <label>主体组名<input maxlength="80" placeholder="同组镜头共享首帧参考" data-shot-field="subject_group" data-shot-id="${escapeHtml(shot.id)}" value="${escapeHtml(shot.subject_group || "")}" /></label>
+        <label>参考图标识<input readonly data-shot-field="subject_reference" data-shot-id="${escapeHtml(shot.id)}" value="${escapeHtml(shot.subject_reference || "")}" placeholder="下方选择文件上传" /></label>
+      </div>
+      <div class="shot-editor-row">
+        <label>上传本镜参考图<input type="file" accept="image/*" data-reference-file /></label>
+        <div><small class="field-note" data-ref-status></small><button type="button" class="text-button" data-clear-reference>清除参考图</button></div>
+      </div>
+    </div></details>
     ${(shot.intent_anchors || []).length ? `<div class="shot-anchors"><span>意图锚点</span>${shot.intent_anchors.map((anchor) => `<em>${escapeHtml(anchor)}</em>`).join("")}</div>` : ""}
     ${composedPromptMarkup(shot)}
     ${specSummaryMarkup(shot)}
-  </article>`).join("");
+  </article>`;
+  }).join("");
 }
 
 function syncNarrationFields(shotId, value, source) {
@@ -332,11 +432,45 @@ function syncNarrationFields(shotId, value, source) {
       .join("");
     task.narration = aggregate.value;
   }
+  refreshNarrationMeters(task);
+}
+
+function refreshNarrationMeters(task) {
+  if (!task?.shots) return;
+  const { charsPerSecond, perShot, shotCap } = narrationBudgetInfo(task);
+  const note = document.querySelector("#step-narration-capacity");
+  if (note) {
+    const show = Boolean(perShot && perShot < 5);
+    note.hidden = !show;
+    note.textContent = show ? `当前每镜约 ${perShot.toFixed(1)} 秒，旁白空间约 ${Math.max(4, shotCap - 2)}–${shotCap} 字。想要更完整的介绍，可加时长或减少镜头数。` : "";
+  }
+  task.shots.forEach((shot) => {
+    const escapedId = CSS.escape(shot.id);
+    const narration = document.querySelector(`.shot-editor [data-shot-field="narration"][data-shot-id="${escapedId}"]`)?.value
+      ?? document.querySelector(`[data-shot-field="narration"][data-shot-id="${escapedId}"]`)?.value
+      ?? shot.narration ?? "";
+    const seconds = Number(document.querySelector(`[data-shot-field="duration_sec"][data-shot-id="${escapedId}"]`)?.value ?? shot.duration_sec) || perShot || 3;
+    const cap = Math.max(4, Math.floor(seconds * charsPerSecond));
+    const len = String(narration).trim().length;
+    const meter = document.querySelector(`[data-narration-meter="${escapedId}"]`);
+    if (meter) {
+      meter.textContent = `当前 ${len} 字 · 建议 ≤ ${cap} 字（按 ${charsPerSecond.toFixed(1)} 字/秒）`;
+      meter.classList.toggle("over", len > cap);
+    }
+  });
 }
 
 function bindWizard(task) {
   document.querySelectorAll("[data-wizard-goto]").forEach((button) => {
-    button.addEventListener("click", () => goToWizardStep(task, Number(button.dataset.wizardGoto)));
+    button.addEventListener("click", async () => {
+      const target = Number(button.dataset.wizardGoto);
+      if (target === wizardStepFor(task)) return;
+      const editable = ["draft", "edited", "failed"].includes(task.status);
+      const hasDraftInputs = Boolean(document.querySelector(".wizard-body [data-input-field], .wizard-body [data-shot-field], .wizard-body .draft-title"));
+      const shouldSave = Boolean(state.wizardDirty && editable && hasDraftInputs);
+      if (shouldSave && await saveDraft(task.id, { refresh: false, notify: false }) === false) return;
+      goToWizardStep(task, target, { afterSave: shouldSave });
+    });
   });
   document.querySelectorAll("[data-wizard-next]").forEach((button) => {
     button.addEventListener("click", async () => {
@@ -350,14 +484,74 @@ function bindWizard(task) {
   document.querySelectorAll("[data-brief-restart]").forEach((button) => {
     button.addEventListener("click", () => restartFromBrief(task));
   });
+  // 曲目锁定优先于情绪。用户在脚本页改了情绪却仍用旧曲目，会显得这个
+  // 选项是假的；显式改情绪就解除锁定，交由情绪重新匹配。
+  const mood = document.querySelector('[data-input-field="music_mood"]');
+  const track = document.querySelector('[data-input-field="music_track_id"]');
+  if (mood) mood.addEventListener("change", () => {
+    if (track && track.value) {
+      track.value = "";
+      showToast("已解除具体曲目锁定，保存后按新情绪重新匹配。");
+    }
+  });
   const regenerate = document.querySelector("[data-regenerate-detail]");
-  if (regenerate) regenerate.addEventListener("click", () => regenerateDetail(task));
+  if (regenerate) regenerate.addEventListener("click", () => regenerateDetail(task, regenerate));
   document.querySelectorAll("[data-open-archive]").forEach((link) => {
     link.addEventListener("click", (event) => {
       event.preventDefault();
       showView("projects");
     });
   });
+  document.querySelectorAll("[data-browse-music]").forEach((button) => {
+    button.addEventListener("click", () => {
+      if (typeof openMusicLibrary === "function") openMusicLibrary("draft");
+    });
+  });
+  document.querySelectorAll("[data-clear-music-track]").forEach((button) => {
+    button.addEventListener("click", () => {
+      if (typeof setPickedMusic === "function") setPickedMusic(null, "draft");
+      state.wizardDirty = true;
+    });
+  });
+  const body = document.querySelector(".wizard-body");
+  if (body) {
+    body.addEventListener("input", (event) => {
+      if (event.target?.dataset?.shotField === "visual_prompt") {
+        const shotId = event.target.dataset.shotId || "";
+        const meter = document.querySelector(`[data-visual-meter="${CSS.escape(shotId)}"]`);
+        if (meter) {
+          const len = String(event.target.value || "").trim().length;
+          meter.textContent = `当前 ${len} 字（建议 110–180 字）`;
+          meter.className = `field-meter ${visualPromptMeterClass(len)}`.trim();
+        }
+      }
+      if (["narration", "duration_sec"].includes(event.target?.dataset?.shotField) || ["duration", "voice_engine", "voice"].includes(event.target?.dataset?.inputField)) {
+        refreshNarrationMeters(task);
+      }
+    });
+    body.addEventListener("change", (event) => {
+      if (event.target?.dataset?.inputField === "music_mood" && typeof setPickedMusic === "function") {
+        setPickedMusic(null, "draft");
+      }
+      if (["entity_id", "shot_tag"].includes(event.target?.dataset?.shotField)) {
+        const shotId = event.target.dataset.shotId || "";
+        const shot = task.shots?.find((item) => item.id === shotId);
+        if (shot) shot[event.target.dataset.shotField] = event.target.value;
+        const editor = event.target.closest(".shot-editor");
+        const entityId = editor?.querySelector('[data-shot-field="entity_id"]')?.value || shot?.entity_id || "";
+        const shotTag = editor?.querySelector('[data-shot-field="shot_tag"]')?.value || shot?.shot_tag || "";
+        const meta = document.querySelector(`[data-shot-meta="${CSS.escape(shotId)}"]`);
+        if (meta) {
+          const tagLabel = state.catalog?.shot_tags?.[shotTag] || shotTag || "未指定";
+          const missing = !entityId || !shotTag;
+          meta.textContent = `实体：${entityListName(entityId)} · 意图：${tagLabel}${missing ? "（请选择实体与意图，再从素材库绑定或上传）" : ""}`;
+        }
+      }
+      if (["duration", "voice_engine", "voice"].includes(event.target?.dataset?.inputField) || event.target?.dataset?.shotField === "duration_sec") {
+        refreshNarrationMeters(task);
+      }
+    });
+  }
 }
 
 async function goToWizardStep(task, step, options = {}) {
@@ -389,28 +583,63 @@ function setCreateFormVisible(visible) {
   if (workspace) workspace.hidden = !visible;
 }
 
+function setCreateSelectValue(form, name, rawValue) {
+  const field = form.elements[name];
+  if (!field || rawValue === undefined || rawValue === null) return;
+  const value = String(rawValue);
+  const custom = form.querySelector(`[data-custom-for='${name}']`);
+  if (field.tagName === "SELECT") {
+    const match = Array.from(field.options).find((item) => item.value === value);
+    if (match) {
+      field.value = value;
+      if (custom) { custom.hidden = true; custom.required = false; custom.value = ""; }
+    } else if (value && custom && Array.from(field.options).some((item) => item.value === "__custom__")) {
+      field.value = "__custom__";
+      custom.hidden = false;
+      custom.required = true;
+      custom.value = value;
+    }
+  } else {
+    field.value = value;
+  }
+}
+
 function prefillCreateForm(input) {
   const form = $("#create-form");
   if (!form) return;
-  const fields = ["city", "landmark", "theme", "culture", "festival", "audience", "duration", "shot_count",
-    "style", "asset_source", "output_resolution", "fps", "voice", "music_mood", "voice_rate",
-    "voice_pitch", "voice_volume", "music_volume", "music_ducking", "subject_lock", "custom_brief"];
-  for (const key of fields) {
-    const field = form.elements[key];
-    if (!field || input[key] === undefined || input[key] === null) continue;
-    const value = String(input[key]);
-    if (field.tagName === "SELECT") {
-      const option = Array.from(field.options).find((item) => item.value === value);
-      if (option) field.value = value;
-    } else {
-      field.value = value;
-    }
+  setCreateSelectValue(form, "city", input.city);
+  updateCityPreview();
+  if (form.elements.voice && typeof voiceChoiceOptions === "function") {
+    form.elements.voice.innerHTML = voiceChoiceOptions(input.voice || form.elements.voice.value);
   }
+  const fields = ["landmark", "theme", "culture", "festival", "audience", "duration", "shot_count",
+    "style", "asset_source", "output_resolution", "fps", "voice", "music_mood", "voice_rate",
+    "voice_pitch", "voice_volume", "music_volume", "music_ducking", "subject_lock",
+    "subject_reference_path", "custom_brief"];
+  for (const key of fields) {
+    const value = key === "asset_source" && typeof visibleAssetSource === "function"
+      ? visibleAssetSource(input[key])
+      : input[key];
+    setCreateSelectValue(form, key, value);
+  }
+  const track = input.music_track_id
+    ? (state.musicLibrary?.tracks?.find((item) => item.id === input.music_track_id) || { id: input.music_track_id, name: input.music_track_id })
+    : null;
+  if (typeof setPickedMusic === "function") setPickedMusic(track);
   if (form.elements.include_subtitles) form.elements.include_subtitles.checked = Boolean(input.include_subtitles);
   if (form.elements.include_ai_label) form.elements.include_ai_label.checked = Boolean(input.include_ai_label);
+  updateInputMetrics();
+  syncCreateVoice();
+  updateAssetSourceHint();
 }
 
-async function regenerateDetail(task) {
+async function regenerateDetail(task, triggerButton = null) {
+  if (regenerateDetail.busy) return;
+  if (task.shots?.length && !window.confirm("重新生成全部 prompt 会覆盖当前各镜已手动修改的画面描述与旁白，是否继续？")) return;
+  const button = triggerButton || document.querySelector("[data-regenerate-detail]");
+  const originalText = button ? button.textContent : "";
+  regenerateDetail.busy = true;
+  if (button) { button.disabled = true; button.textContent = "正在重新生成…"; }
   try {
     showToast("正在按当前选择重新生成 prompt…");
     const result = await api(`/api/tasks/${encodeURIComponent(task.id)}/detail`, { method: "POST", body: "{}" });
@@ -420,5 +649,11 @@ async function regenerateDetail(task) {
     showToast(problems.length ? `已重新生成，仍有 ${problems.length} 项校验提示` : "已重新生成，校验通过");
   } catch (error) {
     showToast(error.message);
+  } finally {
+    regenerateDetail.busy = false;
+    if (button && button.isConnected) {
+      button.disabled = false;
+      button.textContent = originalText;
+    }
   }
 }
