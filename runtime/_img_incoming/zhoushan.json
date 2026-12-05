@@ -1,222 +1,337 @@
 [
-  {
-    "entity": "普陀山",
-    "city": "舟山",
-    "entity_id": "zs-putuoshan",
-    "file": "runtime/image_db/files/舟山/7fc63acd2e/img1.jpg",
-    "width": 3840,
-    "height": 2558,
-    "title": "File:Statue of Guanyin, Mt Putuo, China.jpg",
-    "source": "wikimedia-commons",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Statue_of_Guanyin,_Mt_Putuo,_China.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "artist": "Berniecourt",
-    "description": "普陀山南海观音铜像",
-    "watermark": false,
-    "location_verified": "unverified",
-    "usable_as": [
-      "in_film_pending_license"
-    ]
-  },
-  {
-    "entity": "普陀山",
-    "city": "舟山",
-    "entity_id": "zs-putuoshan",
-    "file": "runtime/image_db/files/舟山/7fc63acd2e/img2.jpg",
-    "width": 3840,
-    "height": 1771,
-    "title": "File:Puji Temple of Mount Putuo.jpg",
-    "source": "wikimedia-commons",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Puji_Temple_of_Mount_Putuo.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "artist": "Maeshima hiroki",
-    "description": "普陀山普济禅寺",
-    "watermark": false,
-    "location_verified": "unverified",
-    "usable_as": [
-      "in_film_pending_license"
-    ]
-  },
-  {
-    "entity": "普陀山",
-    "city": "舟山",
-    "entity_id": "zs-putuoshan",
-    "file": "runtime/image_db/files/舟山/7fc63acd2e/img3.jpg",
-    "width": 3008,
-    "height": 2000,
-    "title": "File:20090606 Putuoshan 8879.jpg",
-    "source": "wikimedia-commons",
-    "source_url": "https://commons.wikimedia.org/wiki/File:20090606_Putuoshan_8879.jpg",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "artist": "Jakub Hałun",
-    "description": "普陀山海滩",
-    "watermark": false,
-    "location_verified": "unverified",
-    "usable_as": [
-      "in_film_pending_license"
-    ]
-  },
-  {
-    "entity": "嵊泗列岛",
-    "city": "舟山",
-    "entity_id": "zs-sce-ce924a",
-    "file": "runtime/image_db/files/舟山/ce924a50d9/img1.jpg",
-    "width": 2832,
-    "height": 2128,
-    "title": "File:ShengSiLieDao XiZhao.jpg",
-    "source": "wikimedia-commons",
-    "source_url": "https://commons.wikimedia.org/wiki/File:ShengSiLieDao_XiZhao.jpg",
-    "license": "Public domain",
-    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "artist": "Jason Zou",
-    "description": "嵊泗列岛夕阳",
-    "watermark": false,
-    "location_verified": "unverified",
-    "usable_as": [
-      "in_film_pending_license"
-    ]
-  },
-  {
-    "entity": "嵊泗列岛",
-    "city": "舟山",
-    "entity_id": "zs-sce-ce924a",
-    "file": "runtime/image_db/files/舟山/ce924a50d9/img2.jpg",
-    "width": 2048,
-    "height": 1536,
-    "title": "File:嵊泗渔场 - panoramio.jpg",
-    "source": "wikimedia-commons",
-    "source_url": "https://commons.wikimedia.org/wiki/File:%E5%B5%8A%E6%B3%97%E6%B8%94%E5%9C%BA_-_panoramio.jpg",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "artist": "天王星",
-    "description": "嵊泗渔场渔船",
-    "watermark": false,
-    "location_verified": "unverified",
-    "usable_as": [
-      "in_film_pending_license"
-    ]
-  },
-  {
-    "entity": "嵊泗列岛",
-    "city": "舟山",
-    "entity_id": "zs-sce-ce924a",
-    "file": "runtime/image_db/files/舟山/ce924a50d9/img3.jpg",
-    "width": 2272,
-    "height": 1704,
-    "title": "File:Shengsi cliff 嵊泗的悬崖 - panoramio.jpg",
-    "source": "wikimedia-commons",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Shengsi_cliff_%E5%B5%8A%E6%B3%97%E7%9A%84%E6%82%AC%E5%B4%96_-_panoramio.jpg",
-    "license": "CC BY 3.0",
-    "license_url": "https://creativecommons.org/licenses/by/3.0/",
-    "artist": "inte the husky",
-    "description": "嵊泗海岛悬崖",
-    "watermark": false,
-    "location_verified": "unverified",
-    "usable_as": [
-      "in_film_pending_license"
-    ]
-  },
-  {
-    "entity": "沈家门渔港",
-    "city": "舟山",
-    "entity_id": "zs-shenjiamen",
-    "file": "runtime/image_db/files/舟山/80ed6a42c5/img1.jpg",
-    "width": 3072,
-    "height": 2304,
-    "title": "File:Shenjiamen Fishing Harbor.JPG",
-    "source": "wikimedia-commons",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Shenjiamen_Fishing_Harbor.JPG",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "artist": "Maeshima hiroki",
-    "description": "沈家门渔港",
-    "watermark": false,
-    "location_verified": "unverified",
-    "usable_as": [
-      "in_film_pending_license"
-    ]
-  },
-  {
-    "entity": "沈家门渔港",
-    "city": "舟山",
-    "entity_id": "zs-shenjiamen",
-    "file": "runtime/image_db/files/舟山/80ed6a42c5/img2.jpg",
-    "width": 2700,
-    "height": 1800,
-    "title": "File:Zhoushan Shenjiamen 20191003.jpg",
-    "source": "wikimedia-commons",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Zhoushan_Shenjiamen_20191003.jpg",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "artist": "Tyg728",
-    "description": "沈家门渔港全景",
-    "watermark": false,
-    "location_verified": "unverified",
-    "usable_as": [
-      "in_film_pending_license"
-    ]
-  },
-  {
-    "entity": "花鸟岛",
-    "city": "舟山",
-    "entity_id": "zs-sce-a002b6",
-    "file": "runtime/image_db/files/舟山/a002b6ddbb/img1.jpg",
-    "width": 3200,
-    "height": 2133,
-    "title": "花鸟岛渔村航拍",
-    "source": "舟山市文化和广电旅游体育局",
-    "source_url": "http://zswglt.zhoushan.gov.cn/art/2022/8/18/art_1676425_58922994.html",
-    "license": "官网图（授权待核）",
-    "license_url": "",
-    "artist": "",
-    "description": "花鸟岛渔村航拍",
-    "watermark": false,
-    "location_verified": "官网页面明确为该地",
-    "usable_as": [
-      "in_film_pending_license"
-    ]
-  },
-  {
-    "entity": "花鸟岛",
-    "city": "舟山",
-    "entity_id": "zs-sce-a002b6",
-    "file": "runtime/image_db/files/舟山/a002b6ddbb/img2.jpg",
-    "width": 3200,
-    "height": 2133,
-    "title": "花鸟灯塔",
-    "source": "舟山市文化和广电旅游体育局",
-    "source_url": "http://zswglt.zhoushan.gov.cn/art/2022/8/18/art_1676425_58922994.html",
-    "license": "官网图（授权待核）",
-    "license_url": "",
-    "artist": "",
-    "description": "花鸟灯塔",
-    "watermark": false,
-    "location_verified": "官网页面明确为该地",
-    "usable_as": [
-      "in_film_pending_license"
-    ]
-  },
-  {
-    "entity": "花鸟岛",
-    "city": "舟山",
-    "entity_id": "zs-sce-a002b6",
-    "file": "runtime/image_db/files/舟山/a002b6ddbb/img3.jpg",
-    "width": 3199,
-    "height": 2133,
-    "title": "花鸟岛港湾与村落",
-    "source": "舟山市文化和广电旅游体育局",
-    "source_url": "http://zswglt.zhoushan.gov.cn/art/2022/8/18/art_1676425_58922994.html",
-    "license": "官网图（授权待核）",
-    "license_url": "",
-    "artist": "",
-    "description": "花鸟岛港湾与村落",
-    "watermark": false,
-    "location_verified": "官网页面明确为该地",
-    "usable_as": [
-      "in_film_pending_license"
-    ]
-  }
+ {
+  "entity": "普陀山",
+  "city": "舟山",
+  "entity_id": "zs-putuoshan",
+  "file": "runtime/image_db/files/舟山/7fc63acd2e/img1.jpg",
+  "width": 3840,
+  "height": 2558,
+  "title": "File:Statue of Guanyin, Mt Putuo, China.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Statue_of_Guanyin,_Mt_Putuo,_China.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "artist": "Berniecourt",
+  "description": "普陀山南海观音铜像",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "普陀山",
+  "city": "舟山",
+  "entity_id": "zs-putuoshan",
+  "file": "runtime/image_db/files/舟山/7fc63acd2e/img2.jpg",
+  "width": 3840,
+  "height": 1771,
+  "title": "File:Puji Temple of Mount Putuo.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Puji_Temple_of_Mount_Putuo.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "artist": "Maeshima hiroki",
+  "description": "普陀山普济禅寺",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "普陀山",
+  "city": "舟山",
+  "entity_id": "zs-putuoshan",
+  "file": "runtime/image_db/files/舟山/7fc63acd2e/img3.jpg",
+  "width": 3008,
+  "height": 2000,
+  "title": "File:20090606 Putuoshan 8879.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:20090606_Putuoshan_8879.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Jakub Hałun",
+  "description": "普陀山海滩",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "嵊泗列岛",
+  "city": "舟山",
+  "entity_id": "zs-sce-ce924a",
+  "file": "runtime/image_db/files/舟山/ce924a50d9/img1.jpg",
+  "width": 2832,
+  "height": 2128,
+  "title": "File:ShengSiLieDao XiZhao.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:ShengSiLieDao_XiZhao.jpg",
+  "license": "Public domain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "artist": "Jason Zou",
+  "description": "嵊泗列岛夕阳",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "嵊泗列岛",
+  "city": "舟山",
+  "entity_id": "zs-sce-ce924a",
+  "file": "runtime/image_db/files/舟山/ce924a50d9/img2.jpg",
+  "width": 2048,
+  "height": 1536,
+  "title": "File:嵊泗渔场 - panoramio.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E5%B5%8A%E6%B3%97%E6%B8%94%E5%9C%BA_-_panoramio.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "天王星",
+  "description": "嵊泗渔场渔船",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "嵊泗列岛",
+  "city": "舟山",
+  "entity_id": "zs-sce-ce924a",
+  "file": "runtime/image_db/files/舟山/ce924a50d9/img3.jpg",
+  "width": 2272,
+  "height": 1704,
+  "title": "File:Shengsi cliff 嵊泗的悬崖 - panoramio.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Shengsi_cliff_%E5%B5%8A%E6%B3%97%E7%9A%84%E6%82%AC%E5%B4%96_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "artist": "inte the husky",
+  "description": "嵊泗海岛悬崖",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "沈家门渔港",
+  "city": "舟山",
+  "entity_id": "zs-shenjiamen",
+  "file": "runtime/image_db/files/舟山/80ed6a42c5/img1.jpg",
+  "width": 3072,
+  "height": 2304,
+  "title": "File:Shenjiamen Fishing Harbor.JPG",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Shenjiamen_Fishing_Harbor.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Maeshima hiroki",
+  "description": "沈家门渔港",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "沈家门渔港",
+  "city": "舟山",
+  "entity_id": "zs-shenjiamen",
+  "file": "runtime/image_db/files/舟山/80ed6a42c5/img2.jpg",
+  "width": 2700,
+  "height": 1800,
+  "title": "File:Zhoushan Shenjiamen 20191003.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Zhoushan_Shenjiamen_20191003.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "artist": "Tyg728",
+  "description": "沈家门渔港全景",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "花鸟岛",
+  "city": "舟山",
+  "entity_id": "zs-sce-a002b6",
+  "file": "runtime/image_db/files/舟山/a002b6ddbb/img1.jpg",
+  "width": 3200,
+  "height": 2133,
+  "title": "花鸟岛渔村航拍",
+  "source": "舟山市文化和广电旅游体育局",
+  "source_url": "http://zswglt.zhoushan.gov.cn/art/2022/8/18/art_1676425_58922994.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "花鸟岛渔村航拍",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "花鸟岛",
+  "city": "舟山",
+  "entity_id": "zs-sce-a002b6",
+  "file": "runtime/image_db/files/舟山/a002b6ddbb/img2.jpg",
+  "width": 3200,
+  "height": 2133,
+  "title": "花鸟灯塔",
+  "source": "舟山市文化和广电旅游体育局",
+  "source_url": "http://zswglt.zhoushan.gov.cn/art/2022/8/18/art_1676425_58922994.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "花鸟灯塔",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "花鸟岛",
+  "city": "舟山",
+  "entity_id": "zs-sce-a002b6",
+  "file": "runtime/image_db/files/舟山/a002b6ddbb/img3.jpg",
+  "width": 3199,
+  "height": 2133,
+  "title": "花鸟岛港湾与村落",
+  "source": "舟山市文化和广电旅游体育局",
+  "source_url": "http://zswglt.zhoushan.gov.cn/art/2022/8/18/art_1676425_58922994.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "花鸟岛港湾与村落",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "观音传说",
+  "entity_id": "zs-guanyin-chuanshuo",
+  "city": "舟山",
+  "type": "legend",
+  "level": "国家级非遗（2008年第二批·民间文学）",
+  "file": "runtime/image_db/files/舟山/98b229a471/img0.jpg",
+  "width": 2592,
+  "height": 1944,
+  "title": "File:Unwilling-to-Leave Guanyin Temple.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Unwilling-to-Leave_Guanyin_Temple.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Maeshima hiroki",
+  "description": "不肯去观音院，普陀山观音道场的第一座寺院，由日本僧人开创",
+  "watermark": false,
+  "location_verified": "commons-file-description",
+  "usable_as": [
+   "in_film_pending_license"
+  ],
+  "retrieved_at": "2026-12-06"
+ },
+ {
+  "entity": "观音传说",
+  "entity_id": "zs-guanyin-chuanshuo",
+  "city": "舟山",
+  "type": "legend",
+  "level": "国家级非遗（2008年第二批·民间文学）",
+  "file": "runtime/image_db/files/舟山/98b229a471/img1.jpg",
+  "width": 1596,
+  "height": 1072,
+  "title": "File:普陀山.不肯去观音院 - panoramio (1).jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E6%99%AE%E9%99%80%E5%B1%B1.%E4%B8%8D%E8%82%AF%E5%8E%BB%E8%A7%82%E9%9F%B3%E9%99%A2_-_panoramio_(1).jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "zhiyin586@163.com",
+  "description": "普陀山不肯去观音院",
+  "watermark": false,
+  "location_verified": "commons-file-description",
+  "usable_as": [
+   "in_film_pending_license"
+  ],
+  "retrieved_at": "2026-12-06"
+ },
+ {
+  "entity": "大黄鱼",
+  "entity_id": "zs-dahuangyu",
+  "city": "舟山",
+  "type": "cuisine",
+  "level": "东海传统名产",
+  "file": "runtime/image_db/files/舟山/91016f9062/img0.jpg",
+  "width": 1382,
+  "height": 912,
+  "title": "File:东海大黄鱼.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%9C%E6%B5%B7%E5%A4%A7%E9%BB%84%E9%B1%BC.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Walter Grassroot",
+  "description": "东海大黄鱼，Commons 分类标注为舟山",
+  "watermark": false,
+  "location_verified": "commons-category-zhoushan",
+  "usable_as": [
+   "in_film_pending_license"
+  ],
+  "retrieved_at": "2026-12-06"
+ },
+ {
+  "entity": "舟山朱家尖南沙景区",
+  "entity_id": "zs-sce-c746a4",
+  "city": "舟山",
+  "type": "scenic",
+  "level": "4A",
+  "file": "runtime/image_db/files/舟山/c746a4c901/img0.jpg",
+  "width": 1200,
+  "height": 700,
+  "title": "File:朱家尖岛五连沙景区南沙滩 20191004.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:朱家尖岛五连沙景区南沙滩_20191004.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Tyg728",
+  "description": "舟山朱家尖岛五连沙景区南沙滩海滨",
+  "watermark": false,
+  "location_verified": "commons-file-title",
+  "usable_as": [
+   "in_film_pending_license"
+  ],
+  "retrieved_at": "2026-12-06"
+ },
+ {
+  "entity": "渔歌（嵊泗渔歌）",
+  "entity_id": "zs-int-84343a",
+  "city": "舟山",
+  "type": "intangible",
+  "level": "国家级",
+  "file": "runtime/image_db/files/舟山/84343aa433/img0.jpg",
+  "width": 2048,
+  "height": 1536,
+  "title": "File:嵊泗渔场 - panoramio.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:嵊泗渔场_-_panoramio.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "天王星",
+  "description": "嵊泗渔场，舟山渔场中心海域",
+  "watermark": false,
+  "location_verified": "commons-category-shengsi-county",
+  "usable_as": [
+   "in_film_pending_license"
+  ],
+  "retrieved_at": "2026-12-06"
+ }
 ]

@@ -298,5 +298,74 @@
     "usable_as": [
       "in_film_pending_license"
     ]
+  },
+  {
+    "entity": "衢州古城",
+    "entity_id": "qz-city",
+    "city": "衢州",
+    "type": "scenic",
+    "level": "国家历史文化名城（1994）",
+    "file": "runtime/image_db/files/衢州/779b28e0c2/img0.jpg",
+    "width": 1600,
+    "height": 1067,
+    "title": "File:衢州古城 - panoramio.jpg",
+    "source": "wikimedia-commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%E8%A1%A2%E5%B7%9E%E5%8F%A4%E5%9F%8E_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "江上清风1961",
+    "description": "衢州古城墙，砖石墙体与城内白墙民居",
+    "watermark": false,
+    "location_verified": "commons-file-description",
+    "usable_as": [
+      "in_film_pending_license"
+    ],
+    "retrieved_at": "2026-12-06"
+  },
+  {
+    "entity": "衢州古城",
+    "entity_id": "qz-city",
+    "city": "衢州",
+    "type": "scenic",
+    "level": "国家历史文化名城（1994）",
+    "file": "runtime/image_db/files/衢州/779b28e0c2/img1.jpg",
+    "width": 1600,
+    "height": 1067,
+    "title": "File:衢州古城门 - panoramio.jpg",
+    "source": "wikimedia-commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%E8%A1%A2%E5%B7%9E%E5%8F%A4%E5%9F%8E%E9%97%A8_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "江上清风1961",
+    "description": "衢州古城门，藤蔓覆盖的砖砌城门与石桥",
+    "watermark": false,
+    "location_verified": "commons-file-description",
+    "usable_as": [
+      "in_film_pending_license"
+    ],
+    "retrieved_at": "2026-12-06"
+  },
+  {
+    "entity": "仙霞关景区",
+    "entity_id": "qz-sce-4eb3d9",
+    "city": "衢州",
+    "type": "scenic",
+    "level": "4A",
+    "file": "runtime/image_db/files/衢州/4eb3d91bd7/img0.jpg",
+    "width": 1600,
+    "height": 1067,
+    "title": "File:Xianxia Gudao 2015.03.29 16-08-21.jpg",
+    "source": "wikimedia-commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Xianxia_Gudao_2015.03.29_16-08-21.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Zhangzhugang",
+    "description": "浙江江山保安仙霞古道入口，石碑与林间古道",
+    "watermark": false,
+    "location_verified": "commons-file-description",
+    "usable_as": [
+      "in_film_pending_license"
+    ],
+    "retrieved_at": "2026-12-06"
   }
 ]

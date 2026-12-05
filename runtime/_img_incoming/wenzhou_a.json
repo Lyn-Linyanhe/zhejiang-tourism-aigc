@@ -1,0 +1,117 @@
+[
+ {
+  "entity": "乐清黄杨木雕",
+  "entity_id": "wz-huangyangmudiao",
+  "city": "温州",
+  "type": "intangible",
+  "level": "国家级非遗（2006年第一批·传统美术）",
+  "file": "runtime/image_db/files/温州/be9d5acb98/img0.jpg",
+  "width": 1600,
+  "height": 1065,
+  "title": "File:清朱子常黄杨木雕——济公.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%B8%85%E6%9C%B1%E5%AD%90%E5%B8%B8%E9%BB%84%E6%9D%A8%E6%9C%A8%E9%9B%95%E2%80%94%E2%80%94%E6%B5%8E%E5%85%AC.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "三猎",
+  "description": "清朱子常黄杨木雕——济公。温州博物馆藏。",
+  "watermark": false,
+  "location_verified": "commons-file-description",
+  "usable_as": [
+   "in_film_pending_license"
+  ],
+  "retrieved_at": "2026-12-06"
+ },
+ {
+  "entity": "乐清黄杨木雕",
+  "entity_id": "wz-huangyangmudiao",
+  "city": "温州",
+  "type": "intangible",
+  "level": "国家级非遗（2006年第一批·传统美术）",
+  "file": "runtime/image_db/files/温州/be9d5acb98/img1.jpg",
+  "width": 1600,
+  "height": 1065,
+  "title": "File:清朱子常黄杨木雕——达摩.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%B8%85%E6%9C%B1%E5%AD%90%E5%B8%B8%E9%BB%84%E6%9D%A8%E6%9C%A8%E9%9B%95%E2%80%94%E2%80%94%E8%BE%BE%E6%91%A9.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "三猎",
+  "description": "清朱子常黄杨木雕——达摩。温州博物馆藏。",
+  "watermark": false,
+  "location_verified": "commons-file-description",
+  "usable_as": [
+   "in_film_pending_license"
+  ],
+  "retrieved_at": "2026-12-06"
+ },
+ {
+  "entity": "刘伯温",
+  "entity_id": "wz-liuji",
+  "city": "温州",
+  "type": "person",
+  "level": "明初政治家、军事家、文学家",
+  "file": "runtime/image_db/files/温州/50f2dd5795/img0.jpg",
+  "width": 1600,
+  "height": 1068,
+  "title": "File:Temple of Liu Ji, 2021-05-03 03.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3ATemple_of_Liu_Ji%2C_2021-05-03_03.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Siyuwj",
+  "description": "文成刘基庙",
+  "watermark": false,
+  "location_verified": "commons-file-description",
+  "usable_as": [
+   "in_film_pending_license"
+  ],
+  "retrieved_at": "2026-12-06"
+ },
+ {
+  "entity": "刘伯温",
+  "entity_id": "wz-liuji",
+  "city": "温州",
+  "type": "person",
+  "level": "明初政治家、军事家、文学家",
+  "file": "runtime/image_db/files/温州/50f2dd5795/img1.jpg",
+  "width": 1600,
+  "height": 1068,
+  "title": "File:Temple of Liu Ji, 2021-05-03 05.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3ATemple_of_Liu_Ji%2C_2021-05-03_05.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Siyuwj",
+  "description": "文成刘基庙",
+  "watermark": false,
+  "location_verified": "commons-file-description",
+  "usable_as": [
+   "in_film_pending_license"
+  ],
+  "retrieved_at": "2026-12-06"
+ },
+ {
+  "entity": "龙舞（鳌江划大龙）",
+  "entity_id": "wz-int-f3da53",
+  "city": "温州",
+  "type": "intangible",
+  "level": "国家级",
+  "file": "runtime/image_db/files/温州/f3da53dacf/img0.jpg",
+  "width": 1280,
+  "height": 960,
+  "title": "File:杭州. 鳌江大龙 - panoramio (1).jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%9D%AD%E5%B7%9E._%E9%B3%8C%E6%B1%9F%E5%A4%A7%E9%BE%99_-_panoramio_%281%29.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "zhiyin586@163.com",
+  "description": "杭州. 鳌江划大龙",
+  "watermark": true,
+  "location_verified": "commons-file-description",
+  "usable_as": [
+   "in_film_pending_license"
+  ],
+  "retrieved_at": "2026-12-06"
+ }
+]

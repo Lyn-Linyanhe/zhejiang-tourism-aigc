@@ -1258,5 +1258,51 @@
   "usable_as": [
    "in_film_pending_license"
   ]
+ },
+ {
+  "entity": "大禹祭典",
+  "entity_id": "sx-int-24116e",
+  "city": "绍兴",
+  "type": "intangible",
+  "level": "国家级",
+  "file": "runtime/image_db/files/绍兴/24116ea997/img0.jpg",
+  "width": 1920,
+  "height": 1282,
+  "title": "File:大禹陵, 2020-10-31 17.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E7%A6%B9%E9%99%B5,_2020-10-31_17.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Siyuwj",
+  "description": "绍兴大禹陵禹庙正殿内的大禹像与供桌",
+  "watermark": false,
+  "location_verified": "commons-file-description",
+  "usable_as": [
+   "in_film_pending_license"
+  ],
+  "retrieved_at": "2026-12-06"
+ },
+ {
+  "entity": "大禹祭典",
+  "entity_id": "sx-int-24116e",
+  "city": "绍兴",
+  "type": "intangible",
+  "level": "国家级",
+  "file": "runtime/image_db/files/绍兴/24116ea997/img1.jpg",
+  "width": 1920,
+  "height": 1282,
+  "title": "File:大禹陵, 2020-10-31 02.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E7%A6%B9%E9%99%B5,_2020-10-31_02.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Siyuwj",
+  "description": "绍兴大禹陵石碑，碑前供花与幡旗",
+  "watermark": false,
+  "location_verified": "commons-file-description",
+  "usable_as": [
+   "in_film_pending_license"
+  ],
+  "retrieved_at": "2026-12-06"
  }
 ]

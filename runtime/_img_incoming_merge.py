@@ -23,6 +23,18 @@ INCOMING = ROOT / "runtime/_img_incoming"
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     idx = json.loads(INDEX.read_text(encoding="utf-8")) if INDEX.exists() else []
+    # 同一实体 + 同一来源页只保留一条（历史 incoming 里有重复）
+    seen_pairs, deduped = set(), []
+    for r in idx:
+        pair = (r.get("entity"), r.get("source_url"), r.get("file"))
+        if r.get("source_url"):
+            if pair in seen_pairs:
+                deduped.append(r)
+                continue
+            seen_pairs.add(pair)
+    if deduped:
+        print("dropped existing duplicate pairs", len(deduped))
+        idx = [r for r in idx if all(r is not x for x in deduped)]
     have_file = {r["file"] for r in idx}
     hashes = {}
     for r in idx:
@@ -35,7 +47,11 @@ def main():
         for r in rows:
             rel = (r.get("file") or "").replace("\\", "/")
             p = ROOT / rel
-            if not rel or rel in have_file or not p.exists() or p.stat().st_size < 40000:
+            pair = (r.get("entity"), r.get("source_url"), r.get("file"))
+            if r.get("source_url") and pair in seen_pairs:
+                dup += 1
+                continue
+            if not rel or rel in have_file or not p.exists() or p.stat().st_size < 10000:
                 bad += 1
                 continue
             try:

@@ -981,7 +981,7 @@
     "开洋时渔船扬帆、锣鼓鞭炮齐鸣"
    ],
    "best_season": "农历三月开洋、六月谢洋",
-   "micro_drama_hook": "",
+   "micro_drama_hook": "一千多年来，东门岛渔民只在涨潮时抬祭品进天妃宫，向海讨一年平安。",
    "scenario_tags": [],
    "coverage_tier": "A",
    "fact_records": [
@@ -1256,7 +1256,7 @@
     "元宵夜灯笼与铳花照亮前童"
    ],
    "best_season": "农历正月十四",
-   "micro_drama_hook": "",
+   "micro_drama_hook": "五百年前童濠开渠引白溪水灌田，后人把鼓亭抬阁抬上街，年年元宵谢他。",
    "scenario_tags": [],
    "coverage_tier": "A",
    "fact_records": [
@@ -2681,7 +2681,7 @@
     "老票房里艺人拍板说书"
    ],
    "best_season": "全年",
-   "micro_drama_hook": "",
+   "micro_drama_hook": "同治光绪年间的丝竹歌咏班里，一人弹三弦一人打扬琴，用宁波话唱七言。",
    "scenario_tags": [],
    "coverage_tier": "A",
    "fact_records": [
@@ -2810,7 +2810,7 @@
     "匠人给木雕上漆贴金箔"
    ],
    "best_season": "全年",
-   "micro_drama_hook": "",
+   "micro_drama_hook": "宁波匠人讲“三分雕刻七分漆”，千工床和万工轿的富丽，全在贴金和漆朱。",
    "scenario_tags": [],
    "coverage_tier": "A",
    "fact_records": [
@@ -2958,7 +2958,7 @@
     "匠人用铜丝锯切割骨片"
    ],
    "best_season": "全年",
-   "micro_drama_hook": "",
+   "micro_drama_hook": "明末清初有了铜丝锯，宁波匠人才能把牛骨锯成薄片，嵌进红木柜门。",
    "scenario_tags": [],
    "coverage_tier": "A",
    "fact_records": [
@@ -3127,7 +3127,7 @@
     "朱红漆面与金箔交映的妆奁"
    ],
    "best_season": "全年",
-   "micro_drama_hook": "",
+   "micro_drama_hook": "1953年，宁海匠人把双龙提桶送进全国民间美术展，泥金彩漆才被看仔细。",
    "scenario_tags": [],
    "coverage_tier": "A",
    "fact_records": [
@@ -3745,9 +3745,15 @@
    ],
    "cultural_significance": "寺院位于江北区洪塘街道鞍山村境内的灵山南麓，始建于东汉，初名灵山寺，唐广明五年（880年）更名为保国寺，北宋时重建，清康熙年间又进行大修。",
    "keywords_en": [],
-   "imagery": [],
+   "imagery": [
+    "北宋木柱的灰褐色",
+    "斗拱层层叠出的阴影",
+    "殿内久无香火的空梁",
+    "檐角青瓦的雨痕",
+    "灵山南麓的湿绿苔痕"
+   ],
    "best_season": "",
-   "micro_drama_hook": "",
+   "micro_drama_hook": "北宋大中祥符六年的大殿立了一千年，鸟不入、虫不蛀，蜘蛛也不结网。",
    "scenario_tags": [],
    "coverage_tier": "A",
    "fact_records": [
@@ -3962,7 +3968,7 @@
     "石浦港渔船起锚出海"
    ],
    "best_season": "全年",
-   "micro_drama_hook": "",
+   "micro_drama_hook": "20世纪60年代机械化捕鱼一来，石浦港的起锚号、拔篷号就少了人接。",
    "scenario_tags": [],
    "coverage_tier": "A",
    "fact_records": [
@@ -4377,7 +4383,7 @@
     "村口晒场上围坐的听众"
    ],
    "best_season": "全年",
-   "micro_drama_hook": "",
+   "micro_drama_hook": "象山艺人左腿架腰鼓，手敲小锣，把新近发生的事编成七字句唱。",
    "scenario_tags": [],
    "coverage_tier": "A",
    "fact_records": [
@@ -4725,7 +4731,7 @@
     "烈日下结晶的白色盐粒"
    ],
    "best_season": "夏季晒盐期",
-   "micro_drama_hook": "",
+   "micro_drama_hook": "清嘉庆年间象山盐民从舟山学来板晒，把卤水泼上盐板，等日头收走水分。",
    "scenario_tags": [],
    "coverage_tier": "A",
    "fact_records": [
@@ -8539,7 +8545,7 @@
     "杜湖白洋湖间的古巷老宅"
    ],
    "best_season": "春秋两季",
-   "micro_drama_hook": "",
+   "micro_drama_hook": "虞世南的孙子虞九皋字鸣鹤，中进士后客死长安，乡人把故里叫成了鸣鹤。",
    "scenario_tags": [],
    "coverage_tier": "A",
    "fact_records": [
@@ -9108,7 +9114,7 @@
     "童氏宗祠戏台与天井"
    ],
    "best_season": "春秋两季，元宵看行会",
-   "micro_drama_hook": "",
+   "micro_drama_hook": "南宋绍定六年，童潢从黄岩上岙迁来，在惠民寺前结庐，村子因此叫寺前童。",
    "scenario_tags": [],
    "coverage_tier": "A",
    "fact_records": [
@@ -11513,7 +11519,7 @@
     "湖畔山坡茶园与竹林"
    ],
    "best_season": "春秋两季",
-   "micro_drama_hook": "",
+   "micro_drama_hook": "十字路水库改名九龙湖，湖边修起绿道和度假区，水面仍按水源地管着。",
    "scenario_tags": [],
    "coverage_tier": "A",
    "fact_records": [

@@ -1,43 +1,57 @@
 {
- "images": 772,
- "entities_with_image": 224,
+ "images": 858,
+ "entities_with_image": 273,
  "licenses": {
-  "CC BY 3.0": 37,
-  "CC BY 2.0": 13,
-  "CC BY-SA 4.0": 158,
-  "CC BY-SA 3.0": 25,
+  "CC BY 3.0": 43,
+  "CC BY 2.0": 14,
+  "CC BY-SA 4.0": 213,
+  "CC BY-SA 3.0": 38,
   "unknown-ugc": 348,
-  "pending-review": 514,
-  "reference-only": 370,
+  "pending-review": 519,
+  "reference-only": 371,
   "unknown": 22,
-  "CC BY 4.0": 6,
-  "官网图（授权待核）": 139,
-  "CC0": 2,
-  "Public domain": 9,
+  "CC BY 4.0": 8,
+  "官网图（授权待核）": 144,
+  "CC0": 5,
+  "Public domain": 10,
   "CC0 1.0": 2,
   "CC BY-SA 2.0": 3,
   "CC BY 2.5": 3,
   "媒体图（授权待核）": 5
  },
  "per_city": {
-  "温州": 63,
-  "衢州": 40,
-  "绍兴": 108,
-  "湖州": 61,
-  "杭州": 51,
-  "宁波": 44,
-  "丽水": 110,
+  "温州": 74,
+  "衢州": 43,
+  "绍兴": 110,
+  "湖州": 71,
+  "杭州": 80,
+  "宁波": 55,
+  "丽水": 113,
   "台州": 65,
-  "嘉兴": 89,
-  "舟山": 51,
-  "金华": 68,
+  "嘉兴": 94,
+  "舟山": 56,
+  "金华": 75,
   "浙江": 22
  },
  "per_type": {
-  "scenic": 772
+  "scenic": 806,
+  "intangible": 27,
+  "legend": 8,
+  "person": 14,
+  "festival": 2,
+  "cuisine": 1
  },
- "duplicate_files": {},
- "duplicate_count": 0,
+ "duplicate_files": {
+  "99a63158c16f2091": [
+   "诸葛八卦村",
+   "婺州传统民居营造技艺（诸葛村古村落营造技艺）"
+  ],
+  "a91758f3a4367a57": [
+   "诸葛八卦村",
+   "婺州传统民居营造技艺（诸葛村古村落营造技艺）"
+  ]
+ },
+ "duplicate_count": 2,
  "issues": {
   "low_res": [
    "runtime/image_db/files/湖州/40f8d5abd0/img0.jpg",
@@ -90,9 +104,17 @@
    "runtime/image_db/files/绍兴/8832083fe2/img3.jpg",
    "runtime/image_db/files/绍兴/d3469c169b/img1.jpg",
    "runtime/image_db/files/台州/c515d2d9c1/img1.jpg"
+  ],
+  "title_other_city": [
+   [
+    "温州",
+    "龙舞（鳌江划大龙）",
+    "File:杭州. 鳌江大龙 - panoramio (1).jpg"
+   ]
   ]
  },
  "issue_counts": {
-  "low_res": 57
+  "low_res": 63,
+  "title_other_city": 1
  }
 }

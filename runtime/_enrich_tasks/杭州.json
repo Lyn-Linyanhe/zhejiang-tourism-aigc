@@ -1,0 +1,317 @@
+{
+ "images": [
+  {
+   "id": "hz-duanqiao",
+   "name": "断桥残雪",
+   "level": "西湖十景",
+   "type": "scenic",
+   "location": "杭州市西湖区白堤东端",
+   "aliases": [
+    "断桥",
+    "Broken Bridge",
+    "Duanqiao"
+   ]
+  },
+  {
+   "id": "hz-leifengta",
+   "name": "雷峰塔",
+   "level": "西湖十景",
+   "type": "scenic",
+   "location": "杭州市西湖区夕照山",
+   "aliases": [
+    "雷峰夕照",
+    "Leifeng Pagoda",
+    "黄妃塔"
+   ]
+  },
+  {
+   "id": "hz-longjing",
+   "name": "西湖龙井茶制作技艺",
+   "level": "国家级非遗（人类非遗）",
+   "type": "intangible",
+   "location": "杭州市西湖区龙井村、梅家坞、狮峰山一带",
+   "aliases": [
+    "龙井茶",
+    "西湖龙井",
+    "Longjing tea",
+    "绿茶制作技艺",
+    "龙井",
+    "龙井村",
+    "梅家坞"
+   ]
+  },
+  {
+   "id": "hz-zhongyi",
+   "name": "胡庆余堂中药文化",
+   "level": "国家级非遗",
+   "type": "intangible",
+   "location": "杭州市上城区河坊街大井巷95号",
+   "aliases": [
+    "胡庆余堂",
+    "Hu Qing Yu Tang",
+    "中药文化"
+   ]
+  },
+  {
+   "id": "hz-legend-baishezhuan",
+   "name": "白蛇传传说",
+   "level": "国家级非遗",
+   "type": "legend",
+   "location": "杭州市",
+   "aliases": [
+    "白蛇传",
+    "白娘子",
+    "Legend of the White Snake"
+   ]
+  },
+  {
+   "id": "hz-legend-liangzhu",
+   "name": "梁祝传说·万松书院",
+   "level": "国家级非遗",
+   "type": "legend",
+   "location": "杭州市上城区万松岭",
+   "aliases": [
+    "梁祝",
+    "梁山伯与祝英台",
+    "Butterfly Lovers"
+   ]
+  },
+  {
+   "id": "hz-person-yuefei",
+   "name": "岳飞与岳王庙",
+   "level": "全国重点文物保护单位",
+   "type": "person",
+   "location": "杭州市西湖区北山街80号",
+   "aliases": [
+    "岳飞",
+    "岳王庙",
+    "Yue Fei",
+    "岳坟"
+   ]
+  },
+  {
+   "id": "hz-grandcanal",
+   "name": "京杭大运河杭州段·拱宸桥",
+   "level": "世界文化遗产（大运河组成部分）",
+   "type": "scenic",
+   "location": "杭州市拱墅区",
+   "aliases": [
+    "京杭大运河",
+    "拱宸桥",
+    "Grand Canal Hangzhou",
+    "运河"
+   ]
+  },
+  {
+   "id": "hz-xixi",
+   "name": "西溪国家湿地公园",
+   "level": "5A",
+   "type": "scenic",
+   "location": "杭州市西湖区天目山路518号",
+   "aliases": [
+    "西溪湿地",
+    "Xixi Wetland",
+    "西溪",
+    "西溪公园"
+   ]
+  },
+  {
+   "id": "hz-xiling",
+   "name": "西泠印社·孤山",
+   "level": "全国重点文物保护单位",
+   "type": "scenic",
+   "location": "杭州市西湖区孤山路31号",
+   "aliases": [
+    "西泠印社",
+    "孤山",
+    "Xiling Seal Society",
+    "西泠"
+   ]
+  },
+  {
+   "id": "hz-zhangxiaoquan",
+   "name": "张小泉剪刀锻制技艺",
+   "level": "国家级非遗",
+   "type": "intangible",
+   "location": "杭州市",
+   "aliases": [
+    "张小泉剪刀",
+    "Zhang Xiaoquan scissors",
+    "张小泉"
+   ]
+  },
+  {
+   "id": "hz-xiaorehun",
+   "name": "小热昏",
+   "level": "国家级非遗",
+   "type": "intangible",
+   "location": "杭州市",
+   "aliases": [
+    "小热昏",
+    "Xiao Re Hun",
+    "杭州小热昏"
+   ]
+  },
+  {
+   "id": "hz-legend-jigong",
+   "name": "济公传说",
+   "level": "国家级非遗",
+   "type": "legend",
+   "location": "杭州市（主要流传于西湖区灵隐寺、净慈寺一带）",
+   "aliases": [
+    "济公",
+    "道济",
+    "Ji Gong",
+    "济癫和尚"
+   ]
+  },
+  {
+   "id": "hz-person-yuqian",
+   "name": "于谦与于谦祠",
+   "level": "",
+   "type": "person",
+   "location": "杭州市西湖区三台山路",
+   "aliases": [
+    "于谦",
+    "Yu Qian",
+    "于忠肃公",
+    "于少保"
+   ]
+  },
+  {
+   "id": "hz-person-zhangtaiyan",
+   "name": "章太炎与章太炎故居",
+   "level": "",
+   "type": "person",
+   "location": "杭州市余杭区仓前街道",
+   "aliases": [
+    "章太炎",
+    "章炳麟",
+    "Zhang Taiyan"
+   ]
+  },
+  {
+   "id": "hz-int-c8a1a7",
+   "name": "径山茶宴",
+   "level": "国家级非遗（第三批）",
+   "type": "intangible",
+   "location": "杭州市",
+   "aliases": []
+  },
+  {
+   "id": "hz-int-e4e9d8",
+   "name": "杭州评话",
+   "level": "国家级非遗（第二批）",
+   "type": "intangible",
+   "location": "杭州市",
+   "aliases": []
+  },
+  {
+   "id": "hz-int-3fde11",
+   "name": "余杭滚灯",
+   "level": "国家级非遗（第一批）",
+   "type": "intangible",
+   "location": "杭州市",
+   "aliases": []
+  },
+  {
+   "id": "hz-sce-0ac4ad",
+   "name": "径山景区",
+   "level": "4A",
+   "type": "scenic",
+   "location": "杭州市",
+   "aliases": []
+  }
+ ],
+ "enrich": [
+  {
+   "id": "hz-int-c8a1a7",
+   "name": "径山茶宴",
+   "level": "国家级非遗（第三批）",
+   "type": "intangible",
+   "location": "杭州市",
+   "aliases": [],
+   "facts": [
+    "径山寺的禅茶传统可能还是延续到了近现代：根据2009年的采访，径山寺的还俗僧人及地方耋老仍对“径山茶宴”有所耳闻，但是这一传统在民国时期就已名存实亡；与此同时，日本的承天寺、圆觉寺、建长寺等寺院每年举办茶宴以纪念祖师、弘扬佛法，其茶宴仪轨均源于径山寺[2]。",
+    "当代的“径山茶宴”实际上是1980年代改革开放之后形成的概念，中国历史文献从未将径山寺的禅茶仪式称作“径山茶宴”。",
+    "随着1980年代以来中日交流和寺院复兴，日本临济宗参访径山并展示传承自径山寺的茶道仪轨，“径山茶宴”的概念才由中日交流重新引入径山寺，并最终成为了社会大众公认的文化传统[4]。",
+    "2008年，径山寺应杭州文旅部门邀请，借由第七届中国茶圣节的茶艺表演恢复径山茶宴传统。",
+    "径山茶宴起源于余杭径山寺，2011年成为国家级非物质文化遗产，2022年入选联合国教科文组织非遗名录。"
+   ],
+   "cultural_significance": "径山寺禅茶仪轨，2011年列入国家级非遗",
+   "imagery": [
+    "茶榜与茶鼓",
+    "点茶、分茶仪式",
+    "径山寺茶室"
+   ],
+   "micro_drama_hook": ""
+  },
+  {
+   "id": "hz-int-e4e9d8",
+   "name": "杭州评话",
+   "level": "国家级非遗（第二批）",
+   "type": "intangible",
+   "location": "杭州市",
+   "aliases": [],
+   "facts": [
+    "1839年杭州评话艺人首个行会组织杭州评话社成立，后改称杭州评话温古社[3]，社员达百余人。",
+    "1987年10年，杭州评话研究会成立。",
+    "2008年6月，杭州评话被列入第二批国家级非物质文化遗产名录[4]。",
+    "杭州评话俗称“大书”，起源于南宋，是江南评话的一支。",
+    "杭州评话在清末民初达于鼎盛，抗战时期开始衰落。"
+   ],
+   "cultural_significance": "源于南宋的杭州说书艺术，俗称“大书”",
+   "imagery": [
+    "醒木与折扇",
+    "茶馆书场",
+    "说书人手势"
+   ],
+   "micro_drama_hook": ""
+  },
+  {
+   "id": "hz-int-3fde11",
+   "name": "余杭滚灯",
+   "level": "国家级非遗（第一批）",
+   "type": "intangible",
+   "location": "杭州市",
+   "aliases": [],
+   "facts": [
+    "1963年，经临平（现临平区）文化站干部恢复后，余杭滚灯重新回到公众视野。",
+    "1997年，在“第六次全国万里边疆文化长廊建设现场会”上获得金奖后，余杭滚灯获得了余杭区政府的重视，并开始在全区普及推广[3]。",
+    "2006年，余杭滚灯进入第一批国家级非物质文化遗产名录。",
+    "2008年，余杭滚灯作为浙江省的唯一代表节目，在2008年夏季奥林匹克运动会的开幕式上登台演出[2]。",
+    "余杭滚灯是起源于浙江余杭一带的民间舞蹈，最早可追溯到南宋时期。"
+   ],
+   "cultural_significance": "余杭民间灯舞，竹编滚灯内燃烛，2006年列入国家级非遗",
+   "imagery": [
+    "舞者抛掷滚灯",
+    "竹编灯笼内烛火",
+    "元宵灯会"
+   ],
+   "micro_drama_hook": ""
+  },
+  {
+   "id": "hz-sce-0ac4ad",
+   "name": "径山景区",
+   "level": "4A",
+   "type": "scenic",
+   "location": "杭州市",
+   "aliases": [],
+   "facts": [
+    "浙江省杭州市余杭区径山景区 | 杭州市 | 余杭区 | 4A",
+    "径山景区位于杭州杭州市。",
+    "径山景区的名录等级为4A。",
+    "径山位于余杭区，主峰凌霄峰高约800米，是天目山东北余脉。",
+    "宋代径山被誉为江南五山十刹之首，有“江南第一山”之名。"
+   ],
+   "cultural_significance": "江南五山十刹之首，禅茶与径山茶宴的发源地",
+   "imagery": [
+    "径山寺殿宇与云海",
+    "茶园梯田",
+    "茶宴点茶仪式"
+   ],
+   "micro_drama_hook": ""
+  }
+ ],
+ "city": "杭州"
+}

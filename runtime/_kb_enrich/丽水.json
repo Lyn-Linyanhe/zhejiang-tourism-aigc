@@ -1,0 +1,86 @@
+[
+ {
+  "id": "ls-int-186585",
+  "name": "十番音乐（遂昌昆曲十番）",
+  "city": "丽水",
+  "imagery": [
+   "十件古乐器",
+   "工尺谱",
+   "厅堂坐奏"
+  ],
+  "micro_drama_hook": "遂昌石练的老艺人围坐厅堂，用丝竹革木金十件乐器照工尺谱奏《牡丹亭》，一个音错不得。",
+  "basis": "facts|cultural_significance"
+ },
+ {
+  "id": "ls-int-1a1eea",
+  "name": "灯舞（青田鱼灯舞）",
+  "city": "丽水",
+  "imagery": [
+   "鱼灯阵列",
+   "红珠领队",
+   "鲤鱼跳龙门"
+  ],
+  "micro_drama_hook": "青田鱼灯舞的阵图是刘基排的，演员扮成古代武士举鱼灯走阵，锣鼓一停就要换阵。",
+  "basis": "facts|cultural_significance"
+ },
+ {
+  "id": "ls-int-53a02b",
+  "name": "丽水鼓词",
+  "city": "丽水",
+  "imagery": [
+   "扁鼓击节",
+   "堂屋说书",
+   "手抄唱本"
+  ],
+  "micro_drama_hook": "丽水说书人一人一鼓一板，走村时敲扁鼓唱门头鼓，进了堂屋换大堂鼓坐场。",
+  "basis": "facts"
+ },
+ {
+  "id": "ls-int-a4b6ba",
+  "name": "畲族三月三",
+  "city": "丽水",
+  "imagery": [
+   "乌饭制作",
+   "篝火对歌",
+   "畲族盛装"
+  ],
+  "micro_drama_hook": "唐代畲族起义军吃乌稔果突围那天正是三月初三，景宁人至今采乌稔叶煮汁染糯米做乌饭。",
+  "basis": "facts|cultural_significance"
+ },
+ {
+  "id": "ls-sce-a060cb",
+  "name": "松阳双童山景区",
+  "city": "丽水",
+  "imagery": [
+   "玻璃悬廊悬挑",
+   "飞天魔毯上山",
+   "松阳全景"
+  ],
+  "micro_drama_hook": "双童山的玻璃悬廊挑在山脊外，游客坐飞天魔毯上山，脚下就是松阳古十景里的丹霞山脊。",
+  "basis": "facts|cultural_significance"
+ },
+ {
+  "id": "ls-sce-9b847a",
+  "name": "古堰画乡景区",
+  "city": "丽水",
+  "imagery": [
+   "通济堰拱坝",
+   "瓯江帆影",
+   "古街画室"
+  ],
+  "micro_drama_hook": "通济堰的拱坝拦了千年瓯江水，大港头的画室门口支着画架，画家等一班帆船从堰下过。",
+  "basis": "facts|cultural_significance"
+ },
+ {
+  "id": "ls-sce-099913",
+  "name": "河阳古民居景区",
+  "city": "丽水",
+  "imagery": [
+   "八士门老街",
+   "马头墙民居",
+   "河阳窗花剪纸"
+  ],
+  "micro_drama_hook": "公元933年，朱清源兄弟避五季之乱迁到缙云，因原籍河南信阳，把村子叫作河阳。",
+  "basis": "facts"
+ }
+]

@@ -1,0 +1,140 @@
+[
+ {
+  "entity": "竹纸制作技艺（泽雅屏纸制作技艺）",
+  "entity_id": "wz-int-551afc",
+  "city": "温州",
+  "type": "intangible",
+  "level": "国家级",
+  "file": "runtime/image_db/files/温州/551afc7150/img0.jpg",
+  "width": 1280,
+  "height": 720,
+  "title": "File:泽雅四连碓.JPG",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B3%BD%E9%9B%85%E5%9B%9B%E8%BF%9E%E7%A2%93.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "三猎",
+  "description": "泽雅四连碓造纸作坊。",
+  "watermark": false,
+  "location_verified": "commons-file-description",
+  "usable_as": [
+   "in_film_pending_license"
+  ],
+  "retrieved_at": "2026-12-06"
+ },
+ {
+  "entity": "竹纸制作技艺（泽雅屏纸制作技艺）",
+  "entity_id": "wz-int-551afc",
+  "city": "温州",
+  "type": "intangible",
+  "level": "国家级",
+  "file": "runtime/image_db/files/温州/551afc7150/img1.jpg",
+  "width": 1280,
+  "height": 720,
+  "title": "File:四连碓上方三碓.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E8%BF%9E%E7%A2%93%E4%B8%8A%E6%96%B9%E4%B8%89%E7%A2%93.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "三猎",
+  "description": "四连碓上方三碓。",
+  "watermark": false,
+  "location_verified": "commons-file-description",
+  "usable_as": [
+   "in_film_pending_license"
+  ],
+  "retrieved_at": "2026-12-06"
+ },
+ {
+  "entity": "民间信俗（汤和信俗）",
+  "entity_id": "wz-int-b58ed7",
+  "city": "温州",
+  "type": "intangible",
+  "level": "国家级",
+  "file": "runtime/image_db/files/温州/b58ed719e0/img0.jpg",
+  "width": 1280,
+  "height": 960,
+  "title": "File:明代开国大将汤和庙（城隍庙） - panoramio.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E4%BB%A3%E5%BC%80%E5%9B%BD%E5%A4%A7%E5%B0%86%E6%B1%A4%E5%92%8C%E5%BA%99%EF%BC%88%E5%9F%8E%E9%9A%8D%E5%BA%99%EF%BC%89_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "江上清风1961",
+  "description": "明代开国大将汤和庙（城隍庙）山门，位于温州龙湾宁村。",
+  "watermark": false,
+  "location_verified": "commons-file-description",
+  "usable_as": [
+   "in_film_pending_license"
+  ],
+  "retrieved_at": "2026-12-06"
+ },
+ {
+  "entity": "民间信俗（汤和信俗）",
+  "entity_id": "wz-int-b58ed7",
+  "city": "温州",
+  "type": "intangible",
+  "level": "国家级",
+  "file": "runtime/image_db/files/温州/b58ed719e0/img1.jpg",
+  "width": 1280,
+  "height": 864,
+  "title": "File:Yongqiang 20230702 141742.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Yongqiang_20230702_141742.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "User:CatOnMars",
+  "description": "汤和庙内汤和神像、供桌与红灯笼。",
+  "watermark": false,
+  "location_verified": "commons-file-description",
+  "usable_as": [
+   "in_film_pending_license"
+  ],
+  "retrieved_at": "2026-12-06"
+ },
+ {
+  "entity": "祭祖习俗（太公祭）",
+  "entity_id": "wz-int-c0e02a",
+  "city": "温州",
+  "type": "intangible",
+  "level": "国家级",
+  "file": "runtime/image_db/files/温州/c0e02adee3/img0.jpg",
+  "width": 1280,
+  "height": 854,
+  "title": "File:Temple of Liu Ji, 2021-05-03 03.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Temple_of_Liu_Ji,_2021-05-03_03.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Siyuwj",
+  "description": "文成刘基庙（诚意伯庙）正门，太公祭举行地。",
+  "watermark": false,
+  "location_verified": "commons-file-description",
+  "usable_as": [
+   "in_film_pending_license"
+  ],
+  "retrieved_at": "2026-12-06"
+ },
+ {
+  "entity": "祭祖习俗（太公祭）",
+  "entity_id": "wz-int-c0e02a",
+  "city": "温州",
+  "type": "intangible",
+  "level": "国家级",
+  "file": "runtime/image_db/files/温州/c0e02adee3/img1.jpg",
+  "width": 1280,
+  "height": 960,
+  "title": "File:刘基塑像 - panoramio.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E5%88%98%E5%9F%BA%E5%A1%91%E5%83%8F_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "江上清风1961",
+  "description": "文成刘基庙前广场的刘基塑像。",
+  "watermark": false,
+  "location_verified": "commons-file-description",
+  "usable_as": [
+   "in_film_pending_license"
+  ],
+  "retrieved_at": "2026-12-06"
+ }
+]

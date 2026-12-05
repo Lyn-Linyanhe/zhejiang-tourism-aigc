@@ -718,5 +718,120 @@
   "width": 1280,
   "height": 960,
   "file": "runtime/image_db/files/金华/5b2bb30146/img2.jpg"
+ },
+ {
+  "entity": "八咏楼",
+  "entity_id": "jh-bayonglou",
+  "city": "金华",
+  "type": "scenic",
+  "level": "浙江省文物保护单位（1981）",
+  "file": "runtime/image_db/files/金华/fd8eea7a5f/img0.jpg",
+  "width": 1280,
+  "height": 853,
+  "title": "File:Bayonglou 7732.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3ABayonglou_7732.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Doctoroftcm",
+  "description": "浙江金华八咏楼，浙江省文物保护单位（外观）",
+  "watermark": false,
+  "location_verified": "commons-file-description",
+  "usable_as": [
+   "in_film_pending_license"
+  ],
+  "retrieved_at": "2026-12-06"
+ },
+ {
+  "entity": "八咏楼",
+  "entity_id": "jh-bayonglou",
+  "city": "金华",
+  "type": "scenic",
+  "level": "浙江省文物保护单位（1981）",
+  "file": "runtime/image_db/files/金华/fd8eea7a5f/img1.jpg",
+  "width": 1280,
+  "height": 853,
+  "title": "File:Bayonglou 7751.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3ABayonglou_7751.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Doctoroftcm",
+  "description": "八咏楼庭院内景，悬“八咏楼”匾额",
+  "watermark": false,
+  "location_verified": "commons-file-description",
+  "usable_as": [
+   "in_film_pending_license"
+  ],
+  "retrieved_at": "2026-12-06"
+ },
+ {
+  "entity": "婺剧",
+  "entity_id": "jh-wuju",
+  "city": "金华",
+  "type": "intangible",
+  "level": "国家级非遗（2008年第二批·传统戏剧）",
+  "file": "runtime/image_db/files/金华/93f508e630/img0.jpg",
+  "width": 1280,
+  "height": 960,
+  "title": "File:Yiwu Wu Opera Troupe NC Folk Festival Greensboro NC 165507 (48795278232).jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3AYiwu_Wu_Opera_Troupe_NC_Folk_Festival_Greensboro_NC_165507_%2848795278232%29.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "bobistraveling",
+  "description": "义乌婺剧团在 Greensboro 民俗节的演出（Yiwu Wu Opera Troupe）",
+  "watermark": false,
+  "location_verified": "commons-file-description",
+  "usable_as": [
+   "in_film_pending_license"
+  ],
+  "retrieved_at": "2026-12-06"
+ },
+ {
+  "entity": "黄大仙传说",
+  "entity_id": "jh-huangdaxian",
+  "city": "金华",
+  "type": "legend",
+  "level": "国家级非遗（2008年第二批·民间文学）",
+  "file": "runtime/image_db/files/金华/8e00ec87a8/img0.jpg",
+  "width": 1280,
+  "height": 960,
+  "title": "File:202001 Main Hall of Chisong Huang Daxian Palace.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3A202001_Main_Hall_of_Chisong_Huang_Daxian_Palace.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "MNXANL",
+  "description": "赤松黄大仙宫主殿（Main Hall of Chisong Huang Daxian Palace）",
+  "watermark": false,
+  "location_verified": "commons-file-description",
+  "usable_as": [
+   "in_film_pending_license"
+  ],
+  "retrieved_at": "2026-12-06"
+ },
+ {
+  "entity": "黄大仙传说",
+  "entity_id": "jh-huangdaxian",
+  "city": "金华",
+  "type": "legend",
+  "level": "国家级非遗（2008年第二批·民间文学）",
+  "file": "runtime/image_db/files/金华/8e00ec87a8/img1.jpg",
+  "width": 1280,
+  "height": 960,
+  "title": "File:202309 Yuanji Hall of Chisong Huang Daxian Palace.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3A202309_Yuanji_Hall_of_Chisong_Huang_Daxian_Palace.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "MNXANL",
+  "description": "赤松黄大仙宫元极殿（Yuanji Hall）",
+  "watermark": false,
+  "location_verified": "commons-file-description",
+  "usable_as": [
+   "in_film_pending_license"
+  ],
+  "retrieved_at": "2026-12-06"
  }
 ]

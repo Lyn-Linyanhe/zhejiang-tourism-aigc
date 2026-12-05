@@ -1,0 +1,86 @@
+[
+  {
+    "id": "qz-int-62abe9",
+    "name": "龙游皮纸制作技艺",
+    "city": "衢州",
+    "imagery": [
+      "纸帘从纸槽中抬起",
+      "湿纸贴在焙墙上烘干",
+      "成摞的米色皮纸"
+    ],
+    "micro_drama_hook": "明万历时龙游纸就胜于别县，一张皮纸要过三十多道工序，全靠捞纸师傅的手感。",
+    "basis": "facts|cultural_significance"
+  },
+  {
+    "id": "qz-int-e30bfc",
+    "name": "廿八都木偶戏",
+    "city": "衢州",
+    "imagery": [
+      "老艺人提线操纵木偶",
+      "斑驳的明清木偶头",
+      "临时戏台与锣鼓"
+    ],
+    "micro_drama_hook": "明代从江西传入的提线木偶，在廿八都靠师徒相授传了18代，老辈人说这里是戏祖。",
+    "basis": "facts|cultural_significance"
+  },
+  {
+    "id": "qz-sce-a2e382",
+    "name": "龙游民居苑景区",
+    "city": "衢州",
+    "imagery": [
+      "白墙黛瓦的迁建民居群",
+      "鸡鸣塔倒映池中",
+      "木雕花窗与天井光影"
+    ],
+    "micro_drama_hook": "1991年起，龙游把乡间无法就地保护的明清老屋拆下编号，迁到鸡鸣山重新立起来。",
+    "basis": "facts|cultural_significance"
+  },
+  {
+    "id": "qz-sce-4eb3d9",
+    "name": "仙霞关景区",
+    "city": "衢州",
+    "imagery": [
+      "麻石古道穿过竹林",
+      "四道关门依山而建",
+      "关墙青苔与远山"
+    ],
+    "micro_drama_hook": "1942年5月，105师在仙霞关北口布防阻日军，脚下是唐末黄巢开出的麻石古道。",
+    "basis": "facts|cultural_significance"
+  },
+  {
+    "id": "qz-int-28c4d2",
+    "name": "龙舞（开化香火草龙）",
+    "city": "衢州",
+    "imagery": [
+      "夜色中香火点点的草龙",
+      "村民举龙穿过稻田",
+      "河面送龙的火光倒影"
+    ],
+    "micro_drama_hook": "中秋夜，富户村人给稻草扎的龙插满香火点着，舞完抬到河边送下水，意为龙归大海。",
+    "basis": "facts|cultural_significance"
+  },
+  {
+    "id": "qz-int-695b87",
+    "name": "针灸（杨继洲针灸）",
+    "city": "衢州",
+    "imagery": [
+      "细细银针与艾炷",
+      "泛黄的《针灸大成》书页",
+      "中医诊室里的持针手"
+    ],
+    "micro_drama_hook": "衢州六都杨人杨继洲写下《针灸大成》，他的“下手八法”到今天还在针尖上使。",
+    "basis": "facts|cultural_significance"
+  },
+  {
+    "id": "qz-int-360de1",
+    "name": "农历二十四节气（九华立春祭）",
+    "city": "衢州",
+    "imagery": [
+      "梧桐祖殿前鞭打春牛",
+      "芒神面具与彩纸春牛",
+      "村民踏青迎春"
+    ],
+    "micro_drama_hook": "立春日，九华乡选一个人扮成芒神，在梧桐祖殿前鞭打纸扎春牛，催开一年的农事。",
+    "basis": "facts|cultural_significance"
+  }
+]

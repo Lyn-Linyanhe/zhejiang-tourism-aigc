@@ -1618,5 +1618,74 @@
   "usable_as": [
    "in_film_pending_license"
   ]
+ },
+ {
+  "entity": "龙泉青瓷",
+  "entity_id": "ls-longquanciqi",
+  "city": "丽水",
+  "type": "intangible",
+  "level": "国家级非遗（2006年第一批·传统技艺）",
+  "file": "runtime/image_db/files/丽水/021822d5a5/img0.jpg",
+  "width": 1280,
+  "height": 854,
+  "title": "File:明龙泉窑青瓷大盘.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:明龙泉窑青瓷大盘.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Siyuwj",
+  "description": "明龙泉窑青瓷大盘，浙江省博物馆藏",
+  "watermark": false,
+  "location_verified": "commons-file-title-longquan-kiln",
+  "usable_as": [
+   "in_film_pending_license"
+  ],
+  "retrieved_at": "2026-12-06"
+ },
+ {
+  "entity": "青田石雕",
+  "entity_id": "ls-qingtianshidiao",
+  "city": "丽水",
+  "type": "intangible",
+  "level": "国家级非遗（2006年第一批·传统美术）",
+  "file": "runtime/image_db/files/丽水/539c53ff7d/img0.jpg",
+  "width": 1280,
+  "height": 994,
+  "title": "File:青田石雕《明月有情邀家园》--- 夏福仁作品，2006.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:青田石雕《明月有情邀家园》---_夏福仁作品，2006.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Zicheng zic",
+  "description": "青田石雕《明月有情邀家园》，夏福仁2006年作品",
+  "watermark": false,
+  "location_verified": "commons-file-title-qingtian-carving",
+  "usable_as": [
+   "in_film_pending_license"
+  ],
+  "retrieved_at": "2026-12-06"
+ },
+ {
+  "entity": "青田石雕",
+  "entity_id": "ls-qingtianshidiao",
+  "city": "丽水",
+  "type": "intangible",
+  "level": "国家级非遗（2006年第一批·传统美术）",
+  "file": "runtime/image_db/files/丽水/539c53ff7d/img1.jpg",
+  "width": 1706,
+  "height": 1280,
+  "title": "File:青田石雕《三勿猴》，陈经平，1999年.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:青田石雕《三勿猴》，陈经平，1999年.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Cie tsy-yin",
+  "description": "青田石雕《三勿猴》，陈经平1999年作品",
+  "watermark": false,
+  "location_verified": "commons-file-title-qingtian-carving",
+  "usable_as": [
+   "in_film_pending_license"
+  ],
+  "retrieved_at": "2026-12-06"
  }
 ]
