@@ -1,0 +1,629 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="author" content="chinaqw" />
+<meta name="copyright" content="www.chinaqw.com,版权所有" />
+<meta name="keywords" content="陈十四,温州,娘娘,太阴宫,罗山" />
+<meta name="description" content="据《温州道教通览》载，鹿城、瓯海、龙湾、瑞安、平阳五地记载在册的太阴宫或娘娘宫有73座，供奉的主神是陈十四。" />
+<title>中国侨网-陈十四信俗在温州：民间“妇婴保护神”</title>
+<base target="_blank"/>
+<link href="http://www.chinaqw.com/css/index.css" rel="stylesheet" type="text/css" />
+<!--[894,5,76834] published at 2016-01-13 16:15:32 from #10 by 李明阳,designer:liuxin  maker:liweiwei zhaoqian -->  
+<script src="http://www.chinanews.com/js/jquery1.4.js"></script>
+<script language="JavaScript"> 
+<!--
+    document.domain = "chinaqw.com"; 
+
+-->
+</script>
+
+<script>		
+
+var mynum=window.location.search;
+var url = window.location.href;//获取当前Url
+if(mynum != ""){
+var url = url.split("?");
+var url = url[0];
+//alert(url);
+//alert("a");
+location = url;		
+}
+//取文档id开始
+var url = url.split("/");
+var url = url[6].split(".");
+var docid = url[0];
+
+//yuming2='http://chinanews.com/';
+yuming2='http://www.chinaqw.com/';
+
+function GetUrlRelativePath()//获取当前相对路径的方法
+{
+　　　　var url = document.location.toString();
+　　　　var arrUrl = url.split("//");
+
+　　　　var start = arrUrl[1].indexOf("/");
+　　　　var relUrl = arrUrl[1].substring(start);//stop省略，截取从start开始到结尾的所有字符
+
+　　　　if(relUrl.indexOf("?") != -1){
+　　　　　　relUrl = relUrl.split("?")[0];
+　　　　}
+　　　　return relUrl;
+}
+
+if(docid >= 59185){
+if(mynum ==''){
+  	var sUserAgent = window.navigator.userAgent;
+//MicroMessenger微信浏览器
+  	var mobileAgents = ['Windows CE', 'iPod', 'Symbian', 'iPhone', 'BlackBerry', 'Android','MicroMessenger'];
+
+  	if (sUserAgent.indexOf('Android') > -1 && (sUserAgent.indexOf('ERD79') > -1 || sUserAgent.indexOf('MZ60') > -1 || sUserAgent.indexOf('GT-P7') > -1 || sUserAgent.indexOf('SCH-P7') > -1)) {
+
+  	} else {
+
+  		if (location.href.indexOf('?pc') == -1) {
+
+  			for (var i = 0; i < mobileAgents.length; i++) {
+
+  				if (sUserAgent.indexOf(mobileAgents[i]) > -1) {
+
+  					//location = 'http://www.ecns.cn/m/';	
+
+					url=GetUrlRelativePath(url);//获取当前url的相对路径
+					if(url.indexOf("/m/")==0)//以/m/开头
+					{
+						//alert(url);
+					}
+					else
+					{	
+						var reg_fenye=/_[0-9]*.shtml$/;	
+						if(reg_fenye.test(url))//分页跳转到第一页
+						{
+							url=url.replace(reg_fenye,".shtml");//注意这句，reg_fenye必须单独定义，不能写在""中，否则JavaScript将其当做普通字符串
+						}
+
+						url=yuming2+'m'+url;
+						//alert(url);
+						location = url;		
+					}
+  					break;
+
+  				}
+
+  			}
+
+  		} 
+  	}
+
+  	//var ads = [];
+  }
+  else{
+   //alert(mynum);
+  }
+
+}//end if(docid>=7033750)
+else{
+//alert("err")
+}
+</script>
+<!--pc和手机适配代码结束-->
+
+
+<SCRIPT type="text/javascript" SRC="http://www.chinanews.com/javascript/swfobject.js"></SCRIPT>
+
+<meta http-equiv="X-UA-Compatible" content="IE=EmulateIE7" />
+</head>
+
+<body >
+  <!--表情字段开始-->
+  <input id="newsid" type="hidden"  name="newsid"  value="894_5_76834"/>
+  <input id="newsurl" type="hidden" name="newsurl" value="http://www.chinaqw.com/zhwh/2016/01-13/76834.shtml"/>
+  <input id="newsdate" type="hidden" name="newsdate" value="2016-01-13"/>
+  <input id="newstime" name="newstime" type="hidden" value="16:15:32"/>
+  <input id="newstitle" name="newstitle" type="hidden" value='陈十四信俗在温州：民间“妇婴保护神”'/>
+  <input id="newstype" name="newstype" type="hidden" value='zhwh'/>
+  <input id="moodtotal" name="moodtotal" type="hidden" value='0'/>
+  <input id="bbstotal" name="bbstotal" type="hidden" value='0'/>
+  <input id="creator" name="creator" type="hidden" value='limingyang' />
+  <input id="editorname" name ="editorname" type="hidden" value='李明阳' />
+  <!--表情字段结束-->
+<!--返回顶部-->
+<style type="text/css">
+body{background:#e9f1f6;}
+.jiusj_listul li{_margin-left:3px;_margin-right:4px;}
+.index_layer {
+	position: fixed;
+	_position: absolute;
+	width: 60px;
+	right: 350px;
+	bottom: 167px;
+	_bottom: 167px;
+	_height: 150px;
+	z-index: 100;
+}
+
+.index_layer .back a {
+	background: url(http://i3.chinaqw.com/qiaowu/images/back.jpg) no-repeat;
+	width:56px;height:45px;
+	display: block;
+}
+
+.index_layer .back a:Hover {
+	background: url(http://i3.chinaqw.com/qiaowu/images/back.jpg) no-repeat;
+	width:56px;height:45px;
+	display: block;
+}
+
+.menuTop1{ top: 555px;}
+.menuBtm1{top:0px;_top:expression(eval(document.documentElement.scrollTop+document.documentElement.clientHeight-this.offsetHeight-(parseInt(this.currentStyle.marginTop,10)||0)-(parseInt(this.currentStyle.marginBottom,10)||0))); _margin-top:0px;}
+
+</style>
+
+<div  class="index_layer ie6fixedBR" id="full" >
+
+<div class="back" style="width:60px;height:60px;margin-top:8px;" id="newsbacktop"><a href='#qw_top' class='fhtop_a' target='_self'></a></div>
+
+</div>
+
+ <p>
+   <Script>
+(function() {
+	var backToTopTxt1 = $(".index_layer").html(),
+	 backToTopEle1 = backToTopTxt1, backToTopFun1 = function() {
+        var stback = $(document).scrollTop(), winh1 = $(window).height();
+         $(".index_layer").show();
+		  (stback>0)? $("#newsbacktop").css('display','block'): $("#newsbacktop").css('display','none');  
+        //IE6下的定位
+        if (!window.XMLHttpRequest) {
+            $(".index_layer").css("top", stback + winh1 - 550);    
+        }
+    };
+	$(window).bind("scroll", backToTopFun1);
+    backToTopFun1(); 
+
+})();	
+
+$(document).ready(function(){
+	 var pw_heigth=$(window).height();
+		// alert(pw_heigth);
+		var screenwidth=$(window).width(); //浏览器当前窗口可视区域宽度 
+		//$("#layer").css("right",((screenwidth -1004) /2)-100);
+		 Box=document.getElementById("full");
+
+		 Box.style.right = ((screenwidth -1004) /2)-80 + "px";
+
+		if(screenwidth <= 1024){
+			Box.style.right =0+"px";
+
+		} 
+		if(pw_heigth <= 780){
+			Box.style.bottom =0+"px";
+
+		} else{
+			Box.style.bottom =167+"px";
+			}
+	$(window).resize(function() {
+
+		 var pw_heigth=$(window).height();
+		// alert(pw_heigth);
+		var screenwidth=$(window).width(); //浏览器当前窗口可视区域宽度 
+		//$("#layer").css("right",((screenwidth -1004) /2)-100);
+		 Box=document.getElementById("full");
+
+		 Box.style.right = ((screenwidth -1004) /2)-80 + "px";
+
+		if(screenwidth <= 1024){
+			Box.style.right =0+"px";
+
+		} 
+		if(pw_heigth <= 780){
+			Box.style.bottom =0+"px";
+
+		} else{
+			Box.style.bottom =167+"px";
+			}
+
+});
+
+});
+
+ </Script>
+<!--返回顶部结束-->
+<!--div class="qw_list_top" id="qw_top"-->
+<!--pv统计插码s-->        
+
+<!--pv统计插码e-->   
+<style>
+.qw_list_top_left span a{padding:0 1px;}
+</style>
+
+<div class="qw_list_top" id="qw_top">
+<div class="w1000 m_center">
+	<div class="qw_list_top_left"><strong><a href="/">侨网首页</a></strong>
+     <span>
+        <a href="/hqhr/">华侨华人</a>
+        <a href="/zhwh/">中华文化</a>
+        <a href="/hwjy/">华文教育</a>
+        <a href="/jjkj/">经济科技</a>
+        <!--<a href="/gqqj/">归侨侨眷</a>-->
+        <a href="//www.chinaqw.com/qwxs/index.shtml">侨务心声</a>
+        <a href="/hzzx/">华助中心</a>
+        <a href="/qx/">侨乡传真</a>
+        <!--<a href="/hdfw/">互动与服务</a>-->
+        <a href="http://www.chinaqw.com/hqly/index.shtml">环球旅游</a>
+    </span>
+    </div>
+    <div class="qw_logoright qw_logoright_list" >
+    	<div class="qw_logoright_ul">
+          <ul>
+          	<script type="text/javascript">
+          //设为首页
+function SetHome(url){
+
+        if (document.all) {
+
+            document.body.style.behavior = 'url(#default#homepage)'; 
+            document.body.setHomePage(url)
+
+        }else{
+
+            alert("抱歉，您的浏览器不支持自动设置首页, 请使用浏览器菜单手动设置!");
+
+        }
+
+    }
+          </script>
+<li class="swsy"><a onClick="SetHome('http://www.chinaqw.com/')">设为首页</a></li>
+<!--<li class="jrzm"><a href="http://www.chinaqw.com/news/desktop_shortcut.htm">加入桌面</a></li>
+<li class="khd"><a>客户端</a></li>-->
+<!-- li class="khd"><a href="http://big5.chinaqw.com">繁体版</a></li-->
+          </ul>
+        </div>
+    </div>
+    <div class="clear"></div>
+</div>
+</div>
+<!--div class="qw_list_top" id="qw_top"-->
+<div class="qw_listbanner">
+	<div class="qw_listlogo"><a href="/"><img src="http://i3.chinaqw.com/qiaowu/images/list_logo.jpg"/></a></div>
+    <div class="qw_listmbx"><a href="/">首页</a>   → <a href="/zhwh/">中华文化</a></div>
+    <div class="qw_listsearch">
+    <!--搜索qw_listsearch s-->
+    <!--[894,3,7] published at 2022-05-12 12:51:46 from #10 by 李敏-->
+
+<input type="text" value="请输入关键字" onclick="this.value='',this.style.color='#000'" name="q" id="q" class="input1" onkeydown="checksubmit()">
+
+<input name="" type="button" class="input2" onclick="submitFun()" />
+<script type="text/javascript"> 
+
+function checksubmit(){
+    var code = event.keyCode;
+    if(code == 13) submitFun();
+  }
+
+function submitFun() {
+
+var hotword=document.getElementsByName('q')[0].value;
+
+if (hotword==''){
+
+alert('请输入关键字!');
+
+return false;
+
+}
+else
+{
+window.open("http://sou.chinaqw.com/search?q="+encodeURIComponent(hotword));
+ }
+
+}
+
+</script>  
+
+   
+    <!--搜索qw_listsearch e-->
+     </div>
+</div>
+<div class="qw_main">
+	<div class="qw_main_box">
+        <div class="qw_list_left">
+        	
+
+              <!---->
+              <div class="content">
+                      <h1 style="display:block; position:relative; text-align:center; width:624px;">
+                      陈十四信俗在温州：民间“妇婴保护神”
+                      </h1>
+                   <div class="left-time">
+                        <div class="left-t" style="padding-left:6px;"> 2016年01月13日 16:15　来源：温州日报　<img src="http://i3.chinanews.com/2011/news/images/1.png" /><a href="#cyhd" target="_self">参与互动</a></div>
+
+                   <div id="zihao">
+                    <div>字号：</div>
+                    <a id="txt_x" javascript:void(0);="">小</a> <a class="on" id="txt_z" javascript:void(0);="">中</a> <a id="txt_d" javascript:void(0);="">大</a> 
+                    </div>
+                    <div class="clear"></div>
+                  </div>
+                  <!--图片搜索-->
+      <div id="tupian_div" align="center" style="width:98%;margin:0 auto;font-size:14px;"><!--Yc94EUEtAn4YSUKCaSOM --></div>
+      <!--图片搜索-->
+      <!--图片start-->
+
+      <!--图片end-->
+
+                  <div class="left_zw" style="position:relative">  
+
+<p>　　在浙江、福建、台湾，陈十四信俗是流传久远、区域广泛的民间信俗。2009年，温州市的陈十四信俗被列入第三批浙江省非遗。日前，温州市文史研究者朱继亮所著的《香烟袅袅》由中国文史出版社出版，在龙湾区政府举行首发式，作者通过田野考察与调研、文献梳理与研究，讲述大罗山有较大影响的寺院和信俗，是一本反映大罗山佛道文化的探究式散文体书籍，很大篇幅讲述了大罗山范围内兴盛的陈十四信俗。<table border=0 cellspacing=0 cellpadding=0 align=left style="padding-right:10px;"><tr><td></td></tr></table></p>
+
+<p>　　<strong>“妇婴保护神”陈十四</strong></p>
+
+<p>　　陈十四，原名陈靖姑，唐时福建古田人。因她生于正月十四静夜时，故小名为十四。有传说她是其母梦吞红云怀孕而产，也有传说她原是观音手指上的三滴血，后化为红雨降世为民女。</p>
+
+<p>　　相传她生长在捉妖世家，父亲和两位哥哥都是捉妖能手。陈十四从小离别家乡，直上庐山学法，三年完满后，下山返回原籍。经过道府州县收妖灭怪，一路为民除害。涉及温州地方的，就有白鹿城猫狸精毙命、平阳城怒迁玄坛庙等故事。唐时敕封为“护国夫人”，宋加封为“平天圣母娘娘”，后世称之为“三封九敕护国佑民顺天圣母”。</p>
+
+<p>　　温州的陈十四信俗普遍、强盛，本身是功利性目的支持的结果。陈十四最原初的神职是“保胎助产”，百姓因此把她视为妇婴保护神，凡是有关妇女和儿童的都有求于她。未孕女子求子，已孕妇女求顺产。孩子降生后求健康，孩子生病求康复。总之，有关妇婴的，无事不求于陈十四。</p>
+
+<p>　　<strong>福建传入，从南宋信仰至今</strong></p>
+
+<p>　　历史上，温州与福建早有海运沟通，往来频繁，两地毗连，历代闽民徙温络绎不绝。闽人迁徙温州始于唐代，以宋代为最多。随着唐宋时闽人的迁徙，把陈十四信俗传入温州。陈十四信俗产生于福建古田县一带，随着人口的迁移，文化的交流，对于她的信仰波及福建省、温州、江西、台湾、东南亚等地。这些地方广建娘娘宫、太阴宫、临水宫等。</p>
+
+<p>　　南宋时，温州已有陈十四信俗，明清陈十四信俗趋兴盛。据《温州道教通览》载，鹿城、瓯海、龙湾、瑞安、平阳五地记载在册的太阴宫或娘娘宫有73座，供奉的主神是陈十四。这73座中，始建于明朝的有23座，清朝的有33座，其他的为民国和近代修建。可见，明清是陈十四信俗的繁盛时期。</p>
+
+<p>　　明代陈十四信俗的文字记录甚少。清中后期，对陈十四信俗达到鼎盛时期。乾隆年间，温州祭祀陈十四的庙宇已具相当规模，达到了“各乡村俱建成立，祀曰圣母娘娘”的程度。清同治年间来温任司马的郭钟岳《瓯江竹枝词》载有：“山下都营花粉宫，香闺祈祷意懵懵。不知谁定神仙传，十四娘娘三令公。”清孙衣言《瓯海轶闻》也有：“栖霞宫祀陈夫人，盖闽夫人也，谓之临水夫人。”如实写出了当时社会和百姓对于陈十四的虔诚信仰和顶礼膜拜。</p>
+
+<p>　　民国时期，陈十四的信仰程度并未衰减，继续增建太阴宫，还进行各种信俗活动。如“社庙或立太阴宫，神称圣母，妇女示未有子者祈嗣于神，有脱神鞋而去者。得子则制鞋为酬。或生子后祈神佑护，名长生愿”。百姓赴太阴宫不仅求子、还愿、祈佑，甚至于摆宴庆寿。《张棡日记》记载“民国十三年6月16日(农历五月十五)，内子六十寿在太阴宫做寿供：是日为内子周甲诞辰，就本地庙宇中设‘天地供’作伊蒲馔，为各处善女士来拜经者结延生之福。闻本日男女到会拜供诵佛者不下千余人。午刻设席吃斋计有七八十席。”可见当时太阴宫盛况。</p>
+
+<p>　　<strong>位居民间道教神灵之首</strong></p>
+
+<p>　　温州民间神庙众多，民间神灵信俗广泛。其中，太阴宫供奉陈十四，数量众多。据统计，温州市道教协会道观宫观1600多座，太阴宫有300多座，约占道教宫观的1/5。另据统计，陈十四娘娘香火遍布龙湾全境，全区有太阴宫30座，占神庙总数212所的15%。可见，温州陈十四信俗居于所有民间道教神灵之首。</p>
+
+<p>　　在大罗山及周边供奉陈十四的庙宇，以太阴宫最为典型。温州市道教协会成立后，大部分供奉陈十四的庙宇改造为太阴宫。为什么供奉陈十四的宫观称为太阴宫？传说陈十四娘娘因救民护国有功，被皇帝封为“太阴圣母娘娘”。又说中国传统文化男阳女阴，陈十四是女神，又极具母亲的情怀，因此称为太阴圣母娘娘。太阴宫和太阴圣母娘娘已经成为温州区别于其他地方陈十四信俗的重要标志。如龙湾区罗山道观，原名茅竹桥太阴宫，始建于明朝，原址位于今茅竹岭江边，民国十八年(1929)被毁，后重建，又于三十一年(1942)被日军烧毁，再重建，才移建于今址。1992年开始扩建，占地面积5900余平方米。</p>
+
+<p>　　<strong>娘娘词、唱龙船儿、正月出巡</strong></p>
+
+<p>　　陈十四信俗之所以能在温州民间如此兴盛，与它的多种传布手段有关。在民间，对于陈十四的传布手段主要有曲艺、故事、戏曲等。其中娘娘词的传布最为重要，晚清时极具规模，至今活跃于温州乡间宫观中。时间往往是选在农历初一、十五或陈十四诞辰、庙宇做法事期间。</p>
+
+<p>　　鼓词艺人为了迎合当地百姓的乡土情感，掺入温州风土人情，创造了陈十四在温州各地斩妖的故事，以延揽信众，强化信俗。正是这些生动丰富的内容和鼓词艺人绘声绘色的演唱，赢得了百姓。可以说，陈十四信俗刺激了娘娘词的繁荣，而娘娘词的繁荣强化了陈十四信俗。此外，木偶戏、道情、唱龙船儿等对陈十四的宣传也起着重要作用。</p>
+
+<p>　　唱龙船儿是温州民间的一种地方曲艺，一般是两人，一人背龙船儿并演唱，另一人挑担收纳香金。“龙船儿”长约米余，头尾仿龙船，木板制，中间为宫殿状，内设陈十四神座香炉，船下设4只脚，似凳，下挂单皮鼓板、铜锣，可背着走，是一座小型的移动太阴宫。艺人在常唱的祝福词外，有时加唱陈十四的词文。</p>
+
+<p>　　每年正月初五、初六，是龙湾罗山道观陈十四出巡的日子。当天，由人打扮成陈十四娘娘，祈保地方平安、人口太平。活动声势浩大，既有传统的舞龙、狮子舞、踩高跷等，又有现代风格的印度舞、健美舞、采茶舞等表演。这些文艺活动使传统文化与时代风貌有机地融为一体，受到广大百姓的喜爱和好评。(朱继亮)<div id="function_code_page"></div>
+
+      </div>
+
+              <div class="left_name" style="width:600px; margin:0 auto">
+            	 <div  class="biaoqian"><p></p></div>
+<!--编辑姓名-->
+      <div class="left_name"> 【编辑:李明阳】 </div>
+
+<!--编辑姓名-->
+
+                 <!--[894,7,22] published at 2026-12-04 16:47:32 from #10 by 于晓艳--> 
+ <!--中国侨网微信公众号入口开始-->
+
+    <a href="//www.chinaqw.com/weixin/qw.shtml"><img src="//www.chinanews.com/fileftp/2015/10/2015-10-12/U664P4T47D33549F967DT20151012135910.jpg" alt="中国侨网微信公众号入口"></a>
+
+<!--中国侨网微信公众号入口结束-->
+<!--<meta name="chinanews_site_verification" content="ac067f110ec2493f92a7912d38c2a077"/>-->
+<!--894,7,22 published at 2026-12-04 16:47:32 by 825-->
+                 </div>
+
+             </div>
+
+              <div style="width:600px; margin:0 auto" class="div624">
+                <div class="divshare">
+                  <div class="hds"> <img src="http://i3.chinanews.com/2011/news/images/1.png" /><a href="#cyhd" target="_self">参与互动</a></div>
+                  <!--分享的html代码s-->
+                  <div class="bdsharebuttonbox">
+<a href="#" class="bds_weixin" data-cmd="weixin" title="分享到微信"></a>
+<a href="#" class="bds_fbook" data-cmd="fbook" title="分享到Facebook"></a>
+<a href="#" class="bds_twi" data-cmd="twi" title="分享到Twitter"></a>
+<a href="#" class="bds_tsina" data-cmd="tsina" title="分享到新浪微博"></a>
+<a href="#" class="bds_qzone" data-cmd="qzone" title="分享到QQ空间"></a>
+<a href="#" class="bds_more" data-cmd="more"></a>
+<a href="#" class="bds_count" data-cmd="count"></a>
+</div>
+
+
+                  <!--分享的html代码e-->
+
+<!--分享的js代码s-->
+<script>window._bd_share_config={"common":{"bdSnsKey":{},"bdText":"","bdMini":"2","bdMiniList":false,"bdPic":"","bdStyle":"0","bdSize":"16"},"share":{}};with(document)0[(getElementsByTagName('head')[0]||body).appendChild(createElement('script')).src='//bdimg.share.baidu.com/static/api/js/share.js?v=86835285.js?cdnversion='+~(-new Date()/36e5)];</script>
+<!--分享的js代码e-->
+                </div>
+
+                <div class="clear"></div>
+          </div>    
+
+              <!--预选频道精选s-->
+              <!--[894,7,6] published at 2024-09-12 16:02:24 from #10 by 赵谦--> 
+<div class="div624 border-top-darshd margin-top20">
+                <h4 class="padding-left20">&gt;中华文化频道精选：</h4>
+                <ul class="padding-left20">
+                   <li>
+
+                 </li>
+                </ul>
+              </div>
+<!--<meta name="chinanews_site_verification" content="7cca1cc716545313706e931eec87bff2"/>-->
+<!--894,7,6 published at 2024-09-12 16:02:24 by 33-->
+              <!--预选频道精选e-->
+
+          <div class="div624 margin-top20">
+                      <div class="con_title ">
+                            <div class="life_title_rztx_text"><a name="cyhd">参与互动</a></div>
+
+                   </div>
+                    <div>  </div>
+                    <div> 
+<div id="SOHUCS" sid="qw76834"></div>
+<script>
+  var _config = { categoryId : 'qw'};
+  (function(){
+    var appid = 'cyqE875ep',
+    conf = 'prod_5d616dd38211ebb5d6ec52986674b6e4';
+    var doc = document,
+    s = doc.createElement('script'),
+    h = doc.getElementsByTagName('head')[0] || doc.head || doc.documentElement;
+    s.type = 'text/javascript';
+    s.charset = 'utf-8';
+    s.src =  'http://assets.changyan.sohu.com/upload/changyan.js?conf='+ conf +'&appid=' + appid;
+    h.insertBefore(s,h.firstChild);
+    window.SCS_NO_IFRAME = true;
+  })()
+</script>
+
+ </div>
+
+          </div>
+        </div>
+              <!---->
+
+        <div class="qw_list_right">
+         
+        <!--要闻推荐s-->
+       <!--[894,7,1] published at 2026-06-18 15:43:22 from #10 by 史词--> 
+<div class="mt10 ">
+               <div class="qw_list_title ">
+                  <div class="life_title_zhichang_text"><a href="http://www.chinaqw.com/ywtj/news1.shtml">要闻推荐</a></div>
+                </div>
+                <div class="mt10">
+                   <ul class="module_list_ul">
+
+</ul>
+                </div>
+              </div>
+<!--<meta name="chinanews_site_verification" content="f2121f3cba506783f2dc0a7cd022963f"/>-->
+<!--894,7,1 published at 2026-06-18 15:43:22 by 153-->
+        <!--要闻推荐e-->
+
+        <!--频道精选s-->
+        <!--[894,7,2] published at 2026-06-18 15:45:02 from #10 by 史词--> 
+<div class="mt10 ">
+               <div class="qw_list_title ">
+                  <div class="life_title_zhichang_text"><a href="http://www.chinaqw.com/pdjx/news1.shtml">频道精选</a></div>
+                </div>
+                <div class="mt10">
+                   <ul class="module_list_ul">
+
+</ul>
+                </div>
+              </div>
+<!--<meta name="chinanews_site_verification" content="1111890afe2fcf65eaaed10eaaef0880"/>-->
+<!--894,7,2 published at 2026-06-18 15:45:02 by 153-->
+        <!--频道精选e-->
+
+        <!--热点图片s-->
+        <!--[894,9,1] published at 2023-11-16 14:05:05 from #202 by 1005-->
+<style>
+.jiusj_listul li{_margin-left:3px;_margin-right:4px;}
+.jiusj_listul li .title_text {overflow: visible;height:36px;}
+</style>
+
+  <div class="mt10 ">
+               <div class="qw_list_title ">
+                  <div class="life_title_zhichang_text">热点图片</div>
+                </div>
+               <ul class="jiusj_listul mt10">
+<li>
+<div class="conlist_img"><a href="http://www.chinaqw.com/yw/hd2011/2023/11-09/62121.shtml"><img src="/2023/11-09/U892P894T5D367768F42DT20231109134251.jpg" width="134" height="98" alt="2023年世界互联网大会乌镇峰会举行全体会议"></a></div>
+<div class="title_text"><a href="http://www.chinaqw.com/yw/hd2011/2023/11-09/62121.shtml">2023年世界互联网大会乌镇峰会举行全体会议</a></div>
+</li><li>
+<div class="conlist_img"><a href="http://www.chinaqw.com/hzzx/hd2011/2023/11-09/62117.shtml	"><img src="/2023/11-09/U1005P894T5D367762F42DT20231109132755.jpg" width="134" height="98" alt="死亡人数过万 加沙民众逃亡路上持白旗试图防止被枪"></a></div>
+<div class="title_text"><a href="http://www.chinaqw.com/hzzx/hd2011/2023/11-09/62117.shtml	">死亡人数过万 加沙民众逃亡路上持白旗试图防止被枪</a></div>
+</li><li>
+<div class="conlist_img"><a href="http://www.chinaqw.com/yw/hd2011/2023/11-08/62116.shtml"><img src="/2023/11-08/U1005P894T5D367709F42DT20231108154259.jpg" width="134" height="98" alt="NASA发现迄今为止最古老黑洞"></a></div>
+<div class="title_text"><a href="http://www.chinaqw.com/yw/hd2011/2023/11-08/62116.shtml">NASA发现迄今为止最古老黑洞</a></div>
+</li><li>
+<div class="conlist_img"><a href="http://www.chinaqw.com/yw/hd2011/2023/11-08/62113.shtml"><img src="/2023/11-08/U892P894T5D367692F42DT20231108133717.jpg" width="134" height="98" alt="澳大利亚南部地区出现罕见的南极光"></a></div>
+<div class="title_text"><a href="http://www.chinaqw.com/yw/hd2011/2023/11-08/62113.shtml">澳大利亚南部地区出现罕见的南极光</a></div>
+</li><li>
+<div class="conlist_img"><a href="http://www.chinaqw.com/yw/hd2011/2023/11-06/62105.shtml"><img src="/2023/11-06/U1005P894T5D367576F42DT20231106162020.jpg" width="134" height="98" alt="加拿大多伦多举行“穿越敦煌暨艺术创新展”"></a></div>
+<div class="title_text"><a href="http://www.chinaqw.com/yw/hd2011/2023/11-06/62105.shtml">加拿大多伦多举行“穿越敦煌暨艺术创新展”</a></div>
+</li><li>
+<div class="conlist_img"><a href="/kong/2023/11-06/367565.shtml"><img src="/kong/2023/11-06/U1005P894T5D367565F42DT20231106141218.jpg" width="134" height="98" alt="2023年全国帆板冠军赛在广西北海落幕"></a></div>
+<div class="title_text"><a href="/kong/2023/11-06/367565.shtml">2023年全国帆板冠军赛在广西北海落幕</a></div>
+</li>
+ <div class="clear"></div>
+               </ul>
+              </div>
+        <!--热点图片e-->
+
+        <!--侨务咨询s-->
+        <!--[894,7,3] published at 2026-12-04 15:17:04 from #10 by 史词--> 
+<div class="mt10 ">
+               <div class="qw_list_title ">
+                  <div class="life_title_zhichang_text"><a href="/hdfw/qwzx/">侨务咨询</a></div>
+                </div>
+                <div class="mt10">
+                   <ul class="module_list_ul qwzx">
+
+    <li><a href="/qwxs/2026/12-02/414872.shtml">外交部：单方面免签政策常见问题解答</a></li>
+
+    <li><a href="/qx/2026/11-24/414540.shtml">福建法院发布七件涉侨纠纷调解典型案例</a></li>
+
+    <li><a href="/qwxs/2026/11-23/414464.shtml">涉百年历史侨房归属、侨企合法权益保护等，最高法、中国侨联联合发布典型案例</a></li>
+
+    <li><a href="/hqhr/2026/10-23/413081.shtml">留学项目完成学业却难获认证 责任谁来担？法院这样判</a></li>
+
+                  </ul>
+                </div>
+              </div>
+<!--<meta name="chinanews_site_verification" content="6a23e69bbf769e22ced3b8f59eb96b1e"/>-->
+<!--894,7,3 published at 2026-12-04 15:17:04 by 153-->
+        <!--侨务咨询e-->
+
+      </div>
+
+          <div class="clear"></div>
+    </div>
+      <div class="clear"></div>
+</div>
+
+<div class="qw_foot ">  
+  <!--qw_foot s-->
+  <strong><div><a href="http://www.chinaqw.com/kong/2014/06-06/5680.shtml" target="_blank">网站介绍</a> | <a href="http://www.chinaqw.com/kong/2014/06-10/6015.shtml" target="_blank">联系我们</a> | <a href="http://www.chinaqw.com/ads.html" target="_blank">广告服务</a> | <a href="mailto:huaren@chinanews.com.cn">供稿信箱</a> | <a href="http://www.chinaqw.com/kong/2016/06-12/91569.shtml">版权声明</a> | <a href="http://www.chinaqw.com/gg/2017/03-17/131826.shtml">招聘启事</a></div></strong>
+<p>
+    中国侨网版权所有，未经授权禁止复制和建立镜像 <a href="https://beian.miit.gov.cn/" target="_blank">[京ICP备05004340号-12
+]</a> [京公网安备:110102001262] <br>违法和不良信息举报电话：（010）68315039  举报邮箱：huaren@chinanews.com.cn</p>
+<p>Copyright<span style="font-family: '微软雅黑';">&#169;</span>2003-2026
+<!--<meta name="chinanews_site_verification" content="bf1333a0845f3dbb5509884a44d5ca4c"/>-->
+<!--894,3,166 published at 2026-01-01 00:00:07 by 0--> chinaqw.com. All Rights Reserved</p>
+<a href="http://www.chinaqw.com/"><img width="120 "src="//i3.chinaqw.com/qiaowu/images/logo.png" alt="关注侨网微信"/></a>
+
+  <!--qw_foot e-->
+</div>
+
+<div id="BaiduSpider" style="display:none">
+<span id="pubtime_baidu">2016年01月13日 16:15</span>
+<span id="source_baidu">来源：<a href="http://www.chinaqw.com/zhwh/2016/01-13/76834.shtml" target="_blank">中国侨网</a></span>
+<span id="author_baidu">作者：</span>
+<span id="editor_baidu">责任编辑：李明阳</span>
+</div>
+</body>
+</html>
+<script>
+
+$('#txt_x').click(function(){
+
+						$('.left_zw').css('font-size','12px');  
+						$('#txt_z').removeClass("on");
+						$('#txt_d').removeClass("on");
+						$('#txt_x').addClass("on");
+
+						  });
+$('#txt_z').click(function(){
+						$('.left_zw').css('font-size','15px');  
+						$('#txt_x').removeClass("on");
+						$('#txt_d').removeClass("on");
+						$('#txt_z').addClass("on");
+
+						  });
+$('#txt_d').click(function(){
+						$('.left_zw').css('font-size','18px');  
+						$('#txt_z').removeClass("on");
+						$('#txt_x').removeClass("on");
+						$('#txt_d').addClass("on");
+
+  });
+</script><!-- 温州日报--><!-- http://www.chinaqw.com/m/zhwh/2016/01-13/76834.shtml--><!-- 陈十四信俗在温州-->

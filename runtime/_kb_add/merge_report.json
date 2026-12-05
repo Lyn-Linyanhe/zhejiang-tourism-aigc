@@ -1,0 +1,77 @@
+{
+ "杭州": {
+  "in": 53,
+  "out": 13,
+  "weak_designation": 13,
+  "quote_not_found": 40
+ },
+ "宁波": {
+  "in": 22,
+  "out": 11,
+  "verified": 1,
+  "weak_designation": 10,
+  "quote_not_found": 11
+ },
+ "温州": {
+  "in": 42,
+  "out": 10,
+  "weak_designation": 8,
+  "quote_not_found": 32,
+  "verified": 2
+ },
+ "嘉兴": {
+  "in": 20,
+  "out": 11,
+  "verified": 1,
+  "quote_not_found": 9,
+  "weak_designation": 10
+ },
+ "湖州": {
+  "in": 28,
+  "out": 7,
+  "verified": 1,
+  "weak_designation": 6,
+  "quote_not_found": 21
+ },
+ "绍兴": {
+  "in": 38,
+  "out": 10,
+  "weak_designation": 8,
+  "quote_not_found": 27,
+  "short_quote": 1,
+  "verified": 2
+ },
+ "金华": {
+  "in": 30,
+  "out": 7,
+  "quote_not_found": 23,
+  "weak_designation": 7
+ },
+ "衢州": {
+  "in": 33,
+  "out": 2,
+  "quote_not_found": 31,
+  "weak_designation": 2
+ },
+ "舟山": {
+  "in": 12,
+  "out": 2,
+  "verified": 1,
+  "quote_not_found": 10,
+  "weak_designation": 1
+ },
+ "台州": {
+  "in": 42,
+  "out": 5,
+  "weak_designation": 5,
+  "quote_not_found": 30,
+  "source_unreachable": 7
+ },
+ "丽水": {
+  "in": 90,
+  "out": 5,
+  "weak_designation": 5,
+  "quote_not_found": 79,
+  "source_unreachable": 6
+ }
+}

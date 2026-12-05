@@ -1,0 +1,2660 @@
+[
+ {
+  "id": "sx-luxun-guli",
+  "name": "鲁迅故里·沈园",
+  "facts": [
+   "鲁迅故里是鲁迅先生诞生和青少年时期生活过的故土，现为全国重点文物保护单位、国家AAAAA级景区。",
+   "作家鲁迅于1881年在此出生并成长，直至1898年离开绍兴。",
+   "鲁迅故居（周家新台门）位于绍兴鲁迅中路229号，坐北朝南，占地580平方米，共六进，后园即百草园。",
+   "三味书屋是寿家台门东面的一排平房，与鲁迅祖居隔河相望，约35平方米。",
+   "沈园位于绍兴市区鲁迅路和延安路之间，本系沈氏私家花园，占地57亩，为宋代江南著名园林，浙江省文物保护单位。",
+   "南宋绍兴二十五年（1155年），陆游在沈园偶遇唐琬，在墙上题下《钗头凤》。"
+  ],
+  "fact_records": [
+   {
+    "text": "鲁迅故里是鲁迅先生诞生和青少年时期生活过的故土，现为全国重点文物保护单位、国家AAAAA级景区。",
+    "source_url": "http://sxlxmuseum.com/jqjs.htm",
+    "source_title": "景区介绍-绍兴鲁迅故里沈园景区官网",
+    "source_publisher": "绍兴鲁迅故里·沈园景区",
+    "evidence_quote": "鲁迅故里是鲁迅先生诞生和青少年时期生活过的故土，现为全国百个红色旅游经典景区、全国重点文物保护单位、全国百个爱国主义教育示范基地、国家AAAAA级景区、首批20家“全国研学旅游示范基地”之一。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "作家鲁迅于1881年在此出生并成长，直至1898年离开绍兴。",
+    "source_url": "https://zh.wikipedia.org/wiki/鲁迅故里",
+    "source_title": "维基百科：鲁迅故里",
+    "source_publisher": "维基百科",
+    "evidence_quote": "作家鲁迅于1881年在此出生并成长直至1898年离开。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "鲁迅故居（周家新台门）位于绍兴鲁迅中路229号，坐北朝南，占地580平方米，共六进，后园即百草园。",
+    "source_url": "https://zh.wikipedia.org/wiki/鲁迅故里",
+    "source_title": "维基百科：鲁迅故里",
+    "source_publisher": "维基百科",
+    "evidence_quote": "鲁迅故居（周家新台门）位于绍兴鲁迅中路229号，坐北朝南，占地580平方米，共六进，后园即百草园。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "三味书屋是寿家台门东面的一排平房，与鲁迅祖居隔河相望，约35平方米。",
+    "source_url": "https://zh.wikipedia.org/wiki/鲁迅故里",
+    "source_title": "维基百科：鲁迅故里",
+    "source_publisher": "维基百科",
+    "evidence_quote": "三味书屋是寿家台门东面的一排平房，与鲁迅祖居隔河相望，约35平方米。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "沈园位于绍兴市区鲁迅路和延安路之间，本系沈氏私家花园，占地57亩，为宋代江南著名园林，浙江省文物保护单位。",
+    "source_url": "http://sxlxmuseum.com/jqjs.htm",
+    "source_title": "景区介绍-绍兴鲁迅故里沈园景区官网",
+    "source_publisher": "绍兴鲁迅故里·沈园景区",
+    "evidence_quote": "沈园，位于绍兴市区鲁迅路和延安路之间，本系沈氏私家花园，占地57亩，为宋代江南著名园林。浙江省文物保护单位",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "南宋绍兴二十五年（1155年），陆游在沈园偶遇唐琬，在墙上题下《钗头凤》。",
+    "source_url": "https://zh.wikipedia.org/wiki/沈园",
+    "source_title": "维基百科：沈园",
+    "source_publisher": "维基百科",
+    "evidence_quote": "園譜宋紹興二十五年（1155年），30歲的陸游於禮部會試失利後，到禹跡寺沈園遊玩，偶然遇見了唐婉，感傷地在牆上題了一首《釵頭鳳》：紅酥手，黃藤酒，滿城春色宮牆柳。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "鲁迅笔下故乡与陆游《钗头凤》发生地，绍兴文脉核心。",
+  "keywords_en": [
+   "Lu Xun Hometown Shaoxing",
+   "Shen Garden Shaoxing",
+   "Sanwei Study"
+  ],
+  "imagery": [
+   "百草园泥墙根",
+   "三味书屋木桌刻“早”字",
+   "沈园葫芦池与钗头凤碑"
+  ],
+  "best_season": "春秋两季"
+ },
+ {
+  "id": "sx-dayuling",
+  "name": "大禹陵",
+  "facts": [
+   "大禹陵位于浙江省绍兴市东南8公里的禹陵乡禹陵村，大禹墓在会稽山下，坐东朝西。",
+   "大禹陵主要由神道、祭禹广场、禹陵、享殿、禹祠、禹庙、大禹纪念馆、大禹研究院等部分组成，为全国重点文物保护单位。",
+   "会稽山因大禹在此“会诸侯，计功绩”得“会计”二字，又因古代“计”“稽”相通而得名。",
+   "大禹陵祭典于2006年被国务院列入国家级非物质文化遗产名录，次年升格为国家级祭祀活动，定于每年农历谷雨时节举行。",
+   "禹庙在禹陵东北面，坐北朝南，始建于南朝梁初年。",
+   "1981年4月13日，大禹陵被浙江省人民政府重新公布为浙江省重点文物保护单位。"
+  ],
+  "fact_records": [
+   {
+    "text": "大禹陵位于浙江省绍兴市东南8公里的禹陵乡禹陵村，大禹墓在会稽山下，坐东朝西。",
+    "source_url": "https://zh.wikipedia.org/wiki/大禹陵",
+    "source_title": "维基百科：大禹陵",
+    "source_publisher": "维基百科",
+    "evidence_quote": "大禹陵，是夏朝开国国君大禹的纪念陵墓，位于浙江省绍兴市东南8公里禹陵乡禹陵村，大禹墓在会稽山下，坐东朝西。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "大禹陵主要由神道、祭禹广场、禹陵、享殿、禹祠、禹庙、大禹纪念馆、大禹研究院等部分组成，为全国重点文物保护单位。",
+    "source_url": "https://www.sxdayuling.com/",
+    "source_title": "绍兴大禹开发投资有限公司",
+    "source_publisher": "绍兴大禹开发投资有限公司",
+    "evidence_quote": "大禹陵主要由神道、祭禹广场、禹陵、享殿、禹祠、禹庙、大禹纪念馆、大禹研究院等几部分组成，为全国重点文物保护单位。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "会稽山因大禹在此“会诸侯，计功绩”得“会计”二字，又因古代“计”“稽”相通而得名。",
+    "source_url": "https://www.sxdayuling.com/",
+    "source_title": "绍兴大禹开发投资有限公司",
+    "source_publisher": "绍兴大禹开发投资有限公司",
+    "evidence_quote": "会稽山也因大禹在此“会诸侯，计功绩”得“会计”二字，又因古代“计”、“稽”相通而得名。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "大禹陵祭典于2006年被国务院列入国家级非物质文化遗产名录，次年升格为国家级祭祀活动，定于每年农历谷雨时节举行。",
+    "source_url": "https://www.sxdayuling.com/",
+    "source_title": "绍兴大禹开发投资有限公司",
+    "source_publisher": "绍兴大禹开发投资有限公司",
+    "evidence_quote": "大禹陵祭典于2006年被国务院列入国家级非物质文化遗产名录，次年升格为国家级祭祀活动，并定于每年的农历谷雨时节举行。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "禹庙在禹陵东北面，坐北朝南，始建于南朝梁初年。",
+    "source_url": "https://zh.wikipedia.org/wiki/大禹陵",
+    "source_title": "维基百科：大禹陵",
+    "source_publisher": "维基百科",
+    "evidence_quote": "禹庙在禹陵的东北面，坐北朝南，为宫殿式建筑群，始建于南朝梁初年。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "1981年4月13日，大禹陵被浙江省人民政府重新公布为浙江省重点文物保护单位。",
+    "source_url": "https://zh.wikipedia.org/wiki/大禹陵",
+    "source_title": "维基百科：大禹陵",
+    "source_publisher": "维基百科",
+    "evidence_quote": "改革开放后，1981年4月13日，大禹陵被浙江省人民政府重新公布为浙江省重点文物保护单位，1982年4月大禹陵文物保护所正式成立。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "华夏立国始祖大禹的陵寝与祀禹中心，“南祭大禹陵”之地。",
+  "keywords_en": [
+   "Dayu Mausoleum Shaoxing",
+   "Yu the Great tomb",
+   "Kuaiji Mountain"
+  ],
+  "imagery": [
+   "神道石兽",
+   "祭禹广场谷雨公祭",
+   "禹庙大殿与大禹像"
+  ],
+  "best_season": "春季（谷雨祭典）"
+ },
+ {
+  "id": "sx-lanting",
+  "name": "兰亭",
+  "facts": [
+   "兰亭位于绍兴城西南13公里的兰渚山麓，占地二百五十亩。",
+   "春秋时越王勾践种兰于此，汉代建有驿亭，兰亭由此得名。",
+   "东晋永和九年，王羲之邀请41位文人雅士在此举行曲水流觞盛会，写下“天下第一行书”《兰亭集序》。",
+   "现兰亭为康熙年间郡守沈启根据明嘉靖时旧址重建。",
+   "1963年，兰亭遗址被确定为浙江省重点文物保护单位。",
+   "文化大革命期间（1966-1976年），兰亭碑被砸碎成四截。"
+  ],
+  "fact_records": [
+   {
+    "text": "兰亭位于绍兴城西南13公里的兰渚山麓，占地二百五十亩。",
+    "source_url": "https://www.sxlanting.com/",
+    "source_title": "兰亭书法博物馆-绍兴兰亭景区【官网】",
+    "source_publisher": "绍兴兰亭景区管理有限公司",
+    "evidence_quote": "兰亭，位于绍兴城西南13公里的兰渚山麓，占地二百五十亩。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "春秋时越王勾践种兰于此，汉代建有驿亭，兰亭由此得名。",
+    "source_url": "https://www.sxlanting.com/",
+    "source_title": "兰亭书法博物馆-绍兴兰亭景区【官网】",
+    "source_publisher": "绍兴兰亭景区管理有限公司",
+    "evidence_quote": "春秋时越王勾践种兰于此，汉代建有驿亭，兰亭由此得名。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "东晋永和九年，王羲之邀请41位文人雅士在此举行曲水流觞盛会，写下“天下第一行书”《兰亭集序》。",
+    "source_url": "https://www.sxlanting.com/",
+    "source_title": "兰亭书法博物馆-绍兴兰亭景区【官网】",
+    "source_publisher": "绍兴兰亭景区管理有限公司",
+    "evidence_quote": "东晋永和九年，大书法家王羲之邀请了41位文人雅士在此举行了曲水流觞的盛会，并写下了“天下第一行书”——《兰亭集序》，王羲之被尊为书圣，兰亭也因此成为书法圣地。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "现兰亭为康熙年间郡守沈启根据明嘉靖时旧址重建。",
+    "source_url": "https://www.sxlanting.com/",
+    "source_title": "兰亭书法博物馆-绍兴兰亭景区【官网】",
+    "source_publisher": "绍兴兰亭景区管理有限公司",
+    "evidence_quote": "历史上，兰亭原址几经兴废变迁，现兰亭为康熙年间郡守沈启根据明嘉靖时的旧址重建。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "1963年，兰亭遗址被确定为浙江省重点文物保护单位。",
+    "source_url": "https://zh.wikipedia.org/wiki/兰亭",
+    "source_title": "维基百科：兰亭",
+    "source_publisher": "维基百科",
+    "evidence_quote": "1963年，兰亭遗址确定为“浙江省重点文物保护单位”。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "文化大革命期间（1966-1976年），兰亭碑被砸碎成四截。",
+    "source_url": "https://zh.wikipedia.org/wiki/兰亭",
+    "source_title": "维基百科：兰亭",
+    "source_publisher": "维基百科",
+    "evidence_quote": "文化大革命期间（1966-1976年），兰亭碑被砸碎成四截。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "《兰亭集序》诞生地，中国书法圣地。",
+  "keywords_en": [
+   "Lanting Pavilion Shaoxing",
+   "Orchid Pavilion",
+   "Lantingji Xu"
+  ],
+  "imagery": [
+   "曲水流觞渠",
+   "鹅池碑亭",
+   "御碑亭康乾御笔"
+  ],
+  "best_season": "春季（三月三书法节）"
+ },
+ {
+  "id": "sx-sce-b0ccb7",
+  "name": "东湖景区",
+  "facts": [
+   "东湖位于绍兴市越城区城东皋埠镇，以山明水秀、岩奇洞幽、亭桥错落、湖洞相连而闻名。",
+   "东湖被誉为江南的水石大盆景，与杭州西湖、嘉兴南湖并称浙江三大名湖，是绍兴第二湖。",
+   "相传秦始皇东巡至会稽，在此供会稽，在此供刍草而取名“箬山”。",
+   "隋朝时杨素为修筑罗城，大举开山取石，千年开采搬走了半座青石山。",
+   "清末绍兴乡贤陶浚宣依照《桃花源记》意境营建园林，筑堤百丈，因湖在绍兴城东而得名东湖。"
+  ],
+  "fact_records": [
+   {
+    "text": "东湖位于绍兴市越城区城东皋埠镇，以山明水秀、岩奇洞幽、亭桥错落、湖洞相连而闻名。",
+    "source_url": "https://zh.wikipedia.org/wiki/东湖_(绍兴)",
+    "source_title": "维基百科：东湖（绍兴）",
+    "source_publisher": "维基百科",
+    "evidence_quote": "东湖，位于中国浙江省绍兴市越城区城东皋埠镇，以山明水秀、岩奇洞幽、亭桥错落、湖洞相连而闻名，被誉为江南的水石大盆景，名列绍兴第二湖，仅次绍兴镜湖新区的镜湖。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "东湖被誉为江南的水石大盆景，与杭州西湖、嘉兴南湖并称浙江三大名湖，是绍兴第二湖。",
+    "source_url": "https://zh.wikipedia.org/wiki/东湖_(绍兴)",
+    "source_title": "维基百科：东湖（绍兴）",
+    "source_publisher": "维基百科",
+    "evidence_quote": "和杭州西湖、嘉兴南湖并称为浙江三大名湖。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "相传秦始皇东巡至会稽，在此供会稽，在此供刍草而取名“箬山”。",
+    "source_url": "https://zh.wikipedia.org/wiki/东湖_(绍兴)",
+    "source_title": "维基百科：东湖（绍兴）",
+    "source_publisher": "维基百科",
+    "evidence_quote": "相传东湖所在地原是一座青石山，昔日秦始皇东巡至会稽，于此供刍草而取名“箬山”。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "隋朝时杨素为修筑罗城，大举开山取石，千年开采搬走了半座青石山。",
+    "source_url": "https://zh.wikipedia.org/wiki/东湖_(绍兴)",
+    "source_title": "维基百科：东湖（绍兴）",
+    "source_publisher": "维基百科",
+    "evidence_quote": "隋朝时，杨素为修筑罗城，大举开山取石。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "清末绍兴乡贤陶浚宣依照《桃花源记》意境营建园林，筑堤百丈，因湖在绍兴城东而得名东湖。",
+    "source_url": "https://zh.wikipedia.org/wiki/东湖_(绍兴)",
+    "source_title": "维基百科：东湖（绍兴）",
+    "source_publisher": "维基百科",
+    "evidence_quote": "清末绍兴乡贤陶浚宣在这里依照陶渊明《桃花源记》的意境营建园林，筑堤百丈为界，堤外为河，堤内藏湖，因湖在绍兴城东，故名东湖。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "千年采石宕口化为水石大盆景，绍兴石文化与水乡园林的合体。",
+  "keywords_en": [
+   "East Lake Shaoxing",
+   "Donghu Shaoxing quarry",
+   "Shaoxing East Lake"
+  ],
+  "imagery": [
+   "乌篷船穿过仙桃洞",
+   "悬崖峭壁倒映湖面",
+   "陶公洞一线天光"
+  ],
+  "best_season": "春秋两季"
+ },
+ {
+  "id": "sx-sce-910823",
+  "name": "十九峰景区",
+  "facts": [
+   "穿岩十九峰位于新昌城关西南约22公里的镜岭镇境内，总面积30.65平方公里。",
+   "景区有19峰，峰峰相连，横亘2.5公里。",
+   "中峰上有圆窍，东西相通，故名穿岩十九峰。",
+   "山上林木青翠，山下溪涧碧澄见底。",
+   "十九峰景区是国家级风景名胜区和国家4A级景区。"
+  ],
+  "fact_records": [
+   {
+    "text": "穿岩十九峰位于新昌城关西南约22公里的镜岭镇境内，总面积30.65平方公里。",
+    "source_url": "http://www.zjxcsjf.com/site/shijiufeng/index.html",
+    "source_title": "新昌十九峰官网",
+    "source_publisher": "新昌十九峰景区",
+    "evidence_quote": "穿岩十九峰位于新昌城关西南约22公里处的镜岭镇境内，总面积30.65平方公里，是国家级风景名胜区。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区有19峰，峰峰相连，横亘2.5公里。",
+    "source_url": "http://www.zjxcsjf.com/site/shijiufeng/index.html",
+    "source_title": "新昌十九峰官网",
+    "source_publisher": "新昌十九峰景区",
+    "evidence_quote": "有19峰，峰峰相连，横亘2.5公里。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "中峰上有圆窍，东西相通，故名穿岩十九峰。",
+    "source_url": "http://www.zjxcsjf.com/site/shijiufeng/index.html",
+    "source_title": "新昌十九峰官网",
+    "source_publisher": "新昌十九峰景区",
+    "evidence_quote": "因中峰上有圆窍，东西相通，故名穿岩十九峰。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "山上林木青翠，山下溪涧碧澄见底。",
+    "source_url": "http://www.zjxcsjf.com/site/shijiufeng/index.html",
+    "source_title": "新昌十九峰官网",
+    "source_publisher": "新昌十九峰景区",
+    "evidence_quote": "山上林木青翠，山下溪涧碧澄见底。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "十九峰景区是国家级风景名胜区和国家4A级景区。",
+    "source_url": "http://www.zjxcsjf.com/site/shijiufeng/index.html",
+    "source_title": "新昌十九峰官网",
+    "source_publisher": "新昌十九峰景区",
+    "evidence_quote": "十九峰景区位于新昌县城西南22公里,是国家级风景名胜区和国家4A级景区。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "丹霞峰林与穿岩洞天，浙东山水代表景观。",
+  "keywords_en": [
+   "Chuanyan Shijiufeng",
+   "Nineteen Peaks Xinchang",
+   "Shijiufeng glass walkway"
+  ],
+  "imagery": [
+   "十九峰连绵山脊",
+   "玻璃栈道悬于千丈幽谷",
+   "溪涧倒映丹霞岩壁"
+  ],
+  "best_season": "秋季"
+ },
+ {
+  "id": "sx-sce-14b955",
+  "name": "大佛寺文化旅游区",
+  "facts": [
+   "景区位于新昌南明山中，紧依县城，是天姥山国家级风景名胜区、国家4A级旅游区、国家地质公园。",
+   "景区内的大佛寺是全国重点开放寺院，至今已1600多年。",
+   "寺内依山开凿的石窟弥勒大佛，历经三代高僧30年相继开凿，距今1500多年，后世称“江南第一大佛”。",
+   "千佛院内有1075尊石佛，人称“江南敦煌石窟”，并列为全国重点文物保护单位。",
+   "345年，高僧昙光到石城山草建“隐岳寺”，为大佛寺之始。",
+   "南梁天监十五年（516年）佛像告成，因历经三位高僧，大佛也称“三生圣迹”。"
+  ],
+  "fact_records": [
+   {
+    "text": "景区位于新昌南明山中，紧依县城，是天姥山国家级风景名胜区、国家4A级旅游区、国家地质公园。",
+    "source_url": "https://www.zj.gov.cn/dctslm/Ajjq/art/2020/art_0c13a987c55b46fe9635dee0e996e9c6.html",
+    "source_title": "新昌大佛寺",
+    "source_publisher": "浙江省人民政府",
+    "evidence_quote": "景区位于新昌南明山中，紧依县城，是天姥山国家级风景名胜区、国家4A级旅游区、国家地质公园。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区内的大佛寺是全国重点开放寺院，至今已1600多年。",
+    "source_url": "https://www.zj.gov.cn/dctslm/Ajjq/art/2020/art_0c13a987c55b46fe9635dee0e996e9c6.html",
+    "source_title": "新昌大佛寺",
+    "source_publisher": "浙江省人民政府",
+    "evidence_quote": "景区内的大佛寺是全国重点开放寺院，至今已1600多年",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "寺内依山开凿的石窟弥勒大佛，历经三代高僧30年相继开凿，距今1500多年，后世称“江南第一大佛”。",
+    "source_url": "https://www.zj.gov.cn/dctslm/Ajjq/art/2020/art_0c13a987c55b46fe9635dee0e996e9c6.html",
+    "source_title": "新昌大佛寺",
+    "source_publisher": "浙江省人民政府",
+    "evidence_quote": "寺内依山开凿的石窟弥勒大佛，历经三代高僧30年相继开凿，距今1500多年,后世称之为“江南第一大佛”",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "千佛院内有1075尊石佛，人称“江南敦煌石窟”，并列为全国重点文物保护单位。",
+    "source_url": "https://www.zj.gov.cn/dctslm/Ajjq/art/2020/art_0c13a987c55b46fe9635dee0e996e9c6.html",
+    "source_title": "新昌大佛寺",
+    "source_publisher": "浙江省人民政府",
+    "evidence_quote": "与之相邻的千佛院内有1075尊石佛，人称\"江南敦煌石窟\"，并列为全国重点文物保护单位",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "345年，高僧昙光到石城山草建“隐岳寺”，为大佛寺之始。",
+    "source_url": "https://zh.wikipedia.org/wiki/大佛寺_(新昌)",
+    "source_title": "维基百科：大佛寺（新昌）",
+    "source_publisher": "维基百科",
+    "evidence_quote": "345年，高僧昙光受竺道潜和支遁影响，慕名到石城山，草建“隐岳寺”。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "南梁天监十五年（516年）佛像告成，因历经三位高僧，大佛也称“三生圣迹”。",
+    "source_url": "https://zh.wikipedia.org/wiki/大佛寺_(新昌)",
+    "source_title": "维基百科：大佛寺（新昌）",
+    "source_publisher": "维基百科",
+    "evidence_quote": "由于凿刻大佛历经三位高僧，大佛也被称为“三生圣迹”。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "江南第一大佛与千年石城山佛教圣地。",
+  "keywords_en": [
+   "Dafo Temple Xinchang",
+   "Xinchang Giant Buddha",
+   "Shicheng Mountain"
+  ],
+  "imagery": [
+   "石窟弥勒大佛仰视",
+   "放生池摩崖“南无阿弥陀佛”",
+   "千佛岩石佛列龛"
+  ],
+  "best_season": "春秋两季"
+ },
+ {
+  "id": "sx-sce-d68866",
+  "name": "覆卮山景区",
+  "facts": [
+   "覆卮山位于上虞区、嵊州市、余姚市交界地带，为四明山支脉。",
+   "覆卮山海拔861.3米，主峰海拔864米，为上虞区最高峰。",
+   "山名源自谢灵运诗句“登此山饮酒赋诗，饮罢覆卮”。",
+   "2017年底，覆卮山景区成为国家4A级旅游景区。"
+  ],
+  "fact_records": [
+   {
+    "text": "覆卮山位于上虞区、嵊州市、余姚市交界地带，为四明山支脉。",
+    "source_url": "https://zh.wikipedia.org/wiki/覆卮山",
+    "source_title": "维基百科：覆卮山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "覆卮山是中華人民共和國浙江省紹興市上虞區、嵊州市、余姚市交界地带的一個山脈，為四明山支脉。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "覆卮山海拔861.3米，主峰海拔864米，为上虞区最高峰。",
+    "source_url": "https://zh.wikipedia.org/wiki/覆卮山",
+    "source_title": "维基百科：覆卮山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "覆卮山海拔861.3米，主峰海拨864米，為上虞区最高峰。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "山名源自谢灵运诗句“登此山饮酒赋诗，饮罢覆卮”。",
+    "source_url": "https://zh.wikipedia.org/wiki/覆卮山",
+    "source_title": "维基百科：覆卮山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "覆卮山的名稱來源自谢灵运的詩句「登此山饮酒赋诗，饮罢覆卮」。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2017年底，覆卮山景区成为国家4A级旅游景区。",
+    "source_url": "https://zh.wikipedia.org/wiki/覆卮山",
+    "source_title": "维基百科：覆卮山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2017年底，覆卮山景区成为国家4A级旅游景区。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "谢灵运覆卮饮酒得名的四明山支脉，上虞最高峰。",
+  "keywords_en": [
+   "Fuzhi Mountain Shangyu",
+   "Fuzhishan Shaoxing",
+   "Shangyu terraces"
+  ],
+  "imagery": [
+   "千年梯田层叠",
+   "冰川石浪",
+   "山顶云海日出"
+  ],
+  "best_season": "春季（油菜花）与秋季"
+ },
+ {
+  "id": "sx-sce-0d8541",
+  "name": "五泄风景区",
+  "facts": [
+   "五泄风景区位于诸暨市西北部山区五泄镇，与县城相距23公里。",
+   "景区总面积9.45平方公里。",
+   "五泄由西施故里、五泄、斗岩、汤江岩四大景区构成。",
+   "五泄风景区为国家级风景名胜区、国家AAAA级旅游区、国家森林公园。"
+  ],
+  "fact_records": [
+   {
+    "text": "五泄风景区位于诸暨市西北部山区五泄镇，与县城相距23公里。",
+    "source_url": "https://zh.wikipedia.org/wiki/五泄",
+    "source_title": "维基百科：五泄",
+    "source_publisher": "维基百科",
+    "evidence_quote": "五泄风景区位于浙江省诸暨市西北部山区五泄镇，与县城相距23公里，总面积9.45平方公里。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "景区总面积9.45平方公里。",
+    "source_url": "https://zh.wikipedia.org/wiki/五泄",
+    "source_title": "维基百科：五泄",
+    "source_publisher": "维基百科",
+    "evidence_quote": "总面积9.45平方公里。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "五泄由西施故里、五泄、斗岩、汤江岩四大景区构成。",
+    "source_url": "https://zh.wikipedia.org/wiki/五泄",
+    "source_title": "维基百科：五泄",
+    "source_publisher": "维基百科",
+    "evidence_quote": "以西施故里、五泄、斗巖、湯江巖四大景區所構成，为国家级风景名胜区、国家AAAA级旅游区、国家森林公园。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "五泄风景区为国家级风景名胜区、国家AAAA级旅游区、国家森林公园。",
+    "source_url": "https://zh.wikipedia.org/wiki/五泄",
+    "source_title": "维基百科：五泄",
+    "source_publisher": "维基百科",
+    "evidence_quote": "为国家级风景名胜区、国家AAAA级旅游区、国家森林公园。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "五级瀑布叠落的山谷，诸暨山水名片。",
+  "keywords_en": [
+   "Wuxie Waterfall Zhuji",
+   "Wuxie Scenic Area",
+   "Zhuji waterfall"
+  ],
+  "imagery": [
+   "五泄飞瀑",
+   "峡谷溪流与石阶",
+   "山林云雾"
+  ],
+  "best_season": "夏季（丰水期）"
+ },
+ {
+  "id": "sx-sce-a3354e",
+  "name": "西施故里旅游区",
+  "facts": [
+   "西施故里旅游区于2003年初由诸暨市人民政府开始规划兴建。",
+   "旅游区横跨浣江两岸，总面积1.44平方公里。",
+   "旅游区位于诸暨市城南苎萝山下、浣纱江畔，按功能划分为“一轴一心六区”。",
+   "西施殿1986年奠基动工，1990年10月落成，占地五千多平方米。",
+   "重修西施殿时从诸暨各地民间征集一万二千多件老民居古建筑构件。"
+  ],
+  "fact_records": [
+   {
+    "text": "西施故里旅游区于2003年初由诸暨市人民政府开始规划兴建。",
+    "source_url": "https://zh.wikipedia.org/wiki/西施故里",
+    "source_title": "维基百科：西施故里",
+    "source_publisher": "维基百科",
+    "evidence_quote": "西施故里旅游区于2003年初由浙江省诸暨市人民政府开始规划兴建",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "旅游区横跨浣江两岸，总面积1.44平方公里。",
+    "source_url": "https://zh.wikipedia.org/wiki/西施故里",
+    "source_title": "维基百科：西施故里",
+    "source_publisher": "维基百科",
+    "evidence_quote": "已建成一个横跨浣江两岸、总面积为1.44平方公里的人文风景旅游区。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "旅游区位于诸暨市城南苎萝山下、浣纱江畔，按功能划分为“一轴一心六区”。",
+    "source_url": "https://zh.wikipedia.org/wiki/西施故里",
+    "source_title": "维基百科：西施故里",
+    "source_publisher": "维基百科",
+    "evidence_quote": "旅游区位于诸暨市城南苎萝山下，浣纱江畔，按不同的功能划分为“一轴一心六区”。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "西施殿1986年奠基动工，1990年10月落成，占地五千多平方米。",
+    "source_url": "https://zh.wikipedia.org/wiki/西施故里",
+    "source_title": "维基百科：西施故里",
+    "source_publisher": "维基百科",
+    "evidence_quote": "1986年奠基动工，1990年10月落成，占地面积五千多平方米，由门楼、西施殿、古越台、郑旦亭、碑廊、红粉池、沉鱼池、先贤阁等多个景点。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "重修西施殿时从诸暨各地民间征集一万二千多件老民居古建筑构件。",
+    "source_url": "https://zh.wikipedia.org/wiki/西施故里",
+    "source_title": "维基百科：西施故里",
+    "source_publisher": "维基百科",
+    "evidence_quote": "在重修过程从民间征集了一万二千多件诸暨各地老式民居上拆下来的古建筑构件，包括梁、柱、门、窗、牛腿、擎枋、斗拱、雀替等，再经设计施工人员的精心搭配，巧妙利用，使西施殿更具有了浓厚的诸暨地方特色和非凡的艺术内涵，成为诸暨的一个标志性建筑。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "西施故里与古越文化展示地，浣江畔人文景区。",
+  "keywords_en": [
+   "Xishi Hometown Zhuji",
+   "Xishi Temple",
+   "Zhuji Huansha River"
+  ],
+  "imagery": [
+   "西施殿飞檐",
+   "浣纱江畔浣纱石",
+   "古越街市"
+  ],
+  "best_season": "春秋两季"
+ },
+ {
+  "id": "sx-sce-481285",
+  "name": "柯岩风景区",
+  "facts": [
+   "柯岩风景区位于绍兴城西8公里处，离杭州东郊12公里，南濒鉴湖，北倚柯山。",
+   "景区总面积6.87平方公里，拥有柯岩、鉴湖、鲁镇三大特色景区，是国家4A级旅游景区。",
+   "柯岩景区有“天下第一石”之称的“云骨”。",
+   "景区有浙江四大石佛之一的“天工大佛”，以及刻有《金刚经》的回音壁。",
+   "鲁镇景区按鲁迅笔下绍兴水乡风貌还原，青石板街巷、枕河店铺、石桥石坊再现旧时江南集镇。"
+  ],
+  "fact_records": [
+   {
+    "text": "柯岩风景区位于绍兴城西8公里处，离杭州东郊12公里，南濒鉴湖，北倚柯山。",
+    "source_url": "https://www.kq.gov.cn/art/2019/11/25/art_1504948_40488782.html",
+    "source_title": "柯岩风景区",
+    "source_publisher": "绍兴市柯桥区人民政府",
+    "evidence_quote": "柯岩风景区位于绍兴城西8公里处，离杭州东郊12公里。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区总面积6.87平方公里，拥有柯岩、鉴湖、鲁镇三大特色景区，是国家4A级旅游景区。",
+    "source_url": "https://www.kq.gov.cn/art/2019/11/25/art_1504948_40488782.html",
+    "source_title": "柯岩风景区",
+    "source_publisher": "绍兴市柯桥区人民政府",
+    "evidence_quote": "景区总面积6.87平方公里，拥有柯岩、鉴湖、鲁镇三大特色景区，是绍兴体量较大，游、住、食、娱、购功能较全的国家4A级旅游景区。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "柯岩景区有“天下第一石”之称的“云骨”。",
+    "source_url": "https://www.kq.gov.cn/art/2019/11/25/art_1504948_40488782.html",
+    "source_title": "柯岩风景区",
+    "source_publisher": "绍兴市柯桥区人民政府",
+    "evidence_quote": "有“天下第一石”之称的“云骨”",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区有浙江四大石佛之一的“天工大佛”，以及刻有《金刚经》的回音壁。",
+    "source_url": "https://www.kq.gov.cn/art/2019/11/25/art_1504948_40488782.html",
+    "source_title": "柯岩风景区",
+    "source_publisher": "绍兴市柯桥区人民政府",
+    "evidence_quote": "有浙江四大石佛之一的“天工大佛”，有大型石雕莲花坪和刻有《金刚经》的回音壁",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "鲁镇景区按鲁迅笔下绍兴水乡风貌还原，青石板街巷、枕河店铺、石桥石坊再现旧时江南集镇。",
+    "source_url": "https://www.kq.gov.cn/art/2019/11/25/art_1504948_40488782.html",
+    "source_title": "柯岩风景区",
+    "source_publisher": "绍兴市柯桥区人民政府",
+    "evidence_quote": "按照鲁迅笔下绍兴水乡风貌还原再现的鲁镇景区，青石板铺的街巷，枕河而立的店铺，古朴幽深的台门宅院，千姿百态的石桥石坊，纵横交错的河道水巷，飞檐挑角的戏台楼阁，展现旧时江南集镇的生活环境和多彩多姿的越地风情。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "云骨奇石、天工大佛与鲁镇水乡，越文化主题景区。",
+  "keywords_en": [
+   "Keyan Scenic Area Shaoxing",
+   "Yungu rock",
+   "Luzhen town Shaoxing"
+  ],
+  "imagery": [
+   "云骨石柱“炉柱晴烟”",
+   "天工大佛石龛",
+   "鲁镇水巷戏台"
+  ],
+  "best_season": "春秋两季"
+ },
+ {
+  "id": "sx-anchang",
+  "name": "安昌古镇",
+  "facts": [
+   "安昌街道位于绍兴市柯桥区北部，在柯桥街道以北7公里，北临杭州萧山区瓜沥镇。",
+   "安昌面积24平方公里，辖12个行政村、6个居委会。",
+   "唐末钱镠平董昌之乱，因而名其乡为安昌，1910年置镇。",
+   "1991年11月，安昌被列为浙江省首批历史文化名镇。",
+   "2005年，安昌被建设部列为第二批中国历史文化名镇。"
+  ],
+  "fact_records": [
+   {
+    "text": "安昌街道位于绍兴市柯桥区北部，在柯桥街道以北7公里，北临杭州萧山区瓜沥镇。",
+    "source_url": "https://zh.wikipedia.org/wiki/安昌镇_(绍兴市)",
+    "source_title": "维基百科：安昌镇（绍兴市）",
+    "source_publisher": "维基百科",
+    "evidence_quote": "安昌街道位于中华人民共和国浙江省绍兴市柯桥区北部，在柯桥街道以北7公里，北临杭州萧山区瓜沥镇，东临齐贤街道、南临华舍街道、西临钱清街道。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "安昌面积24平方公里，辖12个行政村、6个居委会。",
+    "source_url": "https://zh.wikipedia.org/wiki/安昌镇_(绍兴市)",
+    "source_title": "维基百科：安昌镇（绍兴市）",
+    "source_publisher": "维基百科",
+    "evidence_quote": "该镇面积24平方公里，辖12个行政村、6个居委会。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "唐末钱镠平董昌之乱，因而名其乡为安昌，1910年置镇。",
+    "source_url": "https://zh.wikipedia.org/wiki/安昌镇_(绍兴市)",
+    "source_title": "维基百科：安昌镇（绍兴市）",
+    "source_publisher": "维基百科",
+    "evidence_quote": "唐末，钱镠平董昌之乱，因而名其乡为安昌。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "1991年11月，安昌被列为浙江省首批历史文化名镇。",
+    "source_url": "https://zh.wikipedia.org/wiki/安昌镇_(绍兴市)",
+    "source_title": "维基百科：安昌镇（绍兴市）",
+    "source_publisher": "维基百科",
+    "evidence_quote": "1991年11月，被列为浙江省历史文化名镇，为浙江省首批历史文化名镇。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2005年，安昌被建设部列为第二批中国历史文化名镇。",
+    "source_url": "https://zh.wikipedia.org/wiki/安昌镇_(绍兴市)",
+    "source_title": "维基百科：安昌镇（绍兴市）",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2005年，被中华人民共和国建设部列为第二批中国历史文化名镇。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "师爷故里、腊味水乡，浙东保存完好的古镇。",
+  "keywords_en": [
+   "Anchang Ancient Town Shaoxing",
+   "Anchang Shaoxing",
+   "Keqiao Anchang"
+  ],
+  "imagery": [
+   "沿河廊棚挂满腊肠酱鸭",
+   "三里老街青石板",
+   "乌篷船与石桥"
+  ],
+  "best_season": "冬季（腊味季）"
+ },
+ {
+  "id": "sx-sce-3dbf4c",
+  "name": "东浦镇",
+  "facts": [
+   "东浦街道位于绍兴市区西北约7.5公里，面积30.78平方公里，其中水域面积6.9平方公里。",
+   "境内河湖密布、桥梁遍布，较好地保留了江南水乡风貌，是绍兴“水乡”“桥乡”“酒乡”“名士之乡”的缩影。",
+   "2007年，东浦被列为第三批中国历史文化名镇。",
+   "东浦酿酒业历史悠久，为绍兴老酒发祥地之一，宋代已成为绍兴酿酒业中心。",
+   "东浦老街长约600米，沿街河一字排开，跨河建有13座石桥。"
+  ],
+  "fact_records": [
+   {
+    "text": "东浦街道位于绍兴市区西北约7.5公里，面积30.78平方公里，其中水域面积6.9平方公里。",
+    "source_url": "https://zh.wikipedia.org/wiki/东浦镇",
+    "source_title": "维基百科：东浦镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "东浦街道是中华人民共和国浙江省绍兴市越城区下属的一个街道办事处，位于市区西北约7.5公里，面积30.78平方公里，其中水域面积6.9平方公里，常住人口4.2万。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "境内河湖密布、桥梁遍布，较好地保留了江南水乡风貌，是绍兴“水乡”“桥乡”“酒乡”“名士之乡”的缩影。",
+    "source_url": "https://zh.wikipedia.org/wiki/东浦镇",
+    "source_title": "维基百科：东浦镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "境内河湖密布，水流纵横，居民沿河而居，桥梁遍布，较好地保留了江南水乡风貌，是绍兴“水乡”、“桥乡”、“酒乡”、“名士之乡”的缩影",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2007年，东浦被列为第三批中国历史文化名镇。",
+    "source_url": "https://zh.wikipedia.org/wiki/东浦镇",
+    "source_title": "维基百科：东浦镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2007年被列为第三批中国历史文化名镇。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "东浦酿酒业历史悠久，为绍兴老酒发祥地之一，宋代已成为绍兴酿酒业中心。",
+    "source_url": "https://zh.wikipedia.org/wiki/东浦镇",
+    "source_title": "维基百科：东浦镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "东浦酿酒业历史悠久，为绍兴老酒的发祥地之一，宋代时已成为绍兴酿酒业的中心，有“越酒闻天下，东浦酒最佳”，“绍兴老酒出东浦”和“东浦师傅绍兴酒”之称，当地也有祭祀酒仙、酒仙会市等传统庙会文化，现为绍兴市级非物质文化遗产保护项目。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "东浦老街长约600米，沿街河一字排开，跨河建有13座石桥。",
+    "source_url": "https://zh.wikipedia.org/wiki/东浦镇",
+    "source_title": "维基百科：东浦镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "明朝之前东浦居民主要聚居在南部马院桥一带，明末清初开始聚居在街河两岸，逐渐形成东浦老街这一历史上的主要镇区，街区东起东绸路，西至环西路，长约600米，大致沿宽十余米的街河呈一字形，两侧民居呈“房—街—河—街—房”的空间格局。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "绍兴黄酒发祥地与“水乡、桥乡、酒乡”缩影。",
+  "keywords_en": [
+   "Dongpu Shaoxing",
+   "Shaoxing wine hometown",
+   "Dongpu old street"
+  ],
+  "imagery": [
+   "街河两岸老台门",
+   "酒坊酒坛",
+   "十三座石桥跨河"
+  ],
+  "best_season": "春秋两季"
+ },
+ {
+  "id": "sx-sce-fc7fdc",
+  "name": "会稽山",
+  "facts": [
+   "会稽山原名茅山、苗山，位于绍兴市南部，长约100公里。",
+   "会稽山最高峰为香炉峰，海拔354.7米。",
+   "隋代开皇十四年（594年），会稽山诏封为“南镇”。",
+   "大禹陵位于会稽山山麓，由禹陵、禹祠、禹庙三大建筑群组成。",
+   "早在2000多年前，绍兴先民从野生榧树中人工选择和嫁接培育出香榧，形成约400平方公里的会稽山古香榧群。"
+  ],
+  "fact_records": [
+   {
+    "text": "会稽山原名茅山、苗山，位于绍兴市南部，长约100公里。",
+    "source_url": "https://zh.wikipedia.org/wiki/会稽山",
+    "source_title": "维基百科：会稽山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "会（kuài）稽（jī）山，原名茅山、苗山，亦称亩山、防山、镇山、覆釜山、宛委山、嵞山，位于浙江省绍兴市南部，长约100公里。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "会稽山最高峰为香炉峰，海拔354.7米。",
+    "source_url": "https://zh.wikipedia.org/wiki/会稽山",
+    "source_title": "维基百科：会稽山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "会稽山最高峰为香炉峰，海拔354.7米。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "隋代开皇十四年（594年），会稽山诏封为“南镇”。",
+    "source_url": "https://zh.wikipedia.org/wiki/会稽山",
+    "source_title": "维基百科：会稽山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "隋代开皇十四年（594年），会稽山诏封为“南镇”。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "大禹陵位于会稽山山麓，由禹陵、禹祠、禹庙三大建筑群组成。",
+    "source_url": "https://zh.wikipedia.org/wiki/会稽山",
+    "source_title": "维基百科：会稽山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "大禹陵位于会稽山山麓，由禹陵、禹祠、禹庙三大建筑群组成。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "早在2000多年前，绍兴先民从野生榧树中人工选择和嫁接培育出香榧，形成约400平方公里的会稽山古香榧群。",
+    "source_url": "https://zh.wikipedia.org/wiki/会稽山",
+    "source_title": "维基百科：会稽山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "早在2000多年前，绍兴先民在会稽山上从野生榧树中人工选择和嫁接培育成了香榧这一优良品种，现已形成面积约400平方公里的会稽山古香榧群。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "五大镇山之南镇，大禹陵与古香榧群所在。",
+  "keywords_en": [
+   "Kuaiji Mountain Shaoxing",
+   "Xianglu Peak Shaoxing",
+   "Kuaijishan"
+  ],
+  "imagery": [
+   "香炉峰远眺",
+   "古香榧林",
+   "山间云雾与越地村舍"
+  ],
+  "best_season": "春秋两季"
+ },
+ {
+  "id": "sx-kuaijishan-fei",
+  "name": "会稽山古香榧群",
+  "facts": [
+   "2013年5月29日，会稽山古香榧群被认定为全球重要农业文化遗产保护试点单位。",
+   "中国香榧树有些已有一千多年树龄，是会稽山社区采用古老嫁接和人工选育技术发展而成。",
+   "这一和谐系统能防止水土流失，提供“高价值”经济产品，集果用、药用、油用和装饰用于一身。",
+   "会稽山香榧群面积约400平方公里，是2000多年前绍兴先民人工选择、嫁接培育香榧的成果。"
+  ],
+  "fact_records": [
+   {
+    "text": "2013年5月29日，会稽山古香榧群被认定为全球重要农业文化遗产保护试点单位。",
+    "source_url": "https://zh.wikipedia.org/wiki/会稽山",
+    "source_title": "维基百科：会稽山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2013年5月29日，绍兴会稽山的古香榧群被认定为全球重要农业文化遗产保护试点单位。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "中国香榧树有些已有一千多年树龄，是会稽山社区采用古老嫁接和人工选育技术发展而成。",
+    "source_url": "https://www.fao.org/giahs/around-the-world/detail/china-kuaijishan/zh",
+    "source_title": "会稽山古香榧群",
+    "source_publisher": "联合国粮食及农业组织（FAO）",
+    "evidence_quote": "中国香榧树，有些有一千多年树龄，是会稽山社区采用古老的嫁接和人工选育技术发展而成。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "这一和谐系统能防止水土流失，提供“高价值”经济产品，集果用、药用、油用和装饰用于一身。",
+    "source_url": "https://www.fao.org/giahs/around-the-world/detail/china-kuaijishan/zh",
+    "source_title": "会稽山古香榧群",
+    "source_publisher": "联合国粮食及农业组织（FAO）",
+    "evidence_quote": "这一和谐的系统能够防止水土流失，提供各种“高价值”经济产品，集果用、药用、油用和装饰用于一身。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "会稽山香榧群面积约400平方公里，是2000多年前绍兴先民人工选择、嫁接培育香榧的成果。",
+    "source_url": "https://zh.wikipedia.org/wiki/会稽山",
+    "source_title": "维基百科：会稽山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "早在2000多年前，绍兴先民在会稽山上从野生榧树中人工选择和嫁接培育成了香榧这一优良品种，现已形成面积约400平方公里的会稽山古香榧群。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "千年香榧林与山地农业系统，全球重要农业文化遗产。",
+  "keywords_en": [
+   "Kuaijishan ancient Chinese torreya",
+   "Chinese torreya GIAHS",
+   "torreya trees Shaoxing"
+  ],
+  "imagery": [
+   "千年香榧古树虬枝",
+   "山地榧林梯带",
+   "榧农采果"
+  ],
+  "best_season": "秋季"
+ },
+ {
+  "id": "sx-huangjiu",
+  "name": "绍兴黄酒酿制技艺",
+  "facts": [
+   "绍兴黄酒酿制技艺于2006年列入第一批国家级非遗名录，项目编号Ⅷ-60，申报地区浙江省绍兴市。",
+   "绍兴酒分“东帮”“西帮”两大流派。",
+   "绍兴酒大雪前后正式开始酿酒，到次年立春结束，发酵期长达八十多天。",
+   "酿酒以糯米为原料，经筛米、浸米、蒸饭、摊冷、落作、主发酵、开耙、灌罐后酵、榨酒、澄清、勾兑、煎酒、灌罐陈酿（3年以上）等步骤。",
+   "绍兴酒主要品种有元红酒、加饭酒、善酿酒、香雪酒四大类型。",
+   "截止2004年，绍兴地区共有酒厂八十多家，黄酒总产量26.4万吨，占全国黄酒产量的14.7%。"
+  ],
+  "fact_records": [
+   {
+    "text": "绍兴黄酒酿制技艺于2006年列入第一批国家级非遗名录，项目编号Ⅷ-60，申报地区浙江省绍兴市。",
+    "source_url": "https://www.ihchina.cn/project_details/14368.html",
+    "source_title": "绍兴黄酒酿制技艺",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "项目序号：410项目编号：Ⅷ-60公布时间：2006(第一批)类别：传统技艺所属地区：浙江省类型：新增项目申报地区或单位：浙江省绍兴市",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "绍兴酒分“东帮”“西帮”两大流派。",
+    "source_url": "https://www.ihchina.cn/project_details/14368.html",
+    "source_title": "绍兴黄酒酿制技艺",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "因酿坊所处位置与操作技巧的差异，绍兴酒分“东帮”和“西帮”两大流派。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "绍兴酒大雪前后正式开始酿酒，到次年立春结束，发酵期长达八十多天。",
+    "source_url": "https://www.ihchina.cn/project_details/14368.html",
+    "source_title": "绍兴黄酒酿制技艺",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "大雪前后正式开始酿酒，到次年立春结束，发酵期长达八十多天。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "酿酒以糯米为原料，经筛米、浸米、蒸饭、摊冷、落作、主发酵、开耙、灌罐后酵、榨酒、澄清、勾兑、煎酒、灌罐陈酿（3年以上）等步骤。",
+    "source_url": "https://www.ihchina.cn/project_details/14368.html",
+    "source_title": "绍兴黄酒酿制技艺",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "酿酒以糯米为原料，经过筛米、浸米、蒸饭、摊冷、落作（加麦曲、淋饭、鉴湖水）、主发酵、开耙、灌罐后酵、榨酒、澄清、勾兑、煎酒、灌罐陈酿（3年以上）等步骤造出成品酒。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "绍兴酒主要品种有元红酒、加饭酒、善酿酒、香雪酒四大类型。",
+    "source_url": "https://www.ihchina.cn/project_details/14368.html",
+    "source_title": "绍兴黄酒酿制技艺",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "绍兴酒的主要品种有元红酒、加饭酒、善酿酒、香雪酒四大类型。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "截止2004年，绍兴地区共有酒厂八十多家，黄酒总产量26.4万吨，占全国黄酒产量的14.7%。",
+    "source_url": "https://www.ihchina.cn/project_details/14368.html",
+    "source_title": "绍兴黄酒酿制技艺",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "截止到2004年，绍兴地区共有酒厂八十多家，黄酒总产量26.4万吨，占全国黄酒产量的14.7%。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "鉴湖水与糯米酿成的中国黄酒代表，活态传承千年。",
+  "keywords_en": [
+   "Shaoxing rice wine brewing",
+   "Shaoxing huangjiu",
+   "Jianhu Lake water"
+  ],
+  "imagery": [
+   "开耙时酒醪翻涌",
+   "陶坛陈酿酒库",
+   "乌篷船运酒"
+  ],
+  "best_season": "冬季（冬酿）"
+ },
+ {
+  "id": "sx-yueju",
+  "name": "越剧",
+  "facts": [
+   "越剧发源于绍兴地区嵊县一带，清末在“落地唱书”基础上吸收余姚滩簧、绍剧等形成，初称“小歌班”或“的笃班”。",
+   "越剧于2006年列入第一批国家级非遗名录，项目编号Ⅳ-53。",
+   "越剧代表剧目有《梁山伯与祝英台》《红楼梦》《祥林嫂》《西厢记》《追鱼》等。",
+   "越剧流行于浙江、上海、江苏等许多省市。"
+  ],
+  "fact_records": [
+   {
+    "text": "越剧发源于绍兴地区嵊县一带，清末在“落地唱书”基础上吸收余姚滩簧、绍剧等形成，初称“小歌班”或“的笃班”。",
+    "source_url": "https://www.ihchina.cn/Article/Index/detail?id=13267",
+    "source_title": "越剧",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "越剧流行于浙江、上海、江苏等许多省、市、地区，它发源于浙江省绍兴地区嵊县一带，清末在曲艺“落地唱书”的基础上吸收余姚滩簧、绍剧等曲种、剧种的剧目、曲调、表演艺术而初步成型，当时称为“小歌班”或“的笃班”。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "越剧于2006年列入第一批国家级非遗名录，项目编号Ⅳ-53。",
+    "source_url": "https://www.ihchina.cn/Article/Index/detail?id=13267",
+    "source_title": "越剧",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "项目序号：197项目编号：Ⅳ-53公布时间：2006(第一批)类别：传统戏剧所属地区：浙江省类型：新增项目申报地区或单位：浙江省",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "越剧代表剧目有《梁山伯与祝英台》《红楼梦》《祥林嫂》《西厢记》《追鱼》等。",
+    "source_url": "https://www.ihchina.cn/Article/Index/detail?id=13267",
+    "source_title": "越剧",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "越剧有不少为人熟知的优秀剧目，其中较具代表性的有《梁山伯与祝英台》、《红楼梦》、《祥林嫂》、《西厢记》、《追鱼》、《情探》、《盘夫索夫》、《柳毅传书》、《碧玉簪》、《三看御妹》、《打金枝》、《玉堂春》、《琵琶记》、《孔雀东南飞》等。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "越剧流行于浙江、上海、江苏等许多省市。",
+    "source_url": "https://www.ihchina.cn/Article/Index/detail?id=13267",
+    "source_title": "越剧",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "越剧流行于浙江、上海、江苏等许多省、市、地区",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "中国第二大戏曲剧种，发源于嵊州，唱腔清丽婉转。",
+  "keywords_en": [
+   "Yue opera",
+   "Shaoxing opera",
+   "Yueju Zhejiang"
+  ],
+  "imagery": [
+   "水袖翻转的旦角",
+   "梁祝十八相送",
+   "乡村戏台"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "sx-lianhualuo",
+  "name": "绍兴莲花落",
+  "facts": [
+   "绍兴莲花落是流行于绍兴一带的曲艺说书形式，形成于清代道光、咸丰年间。",
+   "绍兴莲花落于2006年列入第一批国家级非遗名录，项目编号Ⅴ-23，申报地区浙江省绍兴县。",
+   "唱腔早期为“哩工尺”，一人主唱，旁一二人以“工尺”为辞帮和。",
+   "20世纪20年代后开始以四胡伴奏，逐步形成传承至今的“基本调”。"
+  ],
+  "fact_records": [
+   {
+    "text": "绍兴莲花落是流行于绍兴一带的曲艺说书形式，形成于清代道光、咸丰年间。",
+    "source_url": "https://www.ihchina.cn/project_details/13627/",
+    "source_title": "绍兴莲花落",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "绍兴莲花落是流行于浙江绍兴一带的曲艺说书形式，它形成于清代道光和咸丰年间。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "绍兴莲花落于2006年列入第一批国家级非遗名录，项目编号Ⅴ-23，申报地区浙江省绍兴县。",
+    "source_url": "https://www.ihchina.cn/project_details/13627/",
+    "source_title": "绍兴莲花落",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "项目序号：259项目编号：Ⅴ-23公布时间：2006(第一批)类别：曲艺所属地区：浙江省类型：新增项目申报地区或单位：浙江省绍兴县",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "唱腔早期为“哩工尺”，一人主唱，旁一二人以“工尺”为辞帮和。",
+    "source_url": "https://www.ihchina.cn/project_details/13627/",
+    "source_title": "绍兴莲花落",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "绍兴莲花落的唱腔曲调早期为“哩工尺”，由一人主唱，旁有一二人以“工尺”为辞帮和。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "20世纪20年代后开始以四胡伴奏，逐步形成传承至今的“基本调”。",
+    "source_url": "https://www.ihchina.cn/project_details/13627/",
+    "source_title": "绍兴莲花落",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "20世纪20年代后，开始以四胡伴奏，逐步形成传承至今的“基本调”。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "绍兴方言说唱，一人一胡，诙谐接地气。",
+  "keywords_en": [
+   "Shaoxing Lianhualuo",
+   "Lianhua lao storytelling",
+   "Shaoxing quyi"
+  ],
+  "imagery": [
+   "艺人持四胡坐唱",
+   "茶馆听书",
+   "方言说白"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "sx-int-24116e",
+  "name": "大禹祭典",
+  "facts": [
+   "“夏商周断代工程”确定禹在位10年，葬于会稽为公元前2062年，距今已有四千多年。",
+   "自夏王启开端，祭会稽大禹陵已有定例，夏王启首创的祭禹祀典是中华民族国家祭典的雏形。",
+   "公元前210年，秦始皇“上会稽，祭大禹”。",
+   "民国时祭禹改为特祭，每年9月19日举行，一年一祭。",
+   "1995年4月20日，浙江省与绍兴市联合举行公祭大禹陵典礼，此后公祭每五年一祭。"
+  ],
+  "fact_records": [
+   {
+    "text": "“夏商周断代工程”确定禹在位10年，葬于会稽为公元前2062年，距今已有四千多年。",
+    "source_url": "https://www.ihchina.cn/project_details/14996.html",
+    "source_title": "大禹祭典",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "据“夏商周断代工程”研究确定，禹在位10年葬于会稽时为公元前2062年，距今已有四千多年。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "自夏王启开端，祭会稽大禹陵已有定例，夏王启首创的祭禹祀典是中华民族国家祭典的雏形。",
+    "source_url": "https://www.ihchina.cn/project_details/14996.html",
+    "source_title": "大禹祭典",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "自公元前2059年左右，大禹子夏王启开端，祭会稽大禹陵已有定例，夏王启首创的祭禹祀典，是中华民族国家祭典的雏形。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "公元前210年，秦始皇“上会稽，祭大禹”。",
+    "source_url": "https://www.ihchina.cn/project_details/14996.html",
+    "source_title": "大禹祭典",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "公元前210年，秦始皇“上会稽，祭大禹”。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "民国时祭禹改为特祭，每年9月19日举行，一年一祭。",
+    "source_url": "https://www.ihchina.cn/project_details/14996.html",
+    "source_title": "大禹祭典",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "民国时改为特祭，每年9月19日举行，一年一祭。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "1995年4月20日，浙江省与绍兴市联合举行公祭大禹陵典礼，此后公祭每五年一祭。",
+    "source_url": "https://www.ihchina.cn/project_details/14996.html",
+    "source_title": "大禹祭典",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "1995年4月20日，浙江省人民政府和绍兴市人民政府联合举行了“1995浙江省暨绍兴市各界公祭大禹陵典礼”，承续了中华民族四千年来尊禹祀禹的传统，翻开了新中国祭禹的新的祭祀典章，公祭每五年一祭；地方民祭和后裔家祭则每年一次，绵延不绝。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "延续四千年的国家祭禹礼典，“北祭黄帝、南祭大禹”。",
+  "keywords_en": [
+   "Dayu memorial ceremony",
+   "Shaoxing sacrificial rite",
+   "Yu the Great worship"
+  ],
+  "imagery": [
+   "谷雨公祭仪仗",
+   "祭禹广场钟鼓",
+   "献祭乐舞"
+  ],
+  "best_season": "春季（谷雨）"
+ },
+ {
+  "id": "sx-int-950929",
+  "name": "水乡社戏",
+  "facts": [
+   "水乡社戏是以戏剧表演为核心、祭神与娱人相结合的民俗活动，普遍流行于绍兴地区。",
+   "社戏分年规戏、庙会戏、平安戏、偿愿戏等类型，以庙会戏为主。",
+   "社戏演出程式按“闹场—彩头戏—突头戏—大戏—收场”次序进行。",
+   "社戏舞台分庙台、祠堂台、河台（水台）、街台、草台，以河台最具特色，被称作“水乡舞台”。"
+  ],
+  "fact_records": [
+   {
+    "text": "水乡社戏是以戏剧表演为核心、祭神与娱人相结合的民俗活动，普遍流行于绍兴地区。",
+    "source_url": "https://www.ihchina.cn/project_details/15241.html",
+    "source_title": "水乡社戏",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "水乡社戏是浙江农村和城镇一种以戏剧表演为核心的民俗活动，它具有祭神和娱人相结合的特点，普遍流行于绍兴地区。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "社戏分年规戏、庙会戏、平安戏、偿愿戏等类型，以庙会戏为主。",
+    "source_url": "https://www.ihchina.cn/project_details/15241.html",
+    "source_title": "水乡社戏",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "绍兴的社戏大致分为年规戏、庙会戏、平安戏、偿愿戏等几种类型，其中以庙会戏为主。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "社戏演出程式按“闹场—彩头戏—突头戏—大戏—收场”次序进行。",
+    "source_url": "https://www.ihchina.cn/project_details/15241.html",
+    "source_title": "水乡社戏",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "社戏的演出程式比较固定，基本按照“闹场—彩头戏—突头戏—大戏—收场”的次序进行。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "社戏舞台分庙台、祠堂台、河台（水台）、街台、草台，以河台最具特色，被称作“水乡舞台”。",
+    "source_url": "https://www.ihchina.cn/project_details/15241.html",
+    "source_title": "水乡社戏",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "社戏的舞台可分成庙台、祠堂台、河台（水台）、街台、草台等几种，其中以河台（水台）最具特色，被称作“水乡舞台”。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "河台看戏、乌篷围观的水乡民俗，鲁迅笔下经典场景。",
+  "keywords_en": [
+   "Shaoxing village opera",
+   "water town She opera",
+   "riverside stage"
+  ],
+  "imagery": [
+   "河台戏班夜演",
+   "乌篷船聚在台前",
+   "社戏灯火"
+  ],
+  "best_season": "春秋（庙会期）"
+ },
+ {
+  "id": "sx-int-e9ef23",
+  "name": "嵊州竹编",
+  "facts": [
+   "嵊州竹编始于两千多年前的战国时期，至汉晋时工艺已臻精细。",
+   "清光绪年间，嵊州出现竹编作坊，以编制挈篮、考篮、香篮等细篾竹编器皿为主。",
+   "1959年改名工艺竹编厂，被誉为“中外竹编第一家”。",
+   "嵊州竹编有篮、盘、罐、盒、瓶、屏风、动物、人物、建筑物、家具、灯具、器具等12大类、七千余个花色品种。",
+   "细者能在一寸长度内编进150根竹丝，代表作有《六和塔》《岳飞》《苏武牧羊》《昭陵六骏》。"
+  ],
+  "fact_records": [
+   {
+    "text": "嵊州竹编始于两千多年前的战国时期，至汉晋时工艺已臻精细。",
+    "source_url": "https://www.ihchina.cn/project_details/14073.html",
+    "source_title": "嵊州竹编",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "嵊州竹编始于两千多年前的战国时期，至汉晋时工艺已臻精细，明清两代编结水平进一步提高，竹编成为民间必不可少的生活用品。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "清光绪年间，嵊州出现竹编作坊，以编制挈篮、考篮、香篮等细篾竹编器皿为主。",
+    "source_url": "https://www.ihchina.cn/project_details/14073.html",
+    "source_title": "嵊州竹编",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "清光绪年间，嵊州出现竹编作坊，以编制挈篮、考篮、香篮、食篮、食篮、鞋篮等细篾竹编器皿为主。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "1959年改名工艺竹编厂，被誉为“中外竹编第一家”。",
+    "source_url": "https://www.ihchina.cn/project_details/14073.html",
+    "source_title": "嵊州竹编",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "1959年改名工艺竹编厂，被誉为“中外竹编第一家”。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "嵊州竹编有篮、盘、罐、盒、瓶、屏风、动物、人物、建筑物、家具、灯具、器具等12大类、七千余个花色品种。",
+    "source_url": "https://www.ihchina.cn/project_details/14073.html",
+    "source_title": "嵊州竹编",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "嵊州竹编有篮、盘、罐、盒、瓶、屏风、动物、人物、建筑物、家具、灯具、器具等12个大类，七千余个花色品种。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "细者能在一寸长度内编进150根竹丝，代表作有《六和塔》《岳飞》《苏武牧羊》《昭陵六骏》。",
+    "source_url": "https://www.ihchina.cn/project_details/14073.html",
+    "source_title": "嵊州竹编",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "细者能在一寸长度内编进150根竹丝，精巧细腻，薄如羽翼；粗者能充分利用竹材的弹性，巧插灵编，粗犷豪放，工致质朴。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "细如发丝的竹丝编织，浙江竹编杰出代表。",
+  "keywords_en": [
+   "Shengzhou bamboo weaving",
+   "bamboo craft Zhejiang",
+   "Chinese bamboo weaving"
+  ],
+  "imagery": [
+   "竹丝在指间穿梭",
+   "竹编动物造型",
+   "剖竹劈篾工序"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "sx-int-f88d4d",
+  "name": "新昌调腔",
+  "facts": [
+   "新昌调腔被认为是明代南戏“四大声腔”之一余姚腔的惟一遗音。",
+   "清初，新昌调腔进入全盛期，以杭州为中心向四外流布。",
+   "调腔保存晚清以前古剧抄本159种，其中元杂剧《北西厢》《汉宫秋》《妆匣记》为调腔所独有。",
+   "调腔不用管弦伴奏，仅以打击乐配合演出。",
+   "调腔脚色有“三花、四白、五旦堂”之称，表演有擎椅、掌烛、背身踢靴等绝技。"
+  ],
+  "fact_records": [
+   {
+    "text": "新昌调腔被认为是明代南戏“四大声腔”之一余姚腔的惟一遗音。",
+    "source_url": "https://www.ihchina.cn/project_details/13155.html",
+    "source_title": "新昌调腔",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "新昌调腔是古老的戏曲声腔之一，又名掉腔、绍兴高调、新昌高腔，以新昌为中心，流布于浙东绍兴、萧山、上虞、余姚、嵊县、宁海等地。它被认为是明代南戏“四大声腔”之一余姚腔的惟一遗音。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "清初，新昌调腔进入全盛期，以杭州为中心向四外流布。",
+    "source_url": "https://www.ihchina.cn/project_details/13155.html",
+    "source_title": "新昌调腔",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "清初，新昌调腔进入全盛期，以杭州为中心向四外流布。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "调腔保存晚清以前古剧抄本159种，其中元杂剧《北西厢》《汉宫秋》《妆匣记》为调腔所独有。",
+    "source_url": "https://www.ihchina.cn/project_details/13155.html",
+    "source_title": "新昌调腔",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "在调腔的艺术档案中，保存下来的晚清以前的古剧抄本就达159种，其中属于元杂剧的《北西厢》、《汉宫秋》、《妆匣记》等剧目为调腔所独有，极为珍贵。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "调腔不用管弦伴奏，仅以打击乐配合演出。",
+    "source_url": "https://www.ihchina.cn/project_details/13155.html",
+    "source_title": "新昌调腔",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "调腔不用管弦伴奏，仅以打击乐配合演出，后因受昆曲和乱弹的影响，在少数折子戏中采用笛子和板胡伴奏。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "调腔脚色有“三花、四白、五旦堂”之称，表演有擎椅、掌烛、背身踢靴等绝技。",
+    "source_url": "https://www.ihchina.cn/project_details/13155.html",
+    "source_title": "新昌调腔",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "调腔的脚色行当有“三花、四白、五旦堂”之称，三花为大花脸、二花脸、小花脸，四白为老生、正生、副末、小生，五旦堂为老旦、正旦、贴旦、小旦、五旦。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "南戏余姚腔遗音，干唱帮腔、打击乐伴奏的古老声腔。",
+  "keywords_en": [
+   "Xinchang Diaoqiang opera",
+   "Diaoqiang Zhejiang",
+   "Gaoqiang opera"
+  ],
+  "imagery": [
+   "后台帮腔人声",
+   "掌烛绝技",
+   "古戏台演出"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "sx-int-10958d",
+  "name": "绍剧",
+  "facts": [
+   "绍剧又称“绍兴乱弹”，流行于浙江绍兴北部及相邻省区，因有绍兴大班之称。",
+   "绍剧生、旦、净、丑脚色行当齐全，多披袍执笏搬演帝王将相征战杀伐故事。",
+   "绍剧音乐朴实粗犷，演唱以高亢激越为特色，武戏尤为擅长。",
+   "《孙悟空三打白骨精》完美塑造了集“人、神、猴”于一体的孙悟空形象。",
+   "同名彩色戏曲片在世界72个国家和地区放映，赢得一致赞誉。"
+  ],
+  "fact_records": [
+   {
+    "text": "绍剧又称“绍兴乱弹”，流行于浙江绍兴北部及相邻省区，因有绍兴大班之称。",
+    "source_url": "https://www.ihchina.cn/project_details/13490.html",
+    "source_title": "绍剧",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "绍剧又称“绍兴乱弹”，流行于浙江绍兴北部及相邻省区。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "绍剧生、旦、净、丑脚色行当齐全，多披袍执笏搬演帝王将相征战杀伐故事。",
+    "source_url": "https://www.ihchina.cn/project_details/13490.html",
+    "source_title": "绍剧",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "这个剧种生、旦、净、丑脚色行当齐全，多披袍执笏搬演帝王将相征战杀伐故事。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "绍剧音乐朴实粗犷，演唱以高亢激越为特色，武戏尤为擅长。",
+    "source_url": "https://www.ihchina.cn/project_details/13490.html",
+    "source_title": "绍剧",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "绍剧音乐朴实粗犷，演唱以高亢激越为特色，尤多动人心魄的抒情长腔。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "《孙悟空三打白骨精》完美塑造了集“人、神、猴”于一体的孙悟空形象。",
+    "source_url": "https://www.ihchina.cn/project_details/13490.html",
+    "source_title": "绍剧",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "其中取材于《西游记》的《孙悟空三打白骨精》完美地塑造了集“人、神、猴”于一体的孙悟空形象，达到极高的艺术水准，使得绍剧艺术名扬四海，受到广大观众的青睐。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "同名彩色戏曲片在世界72个国家和地区放映，赢得一致赞誉。",
+    "source_url": "https://www.ihchina.cn/project_details/13490.html",
+    "source_title": "绍剧",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "根据舞台剧摄制的同名彩色戏曲片在世界上72个国家和地区放映，赢得了一致赞誉。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "高亢激越的绍兴乱弹，猴戏《三打白骨精》名扬海内外。",
+  "keywords_en": [
+   "Shao opera",
+   "Shaoxing Luantan",
+   "Monkey King Shao opera"
+  ],
+  "imagery": [
+   "花脸勾脸",
+   "猴戏筋斗",
+   "庙台锣鼓"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "sx-int-f0b6e4",
+  "name": "西施传说",
+  "facts": [
+   "西施传说是以西施一生传奇经历为主干的民间文学，2006年列入第一批国家级非遗（项目编号Ⅰ-10，申报地区诸暨市）。",
+   "西施传说产生于春秋末期，最早的文字记载见于《墨子》和《孟子》。",
+   "传说以吴越争战为背景，含“东施效颦”等人物传说、“白鱼潭”等地名传说。",
+   "西施传说传承至今已有二千五百多年，流传诸暨全境并远播韩国、日本及东南亚。"
+  ],
+  "fact_records": [
+   {
+    "text": "西施传说是以西施一生传奇经历为主干的民间文学，2006年列入第一批国家级非遗（项目编号Ⅰ-10，申报地区诸暨市）。",
+    "source_url": "https://www.ihchina.cn/project_details/12204.html",
+    "source_title": "西施传说",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "项目序号：10项目编号：Ⅰ-10公布时间：2006(第一批)类别：民间文学所属地区：浙江省类型：新增项目申报地区或单位：浙江省诸暨市",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "西施传说产生于春秋末期，最早的文字记载见于《墨子》和《孟子》。",
+    "source_url": "https://www.ihchina.cn/project_details/12204.html",
+    "source_title": "西施传说",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "西施传说产生于春秋末期，起源于民间口头讲述，最早的文字记载见于《墨子》和《孟子》等，经历代口耳相传，流传范围扩大，内容不断丰富。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "传说以吴越争战为背景，含“东施效颦”等人物传说、“白鱼潭”等地名传说。",
+    "source_url": "https://www.ihchina.cn/project_details/12204.html",
+    "source_title": "西施传说",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "西施传说以吴越争战为历史背景，以西施一生传奇经历为主干，以人物传说（如“东施效颦”）、地名传说（如“白鱼潭”）、物产传说（如“香榧眼”）、风俗传说（如“三江口水灯”）等为枝叶，从不同角度歌颂了西施的美丽、善良和“为国甘献身”的奉献精神。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "西施传说传承至今已有二千五百多年，流传诸暨全境并远播韩国、日本及东南亚。",
+    "source_url": "https://www.ihchina.cn/project_details/12204.html",
+    "source_title": "西施传说",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "西施传说历史悠久，自发端流传至今，已有二千五百多年的传承历史。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "以吴越争战为背景的西施故事群，传承两千五百年。",
+  "keywords_en": [
+   "Xi Shi legend",
+   "Xishi folklore Zhuji",
+   "Four Beauties Xi Shi"
+  ],
+  "imagery": [
+   "浣纱江畔浣纱",
+   "东施效颦",
+   "吴宫献舞"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "sx-int-883208",
+  "name": "王羲之传说",
+  "facts": [
+   "王羲之传说2011年列入第三批国家级非遗（项目编号Ⅰ-100，申报地区绍兴市）。",
+   "晋永和七年（351），王羲之出任右将军、会稽内史，至升平五年（362）逝世，在会稽生活11年。",
+   "王羲之在会稽体察民情，多次上书减轻赋役，并断然开仓救荒。",
+   "20世纪以来，特别是新中国成立60年来，搜集发表的王羲之传说达二百多篇。",
+   "《王羲之与鹅》《题扇贵价》及《兰亭序》等传说脍炙人口，代代相传。"
+  ],
+  "fact_records": [
+   {
+    "text": "王羲之传说2011年列入第三批国家级非遗（项目编号Ⅰ-100，申报地区绍兴市）。",
+    "source_url": "https://www.ihchina.cn/project_details/12343.html",
+    "source_title": "王羲之传说",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "项目序号：1044项目编号：Ⅰ-100公布时间：2011(第三批)类别：民间文学所属地区：浙江省类型：新增项目申报地区或单位：浙江省绍兴市",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "晋永和七年（351），王羲之出任右将军、会稽内史，至升平五年（362）逝世，在会稽生活11年。",
+    "source_url": "https://www.ihchina.cn/project_details/12343.html",
+    "source_title": "王羲之传说",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "晋永和七年（351），出为右将军、会稽内史，直到升平五年（362）逝世，王羲之生活在会稽（今绍兴）共计11年。",
+    "fact_type": "person",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "王羲之在会稽体察民情，多次上书减轻赋役，并断然开仓救荒。",
+    "source_url": "https://www.ihchina.cn/project_details/12343.html",
+    "source_title": "王羲之传说",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "王羲之体察民情，多次上书减轻会稽赋役，并断然开仓救荒，深为会稽人民所拥戴。",
+    "fact_type": "person",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "20世纪以来，特别是新中国成立60年来，搜集发表的王羲之传说达二百多篇。",
+    "source_url": "https://www.ihchina.cn/project_details/12343.html",
+    "source_title": "王羲之传说",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "20世纪以来，特别是新中国成立60年来，搜集发表的王羲之传说达二百多篇。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "《王羲之与鹅》《题扇贵价》及《兰亭序》等传说脍炙人口，代代相传。",
+    "source_url": "https://www.ihchina.cn/project_details/12343.html",
+    "source_title": "王羲之传说",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "其中不少传说，如《王羲之与鹅》、《题扇贵价》以及《兰亭序》等传说脍炙人口，妙趣横生，故而代代相传。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "书圣在会稽的逸闻故事群，题扇、爱鹅、兰亭雅集。",
+  "keywords_en": [
+   "Wang Xizhi legend",
+   "Wang Xizhi Shaoxing",
+   "Orchid Pavilion legend"
+  ],
+  "imagery": [
+   "题扇桥赠字",
+   "鹅池白鹅",
+   "兰亭挥毫"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "sx-int-d0ecdd",
+  "name": "嵊州吹打",
+  "facts": [
+   "早在春秋战国时期，嵊州就有“村民社赛”、庙会祭祀活动。",
+   "到明代中叶，嵊州境内村村有庙有祠堂，庙堂之中又有戏台。",
+   "西乡长乐镇农民乐队形成锣鼓与吹奏结合的方式，“尖号”将吹气演奏改为吸气演奏。",
+   "乐队编制为“五锣、三鼓、三大锣”配套组合，另有唢呐、长号等吹奏乐器。",
+   "嵊州民间音乐是越剧音乐的基础，也是越剧的重要组成部分。"
+  ],
+  "fact_records": [
+   {
+    "text": "早在春秋战国时期，嵊州就有“村民社赛”、庙会祭祀活动。",
+    "source_url": "https://www.ihchina.cn/project_details/12533.html",
+    "source_title": "嵊州吹打",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "据记载，早在春秋战国时期，嵊州就有“村民社赛”、庙会祭祀活动。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "到明代中叶，嵊州境内村村有庙有祠堂，庙堂之中又有戏台。",
+    "source_url": "https://www.ihchina.cn/project_details/12533.html",
+    "source_title": "嵊州吹打",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "千百年来世代相传，到明代中叶，境内村村有庙有祠堂，庙堂之中又有戏台。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "西乡长乐镇农民乐队形成锣鼓与吹奏结合的方式，“尖号”将吹气演奏改为吸气演奏。",
+    "source_url": "https://www.ihchina.cn/project_details/12533.html",
+    "source_title": "嵊州吹打",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "1949年至20世纪80年代，嵊州民间音乐逐渐形成东西乡两大派系，西乡一派以长乐镇农民乐队为代表，在传承中逐渐形成锣鼓与吹奏相结合的演奏方式，其中“尖号”的吹奏方法，将吹气演奏改为吸气演奏，使得号声更加高亢激越，穿透力、传递力更强。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "乐队编制为“五锣、三鼓、三大锣”配套组合，另有唢呐、长号等吹奏乐器。",
+    "source_url": "https://www.ihchina.cn/project_details/12533.html",
+    "source_title": "嵊州吹打",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "其乐队编制的特点是“五锣、三鼓、三大锣”配套组合，吹奏乐器包括唢呐、长号等，另外还有丝弦乐器。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "嵊州民间音乐是越剧音乐的基础，也是越剧的重要组成部分。",
+    "source_url": "https://www.ihchina.cn/project_details/12533.html",
+    "source_title": "嵊州吹打",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "嵊州民间音乐是越剧音乐的基础，也是越剧的重要组成部分，它对越剧唱腔及伴奏音乐的发展也产生了一定的影响。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "庙会锣鼓与尖号绝技，越剧音乐之源。",
+  "keywords_en": [
+   "Shengzhou percussion music",
+   "Zhedong gongs and drums",
+   "Chinese wind and percussion"
+  ],
+  "imagery": [
+   "庙会吹打队伍",
+   "尖号仰天吹奏",
+   "五锣三鼓阵列"
+  ],
+  "best_season": "全年（庙会季）"
+ },
+ {
+  "id": "sx-int-c493de",
+  "name": "石桥营造技艺",
+  "facts": [
+   "绍兴最早见于史籍的石桥为灵汜桥，始建于越王勾践时期。",
+   "据1993年底统计，绍兴全市共有石桥10610座。",
+   "绍兴石桥营造技艺门类齐全，包括石梁桥、折边拱桥、半圆形拱桥、马蹄形拱桥、椭圆形拱桥、准悬链线拱桥等。",
+   "建造石桥的一般程序包括选址、桥型设计、实地放样、打桩、砌桥基、砌桥墩、安置拱圈架、砌拱、压顶、装饰、保养、落成。",
+   "八字桥、广宁桥等石桥的营造技艺为国内所罕见。"
+  ],
+  "fact_records": [
+   {
+    "text": "绍兴最早见于史籍的石桥为灵汜桥，始建于越王勾践时期。",
+    "source_url": "https://www.ihchina.cn/project_details/14675.html",
+    "source_title": "石桥营造技艺",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "绍兴最早见于史籍的石桥为灵汜桥，始建于越王勾践时期。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "据1993年底统计，绍兴全市共有石桥10610座。",
+    "source_url": "https://www.ihchina.cn/project_details/14675.html",
+    "source_title": "石桥营造技艺",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "绍兴石桥数量众多，分布范围广泛，据1993年底统计，全市共有10610座。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "绍兴石桥营造技艺门类齐全，包括石梁桥、折边拱桥、半圆形拱桥、马蹄形拱桥、椭圆形拱桥、准悬链线拱桥等。",
+    "source_url": "https://www.ihchina.cn/project_details/14675.html",
+    "source_title": "石桥营造技艺",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "绍兴石桥营造技艺门类齐全，其中包括了石梁桥、折边拱桥、半圆形拱桥、马蹄形拱桥、椭圆形拱桥、准悬链线拱桥等各类石桥的建造技术。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "建造石桥的一般程序包括选址、桥型设计、实地放样、打桩、砌桥基、砌桥墩、安置拱圈架、砌拱、压顶、装饰、保养、落成。",
+    "source_url": "https://www.ihchina.cn/project_details/14675.html",
+    "source_title": "石桥营造技艺",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "一般的建筑程序包括选址、桥型设计、实地放样、打桩、砌桥基、砌桥墩、安置拱圈架、砌拱、压顶、装饰、保养、落成等环节。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "八字桥、广宁桥等石桥的营造技艺为国内所罕见。",
+    "source_url": "https://www.ihchina.cn/project_details/14675.html",
+    "source_title": "石桥营造技艺",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "绍兴石桥营造技艺极具个性，部分石桥（如八字桥、广宁桥等）的营造技艺为国内所罕见。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "万桥之乡的架桥智慧，石梁石拱技艺冠绝江南。",
+  "keywords_en": [
+   "Shaoxing stone bridge building",
+   "Chinese arch bridge craft",
+   "Bazi Bridge Shaoxing"
+  ],
+  "imagery": [
+   "八字桥立体交叉",
+   "石拱桥倒影",
+   "桥工砌拱"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "sx-int-2782b9",
+  "name": "目连戏（绍兴目连戏）",
+  "facts": [
+   "目连戏因扮演目连救母故事而得名，是流传于民俗活动中的戏曲演出。",
+   "绍兴境内目连戏手抄本从明代传抄至今的有6种，含绍兴《救母记》、嵊州前良《目连戏》等清代抄本。",
+   "《白神》《男吊》《女吊》等为绍兴目连戏所特有。",
+   "绍兴目连戏有整本戏、与绍剧调腔结合、迎神赛会表演及“哑目连”等多种演出方式。",
+   "目连戏唱腔包括高腔、乱弹腔、忏卷调、念佛调、莲花落、秧歌调，总称“目连调”。"
+  ],
+  "fact_records": [
+   {
+    "text": "目连戏因扮演目连救母故事而得名，是流传于民俗活动中的戏曲演出。",
+    "source_url": "https://www.ihchina.cn/project_details/13373.html",
+    "source_title": "目连戏（绍兴目连戏）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "目连戏是流传于民俗活动中的戏曲演出，因主要扮演目连救母的故事而得名。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "绍兴境内目连戏手抄本从明代传抄至今的有6种，含绍兴《救母记》、嵊州前良《目连戏》等清代抄本。",
+    "source_url": "https://www.ihchina.cn/project_details/13373.html",
+    "source_title": "目连戏（绍兴目连戏）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "绍兴境内目连戏手抄本从明代传抄至今的有6种，其中绍兴《救母记》、新昌胡卜《目连救母记》、嵊州前良《目连戏》为清代抄本，另有1912年到1949年时期抄本3种。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "《白神》《男吊》《女吊》等为绍兴目连戏所特有。",
+    "source_url": "https://www.ihchina.cn/project_details/13373.html",
+    "source_title": "目连戏（绍兴目连戏）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "绍兴目连戏在目连救母故事主线外插入的内容很多，如《白神》《男吊》《女吊》等为绍兴目连戏所特有，《王婆骂鸡》《泥水作打墙》等小戏，以喜剧的形式讽刺揭露社会丑恶现象。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "绍兴目连戏有整本戏、与绍剧调腔结合、迎神赛会表演及“哑目连”等多种演出方式。",
+    "source_url": "https://www.ihchina.cn/project_details/13373.html",
+    "source_title": "目连戏（绍兴目连戏）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "绍兴目连戏演出方式多样，既有整本戏的演出，也有与绍剧、调腔等戏目结合的演出，又有迎神赛会中无常、哑背疯等表演，还有哑剧目连戏，俗称“哑目连”或“哑鬼戏”。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "目连戏唱腔包括高腔、乱弹腔、忏卷调、念佛调、莲花落、秧歌调，总称“目连调”。",
+    "source_url": "https://www.ihchina.cn/project_details/13373.html",
+    "source_title": "目连戏（绍兴目连戏）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "目连戏的唱腔包括高腔、乱弹腔、忏卷调、念佛调、莲花落、秧歌调等，总称“目连调”。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "祭祀与戏剧合一的仪式剧，《女吊》原型所在。",
+  "keywords_en": [
+   "Mulian opera Shaoxing",
+   "Muling rescues mother",
+   "Chinese ritual opera"
+  ],
+  "imagery": [
+   "女吊披发登场",
+   "纸扎目连号头",
+   "庙台夜戏"
+  ],
+  "best_season": "中元前后"
+ },
+ {
+  "id": "sx-int-6caee4",
+  "name": "绍兴平湖调",
+  "facts": [
+   "绍兴平湖调又称“越郡南词”，流行于绍兴及周围地区，因主要曲调【平湖调】而得名。",
+   "绍兴平湖调相传初创于明代初期，成型于清代初期。",
+   "绍兴平湖调另有二人、四人或六人专司伴奏，称为“三品”“五品”“七品”。",
+   "绍兴平湖调主要唱腔曲调为【平湖调】，具体又分【蓑衣谱】和【细调】两种。",
+   "传统节目有《甘罗记》《古玉杯》《双鱼坠》《双珠凤》《白蛇传》《玉蜻蜓》《十美图》等。"
+  ],
+  "fact_records": [
+   {
+    "text": "绍兴平湖调又称“越郡南词”，流行于绍兴及周围地区，因主要曲调【平湖调】而得名。",
+    "source_url": "https://www.ihchina.cn/project_details/13614.html",
+    "source_title": "绍兴平湖调",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "绍兴平湖调又称“越郡南词”，简称“绍兴平调”，是流行于浙江绍兴及其周围地区的一种曲艺形式，因所唱主要曲调为【平湖调】而得名。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "绍兴平湖调相传初创于明代初期，成型于清代初期。",
+    "source_url": "https://www.ihchina.cn/project_details/13614.html",
+    "source_title": "绍兴平湖调",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "相传这一曲艺初创于明代初期，成型于清代初期。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "绍兴平湖调另有二人、四人或六人专司伴奏，称为“三品”“五品”“七品”。",
+    "source_url": "https://www.ihchina.cn/project_details/13614.html",
+    "source_title": "绍兴平湖调",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "另有二人、四人或六人专司伴奏，称为“三品”、“五品”或“七品”。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "绍兴平湖调主要唱腔曲调为【平湖调】，具体又分【蓑衣谱】和【细调】两种。",
+    "source_url": "https://www.ihchina.cn/project_details/13614.html",
+    "source_title": "绍兴平湖调",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "主要的唱腔曲调为【平湖调】，具体又分【蓑衣谱】和【细调】两种。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "传统节目有《甘罗记》《古玉杯》《双鱼坠》《双珠凤》《白蛇传》《玉蜻蜓》《十美图》等。",
+    "source_url": "https://www.ihchina.cn/project_details/13614.html",
+    "source_title": "绍兴平湖调",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "绍兴平湖调的传统节目有《甘罗记》、《古玉杯》、《双鱼坠》、《双珠凤》、《白蛇传》、《玉蜻蜓》和《十美图》等。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "文辞高雅的越郡南词，明清江南曲艺遗响。",
+  "keywords_en": [
+   "Shaoxing Pinghu tune",
+   "Yuejun Nanci",
+   "Shaoxing quyi"
+  ],
+  "imagery": [
+   "三弦自弹自唱",
+   "文人堂会",
+   "节诗唱段"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "sx-int-d3469c",
+  "name": "徐文长故事",
+  "facts": [
+   "徐文长故事产生于明代中晚期，以徐渭（字文长）轶闻趣事为基础，现存篇目约三百余篇。",
+   "故事从少年时代《竿上取物》一直讲到临终传说《化千成万宝中宝》。",
+   "徐文长故事展现其聪明多才、幽默诙谐、爱国爱乡、蔑视权贵等品性。",
+   "徐文长故事2008年列入第二批国家级非遗（项目编号Ⅰ-54）。"
+  ],
+  "fact_records": [
+   {
+    "text": "徐文长故事产生于明代中晚期，以徐渭（字文长）轶闻趣事为基础，现存篇目约三百余篇。",
+    "source_url": "https://www.ihchina.cn/project_details/12286.html",
+    "source_title": "徐文长故事",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "作为民间口头创作，徐文长故事以历史人物徐渭（字文长）的轶闻趣事为基础，又吸纳了大量的机智人物故事，在绍兴及其他江南地区广为流传，日积月累渐趋丰满，现存篇目约三百余篇。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "故事从少年时代《竿上取物》一直讲到临终传说《化千成万宝中宝》。",
+    "source_url": "https://www.ihchina.cn/project_details/12286.html",
+    "source_title": "徐文长故事",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "徐文长故事以明代中晚期历史为背景，从徐文长少年时代的传说故事《竿上取物》起，一直讲到他的临终传说《化千成万宝中宝》。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "徐文长故事展现其聪明多才、幽默诙谐、爱国爱乡、蔑视权贵等品性。",
+    "source_url": "https://www.ihchina.cn/project_details/12286.html",
+    "source_title": "徐文长故事",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "该传说流播方式多样，内容丰富，全方位展现出徐文长的聪明多才、幽默诙谐、爱国爱乡、亲近平民、蔑视权贵等品性，具有浓郁的绍兴特色和乡土气息。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "徐文长故事2008年列入第二批国家级非遗（项目编号Ⅰ-54）。",
+    "source_url": "https://www.ihchina.cn/project_details/12286.html",
+    "source_title": "徐文长故事",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "项目序号：541项目编号：Ⅰ-54公布时间：2008(第二批)类别：民间文学所属地区：浙江省类型：新增项目申报地区或单位：浙江省绍兴市",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "江南机智人物故事群，徐渭的民间喜剧化身。",
+  "keywords_en": [
+   "Xu Wenchang stories",
+   "Xu Wei folklore",
+   "Shaoxing folk tales"
+  ],
+  "imagery": [
+   "竿上取物",
+   "青藤书屋",
+   "茶馆说故事"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "sx-int-579f8f",
+  "name": "童谣（绍兴童谣）",
+  "facts": [
+   "绍兴童谣是以儿童为传唱主体的民间歌谣，流传于越城、柯桥、上虞、诸暨、嵊州、新昌等地。",
+   "绍兴童谣用绍兴方言吟唱，形式简短、音节和谐，广泛流传的约有400首。",
+   "南朝《后汉书·张霸传》载《会稽童谣》：“弃我戟，捐我矛，盗贼尽，吏皆休。”",
+   "清范寅编《越谚》，收录绍兴童谣55首。",
+   "绍兴童谣2014年列入第四批国家级非遗（项目编号Ⅰ-78，扩展项目）。"
+  ],
+  "fact_records": [
+   {
+    "text": "绍兴童谣是以儿童为传唱主体的民间歌谣，流传于越城、柯桥、上虞、诸暨、嵊州、新昌等地。",
+    "source_url": "https://www.ihchina.cn/project_details/12317.html",
+    "source_title": "童谣（绍兴童谣）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "绍兴童谣是以儿童为传唱主体的民间歌谣，在绍兴市越城区、柯桥区、上虞区、诸暨市、嵊州市、新昌县，以及余姚市、杭州市萧山区，都有流传。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "绍兴童谣用绍兴方言吟唱，形式简短、音节和谐，广泛流传的约有400首。",
+    "source_url": "https://www.ihchina.cn/project_details/12317.html",
+    "source_title": "童谣（绍兴童谣）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "广泛流传的绍兴童谣约有400首，题材丰富多样。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "南朝《后汉书·张霸传》载《会稽童谣》：“弃我戟，捐我矛，盗贼尽，吏皆休。”",
+    "source_url": "https://www.ihchina.cn/project_details/12317.html",
+    "source_title": "童谣（绍兴童谣）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "绍兴童谣历史悠久，南朝范晔《后汉书•张霸传》载有《会稽童谣》：“弃我戟，捐我矛，盗贼尽，吏皆休。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "清范寅编《越谚》，收录绍兴童谣55首。",
+    "source_url": "https://www.ihchina.cn/project_details/12317.html",
+    "source_title": "童谣（绍兴童谣）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "清范寅编《越谚》，收录绍兴童谣55首。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "绍兴童谣2014年列入第四批国家级非遗（项目编号Ⅰ-78，扩展项目）。",
+    "source_url": "https://www.ihchina.cn/project_details/12317.html",
+    "source_title": "童谣（绍兴童谣）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "项目序号：565项目编号：Ⅰ-78公布时间：2014(第四批)类别：民间文学所属地区：浙江省类型：扩展项目申报地区或单位：浙江省绍兴市",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "绍兴方言童谣，儿童启蒙与地方记忆的载体。",
+  "keywords_en": [
+   "Shaoxing nursery rhymes",
+   "Chinese children's rhymes",
+   "Yue proverbs"
+  ],
+  "imagery": [
+   "孩童拍手唱谣",
+   "台门口纳凉念谣",
+   "方言童声"
+  ],
+  "best_season": "全年"
+ }
+]

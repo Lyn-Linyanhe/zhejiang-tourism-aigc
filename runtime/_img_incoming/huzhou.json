@@ -1,0 +1,582 @@
+[
+ {
+  "entity": "南浔古镇",
+  "city": "湖州",
+  "entity_id": "huz-nanxun",
+  "file": "runtime/image_db/files/湖州/8810b524f8/img0.jpg",
+  "width": 1280,
+  "height": 851,
+  "title": "File:Hongji Bridge in Nanxun 04 2014-06.JPG",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Hongji_Bridge_in_Nanxun_04_2014-06.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "猫猫的日记本",
+  "description": "​南浔洪济桥，南侧。",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "南浔古镇",
+  "city": "湖州",
+  "entity_id": "huz-nanxun",
+  "file": "runtime/image_db/files/湖州/8810b524f8/img1.jpg",
+  "width": 1280,
+  "height": 817,
+  "title": "File:Nanxun - Ancient water town - 0100.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Nanxun_-_Ancient_water_town_-_0100.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Stefan Fussan",
+  "description": "Sunrise in Nanxun, Ancient water town",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "南浔古镇",
+  "city": "湖州",
+  "entity_id": "huz-nanxun",
+  "file": "runtime/image_db/files/湖州/8810b524f8/img2.jpg",
+  "width": 1280,
+  "height": 960,
+  "title": "File:Nanxun Town 5.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Nanxun_Town_5.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "钉钉",
+  "description": "Nanxun Town",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "莫干山",
+  "city": "湖州",
+  "entity_id": "huz-moganshan",
+  "file": "runtime/image_db/files/湖州/40f8d5abd0/img0.jpg",
+  "width": 1280,
+  "height": 582,
+  "title": "File:Moganshan 20200823 153034.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Moganshan_20200823_153034.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "User:CatOnMars",
+  "description": "​莫干山题刻",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "莫干山",
+  "city": "湖州",
+  "entity_id": "huz-moganshan",
+  "file": "runtime/image_db/files/湖州/40f8d5abd0/img1.jpg",
+  "width": 1280,
+  "height": 854,
+  "title": "File:莫干山周庆云别墅, 2026-05-09 02.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E8%8E%AB%E5%B9%B2%E5%B1%B1%E5%91%A8%E5%BA%86%E4%BA%91%E5%88%AB%E5%A2%85%2C_2026-05-09_02.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Siyuwj",
+  "description": "​莫干山周庆云别墅",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "莫干山",
+  "city": "湖州",
+  "entity_id": "huz-moganshan",
+  "file": "runtime/image_db/files/湖州/40f8d5abd0/img2.jpg",
+  "width": 1280,
+  "height": 854,
+  "title": "File:莫干山黄郛别墅, 2026-05-09 01.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E8%8E%AB%E5%B9%B2%E5%B1%B1%E9%BB%84%E9%83%9B%E5%88%AB%E5%A2%85%2C_2026-05-09_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Siyuwj",
+  "description": "​莫干山黄郛别墅",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "太湖旅游度假区",
+  "city": "湖州",
+  "entity_id": "huz-taihu",
+  "file": "runtime/image_db/files/湖州/83f4dc4c76/img0.jpg",
+  "width": 1280,
+  "height": 960,
+  "title": "File:Sheraton Huzhou Hot Spring Resort 4.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Sheraton_Huzhou_Hot_Spring_Resort_4.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "钉钉",
+  "description": "Sheraton Huzhou Hot Spring Resort",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "太湖旅游度假区",
+  "city": "湖州",
+  "entity_id": "huz-taihu",
+  "file": "runtime/image_db/files/湖州/83f4dc4c76/img1.jpg",
+  "width": 1280,
+  "height": 960,
+  "title": "File:Sheraton Huzhou Hot Spring Resort 1.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Sheraton_Huzhou_Hot_Spring_Resort_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "钉钉",
+  "description": "Sheraton Huzhou Hot Spring Resort",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "湖笔制作技艺",
+  "city": "湖州",
+  "entity_id": "huz-hubi",
+  "file": "runtime/image_db/files/湖州/279f129286/img0.jpg",
+  "width": 1280,
+  "height": 1106,
+  "title": "File:中国湖笔纪念馆.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E6%B9%96%E7%AC%94%E7%BA%AA%E5%BF%B5%E9%A6%86.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "钉钉",
+  "description": "​中国湖笔纪念馆",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "辑里湖丝",
+  "city": "湖州",
+  "entity_id": "hu-int-3c5715",
+  "file": "runtime/image_db/files/湖州/3c5715bed0/img0.jpg",
+  "width": 1280,
+  "height": 851,
+  "title": "File:Jili Natural Silk Exhibition Hall 07 2014-06.JPG",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jili_Natural_Silk_Exhibition_Hall_07_2014-06.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "猫猫的日记本",
+  "description": "​南浔辑里湖丝馆（原南浔商会旧址），大门外侧（东侧）。",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "辑里湖丝",
+  "city": "湖州",
+  "entity_id": "hu-int-3c5715",
+  "file": "runtime/image_db/files/湖州/3c5715bed0/img1.jpg",
+  "width": 1280,
+  "height": 851,
+  "title": "File:Jili Natural Silk Exhibition Hall 04 2014-06.JPG",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jili_Natural_Silk_Exhibition_Hall_04_2014-06.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "猫猫的日记本",
+  "description": "​南浔辑里湖丝馆（原南浔商会旧址），大门外南侧过街门。",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "绿茶制作技艺（安吉白茶制作技艺）",
+  "city": "湖州",
+  "entity_id": "hu-int-04fdcf",
+  "file": "runtime/image_db/files/湖州/04fdcf7075/img0.jpg",
+  "width": 1280,
+  "height": 1280,
+  "title": "File:Anji bai cha leaves.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Anji_bai_cha_leaves.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "LinusBG",
+  "description": "Some Anji bai cha tea leaves, picked and roasted in Zhejiang 2024",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "余村景区",
+  "city": "湖州",
+  "entity_id": "hu-sce-3f627e",
+  "file": "runtime/image_db/files/湖州/3f627eb3a4/img0.jpg",
+  "width": 1280,
+  "height": 853,
+  "title": "File:The Conference Room of Former Yu Village Committee Office 02 2024-02.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:The_Conference_Room_of_Former_Yu_Village_Committee_Office_02_2024-02.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "猫猫的日记本",
+  "description": "​余村“两山”会址（原余村村委办公楼二楼会议室）室内，自东南至西北。",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "金钉子远古世界景区",
+  "city": "湖州",
+  "entity_id": "hu-sce-072bb6",
+  "file": "runtime/image_db/files/湖州/072bb61a01/img0.jpg",
+  "width": 1280,
+  "height": 853,
+  "title": "File:金钉子景区 - panoramio.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E9%92%89%E5%AD%90%E6%99%AF%E5%8C%BA_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "徐建勇",
+  "description": "金钉子景区",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "荻港景区",
+  "city": "湖州",
+  "entity_id": "hu-sce-0d8a6c",
+  "file": "runtime/image_db/files/湖州/0d8a6cba26/img0.jpg",
+  "width": 1280,
+  "height": 850,
+  "title": "File:Ligeng Hall in Digang Village 04 2015-12.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ligeng_Hall_in_Digang_Village_04_2015-12.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "猫猫的日记本",
+  "description": "​荻港村礼耕堂，南面。",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "太湖溇港景区",
+  "city": "湖州",
+  "entity_id": "hu-sce-0f266d",
+  "file": "runtime/image_db/files/湖州/0f266df3e0/img0.jpg",
+  "width": 1280,
+  "height": 960,
+  "title": "File:2023-07-13 湖州太湖溇港乔溇 03.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:2023-07-13_%E6%B9%96%E5%B7%9E%E5%A4%AA%E6%B9%96%E6%BA%87%E6%B8%AF%E4%B9%94%E6%BA%87_03.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "源義信",
+  "description": "​湖州太湖漊港喬漊",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "太湖溇港景区",
+  "city": "湖州",
+  "entity_id": "hu-sce-0f266d",
+  "file": "runtime/image_db/files/湖州/0f266df3e0/img1.jpg",
+  "width": 1280,
+  "height": 960,
+  "title": "File:2023-07-23 长兴小沉渎溇港文化馆.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:2023-07-23_%E9%95%BF%E5%85%B4%E5%B0%8F%E6%B2%89%E6%B8%8E%E6%BA%87%E6%B8%AF%E6%96%87%E5%8C%96%E9%A6%86.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "源義信",
+  "description": "​长兴小沉渎溇港文化馆",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "南浔区·頔塘故道",
+  "city": "湖州",
+  "entity_id": "huz-nanxun-district",
+  "file": "runtime/image_db/files/湖州/dabe6e46c8/img0.jpg",
+  "width": 1280,
+  "height": 851,
+  "title": "File:Ditang View from Tongjin Bridge 02 2014-06.JPG",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ditang_View_from_Tongjin_Bridge_02_2014-06.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "猫猫的日记本",
+  "description": "​南浔镇北頔塘故道，自通津桥上向东望。",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "太湖旅游度假区",
+  "city": "湖州",
+  "entity_id": "huz-taihu",
+  "file": "runtime/image_db/files/湖州/83f4dc4c76/img2.jpg",
+  "width": 1280,
+  "height": 960,
+  "title": "File:Sheraton Huzhou Hot Spring Resort 6.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Sheraton_Huzhou_Hot_Spring_Resort_6.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "钉钉",
+  "description": "Sheraton Huzhou Hot Spring Resort",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "湖笔制作技艺",
+  "city": "湖州",
+  "entity_id": "huz-hubi",
+  "file": "runtime/image_db/files/湖州/279f129286/img1.jpg",
+  "width": 1280,
+  "height": 960,
+  "title": "File:中国湖笔纪念馆 1.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E6%B9%96%E7%AC%94%E7%BA%AA%E5%BF%B5%E9%A6%86_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "钉钉",
+  "description": "​中国湖笔纪念馆",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "辑里湖丝",
+  "city": "湖州",
+  "entity_id": "hu-int-3c5715",
+  "file": "runtime/image_db/files/湖州/3c5715bed0/img2.jpg",
+  "width": 1280,
+  "height": 851,
+  "title": "File:Jili Natural Silk Exhibition Hall 13 2014-06.JPG",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jili_Natural_Silk_Exhibition_Hall_13_2014-06.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "猫猫的日记本",
+  "description": "​南浔辑里湖丝馆（原南浔商会旧址），楼房东侧底层栏杆局部。",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "余村景区",
+  "city": "湖州",
+  "entity_id": "hu-sce-3f627e",
+  "file": "runtime/image_db/files/湖州/3f627eb3a4/img1.jpg",
+  "width": 1280,
+  "height": 960,
+  "title": "File:Yucun, Anji-20180729.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Yucun%2C_Anji-20180729.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Shwangtianyuan",
+  "description": "Here are mountains near Yucun, located in Anji County. Xi Jinping visited here in August 2005.",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "金钉子远古世界景区",
+  "city": "湖州",
+  "entity_id": "hu-sce-072bb6",
+  "file": "runtime/image_db/files/湖州/072bb61a01/img1.jpg",
+  "width": 1280,
+  "height": 853,
+  "title": "File:金钉子-1 - panoramio.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E9%92%89%E5%AD%90-1_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "徐建勇",
+  "description": "金钉子-1",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "太湖溇港景区",
+  "city": "湖州",
+  "entity_id": "hu-sce-0f266d",
+  "file": "runtime/image_db/files/湖州/0f266df3e0/img2.jpg",
+  "width": 1280,
+  "height": 960,
+  "title": "File:2023-07-13 Yangdu River, Huzhou 湖州太湖溇港之杨渎港 02.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:2023-07-13_Yangdu_River%2C_Huzhou_%E6%B9%96%E5%B7%9E%E5%A4%AA%E6%B9%96%E6%BA%87%E6%B8%AF%E4%B9%8B%E6%9D%A8%E6%B8%8E%E6%B8%AF_02.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "源義信",
+  "description": "Yangdu River (楊瀆港), Huzhou.",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "新四军苏浙军区旧址群景区",
+  "city": "湖州",
+  "entity_id": "hu-sce-c3e0f3",
+  "file": "runtime/image_db/files/湖州/c3e0f33c17/img0.jpg",
+  "width": 1280,
+  "height": 851,
+  "title": "File:Former Jiangnan Bank of Jiangsu-Zhejiang Military Region of New Fourth Army 08 2019-10.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Former_Jiangnan_Bank_of_Jiangsu-Zhejiang_Military_Region_of_New_Fourth_Army_08_2019-10.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "猫猫的日记本",
+  "description": "​新四军苏浙军区江南银行旧址，南面。",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "南浔区·頔塘故道",
+  "city": "湖州",
+  "entity_id": "huz-nanxun-district",
+  "file": "runtime/image_db/files/湖州/dabe6e46c8/img1.jpg",
+  "width": 1280,
+  "height": 798,
+  "title": "File:Nanxun - Ancient water town - 0081.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Nanxun_-_Ancient_water_town_-_0081.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Stefan Fussan",
+  "description": "Evening time in Nanxun, Ancient water town",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "湖州丝绸小镇景区（西山漾景区）",
+  "city": "湖州",
+  "entity_id": "hu-sce-82e660",
+  "file": "runtime/image_db/files/湖州/82e660a5fb/img0.jpg",
+  "width": 1920,
+  "height": 1080,
+  "title": "西山丝雨",
+  "source": "湖州市吴兴区人民政府",
+  "source_url": "http://www.wuxing.gov.cn/col/col1229210830/art/2020/art_1015820036.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "西山丝雨（湖州丝绸小镇景区（西山漾景区）官网页面配图）",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "湖州丝绸小镇景区（西山漾景区）",
+  "city": "湖州",
+  "entity_id": "hu-sce-82e660",
+  "file": "runtime/image_db/files/湖州/82e660a5fb/img1.jpg",
+  "width": 1920,
+  "height": 1415,
+  "title": "西山漾景区",
+  "source": "湖州市吴兴区人民政府",
+  "source_url": "http://www.wuxing.gov.cn/col/col1229210830/art/2020/art_1015820036.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "西山漾景区（湖州丝绸小镇景区（西山漾景区）官网页面配图）",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "湖州丝绸小镇景区（西山漾景区）",
+  "city": "湖州",
+  "entity_id": "hu-sce-82e660",
+  "file": "runtime/image_db/files/湖州/82e660a5fb/img2.jpg",
+  "width": 1920,
+  "height": 1439,
+  "title": "浪漫丝艺园",
+  "source": "湖州市吴兴区人民政府",
+  "source_url": "http://www.wuxing.gov.cn/col/col1229210830/art/2020/art_1015820036.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "浪漫丝艺园（湖州丝绸小镇景区（西山漾景区）官网页面配图）",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ }
+]

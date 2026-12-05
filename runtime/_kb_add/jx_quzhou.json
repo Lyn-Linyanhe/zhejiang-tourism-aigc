@@ -1,0 +1,407 @@
+[
+  {
+    "name": "南湖菱",
+    "city": "嘉兴",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "https://www.jiaxing.gov.cn/art/2017/6/15/art_1536139_21860161.html",
+    "source_title": "南湖菱",
+    "row_quote": "秋季，在嘉兴的大街小巷到处可见一种时令水果，其形状圆而无角，肉质鲜嫩，这就是嘉兴著名的特产南湖无角菱，简称南湖菱，因其地处南湖面得名，也有人依形称其为元宝菱、馄饨菱、和尚菱等。"
+  },
+  {
+    "name": "槜李",
+    "city": "嘉兴",
+    "type": "cuisine",
+    "level": "全国农产品地理标志产品",
+    "source_url": "https://www.jiaxing.gov.cn/col/col1578787/art/2026/art_71b01f4e6b3ab301299e8141db649820.html",
+    "source_title": "桐乡槜李跨越“时差”上新",
+    "row_quote": "槜李是桐乡独有的珍稀时令特产，也是全国农产品地理标志产品。"
+  },
+  {
+    "name": "姑嫂饼",
+    "city": "嘉兴",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "http://www.wuzhen.com.cn/web/food/details?id=93",
+    "source_title": "姑嫂饼|度假乌镇-乌镇旅游官方网站",
+    "row_quote": "乌镇著名的传统糕点之一。形状酷似象棋子，精选材料手工制成，老少皆宜，有芝麻、香葱、花生、粗粮、菊花多种香型，甜咸兼备，风味独特。"
+  },
+  {
+    "name": "文虎酱鸭",
+    "city": "嘉兴",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "https://www.jiaxing.gov.cn/art/2017/6/15/art_1536139_21860097.html",
+    "source_title": "文虎酱鸭",
+    "row_quote": "嘉兴市文虎酱鸭总厂位于沪、杭、苏的长江金三角——浙江嘉兴南湖之滨"
+  },
+  {
+    "name": "平湖糟蛋",
+    "city": "嘉兴",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "https://www.jiaxing.gov.cn/art/2017/6/15/art_1536139_21860134.html",
+    "source_title": "平湖糟蛋",
+    "row_quote": "糟蛋，是平湖传统食品中的珍品。平湖糟蛋是贡品，已有250余年历史，其大小均匀，糟用上等糯米发酵制成，有浸米、蒸饭、配药、酿酒、消毒、洗蛋等一整套工序。"
+  },
+  {
+    "name": "掼牛",
+    "city": "嘉兴",
+    "type": "intangible",
+    "level": "国家级非遗（2011年第三批·传统体育、游艺与杂技）",
+    "source_url": "https://www.ihchina.cn/project_details/13882.html",
+    "source_title": "中国非物质文化遗产网·掼牛",
+    "row_quote": "据嘉兴志记载，“嘉兴掼牛”始于元代回族南迁聚居浙江嘉兴之际，积习相沿，逐渐形成在喜庆节日时举行的民俗竞技活动。至今已有六百多年的历史。"
+  },
+  {
+    "name": "嘉兴灶头画",
+    "city": "嘉兴",
+    "type": "intangible",
+    "level": "国家级非遗（2011年第三批·传统美术）",
+    "source_url": "https://www.ihchina.cn/project_details/14233.html",
+    "source_title": "中国非物质文化遗产网·嘉兴灶头画",
+    "row_quote": "灶画又称“灶头画”、“灶壁画”，指民间艺人用烟灰、水彩、色粉颜料绘制在乡间农家柴灶上的各种吉祥图案和文字纹样，是江南典型的乡土艺术。"
+  },
+  {
+    "name": "平湖钹子书",
+    "city": "嘉兴",
+    "type": "intangible",
+    "level": "国家级非遗（2008年第二批·曲艺）",
+    "source_url": "https://www.ihchina.cn/project_details/13697.html",
+    "source_title": "中国非物质文化遗产网·平湖钹子书",
+    "row_quote": "平湖钹子书旧称“说因果”，新中国成立前后一度称为“农民书”，主要流布于浙江平湖及上海浦东的川沙、南汇和浦西的金山、松江、青浦等地。"
+  },
+  {
+    "name": "海盐滚灯",
+    "city": "嘉兴",
+    "type": "intangible",
+    "level": "国家级非遗（2008年第二批·传统舞蹈）",
+    "source_url": "https://www.ihchina.cn/project_details/12921.html",
+    "source_title": "中国非物质文化遗产网·海盐滚灯",
+    "row_quote": "海盐滚灯是浙江民间在节庆和灯会期间表演的一种竞技舞蹈，起源于浙江省海盐县，并在当地长期流传，至今已有八百多年历史。"
+  },
+  {
+    "name": "桐乡蓝印花布印染技艺",
+    "city": "嘉兴",
+    "type": "intangible",
+    "level": "国家级非遗（2014年第四批·传统技艺）",
+    "source_url": "https://www.ihchina.cn/project_details/14299.html",
+    "source_title": "中国非物质文化遗产网·桐乡蓝印花布印染技艺",
+    "row_quote": "桐乡蓝印花布印染技艺主要流布于浙江省桐乡市的崇福、石门、乌镇、梧桐等中心城镇及其周边的20多个乡村集镇。"
+  },
+  {
+    "name": "嘉兴端午习俗",
+    "city": "嘉兴",
+    "type": "intangible",
+    "level": "国家级非遗（2011年第三批·民俗）",
+    "source_url": "https://www.ihchina.cn/project_details/20204.html",
+    "source_title": "中国非物质文化遗产网·嘉兴端午习俗",
+    "row_quote": "嘉兴端午是传统节日的一项重要民俗活动，发端于纪念春秋末期我国名将伍子胥。"
+  },
+  {
+    "name": "绮园",
+    "city": "嘉兴",
+    "type": "scenic",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%BB%AE%E5%9B%AD",
+    "source_title": "维基百科：绮园",
+    "row_quote": "绮园俗称冯家花园，为位于中国浙江省嘉兴市海盐县武原街道海滨东路44号（原城内混堂弄口）的一座中式古典園林"
+  },
+  {
+    "name": "南北湖",
+    "city": "嘉兴",
+    "type": "scenic",
+    "level": "国家4A级旅游区、浙江省省级风景名胜区",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E5%8C%97%E6%B9%96%E9%A3%8E%E6%99%AF%E5%90%8D%E8%83%9C%E5%8C%BA",
+    "source_title": "维基百科：南北湖风景名胜区",
+    "row_quote": "南北湖风景名胜区是中华人民共和国浙江省一個融山、海、湖为一体的风景区，位于海盐县，是第一批浙江省省级风景名胜区、浙江十大“最佳休闲度假胜地”之一、国家AAAA级旅游区。"
+  },
+  {
+    "name": "濮院古镇",
+    "city": "嘉兴",
+    "type": "scenic",
+    "level": "浙江省5A级景区镇",
+    "source_url": "https://www.tx.gov.cn/art/2025/3/5/art_1229794620_59199479.html",
+    "source_title": "濮院古镇",
+    "row_quote": "濮院时尚古镇（Puyuan Fashion Resort）位于浙江省桐乡市濮院镇，是京杭大运河出嘉兴市区后流经的第一个古镇，于2023年3月1日正式对外营业。"
+  },
+  {
+    "name": "南湖革命纪念馆",
+    "city": "嘉兴",
+    "type": "scenic",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E6%B9%96%E9%9D%A9%E5%91%BD%E7%BA%AA%E5%BF%B5%E9%A6%86",
+    "source_title": "维基百科：南湖革命纪念馆",
+    "row_quote": "纪念馆建于1959年，是中共一大南湖会址的纪念、宣传、管理机构。"
+  },
+  {
+    "name": "乌镇戏剧节",
+    "city": "嘉兴",
+    "type": "festival",
+    "level": "",
+    "source_url": "http://www.wuzhen.com.cn/web/cultrue/festival?id=21",
+    "source_title": "乌镇戏剧节-乌镇旅游官方网站",
+    "row_quote": "第十届乌镇戏剧节将于2023年10月19日—10月29日重磅回归！"
+  },
+  {
+    "name": "乌镇香市",
+    "city": "嘉兴",
+    "type": "festival",
+    "level": "",
+    "source_url": "http://www.wuzhen.com.cn/web/folk/details?id=2",
+    "source_title": "香市|传统乌镇-乌镇旅游官方网站",
+    "row_quote": "香市从清明节开始，约半个来月。"
+  },
+  {
+    "name": "西塘汉服文化周",
+    "city": "嘉兴",
+    "type": "festival",
+    "level": "",
+    "source_url": "https://whgdlyj.jiaxing.gov.cn/col/col1229036150/art/2026/art_8f8aa781868a410fa178e734fbbfcf77.html",
+    "source_title": "第十四届西塘汉服文化周在嘉善成功举办",
+    "row_quote": "10月31日—11月1日，第十四届西塘汉服文化周在嘉善县西塘镇成功举办。"
+  },
+  {
+    "name": "南湖菱的传说",
+    "city": "嘉兴",
+    "type": "legend",
+    "level": "",
+    "source_url": "https://www.xiuzhou.gov.cn/art/2019/8/28/art_1229406640_3931429.html",
+    "source_title": "南湖菱为什么无角",
+    "row_quote": "当年乾隆皇帝六下江南，有一次来到嘉兴南湖，正是八月菱角满湖的时候，他在南湖边看到有几个卖菱的摊位，就随手拿了几只尖角菱来吃，却不小心被刺破了手指。"
+  },
+  {
+    "name": "槜李传说",
+    "city": "嘉兴",
+    "type": "legend",
+    "level": "",
+    "source_url": "http://nhhistory.zjol.com.cn/nhnews/system/2008/05/01/010439334.shtml",
+    "source_title": "槜李-南湖新闻网",
+    "row_quote": "相传西施当年由越入吴，途径嘉兴时品尝槜李，留下指抓痕。"
+  },
+  {
+    "name": "姑嫂饼传说",
+    "city": "嘉兴",
+    "type": "legend",
+    "level": "",
+    "source_url": "https://www.jiaxing.gov.cn/art/2018/4/23/art_1536139_21860507.html",
+    "source_title": "姑嫂饼",
+    "row_quote": "据《乌青镇志》记载，地方名点姑嫂饼距今已有100多年的历史。民间传说是因姑嫂二人斗气而得名。"
+  },
+  {
+    "name": "徐志摩",
+    "city": "嘉兴",
+    "type": "person",
+    "level": "新月派诗人",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%BE%90%E5%BF%97%E6%91%A9",
+    "source_title": "维基百科：徐志摩",
+    "row_quote": "徐志摩（1897年1月15日—1931年11月19日），譜名章垿，初字槱森，出國後改字志摩，小字又申，笔名南湖、云中鹤等，浙江海寧人，中國新月派現代詩人，散文家、翻译家。"
+  },
+  {
+    "name": "王国维",
+    "city": "嘉兴",
+    "type": "person",
+    "level": "国学大师",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E5%9B%BD%E7%BB%B4",
+    "source_title": "维基百科：王国维",
+    "row_quote": "王国维（1877年12月3日—1927年6月2日），初名德桢，字静安，又字伯隅，初号礼堂，晚号观堂（甲骨四堂之一），又号人間、永观，谥忠悫。浙江省杭州府海宁人，中国学者、国学大师。"
+  },
+  {
+    "name": "丰子恺",
+    "city": "嘉兴",
+    "type": "person",
+    "level": "中国漫画艺术先驱",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%B8%B0%E5%AD%90%E6%81%BA",
+    "source_title": "维基百科：丰子恺",
+    "row_quote": "豐子愷（1898年11月9日—1975年9月15日），原名潤，又名仁、仍，小名慈玉，號子顗，後改為子愷，筆名T·K。浙江省石門縣（今嘉兴桐乡市石门镇）人，中国散文家、畫家、文學家、美術家與音樂教育家。"
+  },
+  {
+    "name": "余华",
+    "city": "嘉兴",
+    "type": "person",
+    "level": "作家",
+    "source_url": "https://www.haiyan.gov.cn/col/col1229415515/art/2026/art_530b157fa0d94dbb85efbcfaa6918584.html",
+    "source_title": "有一种乡情叫“余华与海盐”",
+    "row_quote": "余华说：“我在海盐生活了差不多有三十年，我成长的时候也看到海盐的成长。那里的每个角落我都能在脑子里找到，那里的方言在我自言自语时会脱口而出。我之前的灵感都来自那里，今后的灵感也会从那里产生，所以我只要写作，就是回家。”"
+  },
+  {
+    "name": "龙游皮纸制作技艺",
+    "city": "衢州",
+    "type": "intangible",
+    "level": "国家级非遗（2011年第三批·传统技艺）",
+    "source_url": "https://www.ihchina.cn/project_details/19632.html",
+    "source_title": "中国非物质文化遗产网·龙游皮纸制作技艺",
+    "row_quote": "流传于浙江龙游的皮纸制作技艺，明万历《龙游县志》有“多烧纸，纸胜于别县”之誉，至今有一千四百多年的历史。"
+  },
+  {
+    "name": "廿八都木偶戏",
+    "city": "衢州",
+    "type": "intangible",
+    "level": "国家级非遗（2011年第三批·传统戏剧）",
+    "source_url": "https://www.ihchina.cn/project_details/13450.html",
+    "source_title": "中国非物质文化遗产网·廿八都木偶戏",
+    "row_quote": "该地木偶戏系提线木偶，于明代自江西传入，以师徒相授形式传承18代。"
+  },
+  {
+    "name": "南孔祭典",
+    "city": "衢州",
+    "type": "intangible",
+    "level": "国家级非遗（2011年第三批·民俗）",
+    "source_url": "https://www.ihchina.cn/project_details/14983.html",
+    "source_title": "中国非物质文化遗产网·南孔祭典",
+    "row_quote": "南宗祭孔是指居住南方的孔氏宗亲在衢州孔氏南宗家庙举行的例行祭祀仪式。"
+  },
+  {
+    "name": "龙游民居苑",
+    "city": "衢州",
+    "type": "scenic",
+    "level": "",
+    "source_url": "https://www.longyou.gov.cn/art/2021/8/3/art_1229277486_59099633.html",
+    "source_title": "龙游民居苑",
+    "row_quote": "龙游春秋时为姑蔑故都，历史悠久，文物精湛，其中明清传统民居，堪称建筑艺术的杰作，在江南古代传统建筑中占有重要地位。"
+  },
+  {
+    "name": "开化清水鱼",
+    "city": "衢州",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "http://www.zj.xinhuanet.com/20261006/1fccf111c9f9444fb9b9119b55c01d3b/c.html",
+    "source_title": "浙江持续优化营商环境 开化清水鱼有了专业管家-新华网",
+    "row_quote": "清水鱼是钱江源头的活水珍味，2009年被确立为县域农业富民主导产业，如今全产业链产值达4亿元，带富6200余户养殖户，成为浙江“土特产富”典型之一。"
+  },
+  {
+    "name": "仙霞关",
+    "city": "衢州",
+    "type": "scenic",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E5%B1%B1%E5%B8%82",
+    "source_title": "维基百科：江山市",
+    "row_quote": "仙霞关是仙霞古道上的重要关隘，是国内保存最为完整的唐末黄巢起义遗址，有“八闽咽喉”之称。"
+  },
+  {
+    "name": "烂柯山的传说",
+    "city": "衢州",
+    "type": "legend",
+    "level": "国家级非遗（2011年第三批·民间文学）",
+    "source_url": "http://qz.china.com.cn/2022-06/14/content_42000524.html",
+    "source_title": "“东南阙里 宋韵儒风”衢州非遗之路——烂柯山传说",
+    "row_quote": "烂柯山原名石室山，有关烂柯山传说的最早记载见于晋中期虞喜《志林》中“王质遇仙”的故事。由于王质观棋烂柯的典故，石室山后来更名为烂柯山，后来逐渐形成了故事类型丰富的跟烂柯山有关的诸多传说。"
+  },
+  {
+    "name": "戴笠",
+    "city": "衢州",
+    "type": "person",
+    "level": "国民革命军军统局长",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E5%B1%B1%E5%B8%82",
+    "source_title": "维基百科：江山市",
+    "row_quote": "戴笠故居位于保安乡，是中华民国军统局长戴笠亲手设计的住宅，宅内明梯暗道，机关重重，犹如迷宫。"
+  },
+  {
+    "name": "孔端友",
+    "city": "衢州",
+    "type": "person",
+    "level": "孔子第四十八世孙、衍圣公",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%AD%94%E6%B0%8F%E5%8D%97%E5%AE%97%E5%AE%B6%E5%BA%99",
+    "source_title": "维基百科：孔氏南宗家庙",
+    "row_quote": "建炎二年（1128年），宋高宗于扬州行宫举行郊祀，孔端友奉孔子夫妇楷木像奉诏侍祀。"
+  },
+  {
+    "name": "孔洙",
+    "city": "衢州",
+    "type": "person",
+    "level": "孔子第五十三世孙、衍圣公",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%AD%94%E6%B0%8F%E5%8D%97%E5%AE%97%E5%AE%B6%E5%BA%99",
+    "source_title": "维基百科：孔氏南宗家庙",
+    "row_quote": "宝祐元年（1253年）仲夏，孔子第五十三世孙衍圣公孔洙及衢州知府孙子秀奏请新建家庙，宋理宗拨款三十六万缗，诏建家庙于城东北菱湖芙蓉堤上，次年仲春落成"
+  },
+  {
+    "name": "龙游发糕",
+    "city": "衢州",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "http://www.longyou.gov.cn/art/2022/12/6/art_1243448_59176216.html",
+    "source_title": "龙游发糕",
+    "row_quote": "传明代民间有发糕，因风味独特，制作精美，又音谐“福高”，象征吉利，遂成节日佳品。"
+  },
+  {
+    "name": "常山索面",
+    "city": "衢州",
+    "type": "cuisine",
+    "level": "浙江省级非遗（常山贡面制作技艺）",
+    "source_url": "https://www.zjcs.gov.cn/art/2024/9/6/art_1229090350_75674.html",
+    "source_title": "关于常山县政协十届委员会第三次会议第1号提案的答复（关于支持贡面产业发展）",
+    "row_quote": "贡面，俗称索面、挂面、长寿面。索面是招待客人的佳点和逢年过节、婚丧寿辰馈赠亲友的礼品，寓以万福呈祥、长命富贵之意，故又誉称“长寿面”。"
+  },
+  {
+    "name": "衢州三头一掌",
+    "city": "衢州",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "http://union.china.com.cn/jdnews/txt/2020-09/09/content_41290551.html",
+    "source_title": "“三头一掌”质量有保障 衢州“三衢味”品牌出台新标准_中国网",
+    "row_quote": "衢州当地\"三头一掌\"（兔头、鸭头、鱼头、鸭掌）等特色小吃的准入标准"
+  },
+  {
+    "name": "根宫佛国文化旅游区",
+    "city": "衢州",
+    "type": "scenic",
+    "level": "国家5A级旅游景区",
+    "source_url": "http://www.qzzg.com/yuanqujianjie/",
+    "source_title": "园区简介_根宫佛国文化旅游区",
+    "row_quote": "这里山水灵秀、人文丰厚，景观独特，是让人震撼的世界唯一的根文化主题旅游区，国家AAAAA级旅游景区。"
+  },
+  {
+    "name": "钱江源国家森林公园",
+    "city": "衢州",
+    "type": "scenic",
+    "level": "浙江省级风景名胜区",
+    "source_url": "https://www.kaihua.gov.cn/art/2024/9/23/art_1229550459_59041608.html",
+    "source_title": "景区介绍—钱江源国家森林公园",
+    "row_quote": "钱江源国家森林公园位于浙江母亲河——钱塘江的源头——开化县，2001年4月，经省人民政府批准，定为省级风景名胜区。"
+  },
+  {
+    "name": "古田山",
+    "city": "衢州",
+    "type": "scenic",
+    "level": "国家级自然保护区",
+    "source_url": "https://www.kaihua.gov.cn/art/2021/4/29/art_1229550459_59009859.html",
+    "source_title": "景区介绍—古田山自然保护区",
+    "row_quote": "古田山国家级自然保护区地处浙、赣二省交界处，与江西省婺源县、德兴市毗邻。"
+  },
+  {
+    "name": "杨继洲",
+    "city": "衢州",
+    "type": "person",
+    "level": "明代针灸学家",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%A8%E7%BB%A7%E6%B4%B2",
+    "source_title": "维基百科：杨继洲",
+    "row_quote": "杨继洲，名济时，字继洲，浙江衢州府人，明朝针灸学家。"
+  },
+  {
+    "name": "江郎山新年登高活动",
+    "city": "衢州",
+    "type": "festival",
+    "level": "全国新年登高健身大会主会场",
+    "source_url": "https://lyj.zj.gov.cn/col/col1285511/art/2025/art_9fd527cde17944d2936e9e9e7ba048f5.html",
+    "source_title": "江郎山景区将举办2026年全国新年登高活动",
+    "row_quote": "自2016年以来连续第十一年在江山承办此项活动，来自全国各地近十万名体育爱好者于新年首日齐聚江山，共登江郎山，以登高祈福的方式，沉浸式领略丹霞地貌的鬼斧神工，在雄奇秀丽的自然画卷中舒展身心，以昂扬姿态迎接新春到来。"
+  },
+  {
+    "name": "开化根雕艺术文化节",
+    "city": "衢州",
+    "type": "festival",
+    "level": "",
+    "source_url": "http://khnews.zjol.com.cn/khnews/system/2018/12/05/031316414.shtml",
+    "source_title": "第七届中国（开化）根雕艺术文化节将于近期举行-开化新闻网",
+    "row_quote": "第七届中国(开化)根雕艺术文化节、第二届“一带一路”国际根艺文化交流周将于12月12日-12月19日(开幕式时间定在12月15日上午)在开化举行。"
+  },
+  {
+    "name": "常山胡柚文化节",
+    "city": "衢州",
+    "type": "festival",
+    "level": "",
+    "source_url": "https://news.163.com/17/1110/02/D2RK77KQ000187VF.html",
+    "source_title": "常山胡柚文化节拉开帷幕_网易新闻",
+    "row_quote": "11月8日，在常山县青石镇江家畈万亩胡柚基地，“2017中国·常山胡柚文化节”拉开帷幕。"
+  }
+]

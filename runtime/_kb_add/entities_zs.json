@@ -1,0 +1,434 @@
+[
+ {
+  "id": "zs-cui-84aca1",
+  "type": "cuisine",
+  "name": "东沙香干",
+  "aliases": [],
+  "level": "",
+  "location": "舟山市",
+  "facts": [
+   "东沙香干是浙江省岱山县著名的汉族传统豆制名品，始创于清末民国初期，至今已有近百年历史。"
+  ],
+  "cultural_significance": "东沙香干是浙江省岱山县著名的汉族传统豆制名品，始创于清末民国初期，至今已有近百年历史。",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "东沙香干是浙江省岱山县著名的汉族传统豆制名品，始创于清末民国初期，至今已有近百年历史。",
+    "fact_index": 0,
+    "source_url": "https://www.daishan.gov.cn/art/2017/11/14/art_1326436_12998954.html",
+    "source_title": "东沙香干",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "东沙香干是浙江省岱山县著名的汉族传统豆制名品，始创于清末民国初期，至今已有近百年历史。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "zs-fes-ed33d8",
+  "type": "festival",
+  "name": "岱山祭海",
+  "aliases": [],
+  "level": "国家级非遗（渔民开洋、谢洋节）",
+  "location": "舟山市",
+  "facts": [
+   "每年6月18日，岱山县都会在素有“华东第一滩”美誉的鹿栏晴沙海坛举行祭海谢洋大典，向世人传递“感恩海洋、人海和谐”的人文理念。"
+  ],
+  "cultural_significance": "每年6月18日，岱山县都会在素有“华东第一滩”美誉的鹿栏晴沙海坛举行祭海谢洋大典，向世人传递“感恩海洋、人海和谐”的人文理念。",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "每年6月18日，岱山县都会在素有“华东第一滩”美誉的鹿栏晴沙海坛举行祭海谢洋大典，向世人传递“感恩海洋、人海和谐”的人文理念。",
+    "fact_index": 0,
+    "source_url": "https://dsnews.zjol.com.cn/dsnews/system/2013/05/23/016467421.shtml",
+    "source_title": "岱山祭海——感恩海洋 人海和谐--岱山新闻网",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "每年6月18日，岱山县都会在素有“华东第一滩”美誉的鹿栏晴沙海坛举行祭海谢洋大典，向世人传递“感恩海洋、人海和谐”的人文理念。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "zs-fes-91a9e5",
+  "type": "festival",
+  "name": "中国舟山国际沙雕节",
+  "aliases": [],
+  "level": "",
+  "location": "舟山市",
+  "facts": [
+   "7月13日晚，第25届舟山国际沙雕节开园仪式在朱家尖南沙景区举行。"
+  ],
+  "cultural_significance": "7月13日晚，第25届舟山国际沙雕节开园仪式在朱家尖南沙景区举行。",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "7月13日晚，第25届舟山国际沙雕节开园仪式在朱家尖南沙景区举行。",
+    "fact_index": 0,
+    "source_url": "http://ptnews.zjol.com.cn/putuo/system/2024/07/15/034681009.shtml",
+    "source_title": "第25届舟山国际沙雕节开园 邀您到南沙赴一场“山海之约”-普陀新闻网",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "7月13日晚，第25届舟山国际沙雕节开园仪式在朱家尖南沙景区举行。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "zs-fes-f19cd5",
+  "type": "festival",
+  "name": "嵊泗贻贝文化节",
+  "aliases": [],
+  "level": "",
+  "location": "舟山市",
+  "facts": [
+   "8月19日下午，乘风破浪的贻贝“小岛你好”海岛共富行动暨第六届嵊泗枸杞贻贝文化节在枸杞乡军民文化广场开幕。"
+  ],
+  "cultural_significance": "8月19日下午，乘风破浪的贻贝“小岛你好”海岛共富行动暨第六届嵊泗枸杞贻贝文化节在枸杞乡军民文化广场开幕。",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "8月19日下午，乘风破浪的贻贝“小岛你好”海岛共富行动暨第六届嵊泗枸杞贻贝文化节在枸杞乡军民文化广场开幕。",
+    "fact_index": 0,
+    "source_url": "http://ssnews.zjol.com.cn/ssnews/system/2023/08/21/034316538.shtml",
+    "source_title": "乘风破浪的贻贝 “小岛你好”海岛共富行动暨第六届嵊泗枸杞贻贝文化节开幕-嵊泗新闻网",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "8月19日下午，乘风破浪的贻贝“小岛你好”海岛共富行动暨第六届嵊泗枸杞贻贝文化节在枸杞乡军民文化广场开幕。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "zs-per-d32c1e",
+  "type": "person",
+  "name": "金维映",
+  "aliases": [],
+  "level": "",
+  "location": "舟山市",
+  "facts": [
+   "金维映，原名金爱卿(又名金志成)，昵称阿金，1904年出生于岱山县高亭镇，1926年10月加入中国共产党，是岱山最早的共产党员，也是舟山群岛最早的党组织---中共定海独立支部的领导成员之一。"
+  ],
+  "cultural_significance": "金维映，原名金爱卿(又名金志成)，昵称阿金，1904年出生于岱山县高亭镇，1926年10月加入中国共产党，是岱山最早的共产党员，也是舟山群岛最早的党组织---中",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "金维映，原名金爱卿(又名金志成)，昵称阿金，1904年出生于岱山县高亭镇，1926年10月加入中国共产党，是岱山最早的共产党员，也是舟山群岛最早的党组织---中共定海独立支部的领导成员之一。",
+    "fact_index": 0,
+    "source_url": "http://dsnews.zjol.com.cn/dsnews/system/2012/03/26/014868584.shtml",
+    "source_title": "金维映--岱山新闻网",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "金维映，原名金爱卿(又名金志成)，昵称阿金，1904年出生于岱山县高亭镇，1926年10月加入中国共产党，是岱山最早的共产党员，也是舟山群岛最早的党组织---中共定海独立支部的领导成员之一。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "zs-int-16ba06",
+  "type": "intangible",
+  "name": "舟山渔民画",
+  "aliases": [],
+  "level": "舟山市级非遗",
+  "location": "舟山市",
+  "facts": [
+   "岱山渔民画是一种海腥味浓烈的民间绘画，起步于上世纪80年代初，经过岱山县民间美术工作者和渔民画画家的共同努力，逐步走向成熟，并成为一个新型的民间艺术品牌，在中国现代民间绘画艺术中独树一帜。"
+  ],
+  "cultural_significance": "岱山渔民画是一种海腥味浓烈的民间绘画，起步于上世纪80年代初，经过岱山县民间美术工作者和渔民画画家的共同努力，逐步走向成熟，并成为一个新型的民间艺术品牌，在中国",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "岱山渔民画是一种海腥味浓烈的民间绘画，起步于上世纪80年代初，经过岱山县民间美术工作者和渔民画画家的共同努力，逐步走向成熟，并成为一个新型的民间艺术品牌，在中国现代民间绘画艺术中独树一帜。",
+    "fact_index": 0,
+    "source_url": "https://dsnews.zjol.com.cn/dsnews/system/2013/08/23/016837139.shtml",
+    "source_title": "市级非遗名录——“舟山渔民画”--岱山新闻网",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "岱山渔民画是一种海腥味浓烈的民间绘画，起步于上世纪80年代初，经过岱山县民间美术工作者和渔民画画家的共同努力，逐步走向成熟，并成为一个新型的民间艺术品牌，在中国现代民间绘画艺术中独树一帜。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "zs-int-7249a9",
+  "type": "intangible",
+  "name": "翁洲走书",
+  "aliases": [],
+  "level": "舟山市级非遗",
+  "location": "舟山市",
+  "facts": [
+   "在舟山，一种流传百年的传统说唱艺术——翁洲走书，正悄然焕发新的生机。作为浙江三大走书之一，它曾有过辉煌历史，也经历过沉寂。"
+  ],
+  "cultural_significance": "在舟山，一种流传百年的传统说唱艺术——翁洲走书，正悄然焕发新的生机。作为浙江三大走书之一，它曾有过辉煌历史，也经历过沉寂。",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "在舟山，一种流传百年的传统说唱艺术——翁洲走书，正悄然焕发新的生机。作为浙江三大走书之一，它曾有过辉煌历史，也经历过沉寂。",
+    "fact_index": 0,
+    "source_url": "http://ptnews.zjol.com.cn/putuo/system/2026/04/23/035197000.shtml",
+    "source_title": "翁洲走书的“新唱法”——海岛曲艺的传承与创新-普陀新闻网",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "在舟山，一种流传百年的传统说唱艺术——翁洲走书，正悄然焕发新的生机。作为浙江三大走书之一，它曾有过辉煌历史，也经历过沉寂。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "zs-int-32d35c",
+  "type": "intangible",
+  "name": "舟山贝雕",
+  "aliases": [],
+  "level": "省级",
+  "location": "舟山市",
+  "facts": [
+   "４０         舟山贝雕           舟山市定海区"
+  ],
+  "cultural_significance": "４０         舟山贝雕           舟山市定海区",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "４０         舟山贝雕           舟山市定海区",
+    "fact_index": 0,
+    "source_url": "https://www.zj.gov.cn/zfxxgkold/170111114621749.pdf",
+    "source_title": "浙江省人民政府关于公布第五批浙江省非物质文化遗产代表性项目名录的通知（浙政发〔2016〕52号）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "４０         舟山贝雕           舟山市定海区",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "zs-int-56df2c",
+  "type": "intangible",
+  "name": "德顺坊老酒酿制技艺",
+  "aliases": [],
+  "level": "省级",
+  "location": "舟山市",
+  "facts": [
+   "７４     德顺坊老酒酿制技艺    舟山市普陀区"
+  ],
+  "cultural_significance": "７４     德顺坊老酒酿制技艺    舟山市普陀区",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "７４     德顺坊老酒酿制技艺    舟山市普陀区",
+    "fact_index": 0,
+    "source_url": "https://www.zj.gov.cn/zfxxgkold/170111114621749.pdf",
+    "source_title": "浙江省人民政府关于公布第五批浙江省非物质文化遗产代表性项目名录的通知（浙政发〔2016〕52号）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "７４     德顺坊老酒酿制技艺    舟山市普陀区",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "zs-int-4e3f75",
+  "type": "intangible",
+  "name": "海岛传统婚礼习俗",
+  "aliases": [],
+  "level": "省级",
+  "location": "舟山市",
+  "facts": [
+   "９３      海岛传统婚礼习俗         舟山市定海区"
+  ],
+  "cultural_significance": "９３      海岛传统婚礼习俗         舟山市定海区",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "９３      海岛传统婚礼习俗         舟山市定海区",
+    "fact_index": 0,
+    "source_url": "https://www.zj.gov.cn/zfxxgkold/170111114621749.pdf",
+    "source_title": "浙江省人民政府关于公布第五批浙江省非物质文化遗产代表性项目名录的通知（浙政发〔2016〕52号）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "９３      海岛传统婚礼习俗         舟山市定海区",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "zs-int-aefe81",
+  "type": "intangible",
+  "name": "打莲湘",
+  "aliases": [],
+  "level": "省级",
+  "location": "舟山市",
+  "facts": [
+   "打莲湘 岱山县"
+  ],
+  "cultural_significance": "打莲湘 岱山县",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "打莲湘 岱山县",
+    "fact_index": 0,
+    "source_url": "https://www.zj.gov.cn/art/2023/1/30/art_1229019364_2455818.html",
+    "source_title": "浙江省人民政府关于公布第六批省级非物质文化遗产代表性项目名录的通知",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "打莲湘 岱山县",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "zs-sce-68735c",
+  "type": "scenic",
+  "name": "东沙镇东沙村",
+  "aliases": [],
+  "level": "中国传统村落",
+  "location": "舟山市",
+  "facts": [
+   "舟山市岱山县东沙镇东沙村"
+  ],
+  "cultural_significance": "舟山市岱山县东沙镇东沙村",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "舟山市岱山县东沙镇东沙村",
+    "fact_index": 0,
+    "source_url": "https://web.archive.org/web/20190714044244/http://www.mohurd.gov.cn/zcfg/jsbwj_0/jsbwjczghyjs/201212/W020121219044438.doc",
+    "source_title": "第一批列入中国传统村落名录的村落名单（住房和城乡建设部，2012）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "舟山市岱山县东沙镇东沙村",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ }
+]

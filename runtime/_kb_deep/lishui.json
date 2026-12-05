@@ -1,0 +1,3376 @@
+[
+ {
+  "id": "ls-yunhetitian",
+  "name": "云和梯田",
+  "facts": [
+   "云和梯田位于云和县崇头镇，距县城5公里，总面积51平方公里。",
+   "梯田最早开发于唐初，兴于元、明，距今1000多年；海拔从200米跨到1400多米，垂直高差1200多米，最多处700多层。",
+   "云和梯田是华东地区最大的梯田群，被称为“中国最美梯田”，也是丽水摄影的主要采风基地。",
+   "云海景观多发生在夏季连续降雨后，最佳观赏时间为4:00至9:00。",
+   "坑根老茶坊“不吃新茶吃老茶”的习俗源于明代银矿：矿工聚集后，银官要求把采茶推迟到端午前后并连杆制作，此俗延续至今。",
+   "云和梯田景区为国家5A级旅游景区，拥有梯田、云海、竹海、雾凇等多种景观资源。"
+  ],
+  "fact_records": [
+   {
+    "text": "云和梯田位于云和县崇头镇，距县城5公里，总面积51平方公里。",
+    "source_url": "https://www.lishui.gov.cn/art/2024/5/24/art_1229440611_57360621.html",
+    "source_title": "云和梯田景区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "云和梯田景区位于崇头镇，距县城5公里",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "梯田最早开发于唐初，兴于元、明，距今1000多年；海拔从200米跨到1400多米，垂直高差1200多米，最多处700多层。",
+    "source_url": "https://www.lishui.gov.cn/art/2024/5/24/art_1229440611_57360621.html",
+    "source_title": "云和梯田景区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "最早开发于唐初，兴于元、明，距今有1000多年历史，总面积51平方公里，海拔跨度为200米—1400多米，垂直高度1200多米，跨越高山、丘陵、谷地三个地质景观带，有700多层",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "云和梯田是华东地区最大的梯田群，被称为“中国最美梯田”，也是丽水摄影的主要采风基地。",
+    "source_url": "https://www.lishui.gov.cn/art/2024/5/24/art_1229440611_57360621.html",
+    "source_title": "云和梯田景区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "是华东地区最大的梯田群，被称为“中国最美梯田”。景区内拥有梯田、云海、山村、竹海、溪流、瀑布、雾凇等自然景观，是中国摄影之乡——丽水的主要采风基地",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "云海景观多发生在夏季连续降雨后，最佳观赏时间为4:00至9:00。",
+    "source_url": "https://www.lishui.gov.cn/art/2024/5/24/art_1229440611_57360621.html",
+    "source_title": "云和梯田景区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "云海景观多发于夏季连续降雨后，最佳观赏时间在4：00——9：00之间。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "坑根老茶坊“不吃新茶吃老茶”的习俗源于明代银矿：矿工聚集后，银官要求把采茶推迟到端午前后并连杆制作，此俗延续至今。",
+    "source_url": "https://www.lishui.gov.cn/art/2024/5/24/art_1229440611_57360621.html",
+    "source_title": "云和梯田景区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "明朝开采银矿，大量矿工聚集，为增加茶叶供给量，银官要求将采茶时节推迟至端午前后，并连杆制作。由此这种不吃新茶吃老茶的独特习俗在当地流传开来，延续至今。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "云和梯田景区为国家5A级旅游景区，拥有梯田、云海、竹海、雾凇等多种景观资源。",
+    "source_url": "http://www.lishui.gov.cn/art/2025/2/22/art_1229218389_57368508.html",
+    "source_title": "我市5景区成首批省级非遗主题旅游景区“老景区”有了新玩法",
+    "source_publisher": "丽水日报",
+    "evidence_quote": "云和梯田景区为国家5A级旅游景区，拥有梯田、云海、山村、竹海、溪流、瀑布、雾凇等多个不同的自然景观类资源单体，是华东地区最大的梯田群。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "千年梯田层叠七百级，是华东最大的梯田群与摄影胜地。",
+  "keywords_en": [
+   "Yunhe rice terraces",
+   "terraced fields",
+   "Zhejiang"
+  ],
+  "imagery": [
+   "九曲云环日出",
+   "灌水期镜面梯田",
+   "坑根老茶坊"
+  ],
+  "best_season": "5-6月灌水期、10-11月稻熟期"
+ },
+ {
+  "id": "ls-xiandu",
+  "name": "仙都",
+  "facts": [
+   "仙都景区位于缙云县境内，是国家重点风景名胜区、国家5A级旅游区。",
+   "景区有奇峰160座、异洞27处，以“桂林之秀、黄山之奇、华山之险”著称。",
+   "仙都风景名胜区由仙都、黄龙、岩门、大洋四大景区组成，含鼎湖峰、倪翁洞、小赤壁、芙蓉峡、黄帝祠宇等300多个景点，总面积166.2平方公里。",
+   "鼎湖峰状如春笋，高170.8米，被称为“天下第一峰”“天下第一石”“天下第一笋”。",
+   "黄帝祠宇与陕西黄陵遥相呼应，构成“北陵南祠”格局。",
+   "倪翁洞留有唐宋明清摩崖石刻60多处，2001年列为国家级文物保护单位；洞口“倪翁洞”三字为李阳冰所题。"
+  ],
+  "fact_records": [
+   {
+    "text": "仙都景区位于缙云县境内，是国家重点风景名胜区、国家5A级旅游区。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440610_57329153.html",
+    "source_title": "国家AAAAA级旅游景区——缙云仙都景区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "仙都景区，在丽水市缙云县境内，是一处以峰岩奇绝、山水神秀为景观特色融田园风光为一体的国家重点风景名胜区，国家AAAAA级旅游区。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区有奇峰160座、异洞27处，以“桂林之秀、黄山之奇、华山之险”著称。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440610_57329153.html",
+    "source_title": "国家AAAAA级旅游景区——缙云仙都景区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "有奇峰一百六、异洞二十七，有“桂林之秀、黄山之奇、华山之险”的美誉。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "仙都风景名胜区由仙都、黄龙、岩门、大洋四大景区组成，含鼎湖峰、倪翁洞、小赤壁、芙蓉峡、黄帝祠宇等300多个景点，总面积166.2平方公里。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440610_57329153.html",
+    "source_title": "国家AAAAA级旅游景区——缙云仙都景区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "仙都风景名胜区由仙都、黄龙、岩门、大洋四大景区组成，由鼎湖峰、倪翁洞、小赤壁、芙蓉峡、黄帝祠宇等三百多个景点组成，总面积为166.2平方公里。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "鼎湖峰状如春笋，高170.8米，被称为“天下第一峰”“天下第一石”“天下第一笋”。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440610_57329153.html",
+    "source_title": "国家AAAAA级旅游景区——缙云仙都景区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "其中，鼎湖峰，状如春笋，直刺云天，高170.8米，是世界最高大柱石，堪称“天下第一峰”、“天下第一石”、“天下第一笋”。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "黄帝祠宇与陕西黄陵遥相呼应，构成“北陵南祠”格局。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440610_57329153.html",
+    "source_title": "国家AAAAA级旅游景区——缙云仙都景区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "黄帝祠宇作为仙都风景名胜区最主要的人文景观，与陕西黄陵遥相呼应构成了“北陵南祠”的格局。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "倪翁洞留有唐宋明清摩崖石刻60多处，2001年列为国家级文物保护单位；洞口“倪翁洞”三字为李阳冰所题。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440610_57329153.html",
+    "source_title": "国家AAAAA级旅游景区——缙云仙都景区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "洞中留有唐、宋、明、清等历代摩崖石刻达60多处，是仙都风景区摩崖石刻最集中的地方，于2001年被列为国家级文物保护单位。其中倪翁洞中的“倪翁洞”三个篆字，是出时任缙云县令、李白族叔、著名小篆书法大家李阳冰所题，最负盛名",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "黄帝文化名山，鼎湖峰石笋与摩崖石刻构成仙都双绝。",
+  "keywords_en": [
+   "Xiandu",
+   "Dinghu Peak",
+   "Huangdi culture"
+  ],
+  "imagery": [
+   "鼎湖峰石笋",
+   "朱潭山老牛过桥",
+   "倪翁洞摩崖"
+  ],
+  "best_season": "四季皆宜，春秋最佳"
+ },
+ {
+  "id": "ls-sce-9b847a",
+  "name": "古堰画乡景区",
+  "facts": [
+   "古堰画乡是国家4A级旅游景区，位于莲都区碧湖镇和大港头镇相接处，距丽水市区23公里。",
+   "景区是中国摄影家协会命名的第一个“摄影之乡”的主要创作基地，也是中国巴比松油画极地。",
+   "景区内有建于公元505年的国家重点文物保护单位通济堰。",
+   "通济堰与千年古镇、千年石函、千年古碑群、千年双龙庙会、千年古窑址、千年古村落、千年古樟树群、千年古墓群共同构成人文胜景。",
+   "丽水巴比松画派以景区真山真水和江南古镇风貌为题材，使画乡名扬中外。"
+  ],
+  "fact_records": [
+   {
+    "text": "古堰画乡是国家4A级旅游景区，位于莲都区碧湖镇和大港头镇相接处，距丽水市区23公里。",
+    "source_url": "https://www.lishui.gov.cn/art/2022/11/8/art_1229440608_57340417.html",
+    "source_title": "古堰画乡",
+    "source_publisher": "丽水市文广体旅局",
+    "evidence_quote": "古堰画乡，国家AAAA级旅游景区，位于浙江丽水瓯江风情旅游度假区内、莲都区碧湖镇和大港头镇相接之处，距丽水市区23公里",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区是中国摄影家协会命名的第一个“摄影之乡”的主要创作基地，也是中国巴比松油画极地。",
+    "source_url": "https://www.lishui.gov.cn/art/2022/11/8/art_1229440608_57340417.html",
+    "source_title": "古堰画乡",
+    "source_publisher": "丽水市文广体旅局",
+    "evidence_quote": "是中国摄影家协会命名的第一个“摄影之乡”的主要创作基地和中国巴比松油画极地",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区内有建于公元505年的国家重点文物保护单位通济堰。",
+    "source_url": "https://www.lishui.gov.cn/art/2022/11/8/art_1229440608_57340417.html",
+    "source_title": "古堰画乡",
+    "source_publisher": "丽水市文广体旅局",
+    "evidence_quote": "这里有建于公元505年的国家重点文物保护单位通济堰",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "通济堰与千年古镇、千年石函、千年古碑群、千年双龙庙会、千年古窑址、千年古村落、千年古樟树群、千年古墓群共同构成人文胜景。",
+    "source_url": "https://www.lishui.gov.cn/art/2022/11/8/art_1229440608_57340417.html",
+    "source_title": "古堰画乡",
+    "source_publisher": "丽水市文广体旅局",
+    "evidence_quote": "它与千年古镇、千年石函、千年古碑群、千年双龙庙会、千年古窑址、千年古村落、千年古樟树群、千年古墓群等人文胜景",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "丽水巴比松画派以景区真山真水和江南古镇风貌为题材，使画乡名扬中外。",
+    "source_url": "https://www.lishui.gov.cn/art/2022/11/8/art_1229440608_57340417.html",
+    "source_title": "古堰画乡",
+    "source_publisher": "丽水市文广体旅局",
+    "evidence_quote": "孕育而生的丽水巴比松画派用心灵描绘了景区真山真水和古朴美丽的江南古镇风貌，得以名扬中外。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "通济堰千年古坝与巴比松油画共生的瓯江画乡。",
+  "keywords_en": [
+   "Guyan Huaxiang",
+   "Tongji Weir",
+   "Barbizon painting"
+  ],
+  "imagery": [
+   "通济堰拱坝",
+   "瓯江帆影",
+   "古街画室"
+  ],
+  "best_season": "四季皆宜"
+ },
+ {
+  "id": "ls-sce-a060cb",
+  "name": "松阳双童山景区",
+  "facts": [
+   "双童山景区是国家4A级景区、浙江省运动休闲示范基地、松阳古十景之一。",
+   "景区位于松阳县水南街道，距溧宁高速松阳出口约10分钟车程，占地4.38平方公里。",
+   "景区以一站式山地高空运动体验为特色，集玻璃栈道、高空滑索、玻璃滑道、飞拉达、玻璃桥、玻璃悬廊、飞天魔毯等项目于一体。",
+   "飞天魔毯全长365米，约10分钟可到山顶。",
+   "玻璃桥全长268米、高度接近200米，是景区2020年新增项目。",
+   "“双童问天”玻璃悬廊凌空悬挑88米、垂直落差200多米，是景区网红打卡点。"
+  ],
+  "fact_records": [
+   {
+    "text": "双童山景区是国家4A级景区、浙江省运动休闲示范基地、松阳古十景之一。",
+    "source_url": "https://www.lsnews.com.cn/news/66f21a4f760cd03a9845b4c4.html",
+    "source_title": "双童山各项目介绍",
+    "source_publisher": "丽水网",
+    "evidence_quote": "双童山景区是国家4A级景区、浙江省运动休闲示范基地、松阳古十景之一。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区位于松阳县水南街道，距溧宁高速松阳出口约10分钟车程，占地4.38平方公里。",
+    "source_url": "https://www.lsnews.com.cn/news/66f21a4f760cd03a9845b4c4.html",
+    "source_title": "双童山各项目介绍",
+    "source_publisher": "丽水网",
+    "evidence_quote": "位于丽水市松阳县水南街道，距溧宁高速松阳出口仅10分钟车程，交通十分便捷。景区占地面积4.38平方公里",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区以一站式山地高空运动体验为特色，集玻璃栈道、高空滑索、玻璃滑道、飞拉达、玻璃桥、玻璃悬廊、飞天魔毯等项目于一体。",
+    "source_url": "https://www.lsnews.com.cn/news/66f21a4f760cd03a9845b4c4.html",
+    "source_title": "双童山各项目介绍",
+    "source_publisher": "丽水网",
+    "evidence_quote": "以一站式山地高空运动体验项目为特色，集玻璃栈道、高空滑索、玻璃滑道、飞拉达、玻璃桥、玻璃悬廊、飞天魔毯等项目于一体",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "飞天魔毯全长365米，约10分钟可到山顶。",
+    "source_url": "https://www.lsnews.com.cn/news/66f21a4f760cd03a9845b4c4.html",
+    "source_title": "双童山各项目介绍",
+    "source_publisher": "丽水网",
+    "evidence_quote": "全长365米的飞天魔毯是游客爬山必选神器（全程大概10分钟可到山顶）",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "玻璃桥全长268米、高度接近200米，是景区2020年新增项目。",
+    "source_url": "https://www.lsnews.com.cn/news/66f21a4f760cd03a9845b4c4.html",
+    "source_title": "双童山各项目介绍",
+    "source_publisher": "丽水网",
+    "evidence_quote": "全长268米、高度接近200米的玻璃桥是双童山景区2020年新晋的项目之一",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "“双童问天”玻璃悬廊凌空悬挑88米、垂直落差200多米，是景区网红打卡点。",
+    "source_url": "https://www.lsnews.com.cn/news/66f21a4f760cd03a9845b4c4.html",
+    "source_title": "双童山各项目介绍",
+    "source_publisher": "丽水网",
+    "evidence_quote": "凌空悬挑88米、垂直落差200多米的问天玻璃悬廊也是双童山景区新晋的网红打卡点之一",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "松阳古十景之一，山地高空项目与丹霞山水结合。",
+  "keywords_en": [
+   "Shuangtong Mountain",
+   "glass bridge",
+   "Songyang"
+  ],
+  "imagery": [
+   "玻璃悬廊悬挑",
+   "飞天魔毯上山",
+   "松阳全景"
+  ],
+  "best_season": "春秋两季"
+ },
+ {
+  "id": "ls-sce-a40d37",
+  "name": "宝溪景区",
+  "facts": [
+   "龙泉宝溪景区为国家4A级旅游景区，评定时间为2017年12月29日。",
+   "宝溪景区位于龙泉市宝溪乡溪头村，村内保存清代古龙窑群。",
+   "90年前，中国工农红军挺进师在宝溪打响“入浙第一仗”；中共浙西南特委、龙浦县委均在此成立。",
+   "2024年，溪头村建成“红耀太空舱”基地，大、中、小型8个太空舱体与村头廊桥“德兴桥”相呼应。",
+   "2025年，宝溪景区入选第一批省级非遗主题旅游景区。"
+  ],
+  "fact_records": [
+   {
+    "text": "龙泉宝溪景区为国家4A级旅游景区，评定时间为2017年12月29日。",
+    "source_url": "https://www.longquan.gov.cn/art/2024/2/5/art_1229793182_59150459.html",
+    "source_title": "【景区名录】龙泉市A级旅游景区基本情况",
+    "source_publisher": "龙泉市文化和广电旅游体育局",
+    "evidence_quote": "龙泉宝溪景区休闲观光、非遗文化体验、研学活动等8：30——17：0015105742069AAAA浙旅质评〔2017〕39号2017.12.29",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "宝溪景区位于龙泉市宝溪乡溪头村，村内保存清代古龙窑群。",
+    "source_url": "https://www.lsnews.com.cn/news/6a9594469f8fc8431907bf98.html",
+    "source_title": "丽水学院“宝溪暑期文脉寻踪”团队赴龙泉开展青瓷文化研学实践",
+    "source_publisher": "丽水网",
+    "evidence_quote": "抵达溪头村后，团队有序开展系列调研工作。队员走访古村落街巷，实地考察清代古龙窑群",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "90年前，中国工农红军挺进师在宝溪打响“入浙第一仗”；中共浙西南特委、龙浦县委均在此成立。",
+    "source_url": "http://www.lishui.gov.cn/art/2024/10/25/art_1229218391_57365180.html",
+    "source_title": "书写美丽乡村的“诗与远方”——龙泉宝溪“三色融合”绘就乡村振兴靓丽底色",
+    "source_publisher": "丽水日报",
+    "evidence_quote": "90年前，龙泉宝溪打响了中国工农红军挺进师“入浙第一仗”。之后，中共浙西南特委、龙浦县委均在此成立",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "2024年，溪头村建成“红耀太空舱”基地，大、中、小型8个太空舱体与村头廊桥“德兴桥”相呼应。",
+    "source_url": "http://www.lishui.gov.cn/art/2024/10/25/art_1229218391_57365180.html",
+    "source_title": "书写美丽乡村的“诗与远方”——龙泉宝溪“三色融合”绘就乡村振兴靓丽底色",
+    "source_publisher": "丽水日报",
+    "evidence_quote": "大、中、小型8个太空舱体坐落在溪头村，和村头廊桥“德兴桥”交相呼应",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "2025年，宝溪景区入选第一批省级非遗主题旅游景区。",
+    "source_url": "http://www.lishui.gov.cn/art/2025/2/22/art_1229218389_57368508.html",
+    "source_title": "我市5景区成首批省级非遗主题旅游景区“老景区”有了新玩法",
+    "source_publisher": "丽水日报",
+    "evidence_quote": "我市云和梯田景区、中国青瓷小镇·披云青瓷文化园、缙云河阳古民居景区、龙泉宝溪景区、鱼跃1919文化产业园榜上有名",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "龙泉青瓷古龙窑与红军挺进师入浙首战之地。",
+  "keywords_en": [
+   "Baoxi",
+   "Longquan celadon",
+   "dragon kiln"
+  ],
+  "imagery": [
+   "溪头村古龙窑",
+   "不灭窑火开窑",
+   "红耀太空舱"
+  ],
+  "best_season": "四季皆宜，春季开窑"
+ },
+ {
+  "id": "ls-sce-285223",
+  "name": "松阴溪景区",
+  "facts": [
+   "松阴溪是松阳县境内最大河流，为瓯江上游主要一级支流，发源于遂昌，横贯松阳，被称为松阳的母亲河。",
+   "松阳县保存上百座传统村落，其中75座为中国传统村落；森林覆盖率达80.19%。",
+   "松阴溪是省级湿地公园，溪流经堰坝分割形成鹰嘴潭、青龙湖、白龙湖、独山湖、白沙湖等深潭湖泊。",
+   "松阴溪景区位于松阳县水南街道江南东路9号，是国家4A级旅游景区。"
+  ],
+  "fact_records": [
+   {
+    "text": "松阴溪是松阳县境内最大河流，为瓯江上游主要一级支流，发源于遂昌，横贯松阳，被称为松阳的母亲河。",
+    "source_url": "http://lyj.zj.gov.cn/art/2023/6/28/art_1277859_59054100.html",
+    "source_title": "田园松阳 秘境松阴——浙江松阳松阴溪省级湿地公园",
+    "source_publisher": "浙江省林业局",
+    "evidence_quote": "松阴溪是松阳县境内最大河流，为瓯江上游的主要一级支流，发源于邻县遂昌，横贯松阳，被称为松阳的母亲河。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "松阳县保存上百座传统村落，其中75座为中国传统村落；森林覆盖率达80.19%。",
+    "source_url": "http://lyj.zj.gov.cn/art/2023/6/28/art_1277859_59054100.html",
+    "source_title": "田园松阳 秘境松阴——浙江松阳松阴溪省级湿地公园",
+    "source_publisher": "浙江省林业局",
+    "evidence_quote": "该县至今保存着上百座风貌完整、古色古香的传统村落，其中有75座为中国传统村落。松阳县“八山一水一分田”，森林覆盖率达80.19%",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "松阴溪是省级湿地公园，溪流经堰坝分割形成鹰嘴潭、青龙湖、白龙湖、独山湖、白沙湖等深潭湖泊。",
+    "source_url": "http://lyj.zj.gov.cn/art/2023/6/28/art_1277859_59054100.html",
+    "source_title": "田园松阳 秘境松阴——浙江松阳松阴溪省级湿地公园",
+    "source_publisher": "浙江省林业局",
+    "evidence_quote": "溪流经过堰坝分割，形成诸多深潭湖泊，如鹰嘴潭、青龙湖、白龙湖、独山湖、白沙湖等形态各异，生境十分丰富",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "松阴溪景区位于松阳县水南街道江南东路9号，是国家4A级旅游景区。",
+    "source_url": "https://www.songyang.gov.cn/col/col1229361630/art/2026/art_324bf8d8d5bd434cb0b47cc5759f0e32.html",
+    "source_title": "松阳县国家A级旅游景区基础信息",
+    "source_publisher": "松阳县人民政府",
+    "evidence_quote": "松阴溪景区水南街道江南东路9号0578-8010789国家4A级旅游景区",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "松阳母亲河，串联古村落、堰坝深潭与田园风光。",
+  "keywords_en": [
+   "Songyin River",
+   "wetland",
+   "Songyang"
+  ],
+  "imagery": [
+   "松阴溪晨雾",
+   "鹰嘴潭深潭",
+   "古堰坝流水"
+  ],
+  "best_season": "3-5月、10-11月"
+ },
+ {
+  "id": "ls-sce-0b4b41",
+  "name": "大木山茶园景区",
+  "facts": [
+   "大木山茶园景区位于松阳县新兴镇横溪村小集镇69号，是国家4A级旅游景区。",
+   "景区将自行车骑行运动与茶园观光休闲融合，实现种植效益和景观效益叠加，成为农旅融合发展的示范。",
+   "《新华每日电讯》曾在头版报道并点赞大木山茶园。",
+   "2026年7月，松阳县提出把核心茶园景区、有机茶谷、周边村落作为整体，打造茶旅度假目的地。"
+  ],
+  "fact_records": [
+   {
+    "text": "大木山茶园景区位于松阳县新兴镇横溪村小集镇69号，是国家4A级旅游景区。",
+    "source_url": "https://www.songyang.gov.cn/col/col1229361630/art/2026/art_324bf8d8d5bd434cb0b47cc5759f0e32.html",
+    "source_title": "松阳县国家A级旅游景区基础信息",
+    "source_publisher": "松阳县人民政府",
+    "evidence_quote": "大木山茶园景区新兴镇横溪村小集镇69号0578-8013788国家4A级旅游景区",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区将自行车骑行运动与茶园观光休闲融合，实现种植效益和景观效益叠加，成为农旅融合发展的示范。",
+    "source_url": "https://www.lsnews.com.cn/news/336158.html",
+    "source_title": "《新华每日电讯》：松阳大木山茶园成为农旅融合发展的示范",
+    "source_publisher": "丽水网",
+    "evidence_quote": "大木山茶园将自行车骑行运动与茶园观光休闲融合,实现了种植效益和景观效益的叠加,成为农旅融合发展的示范",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "《新华每日电讯》曾在头版报道并点赞大木山茶园。",
+    "source_url": "https://www.lsnews.com.cn/news/336158.html",
+    "source_title": "《新华每日电讯》：松阳大木山茶园成为农旅融合发展的示范",
+    "source_publisher": "丽水网",
+    "evidence_quote": "4月26日，《新华每日电讯》在头版位置报道了《浙江“千万工程”助推乡村旅游产业》，点赞丽水松阳大木山茶园",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "2026年7月，松阳县提出把核心茶园景区、有机茶谷、周边村落作为整体，打造茶旅度假目的地。",
+    "source_url": "https://www.songyang.gov.cn/col/col1229361215/art/2026/art_7285f0b9c3154c6397b276c7f864256d.html",
+    "source_title": "“请你来协商·打造大木山茶园景区为核心的茶旅度假目的地”专题协商会召开",
+    "source_publisher": "松阳县人民政府",
+    "evidence_quote": "把核心茶园景区、有机茶谷、周边村落作为整体来谋划",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "骑行茶园与茶旅融合的示范，松阳茶产业窗口。",
+  "keywords_en": [
+   "Damushan tea garden",
+   "cycling",
+   "Songyang"
+  ],
+  "imagery": [
+   "茶园骑行道",
+   "采茶竹篓",
+   "茶山云海"
+  ],
+  "best_season": "3-5月采茶季"
+ },
+ {
+  "id": "ls-sce-996c8d",
+  "name": "云中大漈景区",
+  "facts": [
+   "云中大漈距景宁县城40余公里，位于海拔1600米的高山盆地。",
+   "景区内百米高崖飞瀑形似雪花，故名“雪大漈”，声如雷鸣。",
+   "时思寺建于宋绍兴十年，寺旁千年柳杉胸径4.47米，为全国之最。",
+   "大漈景区位于大漈乡西岸村，离县城50公里；景区内千米以上山峰50余座，最高山头海拔1689.1米。",
+   "胡桥是浙西南山区特有的抬桥式木结构古桥，长17.4米、宽17.2米、跨径10米，始建于明朝。",
+   "2006年2月，云中大漈获评浙江省省级风景名胜区。"
+  ],
+  "fact_records": [
+   {
+    "text": "云中大漈距景宁县城40余公里，位于海拔1600米的高山盆地。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440612_57329181.html",
+    "source_title": "国家AAAA级旅游景区——景宁云中大漈",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "大漈风景名胜区，距景宁县城40余公里，位于海拔1600米的高山盆地。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区内百米高崖飞瀑形似雪花，故名“雪大漈”，声如雷鸣。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440612_57329181.html",
+    "source_title": "国家AAAA级旅游景区——景宁云中大漈",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "景区内高达百米的高崖飞瀑形似雪花，故名雪大漈，气势雄伟，声如雷鸣。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "时思寺建于宋绍兴十年，寺旁千年柳杉胸径4.47米，为全国之最。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440612_57329181.html",
+    "source_title": "国家AAAA级旅游景区——景宁云中大漈",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "有建于宋绍兴十年的时思寺等古建筑群，寺旁有千年柳杉，胸径4.47米，为全国之最。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "大漈景区位于大漈乡西岸村，离县城50公里；景区内千米以上山峰50余座，最高山头海拔1689.1米。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440612_57329181.html",
+    "source_title": "国家AAAA级旅游景区——景宁云中大漈",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "大漈景区位于景宁畲族自治县山区腹地的大漈乡西岸村，离县城五十公里，海拔一千多米，是典型的中山盆地。景区四周高山屏障，千米以上的山峰五十余座，最高山头海拔1689.1米。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "胡桥是浙西南山区特有的抬桥式木结构古桥，长17.4米、宽17.2米、跨径10米，始建于明朝。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440612_57329181.html",
+    "source_title": "国家AAAA级旅游景区——景宁云中大漈",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "它是浙西南山区特有的抬桥式木结构的古桥，长17.4米、宽17.2米、跨径10米，始建明朝",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "2006年2月，云中大漈获评浙江省省级风景名胜区。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440612_57329181.html",
+    "source_title": "国家AAAA级旅游景区——景宁云中大漈",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "“云中大漈”是2006年2月刚评上的浙江省省级风景名胜区",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "高山盆地中的瀑布、时思寺与千年柳杉古村。",
+  "keywords_en": [
+   "Yunzhong Daji",
+   "Shisi Temple",
+   "waterfall"
+  ],
+  "imagery": [
+   "雪花漈飞瀑",
+   "时思寺古刹",
+   "千年柳杉"
+  ],
+  "best_season": "夏季避暑、冬季观雪"
+ },
+ {
+  "id": "ls-sce-2669db",
+  "name": "浙江龙泉中国青瓷小镇.披云青瓷文化园景区",
+  "facts": [
+   "中国青瓷小镇·披云青瓷文化园为国家4A级旅游景区，评定时间为2014年4月29日。",
+   "青瓷小镇位于龙泉市上垟镇，保留斑驳厂房、高耸烟囱与废弃龙窑等工业遗产。",
+   "1957年，依周恩来总理指示，国营龙泉瓷厂总厂及青瓷研究所在此成立。",
+   "青瓷小镇凭借“中国青瓷小镇”项目跻身浙江省首批特色小镇。",
+   "2025年，中国青瓷小镇·披云青瓷文化园入选第一批省级非遗主题旅游景区。"
+  ],
+  "fact_records": [
+   {
+    "text": "中国青瓷小镇·披云青瓷文化园为国家4A级旅游景区，评定时间为2014年4月29日。",
+    "source_url": "https://www.longquan.gov.cn/art/2024/2/5/art_1229793182_59150459.html",
+    "source_title": "【景区名录】龙泉市A级旅游景区基本情况",
+    "source_publisher": "龙泉市文化和广电旅游体育局",
+    "evidence_quote": "中国青瓷小镇·披云青瓷文化园旅游、餐饮、住宿、体验、购物8：30——17：0015957821409AAAA2014年第1号公告2014.4.29",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "青瓷小镇位于龙泉市上垟镇，保留斑驳厂房、高耸烟囱与废弃龙窑等工业遗产。",
+    "source_url": "https://www.lsnews.com.cn/news/68af9dc6c617b27785840df7.html",
+    "source_title": "深读丽水｜“青瓷小镇”复苏进行时",
+    "source_publisher": "丽水网",
+    "evidence_quote": "如今，斑驳的厂房、高耸的烟囱与废弃的龙窑，成为上垟独有的工业遗产。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "1957年，依周恩来总理指示，国营龙泉瓷厂总厂及青瓷研究所在此成立。",
+    "source_url": "https://www.lsnews.com.cn/news/68af9dc6c617b27785840df7.html",
+    "source_title": "深读丽水｜“青瓷小镇”复苏进行时",
+    "source_publisher": "丽水网",
+    "evidence_quote": "1957年，依周恩来总理指示，国营龙泉瓷厂总厂及青瓷研究所在此成立。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "青瓷小镇凭借“中国青瓷小镇”项目跻身浙江省首批特色小镇。",
+    "source_url": "https://www.lsnews.com.cn/news/68af9dc6c617b27785840df7.html",
+    "source_title": "深读丽水｜“青瓷小镇”复苏进行时",
+    "source_publisher": "丽水网",
+    "evidence_quote": "又凭借“中国青瓷小镇”项目跻身浙江省首批特色小镇",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "2025年，中国青瓷小镇·披云青瓷文化园入选第一批省级非遗主题旅游景区。",
+    "source_url": "http://www.lishui.gov.cn/art/2025/2/22/art_1229218389_57368508.html",
+    "source_title": "我市5景区成首批省级非遗主题旅游景区“老景区”有了新玩法",
+    "source_publisher": "丽水日报",
+    "evidence_quote": "我市云和梯田景区、中国青瓷小镇·披云青瓷文化园、缙云河阳古民居景区、龙泉宝溪景区、鱼跃1919文化产业园榜上有名",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "上垟国营瓷厂旧址上的青瓷主题特色小镇。",
+  "keywords_en": [
+   "China Celadon Town",
+   "Piyun celadon",
+   "Longquan"
+  ],
+  "imagery": [
+   "老瓷厂烟囱",
+   "龙窑火膛",
+   "青瓷拉坯"
+  ],
+  "best_season": "四季皆宜"
+ },
+ {
+  "id": "ls-sce-246301",
+  "name": "箬寮原始林景区",
+  "facts": [
+   "箬寮原始林区（自然保护区）距松阳县城50公里，景区面积近万亩。",
+   "主峰海拔1500米，西北有擎天巨石拔地而起，陡峭崖壁上苍松横空而出。",
+   "猴头杜鹃分布广阔，每年五月繁花似锦，堪称“天下奇观”。",
+   "景区有胸径0.5米以上、树龄超过300年的光叶水青冈百株，最大一棵径粗1.46米，被称为“华东地区水青冈树王”。",
+   "溪流瀑布达30余处，其中大基背瀑布落差70余米，分三级泻下。",
+   "景区门票50元/人，5米宽油路直通景区，每天有固定班车。"
+  ],
+  "fact_records": [
+   {
+    "text": "箬寮原始林区（自然保护区）距松阳县城50公里，景区面积近万亩。",
+    "source_url": "http://www.lishui.gov.cn/art/2021/11/30/art_1229440615_57329217.html",
+    "source_title": "箬寮原始森林景区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "箬寮原始林区（自然保护区）距松阳县城50公里，景区面积近万亩",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "主峰海拔1500米，西北有擎天巨石拔地而起，陡峭崖壁上苍松横空而出。",
+    "source_url": "http://www.lishui.gov.cn/art/2021/11/30/art_1229440615_57329217.html",
+    "source_title": "箬寮原始森林景区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "海拔1500米的主峰西北一硕大无比的擎天巨石拔地而起，陡峭的崖壁上虬龙般的苍松横空而出",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "猴头杜鹃分布广阔，每年五月繁花似锦，堪称“天下奇观”。",
+    "source_url": "http://www.lishui.gov.cn/art/2021/11/30/art_1229440615_57329217.html",
+    "source_title": "箬寮原始森林景区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "猴头杜鹃分布广阔，每年五月繁华似锦，堪称“天下奇观”",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区有胸径0.5米以上、树龄超过300年的光叶水青冈百株，最大一棵径粗1.46米，被称为“华东地区水青冈树王”。",
+    "source_url": "http://www.lishui.gov.cn/art/2021/11/30/art_1229440615_57329217.html",
+    "source_title": "箬寮原始森林景区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "光胸径0.5米以上树龄超过300年的光叶水青冈树就达百株之多，被称为“华东地区水青冈树王”的大树径粗1.46米。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "溪流瀑布达30余处，其中大基背瀑布落差70余米，分三级泻下。",
+    "source_url": "http://www.lishui.gov.cn/art/2021/11/30/art_1229440615_57329217.html",
+    "source_title": "箬寮原始森林景区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "溪流瀑布错落其间，达30余处，其中大基背瀑布落差70余米，分三级泻下，颇为壮观。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区门票50元/人，5米宽油路直通景区，每天有固定班车。",
+    "source_url": "http://www.lishui.gov.cn/art/2021/11/30/art_1229440615_57329217.html",
+    "source_title": "箬寮原始森林景区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "景区交通便捷，5米宽油路直通景区,每天都有固定的班车直达景区，景区门票50元/人。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "万亩原始林与五月猴头杜鹃花海，浙南生态秘境。",
+  "keywords_en": [
+   "Ruoliao primeval forest",
+   "rhododendron",
+   "Songyang"
+  ],
+  "imagery": [
+   "五月猴头杜鹃",
+   "擎天巨石",
+   "大基背三级瀑布"
+  ],
+  "best_season": "5月杜鹃花期"
+ },
+ {
+  "id": "ls-sce-658768",
+  "name": "南尖岩景区",
+  "facts": [
+   "南尖岩景区位于遂昌县西南部，距县城约50公里，总面积6平方公里，是国家4A级景区。",
+   "景区是联合国教科文组织与中国民俗摄影协会共同授予的“国际民俗摄影创作基地”。",
+   "景区海拔1100—1626米，最高气温不超过35℃，全年平均雾日约200天。",
+   "主要景观有天柱峰、神坛峰、千丈岩、小石林、神龟探海等奇峰异石，以及霞归瑶池、九级瀑布、龙门飞瀑等水体景观。",
+   "景区有近2000亩高山梯田；粟裕曾率红军在此开展游击战争。"
+  ],
+  "fact_records": [
+   {
+    "text": "南尖岩景区位于遂昌县西南部，距县城约50公里，总面积6平方公里，是国家4A级景区。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440613_57329190.html",
+    "source_title": "国家AAAA级旅游景区——南尖岩",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "南尖岩景区位于浙江省遂昌县西南部，距县城约50公里，景区总面积6平方公里，是由遂昌县旅游发展有限公司投资建设的国家AAAA级景区",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区是联合国教科文组织与中国民俗摄影协会共同授予的“国际民俗摄影创作基地”。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440613_57329190.html",
+    "source_title": "国家AAAA级旅游景区——南尖岩",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "是联合国教科文组织与中国民俗摄影协会共同授予的“国际民俗摄影创作基地”",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区海拔1100—1626米，最高气温不超过35℃，全年平均雾日约200天。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440613_57329190.html",
+    "source_title": "国家AAAA级旅游景区——南尖岩",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "景区海拔1100—1626米，最高气温不超过35℃，空气清新，富含负离子，全年平均有雾日约200天",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "主要景观有天柱峰、神坛峰、千丈岩、小石林、神龟探海等奇峰异石，以及霞归瑶池、九级瀑布、龙门飞瀑等水体景观。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440613_57329190.html",
+    "source_title": "国家AAAA级旅游景区——南尖岩",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "主要景观有：天柱峰、神坛峰、千丈岩、小石林、神龟探海等多处奇峰异石构成的地貌景观；霞归瑶池、九级瀑布、龙门飞瀑等构成的水体景观",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区有近2000亩高山梯田；粟裕曾率红军在此开展游击战争。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440613_57329190.html",
+    "source_title": "国家AAAA级旅游景区——南尖岩",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "造就了近2000亩高山梯田景观",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "云海雾日与高山梯田交织的国际民俗摄影基地。",
+  "keywords_en": [
+   "Nanjianyan",
+   "sea of clouds",
+   "photography"
+  ],
+  "imagery": [
+   "云海翻涌",
+   "九级瀑布",
+   "高山梯田"
+  ],
+  "best_season": "4-6月、9-11月"
+ },
+ {
+  "id": "ls-sce-5ef0b7",
+  "name": "东西岩景区",
+  "facts": [
+   "东西岩风景区位于丽水市区西北19公里的老竹畲族镇，地处瓯江支流虎迹溪畔，因东西两巨石对峙得名，规划总面积9.04平方公里。",
+   "景区以丹霞地貌、畲族文化、革命遗址、山水风光闻名，被誉为浙江十大名山之一。",
+   "景区有清风峡、剑劈石、将军岩、七女峰、穿身洞、石梁等100多个景点。",
+   "景区地处畲族聚集地，也是1927年建立的红色革命老区。",
+   "景区周边有千亩“处州白莲”精品园，是赏莲观光的好去处。"
+  ],
+  "fact_records": [
+   {
+    "text": "东西岩风景区位于丽水市区西北19公里的老竹畲族镇，地处瓯江支流虎迹溪畔，因东西两巨石对峙得名，规划总面积9.04平方公里。",
+    "source_url": "https://www.lishui.gov.cn/art/2023/5/22/art_1229440608_57346567.html",
+    "source_title": "国家AAAA级旅游景区——东西岩",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "国家AAAA级旅游景区—东西岩风景区，坐落在浙江省丽水市区西北19公里老竹畲族镇境内，地处瓯江支流虎迹溪畔，因东、西两巨石对峙而得名。风景区规划总面积为9.04平方公里。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区以丹霞地貌、畲族文化、革命遗址、山水风光闻名，被誉为浙江十大名山之一。",
+    "source_url": "https://www.lishui.gov.cn/art/2023/5/22/art_1229440608_57346567.html",
+    "source_title": "国家AAAA级旅游景区——东西岩",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "以丹霞地貌、畲族文化、革命遗址、山水风光闻名于世。东西岩自古被誉为浙江十大名山之一",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区有清风峡、剑劈石、将军岩、七女峰、穿身洞、石梁等100多个景点。",
+    "source_url": "https://www.lishui.gov.cn/art/2023/5/22/art_1229440608_57346567.html",
+    "source_title": "国家AAAA级旅游景区——东西岩",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "有清风峡、剑劈石、将军岩、七女峰、穿身洞、石梁等100多个景点",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区地处畲族聚集地，也是1927年建立的红色革命老区。",
+    "source_url": "https://www.lishui.gov.cn/art/2023/5/22/art_1229440608_57346567.html",
+    "source_title": "国家AAAA级旅游景区——东西岩",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "景区处于全国最为集中的少数民族—畲族聚集地，且又是早在1927年建立的红色革命老区",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区周边有千亩“处州白莲”精品园，是赏莲观光的好去处。",
+    "source_url": "https://www.lishui.gov.cn/art/2023/5/22/art_1229440608_57346567.html",
+    "source_title": "国家AAAA级旅游景区——东西岩",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "近年来围绕景区建设的千亩“处州白莲”精品园又是游客赏莲观光的好去处",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "丹霞巨石、畲族风情与红色老区汇于一谷。",
+  "keywords_en": [
+   "Dongxiyan",
+   "Danxia landform",
+   "She culture"
+  ],
+  "imagery": [
+   "剑劈石丹霞",
+   "西明湖倒影",
+   "畲族婚嫁"
+  ],
+  "best_season": "春秋两季"
+ },
+ {
+  "id": "ls-sce-c30bf1",
+  "name": "畲乡之窗景区",
+  "facts": [
+   "景宁中国大均畲乡之窗主体景区位于景宁县城郊大均村，是浙江省畲族风情采风基地、国际民俗摄影采风创作基地。",
+   "景区获2006年浙江省“魅力新农村”评比环境优美奖。",
+   "一期开发畲族婚嫁、迎宾大典、浮伞仙漂、千年山哈、畲族陈列馆等项目。",
+   "景区以畲族风情为载体，融自然山水、人文古迹于一体。",
+   "景区以休闲度假、水上活动、游览观光为主要内容，是城郊生态旅游风景区。"
+  ],
+  "fact_records": [
+   {
+    "text": "景宁中国大均畲乡之窗主体景区位于景宁县城郊大均村，是浙江省畲族风情采风基地、国际民俗摄影采风创作基地。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440612_57329183.html",
+    "source_title": "国家AAAA级旅游景区——景宁中国大均畲乡之窗",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "景宁中国大均畲乡之窗主体景区位于景宁县城郊大均村，为浙江省畲族风情采风基地、国际民俗摄影采风创作基地",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区获2006年浙江省“魅力新农村”评比环境优美奖。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440612_57329183.html",
+    "source_title": "国家AAAA级旅游景区——景宁中国大均畲乡之窗",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "获2006年浙江省“魅力新农村”评比环境优美奖",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "一期开发畲族婚嫁、迎宾大典、浮伞仙漂、千年山哈、畲族陈列馆等项目。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440612_57329183.html",
+    "source_title": "国家AAAA级旅游景区——景宁中国大均畲乡之窗",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "一期开发出畲族婚嫁、迎宾大典、浮伞仙漂、千年山哈、畲族陈列馆等项目",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区以畲族风情为载体，融自然山水、人文古迹于一体。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440612_57329183.html",
+    "source_title": "国家AAAA级旅游景区——景宁中国大均畲乡之窗",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "该景区以畲族风情为载体，融自然山水、人文古迹于一体",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区以休闲度假、水上活动、游览观光为主要内容，是城郊生态旅游风景区。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440612_57329183.html",
+    "source_title": "国家AAAA级旅游景区——景宁中国大均畲乡之窗",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "建成以休闲度假、水上活动、游览观光为主要内容的城郊生态旅游风景区",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "大均畲族婚嫁、对歌与山水实景的民俗窗口。",
+  "keywords_en": [
+   "She Township Window",
+   "Dajun village",
+   "She wedding"
+  ],
+  "imagery": [
+   "畲族婚嫁迎亲",
+   "浮伞仙漂",
+   "大均古村篝火"
+  ],
+  "best_season": "农历三月三前后"
+ },
+ {
+  "id": "ls-sce-099913",
+  "name": "河阳古民居景区",
+  "facts": [
+   "河阳村是浙江省省级历史文化保护区，位于缙云县仙都国家级风景名胜区内。",
+   "公元933年，吴越国掌书记朱清源兄弟为避五季之乱定居缙云，因原籍河南信阳，故取名“河阳”。",
+   "宋元两代河阳出过八位进士，形成“义阳诗派”。",
+   "现存一溪两坑水系、一街五巷村庄布局为元代设计。",
+   "村中有十多座古祠堂、百栋旧第共1500余间，大多为明清建筑，是宗族庄园式古民居建筑群。",
+   "村中还有宋代福昌寺、元代八士门及明太祖朱元璋御赐石“稀罕”。"
+  ],
+  "fact_records": [
+   {
+    "text": "河阳村是浙江省省级历史文化保护区，位于缙云县仙都国家级风景名胜区内。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440610_57329164.html",
+    "source_title": "河阳民居",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "河阳村是浙江省省级历史文化保护区，位于缙云县仙都国家级风景名胜区内。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "公元933年，吴越国掌书记朱清源兄弟为避五季之乱定居缙云，因原籍河南信阳，故取名“河阳”。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440610_57329164.html",
+    "source_title": "河阳民居",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "公元933年，原吴越国掌书记朱清源兄弟俩为避五季之乱，而定居缙云，因其原籍河南信阳，故取名“河阳”。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "宋元两代河阳出过八位进士，形成“义阳诗派”。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440610_57329164.html",
+    "source_title": "河阳民居",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "宋元两代曾出八位进士，形成“义阳诗派”。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "现存一溪两坑水系、一街五巷村庄布局为元代设计。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440610_57329164.html",
+    "source_title": "河阳民居",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "现存的一溪两坑之水系、一街五巷的村庄布局乃元代设计。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "村中有十多座古祠堂、百栋旧第共1500余间，大多为明清建筑，是宗族庄园式古民居建筑群。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440610_57329164.html",
+    "source_title": "河阳民居",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "十多座古祠堂、百栋旧第计1500余间，大多为明清两代所建，是宗族庄园式古民居建筑群。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "村中还有宋代福昌寺、元代八士门及明太祖朱元璋御赐石“稀罕”。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440610_57329164.html",
+    "source_title": "河阳民居",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "村中三教合一的宋代古刹“福昌寺”，元代的“八士门”及“八士门”前明太祖朱元璋御赐的石“稀罕”",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "元代布局、明清民居与朱氏耕读文化的千年古村。",
+  "keywords_en": [
+   "Heyang ancient village",
+   "Jinyun",
+   "Ming-Qing architecture"
+  ],
+  "imagery": [
+   "八士门老街",
+   "马头墙民居",
+   "河阳窗花剪纸"
+  ],
+  "best_season": "春秋两季"
+ },
+ {
+  "id": "ls-sce-15de02",
+  "name": "云和湖仙宫景区",
+  "facts": [
+   "云和湖仙宫景区是国家4A级景区，两岸植被茂盛，水质常年Ⅱ类以上。",
+   "景区有仙宫渔乐游线：船游仙宫湖观两岸生态风光、大小牛湾、樱花岛，环小牛湾野生鱼垂钓，体验仙宫飞渡和大穿越户外运动。",
+   "十里云河游线可乘古老舴艋舟，走进船帮古镇，上慧云寺了解佛教文化。",
+   "景区是以水电科普游览、休闲垂钓、户外运动、度假养生为主的综合性景区。",
+   "景区夏令开放时间8:30—17:00，冬令8:30—16:30，16:00停止入场。"
+  ],
+  "fact_records": [
+   {
+    "text": "云和湖仙宫景区是国家4A级景区，两岸植被茂盛，水质常年Ⅱ类以上。",
+    "source_url": "https://www.yunhe.gov.cn/col/col1229878948/art/2026/art_8c4f59276a6748ea8de7cf23b62ab023.html",
+    "source_title": "云和仙宫湖景区（AAAA级景区）",
+    "source_publisher": "云和县人民政府",
+    "evidence_quote": "云和湖仙宫景区是国家4A级景区，这里两岸植被茂盛，水质常年Ⅱ类以上，生态环境良好",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区有仙宫渔乐游线：船游仙宫湖观两岸生态风光、大小牛湾、樱花岛，环小牛湾野生鱼垂钓，体验仙宫飞渡和大穿越户外运动。",
+    "source_url": "https://www.yunhe.gov.cn/col/col1229878948/art/2026/art_8c4f59276a6748ea8de7cf23b62ab023.html",
+    "source_title": "云和仙宫湖景区（AAAA级景区）",
+    "source_publisher": "云和县人民政府",
+    "evidence_quote": "景区有仙宫渔乐游线：船游仙宫湖观两岸生态风光、大小牛湾、樱花岛，环小牛湾野生鱼垂钓，体验仙宫飞渡的惊险刺激，探险大穿越户外运动",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "十里云河游线可乘古老舴艋舟，走进船帮古镇，上慧云寺了解佛教文化。",
+    "source_url": "https://www.yunhe.gov.cn/col/col1229878948/art/2026/art_8c4f59276a6748ea8de7cf23b62ab023.html",
+    "source_title": "云和仙宫湖景区（AAAA级景区）",
+    "source_publisher": "云和县人民政府",
+    "evidence_quote": "十里云河游线：乘古老舴艋舟述说昔日“黄金水道”的辉煌和传说，走进船帮古镇想象曾经的繁华，上慧云寺了解佛教文化",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区是以水电科普游览、休闲垂钓、户外运动、度假养生为主的综合性景区。",
+    "source_url": "https://www.yunhe.gov.cn/col/col1229878948/art/2026/art_8c4f59276a6748ea8de7cf23b62ab023.html",
+    "source_title": "云和仙宫湖景区（AAAA级景区）",
+    "source_publisher": "云和县人民政府",
+    "evidence_quote": "仙宫景区是一个以水电科普游览、休闲垂钓、户外运动、度假养生为主的综合性景区。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区夏令开放时间8:30—17:00，冬令8:30—16:30，16:00停止入场。",
+    "source_url": "https://www.yunhe.gov.cn/col/col1229878948/art/2026/art_8c4f59276a6748ea8de7cf23b62ab023.html",
+    "source_title": "云和仙宫湖景区（AAAA级景区）",
+    "source_publisher": "云和县人民政府",
+    "evidence_quote": "夏令：周一至周日全天08：30-17：00，16：00停止入场冬令：周一至周日全天08：30-16：30，16：00停止入场",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "仙宫湖渔乐与十里云河船帮文化的湖山景区。",
+  "keywords_en": [
+   "Xiangong Lake",
+   "Yunhe Lake",
+   "boat culture"
+  ],
+  "imagery": [
+   "仙宫湖帆影",
+   "舴艋舟",
+   "樱花岛"
+  ],
+  "best_season": "春夏秋"
+ },
+ {
+  "id": "ls-sce-fa8ebf",
+  "name": "黄龙景区",
+  "facts": [
+   "黄龙景区位于缙云县城北乡，是丽水绿谷北大门，330国道沿景区经过，距金丽温高速缙云出口2公里、县城7公里、仙都主景区12公里。",
+   "黄龙景区是仙都四大景区之一，由黄龙山游览区、休闲观光农业园区和户外拓展教育基地等区块组成，规划总面积7.2平方公里。",
+   "黄龙山三面低丘环绕，海拔240米，是集探奇、朝佛、观光、运动于一体的风景旅游区。",
+   "“八窗洞”由多块椭圆岩石堆砌而成，高约5米、占地约150平方米，岩隙组成八个不同方位和形状的窗口。",
+   "黄龙山东南脉的白面尖海拔264米，高过黄龙山主峰。"
+  ],
+  "fact_records": [
+   {
+    "text": "黄龙景区位于缙云县城北乡，是丽水绿谷北大门，330国道沿景区经过，距金丽温高速缙云出口2公里、县城7公里、仙都主景区12公里。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440610_57329154.html",
+    "source_title": "国家AAAA级旅游景区——缙云黄龙景区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "黄龙景区位于缙云县城北乡境内，是丽水绿谷的北大门，交通便捷，330国道沿景区经过，距金丽温高速公路缙云出口仅2公里，距县城约7公里，距仙都主景区约12公里。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "黄龙景区是仙都四大景区之一，由黄龙山游览区、休闲观光农业园区和户外拓展教育基地等区块组成，规划总面积7.2平方公里。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440610_57329154.html",
+    "source_title": "国家AAAA级旅游景区——缙云黄龙景区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "黄龙景区是仙都四大景区之一，由黄龙山游览区、休闲观光农业园区和户外拓展教育基地等区块组成，规划总面积7.2平方公里。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "黄龙山三面低丘环绕，海拔240米，是集探奇、朝佛、观光、运动于一体的风景旅游区。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440610_57329154.html",
+    "source_title": "国家AAAA级旅游景区——缙云黄龙景区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "黄龙山是一座东、南、北三面有低丘环绕，惟有西北留一缺口的环形状山，海拔240米，是一个集探奇问胜、朝佛进香、休闲观光、运动娱乐为一体的时尚风景旅游区。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "“八窗洞”由多块椭圆岩石堆砌而成，高约5米、占地约150平方米，岩隙组成八个不同方位和形状的窗口。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440610_57329154.html",
+    "source_title": "国家AAAA级旅游景区——缙云黄龙景区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "由多块椭圆形岩石堆砌而成，岩石整体呈馒头状，高约5米，占地约150平方米。岩石与岩石之间的空隙，组成了八个不同方位、不同形状的“窗口”",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "黄龙山东南脉的白面尖海拔264米，高过黄龙山主峰。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440610_57329154.html",
+    "source_title": "国家AAAA级旅游景区——缙云黄龙景区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "俗称白面尖，黄龙山东南脉延伸的一垅，孤峰翘立如龙首，直入云霄，神奇无比；海拔264米，高过黄龙山主峰",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "仙都四大景区之一，黄龙佛教文化与八窗洞奇石。",
+  "keywords_en": [
+   "Huanglong scenic area",
+   "Jinyun",
+   "Buddhist culture"
+  ],
+  "imagery": [
+   "八窗洞石窗",
+   "黄龙寺古木",
+   "石龙鳞岩壁"
+  ],
+  "best_season": "春秋两季"
+ },
+ {
+  "id": "ls-sce-f69144",
+  "name": "百山祖景区",
+  "facts": [
+   "百山祖是瓯江、闽江、福安江发源地，素称“三江之源”。",
+   "景区内保存自然原生状态的森林生态系统，著名的是“百山祖冷杉”。",
+   "山上能观赏云海日出，冬季能看到冰瀑。",
+   "百山祖位于庆元县百山祖镇；庆元汽车站每天8:00、13:00两班车前往，车程1小时。"
+  ],
+  "fact_records": [
+   {
+    "text": "百山祖是瓯江、闽江、福安江发源地，素称“三江之源”。",
+    "source_url": "https://www.zj.gov.cn/dctslm/fjms/art/2021/art_61988bd7fff44409adf0e4168e5b0a9c.html",
+    "source_title": "丽水市庆元百山祖景区",
+    "source_publisher": "浙江省人民政府",
+    "evidence_quote": "百山祖是瓯江、闽江、福安江发源地，素称\"三江之源\"",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区内保存自然原生状态的森林生态系统，著名的是“百山祖冷杉”。",
+    "source_url": "https://www.zj.gov.cn/dctslm/fjms/art/2021/art_61988bd7fff44409adf0e4168e5b0a9c.html",
+    "source_title": "丽水市庆元百山祖景区",
+    "source_publisher": "浙江省人民政府",
+    "evidence_quote": "区内保存有自然原生状态的森林生态系统，著名的是“百山祖冷杉”",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "山上能观赏云海日出，冬季能看到冰瀑。",
+    "source_url": "https://www.zj.gov.cn/dctslm/fjms/art/2021/art_61988bd7fff44409adf0e4168e5b0a9c.html",
+    "source_title": "丽水市庆元百山祖景区",
+    "source_publisher": "浙江省人民政府",
+    "evidence_quote": "山上能观赏云海日出，冬季能看到冰瀑。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "百山祖位于庆元县百山祖镇；庆元汽车站每天8:00、13:00两班车前往，车程1小时。",
+    "source_url": "https://www.zj.gov.cn/dctslm/fjms/art/2021/art_61988bd7fff44409adf0e4168e5b0a9c.html",
+    "source_title": "丽水市庆元百山祖景区",
+    "source_publisher": "浙江省人民政府",
+    "evidence_quote": "地址信息：浙江省丽水市庆元县百山祖镇百山祖交通攻略：庆元汽车站每天到百山祖有两班汽车（8:00、13:00）车程1小时。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "三江之源与百山祖冷杉所在的浙南生态屏障。",
+  "keywords_en": [
+   "Baishanzu",
+   "fir",
+   "national park"
+  ],
+  "imagery": [
+   "百山祖冷杉",
+   "云海日出",
+   "冬季冰瀑"
+  ],
+  "best_season": "夏季避暑、冬季冰瀑"
+ },
+ {
+  "id": "ls-sce-6a037d",
+  "name": "巾子峰景区",
+  "facts": [
+   "巾子峰森林公园距庆元县城17公里，总面积5751.8公顷。",
+   "公园拥有可观两省三县、海拔1561米的巾子峰，以及丽水十大峡谷之一的“千岗峡”、“濛洲八景”之一的“巾子祥云”。",
+   "公园内有省内罕见的万亩天然次生阔叶林带，森林覆盖率高达98%。",
+   "公园有木本植物69科156属264种，其中国家一级珍稀濒危植物有钟萼木、南方红豆杉等。",
+   "公园内国家一级保护动物有白颈长尾雉、黄腹角雉、云豹、黑麂等。"
+  ],
+  "fact_records": [
+   {
+    "text": "巾子峰森林公园距庆元县城17公里，总面积5751.8公顷。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440614_57329210.html",
+    "source_title": "巾子峰森林公园",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "巾子峰森林公园距庆元县城17公里，总面积5751.8公顷。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "公园拥有可观两省三县、海拔1561米的巾子峰，以及丽水十大峡谷之一的“千岗峡”、“濛洲八景”之一的“巾子祥云”。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440614_57329210.html",
+    "source_title": "巾子峰森林公园",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "拥有可观两省三县的海拔1561米的巾子峰、有丽水十大峡谷之一的“千岗峡”、有“濛洲八景”之一的“巾子祥云”",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "公园内有省内罕见的万亩天然次生阔叶林带，森林覆盖率高达98%。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440614_57329210.html",
+    "source_title": "巾子峰森林公园",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "还有省内罕见的万亩天然次生阔叶林带，旅游资源丰富，自然生态条件优越，是浙江省少有的未被开发的旅游处女地。公园内森林覆盖率高达98%。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "公园有木本植物69科156属264种，其中国家一级珍稀濒危植物有钟萼木、南方红豆杉等。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440614_57329210.html",
+    "source_title": "巾子峰森林公园",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "有木本植物计69科156属264种，其中属于国家一级珍稀濒危植物有钟萼木、南方红豆杉等。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "公园内国家一级保护动物有白颈长尾雉、黄腹角雉、云豹、黑麂等。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440614_57329210.html",
+    "source_title": "巾子峰森林公园",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "其中国家一级保护动物有白颈长尾雉，黄腹角雉、云豹、黑麂等。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "庆元城郊原始阔叶林、千岗峡与巾子祥云。",
+  "keywords_en": [
+   "Jinzifeng",
+   "Qingyuan",
+   "forest park"
+  ],
+  "imagery": [
+   "巾子祥云",
+   "千岗峡溪谷",
+   "万亩阔叶林"
+  ],
+  "best_season": "夏季避暑、冬季雪景"
+ },
+ {
+  "id": "ls-sce-50bf1a",
+  "name": "遂昌金矿国家矿山公园景区",
+  "facts": [
+   "遂昌金矿国家矿山公园位于遂昌县东北部，距县城16公里、距杭州260公里、距温州170公里、距龙丽高速遂昌东出口10公里。",
+   "矿山公园总面积33.6平方公里，其中矿业展览区面积6.3平方公里。",
+   "矿区唐代上元年间已有采冶活动，宋代设永丰银场，明代永乐、宣德年间成为全国最大的矿银产地。",
+   "1976年成立浙江省遂昌金矿，从事金银矿开采、冶炼。",
+   "2005年7月，国土资源部批准建设浙江遂昌金矿国家矿山公园。",
+   "黄岩坑古矿硐规模最大、保存最完整，是国内稀有的可恢复“烧爆法”采矿、“灰吹法”冶炼场景的矿山。"
+  ],
+  "fact_records": [
+   {
+    "text": "遂昌金矿国家矿山公园位于遂昌县东北部，距县城16公里、距杭州260公里、距温州170公里、距龙丽高速遂昌东出口10公里。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440613_57329194.html",
+    "source_title": "国家AAAA级旅游景区——金矿国家矿山公园",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "遂昌金矿国家矿山公园位于浙江省丽水市遂昌县东北部，距遂昌县城16公里、距杭州260公里、距温州170公里、距龙丽高速遂昌东（金矿）出口10公里",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "矿山公园总面积33.6平方公里，其中矿业展览区面积6.3平方公里。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440613_57329194.html",
+    "source_title": "国家AAAA级旅游景区——金矿国家矿山公园",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "矿山公园总面积三十三点六平方公里。其中矿业展览区是矿山公园的核心部分，面积为六点三平方公里。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "矿区唐代上元年间已有采冶活动，宋代设永丰银场，明代永乐、宣德年间成为全国最大的矿银产地。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440613_57329194.html",
+    "source_title": "国家AAAA级旅游景区——金矿国家矿山公园",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "早在唐代上元年间，已经有采冶活动。宋代设有永丰银场。明代永乐、宣德年间，成为全国最大的矿银产地。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "1976年成立浙江省遂昌金矿，从事金银矿开采、冶炼。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440613_57329194.html",
+    "source_title": "国家AAAA级旅游景区——金矿国家矿山公园",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "一九七六年，在王震副总理的关怀下，成立了浙江省遂昌金矿，从事金银矿的开采、冶炼。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "2005年7月，国土资源部批准建设浙江遂昌金矿国家矿山公园。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440613_57329194.html",
+    "source_title": "国家AAAA级旅游景区——金矿国家矿山公园",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "二00五年七月，国土资源部批准建设浙江遂昌金矿国家矿山公园。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "黄岩坑古矿硐规模最大、保存最完整，是国内稀有的可恢复“烧爆法”采矿、“灰吹法”冶炼场景的矿山。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440613_57329194.html",
+    "source_title": "国家AAAA级旅游景区——金矿国家矿山公园",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "其中黄岩坑古矿硐规模最大，保存最完整，古代文献记载最丰富详实，是国内稀有的有条件恢复“烧爆法”采矿、“灰吹法”冶炼工艺场景的矿山",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "唐代以来金银采冶遗址上的国家矿山公园。",
+  "keywords_en": [
+   "Suichang gold mine",
+   "national mine park",
+   "Tang dynasty"
+  ],
+  "imagery": [
+   "唐代金窟",
+   "黄金博物馆",
+   "矿洞小火车"
+  ],
+  "best_season": "四季皆宜"
+ },
+ {
+  "id": "ls-sce-ae75ed",
+  "name": "千佛山景区",
+  "facts": [
+   "千佛山景区原名飞石岭景区，位于遂昌县石练镇，距县城30公里。",
+   "清光绪版《遂昌县志》载：山上岩石怪异，可见千尊佛像，故名“千佛山”。",
+   "景区一期项目2006年5月开园，2010年10月完成二期开发。",
+   "景区有高达300米的天然山体弥勒佛，佛首净高33米。",
+   "景区水域风光与原始阔叶林相映，享有“江南小九寨”之誉。",
+   "明代遂昌县令汤显祖曾以“朝日暮卷，云霞翠轩。雨丝风片，烟波画船”赞赏千佛山。"
+  ],
+  "fact_records": [
+   {
+    "text": "千佛山景区原名飞石岭景区，位于遂昌县石练镇，距县城30公里。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440613_57329193.html",
+    "source_title": "国家AAAA级旅游景区——遂昌千佛山景区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "千佛山景区，原名飞石岭景区，位于浙江省丽水市遂昌县石练镇，距县城30公里",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "清光绪版《遂昌县志》载：山上岩石怪异，可见千尊佛像，故名“千佛山”。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440613_57329193.html",
+    "source_title": "国家AAAA级旅游景区——遂昌千佛山景区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "清光绪版《遂昌县志》载：山上岩石怪异，可见千尊佛像，故名“千佛山”。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区一期项目2006年5月开园，2010年10月完成二期开发。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440613_57329193.html",
+    "source_title": "国家AAAA级旅游景区——遂昌千佛山景区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "一期项目于2006年5月开园，2010年10月完成二期项目开发。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区有高达300米的天然山体弥勒佛，佛首净高33米。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440613_57329193.html",
+    "source_title": "国家AAAA级旅游景区——遂昌千佛山景区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "景区令人震撼的是高达300米的天然山体弥勒佛，佛是一座山，山是一尊佛。佛首净高三十三米，表示弥勒身居三十三重天。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区水域风光与原始阔叶林相映，享有“江南小九寨”之誉。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440613_57329193.html",
+    "source_title": "国家AAAA级旅游景区——遂昌千佛山景区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "景区迷人的水域风光和原始阔叶林，是绿色世界的一颗璀璨明珠，享有“江南小九寨”之誉。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "明代遂昌县令汤显祖曾以“朝日暮卷，云霞翠轩。雨丝风片，烟波画船”赞赏千佛山。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440613_57329193.html",
+    "source_title": "国家AAAA级旅游景区——遂昌千佛山景区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "明代遂昌县令汤显祖曾以“朝日暮卷，云霞翠轩。雨丝风片，烟波画船”的诗句赞赏千佛山的天然美景。",
+    "fact_type": "person",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "天然山体弥勒佛与“江南小九寨”水域风光。",
+  "keywords_en": [
+   "Qianfoshan",
+   "Maitreya",
+   "Suichang"
+  ],
+  "imagery": [
+   "天然弥勒佛",
+   "镜湖双龙瀑布",
+   "峡谷清泉"
+  ],
+  "best_season": "春夏秋"
+ },
+ {
+  "id": "ls-sce-2bf8d3",
+  "name": "青田中国石雕文化旅游区",
+  "facts": [
+   "中国石雕文化旅游区横跨鹤城、山口两大镇。",
+   "景区由石雕博物馆、中国石雕城、千丝岩石文化公园三个节点构成。",
+   "青田石雕博物馆是中国唯一的石雕文化专业博物馆，是6000年石雕历史的缩影。",
+   "千丝岩石文化公园是中国首个石文化主题公园，其中的印石文化公园以自然石、图腾柱、石印等形式表现3000年印石文化，是国内唯一。",
+   "中国石雕城是中国规模最大的石雕专业市场，集青田石雕及寿山石、昌化石、巴林石等雕刻作品之大成。"
+  ],
+  "fact_records": [
+   {
+    "text": "中国石雕文化旅游区横跨鹤城、山口两大镇。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440616_57329230.html",
+    "source_title": "国家AAAA级旅游景区——青田中国石雕文化旅游区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "中国石雕文化旅游区横跨鹤城、山口两大镇",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区由石雕博物馆、中国石雕城、千丝岩石文化公园三个节点构成。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440616_57329230.html",
+    "source_title": "国家AAAA级旅游景区——青田中国石雕文化旅游区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "目前，景区由石雕博物馆、中国石雕城、千丝岩石文化公园三个节点构成",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "青田石雕博物馆是中国唯一的石雕文化专业博物馆，是6000年石雕历史的缩影。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440616_57329230.html",
+    "source_title": "国家AAAA级旅游景区——青田中国石雕文化旅游区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "一是青田石雕博物馆：是中国唯一的石雕文化专业博物馆，是6000年石雕历史的缩影",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "千丝岩石文化公园是中国首个石文化主题公园，其中的印石文化公园以自然石、图腾柱、石印等形式表现3000年印石文化，是国内唯一。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440616_57329230.html",
+    "source_title": "国家AAAA级旅游景区——青田中国石雕文化旅游区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "二是山口千丝岩石文化公园：是中国首个石文化主题公园，是景区核心的休闲场所。有中国第一个印石文化公园（以自然石、图腾柱、石印等形式表现3000年的印石文化，是国内唯一的印石文化主题公园）",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "中国石雕城是中国规模最大的石雕专业市场，集青田石雕及寿山石、昌化石、巴林石等雕刻作品之大成。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440616_57329230.html",
+    "source_title": "国家AAAA级旅游景区——青田中国石雕文化旅游区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "三是中国石雕城：是中国规模最大的石雕专业市场，集各类石雕作品之大成，在这里不仅能买到精美青田石雕作品，还可以买到寿山石、昌化石、巴林石等雕刻作品。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "石雕博物馆、中国石雕城与千丝岩石文化公园。",
+  "keywords_en": [
+   "Qingtian stone carving",
+   "stone museum",
+   "Qingtian"
+  ],
+  "imagery": [
+   "石雕博物馆藏品",
+   "千丝岩印园",
+   "中国石雕城"
+  ],
+  "best_season": "四季皆宜"
+ },
+ {
+  "id": "ls-sce-f23e73",
+  "name": "住龙景区",
+  "facts": [
+   "龙泉住龙景区为国家4A级旅游景区，评定时间为2021年12月30日。",
+   "2021年12月30日公布的全省11家国家4A级景区中，住龙景区名列其中，系丽水市唯一。",
+   "住龙镇位于龙泉市西北边陲，曾获评全国历史文化名镇、全国红色旅游经典景区、省4A级景区镇。",
+   "住龙景区完成红心桥氛围提升、红色剧场、红色雕塑群、浙西南书苑等微改造项目，打造“红色研学”“党建培训”旅游路线。"
+  ],
+  "fact_records": [
+   {
+    "text": "龙泉住龙景区为国家4A级旅游景区，评定时间为2021年12月30日。",
+    "source_url": "https://www.longquan.gov.cn/art/2024/2/5/art_1229793182_59150459.html",
+    "source_title": "【景区名录】龙泉市A级旅游景区基本情况",
+    "source_publisher": "龙泉市文化和广电旅游体育局",
+    "evidence_quote": "龙泉住龙景区休闲观光全天24小时13857050576AAAA浙旅质评〔2021〕14号2021.12.30",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "2021年12月30日公布的全省11家国家4A级景区中，住龙景区名列其中，系丽水市唯一。",
+    "source_url": "http://www.lishui.gov.cn/art/2022/1/13/art_1229268114_57331068.html",
+    "source_title": "龙泉市住龙景区获评国家4A级旅游景区",
+    "source_publisher": "龙泉市文化和广电旅游体育局",
+    "evidence_quote": "12月30日，浙江省旅游区（点）质量等级评定委员会公布全省11家旅游景区为国家4A级旅游景区，龙泉市住龙景区名列其中，系丽水市唯一。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "住龙镇位于龙泉市西北边陲，曾获评全国历史文化名镇、全国红色旅游经典景区、省4A级景区镇。",
+    "source_url": "http://www.lishui.gov.cn/art/2022/1/13/art_1229268114_57331068.html",
+    "source_title": "龙泉市住龙景区获评国家4A级旅游景区",
+    "source_publisher": "龙泉市文化和广电旅游体育局",
+    "evidence_quote": "住龙镇位于龙泉市西北边陲，有着深厚的文化底蕴和优越的自然生态，曾先后获评全国历史文化名镇、全国红色旅游经典景区、省4A级景区镇等荣誉称号。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "住龙景区完成红心桥氛围提升、红色剧场、红色雕塑群、浙西南书苑等微改造项目，打造“红色研学”“党建培训”旅游路线。",
+    "source_url": "http://www.lishui.gov.cn/art/2022/1/13/art_1229268114_57331068.html",
+    "source_title": "龙泉市住龙景区获评国家4A级旅游景区",
+    "source_publisher": "龙泉市文化和广电旅游体育局",
+    "evidence_quote": "完成红心桥氛围提升、红色剧场、红色雕塑群、浙西南书苑等“微改造、精提升”试点项目，积极打造“红色研学”“党建培训”旅游路线",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "浙西南红色小镇，红军挺进师入浙第一仗发生地。",
+  "keywords_en": [
+   "Zhulong",
+   "red tourism",
+   "Longquan"
+  ],
+  "imagery": [
+   "红军街",
+   "红色剧场",
+   "樱花谷"
+  ],
+  "best_season": "3-4月樱花季"
+ },
+ {
+  "id": "ls-sce-a631df",
+  "name": "石门洞景区",
+  "facts": [
+   "石门洞国家森林公园是浙江省首批省级风景名胜区和国家4A级旅游区。",
+   "景区由石门飞瀑、伯温古村、陈诚故居、开运灵谷、太子胜境、师姑草海组成。",
+   "石门洞位于青田县城西北30公里的瓯江南岸，隔江为330国道。",
+   "石门洞1963年定为省级重点文物保护单位，1985年批准为省级风景名胜区，1991年列为省级森林公园。",
+   "景区有南朝以来谢灵运、沈括、郭沫若等留下的摩崖碑刻117处。",
+   "师姑草海平均海拔近800米，草地长约1.2千米、宽约0.4千米，总面积近0.5平方千米。"
+  ],
+  "fact_records": [
+   {
+    "text": "石门洞国家森林公园是浙江省首批省级风景名胜区和国家4A级旅游区。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440616_57329227.html",
+    "source_title": "国家AAAA级旅游景区——石门洞",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "石门洞国家森林公园是浙江省首批省级风景名胜区和国家4A级旅游区",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区由石门飞瀑、伯温古村、陈诚故居、开运灵谷、太子胜境、师姑草海组成。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440616_57329227.html",
+    "source_title": "国家AAAA级旅游景区——石门洞",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "由石门飞瀑、伯温古村、陈诚故居、开运灵谷、太子胜境、师姑草海组成。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "石门洞位于青田县城西北30公里的瓯江南岸，隔江为330国道。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440616_57329227.html",
+    "source_title": "国家AAAA级旅游景区——石门洞",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "石门洞位于青田县城西北30公里的瓯江南岸，隔江为330国道，交通便捷。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "石门洞1963年定为省级重点文物保护单位，1985年批准为省级风景名胜区，1991年列为省级森林公园。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440616_57329227.html",
+    "source_title": "国家AAAA级旅游景区——石门洞",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "石门洞1963年定为省级重点文物保护单位，1985年批准为省级风景名胜区，1991年列为省级森林公园。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区有南朝以来谢灵运、沈括、郭沫若等留下的摩崖碑刻117处。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440616_57329227.html",
+    "source_title": "国家AAAA级旅游景区——石门洞",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "这里有南朝以来谢灵运、阮元、沈括、郭沫若等历史名人墨客留下的摩崖碑刻117处。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "师姑草海平均海拔近800米，草地长约1.2千米、宽约0.4千米，总面积近0.5平方千米。",
+    "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440616_57329227.html",
+    "source_title": "国家AAAA级旅游景区——石门洞",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "平均海拔近800米，周围起伏的山岗约850米，中间狭长的盆地内部最低处约750米，相对高度近100米，草地为西北，东南走向，长约1.2千米，宽约0.4千米，总面积近0.5平方千米。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "瓯江畔飞瀑、摩崖碑刻与刘伯温传说的洞天仙境。",
+  "keywords_en": [
+   "Shimen Cave",
+   "Liu Bowen",
+   "Qingtian"
+  ],
+  "imagery": [
+   "石门飞瀑",
+   "摩崖碑刻",
+   "师姑草海"
+  ],
+  "best_season": "夏季避暑"
+ },
+ {
+  "id": "ls-sce-860334",
+  "name": "龙泉山旅游度假景区",
+  "facts": [
+   "龙泉山旅游度假区位于龙泉市凤阳山·百山祖国家级自然保护区内，是国家4A级旅游景区。",
+   "主峰黄茅尖海拔1929米，为江浙第一高峰。",
+   "景区年平均气温12摄氏度，与云贵高原相似，形成高原湖泊、高山草甸、云海雾凇等自然奇观。",
+   "目前已开放龙泉大峡谷、凤阳湖、绝壁奇松、七星潭、黄茅尖、瓯江源六大景区。",
+   "绿野山庄位于龙泉山海拔1500米处，是按四星级标准建设的游客集散中心。",
+   "龙泉大峡谷长约10公里，杜鹃谷内有60余种百年杜鹃，花期长达数月。"
+  ],
+  "fact_records": [
+   {
+    "text": "龙泉山旅游度假区位于龙泉市凤阳山·百山祖国家级自然保护区内，是国家4A级旅游景区。",
+    "source_url": "https://www.lishui.gov.cn/art/2024/5/24/art_1229440609_57360619.html",
+    "source_title": "国家AAAA级旅游景区——龙泉山旅游度假区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "国家AAAA级旅游景区国家级自然保护区龙泉山旅游度假区，位于浙江省龙泉市凤阳山·百山祖国家级自然保护区内",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "主峰黄茅尖海拔1929米，为江浙第一高峰。",
+    "source_url": "https://www.lishui.gov.cn/art/2024/5/24/art_1229440609_57360619.html",
+    "source_title": "国家AAAA级旅游景区——龙泉山旅游度假区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "其主峰黄茅尖海拔1929米，为江浙第一高峰。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区年平均气温12摄氏度，与云贵高原相似，形成高原湖泊、高山草甸、云海雾凇等自然奇观。",
+    "source_url": "https://www.lishui.gov.cn/art/2024/5/24/art_1229440609_57360619.html",
+    "source_title": "国家AAAA级旅游景区——龙泉山旅游度假区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "年平均气温12摄氏度，与云贵高原相似，形成了高原湖泊、高山草甸、云海雾凇等众多高原特有的自然奇观。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "目前已开放龙泉大峡谷、凤阳湖、绝壁奇松、七星潭、黄茅尖、瓯江源六大景区。",
+    "source_url": "https://www.lishui.gov.cn/art/2024/5/24/art_1229440609_57360619.html",
+    "source_title": "国家AAAA级旅游景区——龙泉山旅游度假区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "目前已开放龙泉大峡谷、凤阳湖、绝壁奇松、七星潭、黄茅尖、瓯江源等六大景区。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "绿野山庄位于龙泉山海拔1500米处，是按四星级标准建设的游客集散中心。",
+    "source_url": "https://www.lishui.gov.cn/art/2024/5/24/art_1229440609_57360619.html",
+    "source_title": "国家AAAA级旅游景区——龙泉山旅游度假区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "绿野山庄景区坐落于龙泉山海拔1500米处，是集客房、会议、餐饮、娱乐、购物为一体的按四星级标准建设的游客集散中心。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "龙泉大峡谷长约10公里，杜鹃谷内有60余种百年杜鹃，花期长达数月。",
+    "source_url": "https://www.lishui.gov.cn/art/2024/5/24/art_1229440609_57360619.html",
+    "source_title": "国家AAAA级旅游景区——龙泉山旅游度假区",
+    "source_publisher": "丽水市人民政府",
+    "evidence_quote": "龙泉大峡谷景区距绿野山庄约3公里，峡谷长约10公里。两岸雄峰耸立，谷底溪流激荡，大自然的鬼斧神工形成了百丈双折龙泉大瀑布。水击乱石，咆哮轰鸣，犹如叠水飞雪，巍巍壮观。龙泉大峡谷一年四季景色各不相同。初夏时分，杜鹃谷内，漫山遍野，六十余种百年杜鹃竞相斗妍，美不胜收，花期长达数月之久。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "江浙第一高峰黄茅尖下的高原湖泊与云海雾凇。",
+  "keywords_en": [
+   "Longquan Mountain",
+   "Huangmaojian",
+   "cloud sea"
+  ],
+  "imagery": [
+   "黄茅尖云海",
+   "绝壁奇松",
+   "龙泉大峡谷"
+  ],
+  "best_season": "夏季避暑、冬季雾凇"
+ },
+ {
+  "id": "ls-qingtianshidiao",
+  "name": "青田石雕",
+  "facts": [
+   "青田石雕2006年列入第一批国家级非遗名录，类别为传统美术，项目编号Ⅶ-33。",
+   "青田石雕是以青田石为材料的传统石雕艺术，因取材于青田县所产优质叶腊石而得名。",
+   "青田石雕工艺发端于六朝，讲究因材施艺、因色取巧，有相石、开坯、雕琢、封蜡、润色等工序，尤以镂雕见长。",
+   "青田石雕曾在1899年巴黎赛会、1905年比利时赛会、1915年美国太平洋万国博览会上展出并获奖。",
+   "青田县因此被文化部、中国轻工业联合会命名为“中国民间艺术之乡”和“中国石雕之乡”。",
+   "优质叶腊石历经千余年开采已近枯竭，青田石雕手工作坊规模缩小，传统技艺面临失传危险。"
+  ],
+  "fact_records": [
+   {
+    "text": "青田石雕2006年列入第一批国家级非遗名录，类别为传统美术，项目编号Ⅶ-33。",
+    "source_url": "https://www.ihchina.cn/project_details/14010.html",
+    "source_title": "中国非物质文化遗产网·青田石雕",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "项目序号：332项目编号：Ⅶ-33公布时间：2006(第一批)类别：传统美术",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "青田石雕是以青田石为材料的传统石雕艺术，因取材于青田县所产优质叶腊石而得名。",
+    "source_url": "https://www.ihchina.cn/project_details/14010.html",
+    "source_title": "中国非物质文化遗产网·青田石雕",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "青田石雕是以青田石为材料的传统石雕艺术，因取材于浙江青田县所产优质叶腊石而得名。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "青田石雕工艺发端于六朝，讲究因材施艺、因色取巧，有相石、开坯、雕琢、封蜡、润色等工序，尤以镂雕见长。",
+    "source_url": "https://www.ihchina.cn/project_details/14010.html",
+    "source_title": "中国非物质文化遗产网·青田石雕",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "据史料记载，青田石雕工艺发端于六朝时期，讲究因材施艺，因色取巧，有相石、开坯、雕琢、封蜡、润色等工序，尤以镂雕技艺见长",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "青田石雕曾在1899年巴黎赛会、1905年比利时赛会、1915年美国太平洋万国博览会上展出并获奖。",
+    "source_url": "https://www.ihchina.cn/project_details/14010.html",
+    "source_title": "中国非物质文化遗产网·青田石雕",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "青田石雕曾在1899年巴黎赛会、1905年比利时赛会、1915年美国太平洋万国博览会上展出并获奖",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "青田县因此被文化部、中国轻工业联合会命名为“中国民间艺术之乡”和“中国石雕之乡”。",
+    "source_url": "https://www.ihchina.cn/project_details/14010.html",
+    "source_title": "中国非物质文化遗产网·青田石雕",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "青田县也因此而被文化部、中国轻工业联合会命名为“中国民间艺术之乡”和“中国石雕之乡”。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "优质叶腊石历经千余年开采已近枯竭，青田石雕手工作坊规模缩小，传统技艺面临失传危险。",
+    "source_url": "https://www.ihchina.cn/project_details/14010.html",
+    "source_title": "中国非物质文化遗产网·青田石雕",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "目前，优质叶腊石历经千余年的开采，资源已近枯竭，同时青田石雕手工作坊规模逐渐缩小，传统技艺面临失传的危险，亟待抢救和保护。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "以叶腊石为材的镂雕绝艺，青田的国家级文化名片。",
+  "keywords_en": [
+   "Qingtian stone carving",
+   "seal stone",
+   "intangible heritage"
+  ],
+  "imagery": [
+   "石雕镂空特写",
+   "刻刀起稿",
+   "青田原石"
+  ],
+  "best_season": "四季皆宜"
+ },
+ {
+  "id": "ls-longquanciqi",
+  "name": "龙泉青瓷",
+  "facts": [
+   "龙泉青瓷烧制技艺2006年列入第一批国家级非遗名录，类别为传统技艺，项目编号Ⅷ-9。",
+   "龙泉窑是中国陶瓷史上烧制年代最长、窑址分布最广、产品质量最高、生产规模和外销范围最大的青瓷名窑。",
+   "龙泉窑始于西晋，南宋中晚期进入鼎盛；梅子青、粉青釉达到青瓷釉色最高境界，哥窑与官、汝、定、钧并称宋代五大名窑。",
+   "龙泉青瓷工艺流程由配料、成型、修坯、装饰、施釉和素烧、装匣、装窑、烧成八个环节组成。",
+   "青瓷素烧温度约800摄氏度，釉烧约1200摄氏度，需控制升温与窑内气氛。",
+   "龙泉窑青瓷宋元时期大量出口，其技艺推动福建、广东沿海和江西一带瓷窑烧造类似产品。"
+  ],
+  "fact_records": [
+   {
+    "text": "龙泉青瓷烧制技艺2006年列入第一批国家级非遗名录，类别为传统技艺，项目编号Ⅷ-9。",
+    "source_url": "https://www.ihchina.cn/project_details/20103.html",
+    "source_title": "中国非物质文化遗产网·龙泉青瓷烧制技艺",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "项目序号：359项目编号：Ⅷ-9公布时间：2006(第一批)类别：传统技艺",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "龙泉窑是中国陶瓷史上烧制年代最长、窑址分布最广、产品质量最高、生产规模和外销范围最大的青瓷名窑。",
+    "source_url": "https://www.ihchina.cn/project_details/20103.html",
+    "source_title": "中国非物质文化遗产网·龙泉青瓷烧制技艺",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "龙泉窑是中国陶瓷史上烧制年代最长、窑址分布最广、产品质量最高、生产规模和外销范围最大的青瓷名窑。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "龙泉窑始于西晋，南宋中晚期进入鼎盛；梅子青、粉青釉达到青瓷釉色最高境界，哥窑与官、汝、定、钧并称宋代五大名窑。",
+    "source_url": "https://www.ihchina.cn/project_details/20103.html",
+    "source_title": "中国非物质文化遗产网·龙泉青瓷烧制技艺",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "龙泉窑始于西晋,北宋时已初具规模，南宋中晚期进入鼎盛时期，制瓷技艺登峰造极，梅子青、粉青釉达到了青瓷釉色的最高境界，传统龙泉窑中的哥窑与官、汝、定、钧等窑并称为宋代五大名窑。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "龙泉青瓷工艺流程由配料、成型、修坯、装饰、施釉和素烧、装匣、装窑、烧成八个环节组成。",
+    "source_url": "https://www.ihchina.cn/project_details/20103.html",
+    "source_title": "中国非物质文化遗产网·龙泉青瓷烧制技艺",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "龙泉青瓷工艺流程由配料、成型、修坯、装饰、施釉和素烧、装匣、装窑、烧成八个环节组成",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "青瓷素烧温度约800摄氏度，釉烧约1200摄氏度，需控制升温与窑内气氛。",
+    "source_url": "https://www.ihchina.cn/project_details/20103.html",
+    "source_title": "中国非物质文化遗产网·龙泉青瓷烧制技艺",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "素烧温度比较低，一般在摄氏800度左右。而釉烧则在摄氏1200度左右",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "龙泉窑青瓷宋元时期大量出口，其技艺推动福建、广东沿海和江西一带瓷窑烧造类似产品。",
+    "source_url": "https://www.ihchina.cn/project_details/20103.html",
+    "source_title": "中国非物质文化遗产网·龙泉青瓷烧制技艺",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "龙泉窑的青瓷技艺推动了各地瓷窑的发展，从南宋至明代，福建、广东沿海和江西一带的瓷窑纷纷烧造出类似龙泉青瓷的产品。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "梅子青、粉青釉的故乡，宋元海上丝路的青色符号。",
+  "keywords_en": [
+   "Longquan celadon",
+   "celadon",
+   "Longquan kiln"
+  ],
+  "imagery": [
+   "梅子青釉面",
+   "拉坯成型",
+   "龙窑烧成"
+  ],
+  "best_season": "四季皆宜"
+ },
+ {
+  "id": "ls-longquanbaojian",
+  "name": "龙泉宝剑",
+  "facts": [
+   "龙泉宝剑锻制技艺2006年列入第一批国家级非遗名录，类别为传统技艺，项目编号Ⅷ-37。",
+   "龙泉宝剑是中华古兵器的代表，也是著名传统工艺品，迄今已有2500多年历史。",
+   "相传春秋末期越国铸剑大师欧冶子在龙泉秦溪山铸成龙渊、泰阿、工布三把名剑；后避唐高祖李渊讳，龙渊改称龙泉。",
+   "龙泉蕴藏“铁英”矿石、磨剑“亮石”和做剑鞘的花榈木，秦溪山泉可淬剑，森林提供木炭燃料。",
+   "龙泉宝剑以锋刃锐利、寒光逼人、刚柔并济、纹饰精致四大特色著称，选材有“三斤毛铁半斤钢”之说。",
+   "现代锻剑工艺的冲击使龙泉宝剑传统锻制技艺处于濒危状态。"
+  ],
+  "fact_records": [
+   {
+    "text": "龙泉宝剑锻制技艺2006年列入第一批国家级非遗名录，类别为传统技艺，项目编号Ⅷ-37。",
+    "source_url": "https://www.ihchina.cn/project_details/14325.html",
+    "source_title": "中国非物质文化遗产网·龙泉宝剑锻制技艺",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "项目序号：387项目编号：Ⅷ-37公布时间：2006(第一批)类别：传统技艺",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "龙泉宝剑是中华古兵器的代表，也是著名传统工艺品，迄今已有2500多年历史。",
+    "source_url": "https://www.ihchina.cn/project_details/14325.html",
+    "source_title": "中国非物质文化遗产网·龙泉宝剑锻制技艺",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "龙泉宝剑是中华古兵器的代表,也是我国著名的传统工艺品,迄今已有二千五百多年的历史。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "相传春秋末期越国铸剑大师欧冶子在龙泉秦溪山铸成龙渊、泰阿、工布三把名剑；后避唐高祖李渊讳，龙渊改称龙泉。",
+    "source_url": "https://www.ihchina.cn/project_details/14325.html",
+    "source_title": "中国非物质文化遗产网·龙泉宝剑锻制技艺",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "相传春秋末期，越国铸剑大师欧冶子在龙泉秦溪山铸成龙渊、泰阿、工布三把名剑，并以龙渊为乡名，由此传下技艺。后因避唐高祖李渊讳，以“泉”代“渊”，龙渊改称龙泉",
+    "fact_type": "person",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "龙泉蕴藏“铁英”矿石、磨剑“亮石”和做剑鞘的花榈木，秦溪山泉可淬剑，森林提供木炭燃料。",
+    "source_url": "https://www.ihchina.cn/project_details/14325.html",
+    "source_title": "中国非物质文化遗产网·龙泉宝剑锻制技艺",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "龙泉一地蕴藏有矿石“铁英”，磨剑的“亮石”和做剑鞘的花榈木，秦溪山泉可以淬剑，茂密的森林能够提供充足的木炭燃料。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "龙泉宝剑以锋刃锐利、寒光逼人、刚柔并济、纹饰精致四大特色著称，选材有“三斤毛铁半斤钢”之说。",
+    "source_url": "https://www.ihchina.cn/project_details/14325.html",
+    "source_title": "中国非物质文化遗产网·龙泉宝剑锻制技艺",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "龙泉宝剑以锋刃锐利、寒光逼人、刚柔并济、纹饰精致四大特色而著称，其选材考究，有“三斤毛铁半斤钢”之说",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "现代锻剑工艺的冲击使龙泉宝剑传统锻制技艺处于濒危状态。",
+    "source_url": "https://www.ihchina.cn/project_details/14325.html",
+    "source_title": "中国非物质文化遗产网·龙泉宝剑锻制技艺",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "当今锻剑工艺已完全现代化，这对传统技艺造成了巨大冲击",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "欧冶子铸剑传说与“三斤毛铁半斤钢”的锻制绝技。",
+  "keywords_en": [
+   "Longquan sword",
+   "sword forging",
+   "Ouyezi"
+  ],
+  "imagery": [
+   "剑身锻打",
+   "淬火水汽",
+   "剑鞘花榈木"
+  ],
+  "best_season": "四季皆宜"
+ },
+ {
+  "id": "ls-songyanggaoqiang",
+  "name": "松阳高腔",
+  "facts": [
+   "松阳高腔2006年列入第一批国家级非遗名录，类别为传统戏剧，项目编号Ⅳ-7。",
+   "松阳高腔是浙江省现存最古老的剧种之一，是浙江八大高腔系统中的独立分支，属单声腔剧种。",
+   "松阳高腔起始于明代，以松阳地方杂剧为主，吸收昆腔等外来声腔，清乾隆至光绪年间达到鼎盛。",
+   "松阳高腔主要流行于以松阳为中心的浙西南农村，远及闽、赣、皖等地。",
+   "松阳高腔唱腔属曲牌连缀体，行腔常用“衣、呀、啊、哈”等衬词，并以高八度假嗓帮腔。",
+   "松阳高腔原有曲牌一百多支，保存下来七十多支；艺人代代相传至今已23代。"
+  ],
+  "fact_records": [
+   {
+    "text": "松阳高腔2006年列入第一批国家级非遗名录，类别为传统戏剧，项目编号Ⅳ-7。",
+    "source_url": "https://www.ihchina.cn/project_details/13150.html",
+    "source_title": "中国非物质文化遗产网·高腔（松阳高腔）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "项目序号：151项目编号：Ⅳ-7公布时间：2006(第一批)类别：传统戏剧",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "松阳高腔是浙江省现存最古老的剧种之一，是浙江八大高腔系统中的独立分支，属单声腔剧种。",
+    "source_url": "https://www.ihchina.cn/project_details/13150.html",
+    "source_title": "中国非物质文化遗产网·高腔（松阳高腔）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "松阳高腔是浙江省现存最古老的剧种之一，是浙江八大高腔系统中的独立分支，属单声腔剧种。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "松阳高腔起始于明代，以松阳地方杂剧为主，吸收昆腔等外来声腔，清乾隆至光绪年间达到鼎盛。",
+    "source_url": "https://www.ihchina.cn/project_details/13150.html",
+    "source_title": "中国非物质文化遗产网·高腔（松阳高腔）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "它起始于明代，以松阳地方杂剧为主，吸收昆腔等外来声腔的艺术因素而最终成型，在清代乾隆至光绪年间达到鼎盛时期。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "松阳高腔主要流行于以松阳为中心的浙西南农村，远及闽、赣、皖等地。",
+    "source_url": "https://www.ihchina.cn/project_details/13150.html",
+    "source_title": "中国非物质文化遗产网·高腔（松阳高腔）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "松阳高腔现在主要流行于以松阳为中心的浙西南农村地区，远及闽、赣、皖等地。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "松阳高腔唱腔属曲牌连缀体，行腔常用“衣、呀、啊、哈”等衬词，并以高八度假嗓帮腔。",
+    "source_url": "https://www.ihchina.cn/project_details/13150.html",
+    "source_title": "中国非物质文化遗产网·高腔（松阳高腔）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "它的唱腔属曲牌连缀体，但演唱时句式、词格可根据需要而随意变化，行腔中常用“衣”、“呀”、“啊”、“哈”等衬词，并以高八度假嗓帮腔，形成独特的演唱风格。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "松阳高腔原有曲牌一百多支，保存下来七十多支；艺人代代相传至今已23代。",
+    "source_url": "https://www.ihchina.cn/project_details/13150.html",
+    "source_title": "中国非物质文化遗产网·高腔（松阳高腔）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "原有曲牌一百多支，保存下来的有七十多支。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "浙江现存最古老剧种之一，高八度假嗓帮腔的活化石。",
+  "keywords_en": [
+   "Songyang Gaoqiang",
+   "opera",
+   "Zhejiang"
+  ],
+  "imagery": [
+   "高腔脸谱",
+   "假嗓帮腔",
+   "祠堂戏台"
+  ],
+  "best_season": "四季皆宜"
+ },
+ {
+  "id": "ls-shezumingge",
+  "name": "畲族民歌",
+  "facts": [
+   "畲族民歌2008年列入第二批国家级非遗名录，类别为传统音乐，项目编号Ⅱ-7。",
+   "唱山歌是畲族传授历史、文化、生产、生活知识和进行文化娱乐活动的重要方式。",
+   "畲民以歌代言、以歌叙事，形成劳作对歌、三月三歌会、长夜盘歌、婚庆喜歌、祭祀颂歌、丧葬哀歌等歌俗。",
+   "浙江畲族民歌曲调按地域分为丽水调、景宁调、龙泉调、文成调、平阳调、泰顺调等。",
+   "畲族民歌以“三条变”的复沓手法著称：同一首歌词基本不变，变换两次韵脚，一化为三。",
+   "神话传说歌《高皇歌》唱述畲族起源神话和民族大迁徙史实，是畲族民歌的重要代表。"
+  ],
+  "fact_records": [
+   {
+    "text": "畲族民歌2008年列入第二批国家级非遗名录，类别为传统音乐，项目编号Ⅱ-7。",
+    "source_url": "https://www.ihchina.cn/project_details/12419.html",
+    "source_title": "中国非物质文化遗产网·畲族民歌",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "项目序号：38项目编号：Ⅱ-7公布时间：2008(第二批)类别：传统音乐",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "唱山歌是畲族传授历史、文化、生产、生活知识和进行文化娱乐活动的重要方式。",
+    "source_url": "https://www.ihchina.cn/project_details/12419.html",
+    "source_title": "中国非物质文化遗产网·畲族民歌",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "唱山歌是畲族民众传授历史、文化、生产、生活等知识和进行文化娱乐活动的重要方式。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "畲民以歌代言、以歌叙事，形成劳作对歌、三月三歌会、长夜盘歌、婚庆喜歌、祭祀颂歌、丧葬哀歌等歌俗。",
+    "source_url": "https://www.ihchina.cn/project_details/12419.html",
+    "source_title": "中国非物质文化遗产网·畲族民歌",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "畲民以歌代言、以歌叙事，形成了劳作对歌、三月三歌会、长夜盘歌、婚庆喜歌、祭祀颂歌、丧葬哀歌等歌俗。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "浙江畲族民歌曲调按地域分为丽水调、景宁调、龙泉调、文成调、平阳调、泰顺调等。",
+    "source_url": "https://www.ihchina.cn/project_details/12419.html",
+    "source_title": "中国非物质文化遗产网·畲族民歌",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "浙江畲族民歌曲调按其分布和流行地域可分为丽水调、景宁调、龙泉调、文成调、平阳调、泰顺调等",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "畲族民歌以“三条变”的复沓手法著称：同一首歌词基本不变，变换两次韵脚，一化为三。",
+    "source_url": "https://www.ihchina.cn/project_details/12419.html",
+    "source_title": "中国非物质文化遗产网·畲族民歌",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "同一首畲族民歌的词句基本不变，只是变换两次韵脚，使之一化为三，形成独特的“三条变”的“复沓”手法，这在中国民歌中是独树一帜的。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "神话传说歌《高皇歌》唱述畲族起源神话和民族大迁徙史实，是畲族民歌的重要代表。",
+    "source_url": "https://www.ihchina.cn/project_details/12419.html",
+    "source_title": "中国非物质文化遗产网·畲族民歌",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "其中神话传说歌《高皇歌》唱述畲族起源的神话和民族大迁徙的史实，是畲族民歌的重要代表。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "以歌代言、以歌叙事的畲族生活史与“三条变”复沓。",
+  "keywords_en": [
+   "She folk songs",
+   "Shanhe",
+   "Jingning"
+  ],
+  "imagery": [
+   "畲族对歌",
+   "三月三歌会",
+   "手抄歌本"
+  ],
+  "best_season": "农历三月三、婚庆时节"
+ },
+ {
+  "id": "ls-jinyunshaobing",
+  "name": "缙云烧饼",
+  "facts": [
+   "缙云烧饼制作技艺2021年列入第五批国家级非遗名录，类别为传统技艺，项目编号Ⅷ-160。",
+   "缙云县地貌“九山半水半分田”，气候湿润，适合种植小麦、水稻、九头芥菜，本地土猪为烧饼提供原料。",
+   "烧饼桶以木桶为外胆，内胆用壶镇“猪脂泥”烧制陶鼎，中间填本地珍珠岩粉保温，温度高、散热慢。",
+   "缙云烧饼以猪肉拌缙云菜干为馅，菜干用本地细叶九头芥腌制，经三蒸三晒而成。",
+   "烧饼以木炭或白炭为燃料，炉温250—300度，烤制3—5分钟。",
+   "朱家烧饼已传27代，鲍家传4代；至2018年，缙云烧饼相关从业者超过1.7万人。"
+  ],
+  "fact_records": [
+   {
+    "text": "缙云烧饼制作技艺2021年列入第五批国家级非遗名录，类别为传统技艺，项目编号Ⅷ-160。",
+    "source_url": "https://www.ihchina.cn/project_details/23791.html",
+    "source_title": "中国非物质文化遗产网·传统面食制作技艺（缙云烧饼制作技艺）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "项目序号：943项目编号：Ⅷ-160公布时间：2021(第五批)类别：传统技艺",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "缙云县地貌“九山半水半分田”，气候湿润，适合种植小麦、水稻、九头芥菜，本地土猪为烧饼提供原料。",
+    "source_url": "https://www.ihchina.cn/project_details/23791.html",
+    "source_title": "中国非物质文化遗产网·传统面食制作技艺（缙云烧饼制作技艺）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "缙云县位于浙中南丘陵山区，地貌可以用“九山半水半分田”来概括，该地气候湿润，四季分明，适合种植小麦、水稻、九头芥菜等，再加上本地饲养的土猪，为缙云烧饼制作技艺提供了充足的优质原材料。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "烧饼桶以木桶为外胆，内胆用壶镇“猪脂泥”烧制陶鼎，中间填本地珍珠岩粉保温，温度高、散热慢。",
+    "source_url": "https://www.ihchina.cn/project_details/23791.html",
+    "source_title": "中国非物质文化遗产网·传统面食制作技艺（缙云烧饼制作技艺）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "它的烧饼桶以木桶为外胆，内胆则是用壶镇一带的“猪脂泥”烧制成的陶鼎，内外胆中间用本地珍珠岩粉作保温隔热材料",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "缙云烧饼以猪肉拌缙云菜干为馅，菜干用本地细叶九头芥腌制，经三蒸三晒而成。",
+    "source_url": "https://www.ihchina.cn/project_details/23791.html",
+    "source_title": "中国非物质文化遗产网·传统面食制作技艺（缙云烧饼制作技艺）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "缙云烧饼以猪肉拌缙云菜干为馅料，缙云菜干选用本地细叶九头芥腌制，经三蒸三晒而成",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "烧饼以木炭或白炭为燃料，炉温250—300度，烤制3—5分钟。",
+    "source_url": "https://www.ihchina.cn/project_details/23791.html",
+    "source_title": "中国非物质文化遗产网·传统面食制作技艺（缙云烧饼制作技艺）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "一般用木炭或白炭为燃料，炉温250—300度，烤制时间3—5分钟。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "朱家烧饼已传27代，鲍家传4代；至2018年，缙云烧饼相关从业者超过1.7万人。",
+    "source_url": "https://www.ihchina.cn/project_details/23791.html",
+    "source_title": "中国非物质文化遗产网·传统面食制作技艺（缙云烧饼制作技艺）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "其中朱家已传27代，鲍家已传4代。从2014年开始，传承人采用集中培训方式推进项目传承。至2018年，缙云烧饼相关从业者超过1.7万人。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "九山半水半分田里烤出的梅干菜肉香与乡愁。",
+  "keywords_en": [
+   "Jinyun shaobing",
+   "flatbread",
+   "intangible heritage"
+  ],
+  "imagery": [
+   "烧饼桶炭火",
+   "梅干菜肉馅",
+   "刚出炉的烧饼"
+  ],
+  "best_season": "四季皆宜"
+ },
+ {
+  "id": "ls-int-186585",
+  "name": "十番音乐（遂昌昆曲十番）",
+  "facts": [
+   "遂昌昆曲十番2008年列入第二批国家级非遗名录，类别为传统音乐，项目编号Ⅱ-44。",
+   "十番音乐又称“十班”“五对”，因用丝、竹、革、木、金制作的10件乐器演奏而得名。",
+   "遂昌昆曲十番以民间器乐演奏传统昆曲曲牌，形成于明代晚期，源头来自正（苏州）昆曲唱谱。",
+   "清代至民国，遂昌昆曲十番、昆曲唱班、昆腔班世代传沿，主要分布在妙高、石练、大柘、湖山等地。",
+   "乐队使用笙、笛、梅管、云锣、扁鼓、胡琴、提琴、双清、三弦等，其中梅管、提琴、双清等古乐器较为罕见。",
+   "演奏内容主要是汤显祖《牡丹亭》《紫钗记》《南柯记》《邯郸记》及《浣纱记》《长生殿》等昆曲曲牌。"
+  ],
+  "fact_records": [
+   {
+    "text": "遂昌昆曲十番2008年列入第二批国家级非遗名录，类别为传统音乐，项目编号Ⅱ-44。",
+    "source_url": "https://www.ihchina.cn/project_details/12540.html",
+    "source_title": "中国非物质文化遗产网·十番音乐（遂昌昆曲十番）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "项目序号：75项目编号：Ⅱ-44公布时间：2008(第二批)类别：传统音乐",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "十番音乐又称“十班”“五对”，因用丝、竹、革、木、金制作的10件乐器演奏而得名。",
+    "source_url": "https://www.ihchina.cn/project_details/12540.html",
+    "source_title": "中国非物质文化遗产网·十番音乐（遂昌昆曲十番）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "十番音乐又称“十班”、“五对”等，因用丝、竹、革、木、金制作的10件乐器演奏而得名。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "遂昌昆曲十番以民间器乐演奏传统昆曲曲牌，形成于明代晚期，源头来自正（苏州）昆曲唱谱。",
+    "source_url": "https://www.ihchina.cn/project_details/12540.html",
+    "source_title": "中国非物质文化遗产网·十番音乐（遂昌昆曲十番）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "遂昌昆曲十番以民间器乐演奏传统昆曲曲牌，是我国一种极具特色的器乐表演形式。它形成于明代晚期，源头直接来自正（苏州）昆的曲唱谱。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "清代至民国，遂昌昆曲十番、昆曲唱班、昆腔班世代传沿，主要分布在妙高、石练、大柘、湖山等地。",
+    "source_url": "https://www.ihchina.cn/project_details/12540.html",
+    "source_title": "中国非物质文化遗产网·十番音乐（遂昌昆曲十番）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "清代至民国年间，遂昌民间的昆曲十番、昆曲唱班、昆腔班世代传沿不绝，主要分布在遂昌县的妙高、石练、大柘、湖山等地。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "乐队使用笙、笛、梅管、云锣、扁鼓、胡琴、提琴、双清、三弦等，其中梅管、提琴、双清等古乐器较为罕见。",
+    "source_url": "https://www.ihchina.cn/project_details/12540.html",
+    "source_title": "中国非物质文化遗产网·十番音乐（遂昌昆曲十番）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "遂昌昆曲十番使用的乐器包括笙、笛、梅管、云锣、扁鼓、胡琴、提琴（即提胡，一种蒙蛇皮的板胡式弦乐器）、双清、三弦等",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "演奏内容主要是汤显祖《牡丹亭》《紫钗记》《南柯记》《邯郸记》及《浣纱记》《长生殿》等昆曲曲牌。",
+    "source_url": "https://www.ihchina.cn/project_details/12540.html",
+    "source_title": "中国非物质文化遗产网·十番音乐（遂昌昆曲十番）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "遂昌昆曲十番所演奏的内容主要是明代著名剧作家汤显祖的《牡丹亭》、《紫钗记》、《南柯记》、《邯郸记》及另一些明清传统名剧《浣纱记》、《长生殿》等的昆曲曲牌。",
+    "fact_type": "person",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "用十件古乐器演奏《牡丹亭》曲牌的民间昆曲。",
+  "keywords_en": [
+   "Suichang Kunqu Shifan",
+   "Kunqu",
+   "instrumental music"
+  ],
+  "imagery": [
+   "十件古乐器",
+   "工尺谱",
+   "厅堂坐奏"
+  ],
+  "best_season": "四季皆宜"
+ },
+ {
+  "id": "ls-int-1a1eea",
+  "name": "灯舞（青田鱼灯舞）",
+  "facts": [
+   "青田鱼灯舞2008年列入第二批国家级非遗名录，类别为传统舞蹈，项目编号Ⅲ-45。",
+   "青田鱼灯舞是浙江最具代表性的鱼灯类传统民间舞蹈，是青田渔文化与民间艺术结合的产物。",
+   "明代开国功臣刘基将青田鱼灯的鱼种和数量加以发展，并以大量阵图融入，形成带军事操习风格的鱼灯舞。",
+   "鱼灯舞道具以田鱼为主的淡水鱼形象，动作依鱼的生活习性设计，以锣、鼓、镲、钹伴奏，演员装扮如古代武士。",
+   "表演以“进门阵”开场、“编篱阵”行进，高潮演出“春鱼戏水、夏鱼跳滩、秋鱼恋浒、冬鱼结龙”，以“鲤鱼跳龙门”收尾。"
+  ],
+  "fact_records": [
+   {
+    "text": "青田鱼灯舞2008年列入第二批国家级非遗名录，类别为传统舞蹈，项目编号Ⅲ-45。",
+    "source_url": "https://www.ihchina.cn/project_details/13016.html",
+    "source_title": "中国非物质文化遗产网·灯舞（青田鱼灯舞）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "项目序号：642项目编号：Ⅲ-45公布时间：2008(第二批)类别：传统舞蹈",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "青田鱼灯舞是浙江最具代表性的鱼灯类传统民间舞蹈，是青田渔文化与民间艺术结合的产物。",
+    "source_url": "https://www.ihchina.cn/project_details/13016.html",
+    "source_title": "中国非物质文化遗产网·灯舞（青田鱼灯舞）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "青田鱼灯舞是浙江省最具代表性的鱼灯类传统民间舞蹈，它主要流传于浙江省青田县，是青田渔文化和民间艺术相结合的产物。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "明代开国功臣刘基将青田鱼灯的鱼种和数量加以发展，并以大量阵图融入，形成带军事操习风格的鱼灯舞。",
+    "source_url": "https://www.ihchina.cn/project_details/13016.html",
+    "source_title": "中国非物质文化遗产网·灯舞（青田鱼灯舞）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "籍贯青田的明代开国功臣刘基曾将当地鱼灯中鱼的种类和数量加以发展，同时以大量阵图融入其间，由此形成带有军事操习风格的青田鱼灯舞。",
+    "fact_type": "person",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "鱼灯舞道具以田鱼为主的淡水鱼形象，动作依鱼的生活习性设计，以锣、鼓、镲、钹伴奏，演员装扮如古代武士。",
+    "source_url": "https://www.ihchina.cn/project_details/13016.html",
+    "source_title": "中国非物质文化遗产网·灯舞（青田鱼灯舞）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "青田鱼灯舞的道具呈现出以田鱼为主的淡水鱼形象，舞蹈动作则根据鱼的生活习性设计，演出时以锣、鼓、镲、钹等为伴奏乐器，演员包头巾、系腰带、扣护腕、打包腿，打扮得与古代武士相似。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "表演以“进门阵”开场、“编篱阵”行进，高潮演出“春鱼戏水、夏鱼跳滩、秋鱼恋浒、冬鱼结龙”，以“鲤鱼跳龙门”收尾。",
+    "source_url": "https://www.ihchina.cn/project_details/13016.html",
+    "source_title": "中国非物质文化遗产网·灯舞（青田鱼灯舞）",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "表演开始时多用“进门阵”，行进时以“编篱阵”为基本阵图，高潮时则分出“春鱼戏水”、“夏鱼跳滩”、“秋鱼恋浒”、“冬鱼结龙”等阵图，最后以“鲤鱼跳龙门”结束。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "刘基阵图融入鱼灯，青田渔文化的武士式群舞。",
+  "keywords_en": [
+   "Qingtian fish lantern dance",
+   "lantern dance",
+   "Liu Ji"
+  ],
+  "imagery": [
+   "鱼灯阵列",
+   "红珠领队",
+   "鲤鱼跳龙门"
+  ],
+  "best_season": "春节至元宵"
+ },
+ {
+  "id": "ls-int-53a02b",
+  "name": "丽水鼓词",
+  "facts": [
+   "丽水鼓词2014年列入第四批国家级非遗名录，类别为曲艺，项目编号Ⅴ-119。",
+   "丽水鼓词是以丽水方音说唱相间表演的说书形式，因以鼓为主要伴奏乐器而得名。",
+   "流动演出“门头鼓”用扁鼓，坐场“包场鼓”用大堂鼓；通常一人自击鼓板说唱。",
+   "唱腔为板腔体，主要板式有“高调”“低调”“平调”“紧流水”，唱词以七字句为主、四句一段。",
+   "已知传统节目200多个，长篇有《九龙鞭》《穿身镜》《陈十四夫人词》，短篇有《全家福》《百岁坊》。",
+   "丽水鼓词至迟在清代中叶形成，有史料记载的演出可追溯至清道光二十六年（1846年）。"
+  ],
+  "fact_records": [
+   {
+    "text": "丽水鼓词2014年列入第四批国家级非遗名录，类别为曲艺，项目编号Ⅴ-119。",
+    "source_url": "https://www.ihchina.cn/project_details/13765.html",
+    "source_title": "中国非物质文化遗产网·丽水鼓词",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "项目序号：1293项目编号：Ⅴ-119公布时间：2014(第四批)类别：曲艺",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "丽水鼓词是以丽水方音说唱相间表演的说书形式，因以鼓为主要伴奏乐器而得名。",
+    "source_url": "https://www.ihchina.cn/project_details/13765.html",
+    "source_title": "中国非物质文化遗产网·丽水鼓词",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "丽水鼓词是在浙江省丽水市及缙云县、云和县、松阳县、景宁畲族自治县和青田县流布的以丽水方音说唱相间表演的说书形式。因以鼓为主要伴奏乐器，故称“丽水鼓词”。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "流动演出“门头鼓”用扁鼓，坐场“包场鼓”用大堂鼓；通常一人自击鼓板说唱。",
+    "source_url": "https://www.ihchina.cn/project_details/13765.html",
+    "source_title": "中国非物质文化遗产网·丽水鼓词",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "又因行艺演出方式的不同而有流动演出（即“门头鼓”演出）使用的扁鼓、坐场演出（即“包场鼓”演出）使用的大堂鼓之别。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "唱腔为板腔体，主要板式有“高调”“低调”“平调”“紧流水”，唱词以七字句为主、四句一段。",
+    "source_url": "https://www.ihchina.cn/project_details/13765.html",
+    "source_title": "中国非物质文化遗产网·丽水鼓词",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "唱腔曲调为板腔体，主要板式有“高调”“低调”“平调”“紧流水”等。唱词以七字句为主，一般四句为一段。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "已知传统节目200多个，长篇有《九龙鞭》《穿身镜》《陈十四夫人词》，短篇有《全家福》《百岁坊》。",
+    "source_url": "https://www.ihchina.cn/project_details/13765.html",
+    "source_title": "中国非物质文化遗产网·丽水鼓词",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "已知流传下来的传统节目有200多个。代表性的长篇节目有《九龙鞭》《穿身镜》《陈十四夫人词》等，短篇节目有《全家福》《百岁坊》等。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "丽水鼓词至迟在清代中叶形成，有史料记载的演出可追溯至清道光二十六年（1846年）。",
+    "source_url": "https://www.ihchina.cn/project_details/13765.html",
+    "source_title": "中国非物质文化遗产网·丽水鼓词",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "丽水鼓词至迟在清代中叶就已形成。有史料记载的演出活动可追溯至清道光二十六年（1846年）。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "丽水方音说唱、以鼓击节的两百多个传统书目。",
+  "keywords_en": [
+   "Lishui guci",
+   "storytelling",
+   "drum ballad"
+  ],
+  "imagery": [
+   "扁鼓击节",
+   "堂屋说书",
+   "手抄唱本"
+  ],
+  "best_season": "四季皆宜"
+ },
+ {
+  "id": "ls-int-a4b6ba",
+  "name": "畲族三月三",
+  "facts": [
+   "畲族三月三2008年列入第二批国家级非遗名录，类别为民俗，项目编号Ⅹ-73。",
+   "农历三月初三是畲族传统节日，重视程度可与春节媲美；景宁是全国唯一的畲族自治县。",
+   "每年三月三，畲乡家家户户宰杀牲口、祭祀祖先，畲民也多选这天男女定情与婚配。",
+   "相传唐代畲族起义军采食“乌稔”野果充饥，于三月初三突围；此后畲民采乌稔叶煮汁拌米做乌饭纪念。",
+   "夜幕降临后举办篝火歌会，对歌并表演龙灯舞、狮子舞、鱼灯舞、火把舞和畲族体育竞技。",
+   "畲族没有文字，三月三对歌要求以畲语演唱，客观上起到保护畲语的作用。"
+  ],
+  "fact_records": [
+   {
+    "text": "畲族三月三2008年列入第二批国家级非遗名录，类别为民俗，项目编号Ⅹ-73。",
+    "source_url": "https://www.ihchina.cn/project_details/15094.html",
+    "source_title": "中国非物质文化遗产网·畲族三月三",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "项目序号：980项目编号：Ⅹ-73公布时间：2008(第二批)类别：民俗",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "农历三月初三是畲族传统节日，重视程度可与春节媲美；景宁是全国唯一的畲族自治县。",
+    "source_url": "https://www.ihchina.cn/project_details/15094.html",
+    "source_title": "中国非物质文化遗产网·畲族三月三",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "农历三月初三是畲族人民的传统节日，畲民对它的重视程度可与春节相媲美。浙江省景宁县是全国唯一的畲族自治县",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "每年三月三，畲乡家家户户宰杀牲口、祭祀祖先，畲民也多选这天男女定情与婚配。",
+    "source_url": "https://www.ihchina.cn/project_details/15094.html",
+    "source_title": "中国非物质文化遗产网·畲族三月三",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "每年三月三，畲乡家家户户宰杀牲口，祭祀祖先。除此之外，畲民也多选择这天作为男女定情与婚配的日子。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "相传唐代畲族起义军采食“乌稔”野果充饥，于三月初三突围；此后畲民采乌稔叶煮汁拌米做乌饭纪念。",
+    "source_url": "https://www.ihchina.cn/project_details/15094.html",
+    "source_title": "中国非物质文化遗产网·畲族三月三",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "相传唐代畲族起义军曾兵败退入深山，因缺乏粮草而采食一种称为“乌稔”的乌色野果充饥，军威大振，于三月初三冲出包围。以后每年三月三畲民都要采乌稔叶煮出汁水，拌入米中烧饭，以示纪念",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "夜幕降临后举办篝火歌会，对歌并表演龙灯舞、狮子舞、鱼灯舞、火把舞和畲族体育竞技。",
+    "source_url": "https://www.ihchina.cn/project_details/15094.html",
+    "source_title": "中国非物质文化遗产网·畲族三月三",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "夜幕降临以后，畲民还要举办篝火歌会，会上互相对歌，表演传统歌舞及龙灯舞、狮子舞、鱼灯舞、火把舞等，同时还要举行传统的畲族体育竞技活动。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "畲族没有文字，三月三对歌要求以畲语演唱，客观上起到保护畲语的作用。",
+    "source_url": "https://www.ihchina.cn/project_details/15094.html",
+    "source_title": "中国非物质文化遗产网·畲族三月三",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "畲族没有文字，三月三对歌时要求以畲语演唱，客观上起到了保护畲语的作用。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "乌饭、对歌与篝火歌会构成的畲族年度盛节。",
+  "keywords_en": [
+   "She Sanyuesan",
+   "Wufan",
+   "Jingning"
+  ],
+  "imagery": [
+   "乌饭制作",
+   "篝火对歌",
+   "畲族盛装"
+  ],
+  "best_season": "农历三月初三"
+ },
+ {
+  "id": "ls-int-c08a5d",
+  "name": "木拱桥传统营造技艺",
+  "facts": [
+   "木拱桥传统营造技艺2008年列入第二批国家级非遗名录，类别为传统技艺，项目编号Ⅷ-175。",
+   "编梁木拱廊桥营造技艺主要流传在浙江、福建等地。",
+   "编梁木拱廊桥源于唐代木拱桥“三条桥”这一特殊类型，在中国造桥史上占有重要地位。",
+   "据光绪《庆元县志》，宋代以来庆元营造各式木拱廊桥230多座，现存90余座，为全国之冠。",
+   "2005年9月，庆元后坑编梁木拱廊桥获联合国教科文组织亚太地区文化遗产保护卓越（一等）奖。",
+   "泰顺保存大量编梁木拱廊桥，其中15座列为国家级文物保护单位。"
+  ],
+  "fact_records": [
+   {
+    "text": "木拱桥传统营造技艺2008年列入第二批国家级非遗名录，类别为传统技艺，项目编号Ⅷ-175。",
+    "source_url": "https://www.ihchina.cn/project_details/19965.html",
+    "source_title": "中国非物质文化遗产网·木拱桥传统营造技艺",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "项目序号：958项目编号：Ⅷ-175公布时间：2008(第二批)类别：传统技艺",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "编梁木拱廊桥营造技艺主要流传在浙江、福建等地。",
+    "source_url": "https://www.ihchina.cn/project_details/19965.html",
+    "source_title": "中国非物质文化遗产网·木拱桥传统营造技艺",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "编梁木拱廊桥营造技艺就是其中的一种，现主要流传在浙江、福建等地。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "编梁木拱廊桥源于唐代木拱桥“三条桥”这一特殊类型，在中国造桥史上占有重要地位。",
+    "source_url": "https://www.ihchina.cn/project_details/19965.html",
+    "source_title": "中国非物质文化遗产网·木拱桥传统营造技艺",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "编梁木拱廊桥源于唐代的木拱桥三条桥这一特殊类型，具有特殊的历史研究价值，在中国造桥史上占有重要地位。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "据光绪《庆元县志》，宋代以来庆元营造各式木拱廊桥230多座，现存90余座，为全国之冠。",
+    "source_url": "https://www.ihchina.cn/project_details/19965.html",
+    "source_title": "中国非物质文化遗产网·木拱桥传统营造技艺",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "据光绪《庆元县志》记载，自宋代以来，庆元县境内营造过各式木拱廊桥两百三十多座，目前尚存九十余座，为全国之冠。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "2005年9月，庆元后坑编梁木拱廊桥获联合国教科文组织亚太地区文化遗产保护卓越（一等）奖。",
+    "source_url": "https://www.ihchina.cn/project_details/19965.html",
+    "source_title": "中国非物质文化遗产网·木拱桥传统营造技艺",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "2005年9月，庆元县后坑编梁木拱廊桥荣获联合国教科文组织亚太地区文化遗产保护卓越（一等）奖。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "泰顺保存大量编梁木拱廊桥，其中15座列为国家级文物保护单位。",
+    "source_url": "https://www.ihchina.cn/project_details/19965.html",
+    "source_title": "中国非物质文化遗产网·木拱桥传统营造技艺",
+    "source_publisher": "中国非物质文化遗产网",
+    "evidence_quote": "浙江省泰顺县目前也保存着大量的编梁木拱廊桥，其中15座被列为国家级文物保护单位。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "庆元编梁木拱廊桥技艺，宋代以来九十余座遗存。",
+  "keywords_en": [
+   "wooden arch bridge",
+   "Qingyuan",
+   "covered bridge"
+  ],
+  "imagery": [
+   "廊桥木拱结构",
+   "墨斗与木匠",
+   "溪上廊桥"
+  ],
+  "best_season": "四季皆宜"
+ }
+]

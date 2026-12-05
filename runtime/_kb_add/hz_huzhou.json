@@ -1,0 +1,542 @@
+[
+ {
+  "name": "西湖莼菜",
+  "city": "杭州",
+  "type": "cuisine",
+  "level": "",
+  "source_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%B9%96%E8%8E%BC%E8%8F%9C",
+  "source_title": "维基百科：西湖莼菜",
+  "row_quote": "西湖莼菜，是指用西湖的莼菜制作的一道菜，属于中国浙菜杭帮菜的代表。"
+ },
+ {
+  "name": "干炸响铃",
+  "city": "杭州",
+  "type": "cuisine",
+  "level": "",
+  "source_url": "https://zh.wikipedia.org/wiki/%E9%9F%BF%E9%88%B4%E5%8D%B7",
+  "source_title": "维基百科：響鈴卷",
+  "row_quote": "響鈴卷，又稱炸響鈴，簡稱響鈴，是一種由腐皮製作的食品，將腐皮捲起再進行油炸，使其變得香脆，便可以食用。"
+ },
+ {
+  "name": "虾爆鳝面",
+  "city": "杭州",
+  "type": "cuisine",
+  "level": "",
+  "source_url": "https://zh.wikipedia.org/wiki/%E8%99%BE%E7%88%86%E9%B3%9D%E9%9D%A2",
+  "source_title": "维基百科：虾爆鳝面",
+  "row_quote": "虾爆鳝面（又称虾鳝面），是浙江省杭州市传统名菜，属浙菜系杭帮菜，发源于杭州奎元馆。"
+ },
+ {
+  "name": "西湖藕粉",
+  "city": "杭州",
+  "type": "cuisine",
+  "level": "",
+  "source_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%B9%96%E8%97%95%E7%B2%89",
+  "source_title": "维基百科：西湖藕粉",
+  "row_quote": "西湖藕粉是一种杭州特产小吃，成分为莲藕粉、糖桂花等，近年来为满足市场需要，也有无糖藕粉。"
+ },
+ {
+  "name": "蜜汁火方",
+  "city": "杭州",
+  "type": "cuisine",
+  "level": "",
+  "source_url": "https://zh.wikipedia.org/wiki/%E8%9C%9C%E6%B1%81%E7%81%AB%E6%96%B9",
+  "source_title": "维基百科：蜜汁火方",
+  "row_quote": "蜜汁火方是杭幫菜、苏帮菜的一道传统菜式，是一种用火腿制作的菜肴。"
+ },
+ {
+  "name": "猫耳朵",
+  "city": "杭州",
+  "type": "cuisine",
+  "level": "",
+  "source_url": "https://zh.wikipedia.org/wiki/%E7%8C%AB%E8%80%B3%E6%9C%B5",
+  "source_title": "维基百科：猫耳朵",
+  "row_quote": "猫耳朵也是浙江杭州知味观的传统风味小吃，用白麵制成耳朵形状的小麵瓣，配上鸡丁、火腿丁、香菇、干貝、笋片等佐料烹制而成。"
+ },
+ {
+  "name": "塘栖枇杷",
+  "city": "杭州",
+  "type": "cuisine",
+  "level": "",
+  "source_url": "https://zh.wikipedia.org/wiki/%E5%A1%98%E6%A0%96%E6%9E%87%E6%9D%B7",
+  "source_title": "维基百科：塘栖枇杷",
+  "row_quote": "塘栖枇杷是杭州市余杭区的一种特产。"
+ },
+ {
+  "name": "临安山核桃",
+  "city": "杭州",
+  "type": "cuisine",
+  "level": "",
+  "source_url": "http://www.linan.gov.cn/art/2020/8/31/art_1367678_55874254.html",
+  "source_title": "临安山核桃",
+  "row_quote": "临安山核桃素以粒圆壳薄、果仁饱满、香脆可口的优良品质享誉海内外。"
+ },
+ {
+  "name": "中国国际动漫节",
+  "city": "杭州",
+  "type": "festival",
+  "level": "国家级",
+  "source_url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%9B%BD%E9%99%85%E5%8A%A8%E6%BC%AB%E8%8A%82",
+  "source_title": "维基百科：中国国际动漫节",
+  "row_quote": "中国国际动漫节（英语：China International Cartoon and Animation Festival，简称CICAF），是一项每年在中国浙江省杭州市举办的国家级国际性专业动漫、漫画和游戏（ACG）盛会。"
+ },
+ {
+  "name": "杭州马拉松",
+  "city": "杭州",
+  "type": "festival",
+  "level": "",
+  "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E9%A9%AC%E6%8B%89%E6%9D%BE",
+  "source_title": "维基百科：杭州马拉松",
+  "row_quote": "杭州马拉松（原名杭州国际马拉松）是在浙江杭州举办的马拉松赛事，每年11月的首个周日举行。"
+ },
+ {
+  "name": "宋城千古情",
+  "city": "杭州",
+  "type": "festival",
+  "level": "",
+  "source_url": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E5%9F%8E%E5%8D%83%E5%8F%A4%E6%83%85",
+  "source_title": "维基百科：宋城千古情",
+  "row_quote": "《宋城千古情》于1997年3月正式推出，是景区打造的一台大型立体全景式歌舞。"
+ },
+ {
+  "name": "半山立夏习俗",
+  "city": "杭州",
+  "type": "festival",
+  "level": "国家级非遗（第五批）",
+  "source_url": "https://www.ihchina.cn/project_details/23867.html",
+  "source_title": "农历二十四节气（半山立夏习俗）",
+  "row_quote": "半山立夏习俗是杭州半山地区民众世代传承的，在立夏节气前后送春迎夏的系列民俗活动。"
+ },
+ {
+  "name": "五常龙舟胜会",
+  "city": "杭州",
+  "type": "festival",
+  "level": "国家级非遗（第二批）",
+  "source_url": "https://www.ihchina.cn/project_details/14918.html",
+  "source_title": "端午节（五常龙舟胜会）",
+  "row_quote": "五常龙舟胜会是浙江省杭州市余杭区五常街道在每年端午节举行的一项大型民俗活动，流传至今已有五百多年的历史。"
+ },
+ {
+  "name": "河上龙灯胜会",
+  "city": "杭州",
+  "type": "festival",
+  "level": "国家级非遗（第四批）",
+  "source_url": "https://www.ihchina.cn/project_details/15085.html",
+  "source_title": "元宵节（河上龙灯胜会）",
+  "row_quote": "河上龙灯胜会流传于浙江省杭州市萧山区河上镇一带，起源可追溯至南宋绍兴年间。"
+ },
+ {
+  "name": "西湖传说",
+  "city": "杭州",
+  "type": "legend",
+  "level": "国家级非遗（第二批）",
+  "source_url": "https://www.ihchina.cn/project_details/12256.html",
+  "source_title": "西湖传说",
+  "row_quote": "杭州西湖传说源远流长，历代文学艺术家利用西湖民间故事材料进行改编再创作，形成了大量脍炙人口的作品。据不完全统计，现存西湖传说约六百三十余个。"
+ },
+ {
+  "name": "钱王传说",
+  "city": "杭州",
+  "type": "legend",
+  "level": "国家级非遗（第三批）",
+  "source_url": "https://www.ihchina.cn/project_details/12340.html",
+  "source_title": "钱王传说",
+  "row_quote": "钱王传说是以吴越国王钱镠生平事迹衍化而成的民间传说。吴越国王钱镠，杭州临安人，是唐末五代雄踞一方的藩镇统领。"
+ },
+ {
+  "name": "苏东坡传说",
+  "city": "杭州",
+  "type": "legend",
+  "level": "国家级非遗（第三批）",
+  "source_url": "https://www.ihchina.cn/project_details/12341.html",
+  "source_title": "苏东坡传说",
+  "row_quote": "苏东坡曾先后两次在杭州任官，第一次任通判，第二次任知州，总共历时五年，在这里留下了大量传说故事。"
+ },
+ {
+  "name": "苏小小",
+  "city": "杭州",
+  "type": "legend",
+  "level": "",
+  "source_url": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E5%B0%8F%E5%B0%8F",
+  "source_title": "维基百科：苏小小",
+  "row_quote": "苏小小（？—？）是中国南北朝的南齐時期，生活在钱塘的著名歌伎，常坐油壁车"
+ },
+ {
+  "name": "六和塔镇潮传说",
+  "city": "杭州",
+  "type": "legend",
+  "level": "全国重点文物保护单位（第一批）",
+  "source_url": "https://zh.wikipedia.org/wiki/%E5%85%AD%E5%92%8C%E5%A1%94",
+  "source_title": "维基百科：六和塔",
+  "row_quote": "六和塔，讹名六合塔，位于中华人民共和国浙江省杭州市西湖区的月轮山南坡，是一座砖木混筑的楼阁式塔。该塔由吴越国国王钱俶命僧人修建，以镇伏钱塘江江潮。"
+ },
+ {
+  "name": "林逋",
+  "city": "杭州",
+  "type": "person",
+  "level": "",
+  "source_url": "https://zh.wikipedia.org/wiki/%E6%9E%97%E9%80%8B",
+  "source_title": "维基百科：林逋",
+  "row_quote": "林逋隐居西湖孤山，终生不仕不娶，惟喜植梅养鹤，自谓 “以梅为妻，以鹤为子”，人称“梅妻鹤子”。"
+ },
+ {
+  "name": "沈括",
+  "city": "杭州",
+  "type": "person",
+  "level": "",
+  "source_url": "https://zh.wikipedia.org/wiki/%E6%B2%88%E6%8B%AC",
+  "source_title": "维基百科：沈括",
+  "row_quote": "沈括（1032年—1096年），字存中，晚年自号夢溪丈人、梦溪翁、岸老，本籍杭州钱塘县，自幼寄籍苏州吴县，北宋官员，官至龙图阁直学士、权三司使。"
+ },
+ {
+  "name": "袁枚",
+  "city": "杭州",
+  "type": "person",
+  "level": "",
+  "source_url": "https://zh.wikipedia.org/wiki/%E8%A2%81%E6%9E%9A",
+  "source_title": "维基百科：袁枚",
+  "row_quote": "袁枚（1716年3月25日—1797年1月3日）。字子才，號简斋，别號随園老人，時稱隨園先生，浙江錢塘縣（今浙江杭州）人，祖籍浙江慈谿，清代诗人、文學家、散文家、美食家。"
+ },
+ {
+  "name": "洪昇",
+  "city": "杭州",
+  "type": "person",
+  "level": "",
+  "source_url": "https://zh.wikipedia.org/wiki/%E6%B4%AA%E6%98%87",
+  "source_title": "维基百科：洪昇",
+  "row_quote": "洪昇（1645年8月21日—1704年7月2日），字昉思，號稗畦、稗村、南屏樵者，浙江杭州府錢塘縣西溪人，清初戲曲作家，以劇本《長生殿》聞名天下，與《桃花扇》作者孔尚任齊名，有“南洪北孔”之稱。"
+ },
+ {
+  "name": "胡雪岩",
+  "city": "杭州",
+  "type": "person",
+  "level": "",
+  "source_url": "https://zh.wikipedia.org/wiki/%E8%83%A1%E9%9B%AA%E5%B2%A9",
+  "source_title": "维基百科：胡雪岩",
+  "row_quote": "胡雪巖（1823年9月29日—1885年12月6日），名光墉，字雪巖，以字行，幼名顺官，生于安徽绩溪，十三岁起移居杭州。"
+ },
+ {
+  "name": "郁达夫",
+  "city": "杭州",
+  "type": "person",
+  "level": "",
+  "source_url": "https://zh.wikipedia.org/wiki/%E9%83%81%E8%BE%BE%E5%A4%AB",
+  "source_title": "维基百科：郁达夫",
+  "row_quote": "郁達夫（1896年12月7日—1945年9月17日失踪），名文，字達夫，以字行，浙江富陽人，中國近代小說家、散文家、詩人，创造社成员。"
+ },
+ {
+  "name": "罗隐",
+  "city": "杭州",
+  "type": "person",
+  "level": "",
+  "source_url": "https://zh.wikipedia.org/wiki/%E7%BD%97%E9%9A%90",
+  "source_title": "维基百科：罗隐",
+  "row_quote": "罗隱（833年—910年1月26日）。字昭諫，號江東生，新登（即新城，今杭州富陽）人，本名橫，二十歲應進士舉，十次不中，遂改名羅隱，唐末五代十国文學家。"
+ },
+ {
+  "name": "孙权",
+  "city": "杭州",
+  "type": "person",
+  "level": "",
+  "source_url": "https://zh.wikipedia.org/wiki/%E5%AD%99%E6%9D%83",
+  "source_title": "维基百科：孙权",
+  "row_quote": "吳大帝孫權（182年7月5日—252年5月21日），字仲謀，生於下邳（今江蘇省徐州市睢寧縣北郊），籍贯吴郡富春。"
+ },
+ {
+  "name": "夏衍",
+  "city": "杭州",
+  "type": "person",
+  "level": "",
+  "source_url": "https://zh.wikipedia.org/wiki/%E5%A4%8F%E8%A1%8D",
+  "source_title": "维基百科：夏衍",
+  "row_quote": "夏衍（1900年10月30日—1995年2月6日），原名沈乃熙，字端先，男，浙江杭州人，中国现代剧作家。"
+ },
+ {
+  "name": "钱学森",
+  "city": "杭州",
+  "type": "person",
+  "level": "",
+  "source_url": "https://zh.wikipedia.org/wiki/%E9%92%B1%E5%AD%A6%E6%A3%AE",
+  "source_title": "维基百科：钱学森",
+  "row_quote": "钱学森（1911年12月11日—2009年10月31日），浙江仁和（今杭州市）人，生于上海，中国共产黨、中华人民共和国政治人物，原副国级领导人。"
+ },
+ {
+  "name": "径山茶宴",
+  "city": "杭州",
+  "type": "intangible",
+  "level": "国家级非遗（第三批）",
+  "source_url": "https://www.ihchina.cn/project_details/15309.html",
+  "source_title": "径山茶宴",
+  "row_quote": "径山茶宴起源于唐朝中期，《余杭县志》有唐朝径山寺开山祖师法钦“佛供茶”条目，盛行于宋元时期，后流传至日本，成为日本茶道之源。"
+ },
+ {
+  "name": "杭州评话",
+  "city": "杭州",
+  "type": "intangible",
+  "level": "国家级非遗（第二批）",
+  "source_url": "https://www.ihchina.cn/project_details/13679.html",
+  "source_title": "杭州评话",
+  "row_quote": "明末清初逐步形成了现代意义上的杭州评话，至清代道光、咸丰年间，这一民间曲艺样式进一步成熟，出现了王春乔、谢万春、沈蒲包等一批著名艺人。"
+ },
+ {
+  "name": "浙派古琴",
+  "city": "杭州",
+  "type": "intangible",
+  "level": "国家级非遗（第二批）",
+  "source_url": "https://www.ihchina.cn/project_details/12490.html",
+  "source_title": "古琴艺术（浙派）",
+  "row_quote": "浙派古琴艺术流传于浙江地区，这一流派的发展分古代和现代两个时期。古代浙派古琴艺术起于南宋，创始人为郭楚望。"
+ },
+ {
+  "name": "杭州铜雕",
+  "city": "杭州",
+  "type": "intangible",
+  "level": "国家级非遗（第二批）",
+  "source_url": "https://www.ihchina.cn/project_details/14519.html",
+  "source_title": "铜雕技艺",
+  "row_quote": "清代同治以后，以“朱府铜艺”为代表的杭州铜雕技艺日趋成熟，经四代相传至今，约有一百三十年的历史。"
+ },
+ {
+  "name": "西湖绸伞",
+  "city": "杭州",
+  "type": "intangible",
+  "level": "国家级非遗（第二批）",
+  "source_url": "https://www.ihchina.cn/project_details/14578.html",
+  "source_title": "伞制作技艺（西湖绸伞）",
+  "row_quote": "杭州西湖绸伞始创于1932年，其工艺由杭州都锦生丝织厂研创，传承至今已有七十余年。"
+ },
+ {
+  "name": "余杭滚灯",
+  "city": "杭州",
+  "type": "intangible",
+  "level": "国家级非遗（第一批）",
+  "source_url": "https://www.ihchina.cn/project_details/12919.html",
+  "source_title": "余杭滚灯",
+  "row_quote": "余杭滚灯集舞蹈、技巧、体育于一体，具有多样性、综合性、竞技性的鲜明特征，它有九套二十七个表演动作，有独特的艺术构思和典型的地域特色，展示了中华民间舞蹈杰出的创造力，对探索古代民间舞蹈具有很高的研究价值。"
+ },
+ {
+  "name": "顾渚紫笋茶",
+  "city": "湖州",
+  "type": "cuisine",
+  "level": "",
+  "source_url": "http://wqb.huzhou.gov.cn/col/col1229207125/art/2026/art_c814e7c0ffef43629fe8d644a0689460.html",
+  "source_title": "资源特色",
+  "row_quote": "长兴顾渚山紫笋茶芽色带紫，芽形如笋，叶底肥壮成朵，茶汁碧绿如茵，兰香扑鼻，甘洌醇厚，被列为上贡珍品，紫笋茶曾失传多年，于1979年恢复试制，1982年参加全国名茶品比，荣获国家级名茶证书。"
+ },
+ {
+  "name": "南浔香大头菜",
+  "city": "湖州",
+  "type": "cuisine",
+  "level": "",
+  "source_url": "http://wqb.huzhou.gov.cn/col/col1229207125/art/2026/art_c814e7c0ffef43629fe8d644a0689460.html",
+  "source_title": "资源特色",
+  "row_quote": "南浔香大头菜是以鲜大头菜加工腌制而成，已有两百多年历史。"
+ },
+ {
+  "name": "天目笋干",
+  "city": "湖州",
+  "type": "cuisine",
+  "level": "",
+  "source_url": "http://wqb.huzhou.gov.cn/col/col1229207125/art/2026/art_c814e7c0ffef43629fe8d644a0689460.html",
+  "source_title": "资源特色",
+  "row_quote": "天目笋干历史悠久，是一种特有风味的“山珍”之品，闻名于上海、江苏、杭嘉湖一带，称为“扁尖”。"
+ },
+ {
+  "name": "练市白菊花",
+  "city": "湖州",
+  "type": "cuisine",
+  "level": "",
+  "source_url": "http://wqb.huzhou.gov.cn/col/col1229207125/art/2026/art_c814e7c0ffef43629fe8d644a0689460.html",
+  "source_title": "资源特色",
+  "row_quote": "练市白菊花花瓣洁白如玉，蕊黄如金，药用价值高，有延年益寿功能。"
+ },
+ {
+  "name": "长兴板栗",
+  "city": "湖州",
+  "type": "cuisine",
+  "level": "",
+  "source_url": "http://wqb.huzhou.gov.cn/col/col1229207125/art/2026/art_c814e7c0ffef43629fe8d644a0689460.html",
+  "source_title": "资源特色",
+  "row_quote": "长兴板栗品种多样，以大油光、马齿青、魁栗为上品，肥厚甘实，营养丰富，味美可口，生熟皆宜，为国际公认的营养品，是长兴重要出口创汇产品。"
+ },
+ {
+  "name": "丁莲芳千张包子",
+  "city": "湖州",
+  "type": "cuisine",
+  "level": "",
+  "source_url": "https://www.huzhou.gov.cn/col/col1229213514/art/2008/art_1665053914.html",
+  "source_title": "安吉竹博园",
+  "row_quote": "湖州还有许多独具特色的小吃，如周生记的馄饨、诸老大的豆沙棕、丁莲芳的千张包……足可让你撑破肚皮。"
+ },
+ {
+  "name": "含山蚕花节",
+  "city": "湖州",
+  "type": "festival",
+  "level": "",
+  "source_url": "https://www.huzhou.gov.cn/art/2023/4/3/art_1229213486_59060457.html",
+  "source_title": "含山蚕花节盘活民俗玩转文旅",
+  "row_quote": "昨天，在南浔区善琏镇举行的“在湖州看见美丽中国·民俗里的湖州”系列活动启动仪式暨第二十五届含山蚕花节上，丝织技艺体验等丰富多彩的活动，吸引了蚕农和游客前来踏青“轧蚕花”。"
+ },
+ {
+  "name": "新市蚕花庙会",
+  "city": "湖州",
+  "type": "festival",
+  "level": "省级非遗",
+  "source_url": "http://www.deqing.gov.cn/art/2023/4/6/art_1229212604_59057791.html",
+  "source_title": "2023年第二十五届德清新市蚕花庙会举办",
+  "row_quote": "昨天，以“运河之畔宋韵今辉”为主题的2023年第二十五届德清新市蚕花庙会在新市古镇举办。"
+ },
+ {
+  "name": "安吉白茶开采节",
+  "city": "湖州",
+  "type": "festival",
+  "level": "",
+  "source_url": "http://www.huzhou.gov.cn/art/2024/3/28/art_1229213489_59067450.html",
+  "source_title": "安吉白茶正式开采",
+  "row_quote": "昨天，2024年安吉白茶开采节暨白茶庄园品牌工程启动仪式在安吉县溪龙乡万亩茶园观光平台举行，宣告今年安吉白茶正式开采。"
+ },
+ {
+  "name": "扫蚕花地",
+  "city": "湖州",
+  "type": "festival",
+  "level": "国家级非遗（第二批）",
+  "source_url": "https://www.ihchina.cn/project_details/15233.html",
+  "source_title": "蚕桑习俗（扫蚕花地）",
+  "row_quote": "扫蚕花地是清末至民国时期广泛流传于湖嘉地区的一种蚕俗，它起源于浙江省德清县，仪式的主要表演者都集中在德清一带。"
+ },
+ {
+  "name": "下渚湖防风文化旅游季",
+  "city": "湖州",
+  "type": "festival",
+  "level": "",
+  "source_url": "https://www.deqing.gov.cn/art/2024/4/22/art_1229212604_59072650.html",
+  "source_title": "下渚湖防风文化旅游季发布",
+  "row_quote": "2024年下渚湖街道防风文化旅游季暨“风生水起·防风市集”启动仪式正式拉开序幕。"
+ },
+ {
+  "name": "防风传说",
+  "city": "湖州",
+  "type": "legend",
+  "level": "国家级非遗（第三批）",
+  "source_url": "https://www.ihchina.cn/project_details/12334.html",
+  "source_title": "防风传说",
+  "row_quote": "现代口头流传的防风神话传说，发现于20世纪八九十年代“十大民间文艺集成志书”普查编纂过程中，是载籍防风神话的活态延续。其流传的中心区域在今浙江省德清县三合乡境内封禺二山之间及周边地区。"
+ },
+ {
+  "name": "干将莫邪",
+  "city": "湖州",
+  "type": "legend",
+  "level": "",
+  "source_url": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E5%B9%B2%E5%B1%B1",
+  "source_title": "维基百科：莫干山",
+  "row_quote": "明代，山上有铸剑池，时人因「剑」传说，又位于吴越，故附会为春秋时期干将、莫邪夫妇二人为吴王阖闾铸剑于此的古代传说，取山名为莫干。"
+ },
+ {
+  "name": "蒙恬造笔传说",
+  "city": "湖州",
+  "type": "legend",
+  "level": "",
+  "source_url": "http://wqb.huzhou.gov.cn/col/col1229207125/art/2026/art_c814e7c0ffef43629fe8d644a0689460.html",
+  "source_title": "资源特色",
+  "row_quote": "据传秦代大将军蒙恬始创湖笔，善琏有笔祖蒙恬庙。"
+ },
+ {
+  "name": "孟郊",
+  "city": "湖州",
+  "type": "person",
+  "level": "",
+  "source_url": "https://zh.wikipedia.org/wiki/%E5%AD%9F%E9%83%8A",
+  "source_title": "维基百科：孟郊",
+  "row_quote": "孟郊（751年—814年），字東野，湖州武康縣（今浙江德清）人，唐朝詩人，有诗囚之称。"
+ },
+ {
+  "name": "沈约",
+  "city": "湖州",
+  "type": "person",
+  "level": "",
+  "source_url": "https://zh.wikipedia.org/wiki/%E6%B2%88%E7%BA%A6",
+  "source_title": "维基百科：沈约",
+  "row_quote": "沈約（441年—513年），字休文，吳興郡武康縣人（今浙江省德清縣西），南朝時的文學家與史學家，歷仕劉宋、南齊、南梁三朝。"
+ },
+ {
+  "name": "俞樾",
+  "city": "湖州",
+  "type": "person",
+  "level": "",
+  "source_url": "https://zh.wikipedia.org/wiki/%E4%BF%9E%E6%A8%BE",
+  "source_title": "维基百科：俞樾",
+  "row_quote": "俞樾（1821年12月25日—1907年2月5日）。字荫甫，号曲园，浙江德清人，清末翰林，朴学大师。"
+ },
+ {
+  "name": "钱玄同",
+  "city": "湖州",
+  "type": "person",
+  "level": "",
+  "source_url": "https://zh.wikipedia.org/wiki/%E9%92%B1%E7%8E%84%E5%90%8C",
+  "source_title": "维基百科：钱玄同",
+  "row_quote": "钱玄同（1887年9月12日—1939年1月17日），原名钱夏，字德潜，号疑古，浙江湖州歸安（现南浔区）人。"
+ },
+ {
+  "name": "吴承恩",
+  "city": "湖州",
+  "type": "person",
+  "level": "",
+  "source_url": "https://zh.wikipedia.org/wiki/%E5%90%B4%E6%89%BF%E6%81%A9",
+  "source_title": "维基百科：吴承恩",
+  "row_quote": "隆庆元年（1567年）县令归有光撰写《圣井铭并叙碑》，由县丞吴承恩亲笔书写，刻石立碑，原置于南朝陈武帝陈霸先出生地圣井旁，现藏于长兴博物馆藏。"
+ },
+ {
+  "name": "颜真卿",
+  "city": "湖州",
+  "type": "person",
+  "level": "",
+  "source_url": "https://zh.wikipedia.org/wiki/%E9%A2%9C%E7%9C%9F%E5%8D%BF",
+  "source_title": "维基百科：颜真卿",
+  "row_quote": "唐代宗即位后，颜真卿晋升鲁郡公，因此人称“颜鲁公”。大歷三年（768年）赴任撫州剌史，大历八年为湖州刺史，后擢刑部尚書，进吏部尚书。"
+ },
+ {
+  "name": "归有光",
+  "city": "湖州",
+  "type": "person",
+  "level": "",
+  "source_url": "https://zh.wikipedia.org/wiki/%E5%BD%92%E6%9C%89%E5%85%89",
+  "source_title": "维基百科：归有光",
+  "row_quote": "嘉靖四十四年（1565年），因为主考官特别留意，仔細端詳試卷的筆法，归有光终于得中三甲进士，授浙江长兴县令。"
+ },
+ {
+  "name": "钱选",
+  "city": "湖州",
+  "type": "person",
+  "level": "",
+  "source_url": "https://zh.wikipedia.org/wiki/%E9%92%B1%E9%80%89",
+  "source_title": "维基百科：钱选",
+  "row_quote": "钱选（1239年—1301年），字舜举，号玉潭，别号巽峰、霅谿翁等，中国元代画家，吴兴（今浙江湖州）人，工青绿山水。"
+ },
+ {
+  "name": "双林绫绢",
+  "city": "湖州",
+  "type": "intangible",
+  "level": "国家级非遗（第二批）",
+  "source_url": "https://www.ihchina.cn/project_details/14470.html",
+  "source_title": "蚕丝织造技艺（双林绫绢织造技艺）",
+  "row_quote": "南北朝时期的宋代（420—479），双林绫绢已闻名于世，远销林邑（今越南）、扶南（今柬埔寨）、天竺（今印度）、狮子国（今斯里兰卡）等十多个东南亚国家。"
+ },
+ {
+  "name": "辑里湖丝",
+  "city": "湖州",
+  "type": "intangible",
+  "level": "国家级非遗（第三批）",
+  "source_url": "https://www.ihchina.cn/project_details/14472.html",
+  "source_title": "蚕丝织造技艺（辑里湖丝手工制作技艺）",
+  "row_quote": "辑里湖丝，又称“辑里丝”，因产于湖州市南浔镇辑里村而得名。辑里村自元末成村，便产湖丝。"
+ },
+ {
+  "name": "长兴百叶龙",
+  "city": "湖州",
+  "type": "intangible",
+  "level": "国家级非遗（第一批）",
+  "source_url": "https://www.ihchina.cn/project_details/12828.html",
+  "source_title": "龙舞（长兴百叶龙）",
+  "row_quote": "长兴百叶龙发源并流传于浙江省长兴县林城镇一带，至今已有一百六十多年的历史。"
+ }
+]

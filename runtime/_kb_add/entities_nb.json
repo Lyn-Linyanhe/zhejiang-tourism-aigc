@@ -1,0 +1,794 @@
+[
+ {
+  "id": "nb-cui-569c51",
+  "type": "cuisine",
+  "name": "冰糖甲鱼",
+  "aliases": [],
+  "level": "",
+  "location": "宁波市",
+  "facts": [
+   "相传清代乾隆年间（1736—1795年），有两个举人进京应试，聚于三江酒楼，店家以“冰糖甲鱼”奉客，并谓菜名“独占鳌头”。"
+  ],
+  "cultural_significance": "相传清代乾隆年间（1736—1795年），有两个举人进京应试，聚于三江酒楼，店家以“冰糖甲鱼”奉客，并谓菜名“独占鳌头”。",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "相传清代乾隆年间（1736—1795年），有两个举人进京应试，聚于三江酒楼，店家以“冰糖甲鱼”奉客，并谓菜名“独占鳌头”。",
+    "fact_index": 0,
+    "source_url": "https://www.ihningbo.cn/directory/show/105",
+    "source_title": "状元楼宁波菜烹饪技艺_宁波市非物质文化遗产网",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "相传清代乾隆年间（1736—1795年），有两个举人进京应试，聚于三江酒楼，店家以“冰糖甲鱼”奉客，并谓菜名“独占鳌头”。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "nb-int-29747b",
+  "type": "intangible",
+  "name": "船饰习俗",
+  "aliases": [],
+  "level": "省级",
+  "location": "宁波市",
+  "facts": [
+   "船饰习俗 象山县"
+  ],
+  "cultural_significance": "船饰习俗 象山县",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "船饰习俗 象山县",
+    "fact_index": 0,
+    "source_url": "http://www.minzunet.cn/eportal/ui?articleKey=766565&columnId=765279&pageId=663068",
+    "source_title": "浙江省第三批省级非物质文化遗产名录",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "船饰习俗 象山县",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "nb-int-0038f1",
+  "type": "intangible",
+  "name": "余姚十番",
+  "aliases": [],
+  "level": "省级",
+  "location": "宁波市",
+  "facts": [
+   "余姚十番 余姚市"
+  ],
+  "cultural_significance": "余姚十番 余姚市",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "余姚十番 余姚市",
+    "fact_index": 0,
+    "source_url": "http://www.minzunet.cn/eportal/ui?articleKey=766572&columnId=765279&pageId=663068",
+    "source_title": "浙江省第四批省级非物质文化遗产名录",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "余姚十番 余姚市",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "nb-int-de8d36",
+  "type": "intangible",
+  "name": "车子灯",
+  "aliases": [],
+  "level": "省级",
+  "location": "宁波市",
+  "facts": [
+   "车子灯 余姚市"
+  ],
+  "cultural_significance": "车子灯 余姚市",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "车子灯 余姚市",
+    "fact_index": 0,
+    "source_url": "http://www.minzunet.cn/eportal/ui?articleKey=766572&columnId=765279&pageId=663068",
+    "source_title": "浙江省第四批省级非物质文化遗产名录",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "车子灯 余姚市",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "nb-int-fab935",
+  "type": "intangible",
+  "name": "清刀木雕",
+  "aliases": [],
+  "level": "省级",
+  "location": "宁波市",
+  "facts": [
+   "清刀木雕 宁海县"
+  ],
+  "cultural_significance": "清刀木雕 宁海县",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "清刀木雕 宁海县",
+    "fact_index": 0,
+    "source_url": "http://www.minzunet.cn/eportal/ui?articleKey=766572&columnId=765279&pageId=663068",
+    "source_title": "浙江省第四批省级非物质文化遗产名录",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "清刀木雕 宁海县",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "nb-int-04c99c",
+  "type": "intangible",
+  "name": "董氏儿科",
+  "aliases": [],
+  "level": "省级",
+  "location": "宁波市",
+  "facts": [
+   "董氏儿科 宁波市"
+  ],
+  "cultural_significance": "董氏儿科 宁波市",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "董氏儿科 宁波市",
+    "fact_index": 0,
+    "source_url": "http://www.minzunet.cn/eportal/ui?articleKey=766572&columnId=765279&pageId=663068",
+    "source_title": "浙江省第四批省级非物质文化遗产名录",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "董氏儿科 宁波市",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "nb-int-a060fb",
+  "type": "intangible",
+  "name": "半浦民间故事",
+  "aliases": [],
+  "level": "省级",
+  "location": "宁波市",
+  "facts": [
+   "３      半浦民间故事        宁波市江北区"
+  ],
+  "cultural_significance": "３      半浦民间故事        宁波市江北区",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "３      半浦民间故事        宁波市江北区",
+    "fact_index": 0,
+    "source_url": "https://www.zj.gov.cn/zfxxgkold/170111114621749.pdf",
+    "source_title": "浙江省人民政府关于公布第五批浙江省非物质文化遗产代表性项目名录的通知（浙政发〔2016〕52号）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "３      半浦民间故事        宁波市江北区",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "nb-int-971192",
+  "type": "intangible",
+  "name": "宁波天一阁古籍修复技艺",
+  "aliases": [],
+  "level": "省级",
+  "location": "宁波市",
+  "facts": [
+   "５３     宁波天一阁古籍修复技艺         宁波市"
+  ],
+  "cultural_significance": "５３     宁波天一阁古籍修复技艺         宁波市",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "５３     宁波天一阁古籍修复技艺         宁波市",
+    "fact_index": 0,
+    "source_url": "https://www.zj.gov.cn/zfxxgkold/170111114621749.pdf",
+    "source_title": "浙江省人民政府关于公布第五批浙江省非物质文化遗产代表性项目名录的通知（浙政发〔2016〕52号）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "５３     宁波天一阁古籍修复技艺         宁波市",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "nb-int-54c063",
+  "type": "intangible",
+  "name": "棠岙纸制作技艺",
+  "aliases": [],
+  "level": "省级",
+  "location": "宁波市",
+  "facts": [
+   "５４         棠岙纸制作技艺       宁波市奉化区"
+  ],
+  "cultural_significance": "５４         棠岙纸制作技艺       宁波市奉化区",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "５４         棠岙纸制作技艺       宁波市奉化区",
+    "fact_index": 0,
+    "source_url": "https://www.zj.gov.cn/zfxxgkold/170111114621749.pdf",
+    "source_title": "浙江省人民政府关于公布第五批浙江省非物质文化遗产代表性项目名录的通知（浙政发〔2016〕52号）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "５４         棠岙纸制作技艺       宁波市奉化区",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "nb-int-ebec2e",
+  "type": "intangible",
+  "name": "宁海传统戏台建造技艺",
+  "aliases": [],
+  "level": "省级",
+  "location": "宁波市",
+  "facts": [
+   "５５      宁海传统戏台建造技艺         宁海县"
+  ],
+  "cultural_significance": "５５      宁海传统戏台建造技艺         宁海县",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "５５      宁海传统戏台建造技艺         宁海县",
+    "fact_index": 0,
+    "source_url": "https://www.zj.gov.cn/zfxxgkold/170111114621749.pdf",
+    "source_title": "浙江省人民政府关于公布第五批浙江省非物质文化遗产代表性项目名录的通知（浙政发〔2016〕52号）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "５５      宁海传统戏台建造技艺         宁海县",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "nb-int-3cf767",
+  "type": "intangible",
+  "name": "鱼类故事",
+  "aliases": [],
+  "level": "省级",
+  "location": "宁波市",
+  "facts": [
+   "鱼类故事 象山县"
+  ],
+  "cultural_significance": "鱼类故事 象山县",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "鱼类故事 象山县",
+    "fact_index": 0,
+    "source_url": "https://www.zj.gov.cn/art/2023/1/30/art_1229019364_2455818.html",
+    "source_title": "浙江省人民政府关于公布第六批省级非物质文化遗产代表性项目名录的通知",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "鱼类故事 象山县",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "nb-int-4fec45",
+  "type": "intangible",
+  "name": "冠庄船灯",
+  "aliases": [],
+  "level": "省级",
+  "location": "宁波市",
+  "facts": [
+   "冠庄船灯 宁海县"
+  ],
+  "cultural_significance": "冠庄船灯 宁海县",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "冠庄船灯 宁海县",
+    "fact_index": 0,
+    "source_url": "https://www.zj.gov.cn/art/2023/1/30/art_1229019364_2455818.html",
+    "source_title": "浙江省人民政府关于公布第六批省级非物质文化遗产代表性项目名录的通知",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "冠庄船灯 宁海县",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "nb-int-d407b4",
+  "type": "intangible",
+  "name": "拉丝玉雕",
+  "aliases": [],
+  "level": "省级",
+  "location": "宁波市",
+  "facts": [
+   "拉丝玉雕 慈溪市"
+  ],
+  "cultural_significance": "拉丝玉雕 慈溪市",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "拉丝玉雕 慈溪市",
+    "fact_index": 0,
+    "source_url": "https://www.zj.gov.cn/art/2023/1/30/art_1229019364_2455818.html",
+    "source_title": "浙江省人民政府关于公布第六批省级非物质文化遗产代表性项目名录的通知",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "拉丝玉雕 慈溪市",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "nb-int-80d13e",
+  "type": "intangible",
+  "name": "四明佛画",
+  "aliases": [],
+  "level": "省级",
+  "location": "宁波市",
+  "facts": [
+   "四明佛画 宁海县"
+  ],
+  "cultural_significance": "四明佛画 宁海县",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "四明佛画 宁海县",
+    "fact_index": 0,
+    "source_url": "https://www.zj.gov.cn/art/2023/1/30/art_1229019364_2455818.html",
+    "source_title": "浙江省人民政府关于公布第六批省级非物质文化遗产代表性项目名录的通知",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "四明佛画 宁海县",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "nb-sce-4740d9",
+  "type": "scenic",
+  "name": "观海卫镇",
+  "aliases": [],
+  "level": "中国历史文化名镇",
+  "location": "宁波市",
+  "facts": [
+   "慈溪市观海卫镇"
+  ],
+  "cultural_significance": "慈溪市观海卫镇",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "慈溪市观海卫镇",
+    "fact_index": 0,
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%8E%86%E5%8F%B2%E6%96%87%E5%8C%96%E5%90%8D%E9%95%87",
+    "source_title": "维基百科：中国历史文化名镇",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "慈溪市观海卫镇",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "nb-sce-f28cc7",
+  "type": "scenic",
+  "name": "梨洲街道金冠村",
+  "aliases": [],
+  "level": "中国传统村落",
+  "location": "宁波市",
+  "facts": [
+   "宁波市余姚市梨洲街道金冠村"
+  ],
+  "cultural_significance": "宁波市余姚市梨洲街道金冠村",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "宁波市余姚市梨洲街道金冠村",
+    "fact_index": 0,
+    "source_url": "https://web.archive.org/web/20190714044244/http://www.mohurd.gov.cn/zcfg/jsbwj_0/jsbwjczghyjs/201212/W020121219044438.doc",
+    "source_title": "第一批列入中国传统村落名录的村落名单（住房和城乡建设部，2012）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "宁波市余姚市梨洲街道金冠村",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "nb-sce-f7b9d4",
+  "type": "scenic",
+  "name": "溪口镇岩头村",
+  "aliases": [],
+  "level": "中国传统村落",
+  "location": "宁波市",
+  "facts": [
+   "宁波市奉化市溪口镇岩头村"
+  ],
+  "cultural_significance": "宁波市奉化市溪口镇岩头村",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "宁波市奉化市溪口镇岩头村",
+    "fact_index": 0,
+    "source_url": "https://web.archive.org/web/20190714044244/http://www.mohurd.gov.cn/zcfg/jsbwj_0/jsbwjczghyjs/201212/W020121219044438.doc",
+    "source_title": "第一批列入中国传统村落名录的村落名单（住房和城乡建设部，2012）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "宁波市奉化市溪口镇岩头村",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "nb-sce-a560e9",
+  "type": "scenic",
+  "name": "石浦镇东门渔村",
+  "aliases": [],
+  "level": "中国传统村落",
+  "location": "宁波市",
+  "facts": [
+   "宁波市象山县石浦镇东门渔村"
+  ],
+  "cultural_significance": "宁波市象山县石浦镇东门渔村",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "宁波市象山县石浦镇东门渔村",
+    "fact_index": 0,
+    "source_url": "https://web.archive.org/web/20190714044244/http://www.mohurd.gov.cn/zcfg/jsbwj_0/jsbwjczghyjs/201212/W020121219044438.doc",
+    "source_title": "第一批列入中国传统村落名录的村落名单（住房和城乡建设部，2012）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "宁波市象山县石浦镇东门渔村",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "nb-sce-f799c7",
+  "type": "scenic",
+  "name": "茶院乡许民村",
+  "aliases": [],
+  "level": "中国传统村落",
+  "location": "宁波市",
+  "facts": [
+   "宁波市宁海县茶院乡许民村"
+  ],
+  "cultural_significance": "宁波市宁海县茶院乡许民村",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "宁波市宁海县茶院乡许民村",
+    "fact_index": 0,
+    "source_url": "https://web.archive.org/web/20190714044244/http://www.mohurd.gov.cn/zcfg/jsbwj_0/jsbwjczghyjs/201212/W020121219044438.doc",
+    "source_title": "第一批列入中国传统村落名录的村落名单（住房和城乡建设部，2012）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "宁波市宁海县茶院乡许民村",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "nb-sce-f1ccb9",
+  "type": "scenic",
+  "name": "鹿亭乡中村",
+  "aliases": [],
+  "level": "中国传统村落",
+  "location": "宁波市",
+  "facts": [
+   "宁波市余姚市鹿亭乡中村"
+  ],
+  "cultural_significance": "宁波市余姚市鹿亭乡中村",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "宁波市余姚市鹿亭乡中村",
+    "fact_index": 0,
+    "source_url": "https://web.archive.org/web/20190714044244/http://www.mohurd.gov.cn/zcfg/jsbwj_0/jsbwjczghyjs/201212/W020121219044438.doc",
+    "source_title": "第一批列入中国传统村落名录的村落名单（住房和城乡建设部，2012）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "宁波市余姚市鹿亭乡中村",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "nb-sce-c938db",
+  "type": "scenic",
+  "name": "深甽镇岭徐村",
+  "aliases": [],
+  "level": "省级传统村落",
+  "location": "宁波市",
+  "facts": [
+   "宁波市宁海县深甽镇岭徐村"
+  ],
+  "cultural_significance": "宁波市宁海县深甽镇岭徐村",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "宁波市宁海县深甽镇岭徐村",
+    "fact_index": 0,
+    "source_url": "https://jst.zj.gov.cn/cms_files/jcms1/web3162/site/attach/-1/1904041246562448167.xls",
+    "source_title": "浙江省第一批省级传统村落公示名单（浙江省住房和城乡建设厅，2017）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "宁波市宁海县深甽镇岭徐村",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "nb-sce-b43532",
+  "type": "scenic",
+  "name": "深甽镇马岙村",
+  "aliases": [],
+  "level": "省级传统村落",
+  "location": "宁波市",
+  "facts": [
+   "宁波市宁海县深甽镇马岙村"
+  ],
+  "cultural_significance": "宁波市宁海县深甽镇马岙村",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "宁波市宁海县深甽镇马岙村",
+    "fact_index": 0,
+    "source_url": "https://jst.zj.gov.cn/cms_files/jcms1/web3162/site/attach/-1/1904041246562448167.xls",
+    "source_title": "浙江省第一批省级传统村落公示名单（浙江省住房和城乡建设厅，2017）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "宁波市宁海县深甽镇马岙村",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ }
+]

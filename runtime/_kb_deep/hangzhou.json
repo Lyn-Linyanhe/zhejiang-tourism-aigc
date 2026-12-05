@@ -1,0 +1,2404 @@
+[
+ {
+  "id": "hz-xihu",
+  "name": "西湖",
+  "facts": [
+   "西湖东靠杭州市区，其余三面环山，湖面面积约6.39平方千米，南北长约3.2千米，东西宽约2.8千米。",
+   "西湖平均水深2.27米，水体容量约为1429万立方米。",
+   "西湖于1982年列入首批国家重点风景名胜区，1985年入选中国十大风景名胜，2006年成为首批国家5A级旅游景区。",
+   "2011年6月24日，杭州西湖文化景观列入世界遗产名录。",
+   "唐长庆二年（822年），白居易任杭州刺史，疏浚西湖、修筑堤坝水闸，解决钱塘至盐官间农田灌溉。",
+   "元祐五年（1090年），苏轼上《乞开杭州西湖状》，以“杭州之有西湖，如人之有眉目”力主疏浚。"
+  ],
+  "fact_records": [
+   {
+    "text": "西湖东靠杭州市区，其余三面环山，湖面面积约6.39平方千米，南北长约3.2千米，东西宽约2.8千米。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%B9%96",
+    "source_title": "西湖",
+    "source_publisher": "维基百科",
+    "evidence_quote": "西湖东靠杭州市区，其余三面环山，面积约6.39平方千米，南北长约3.2千米，东西宽约2.8千米，绕湖一周近15千米。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "西湖平均水深2.27米，水体容量约为1429万立方米。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%B9%96",
+    "source_title": "西湖",
+    "source_publisher": "维基百科",
+    "evidence_quote": "西湖平均水深2.27米，水体容量约为1429万立方米。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "西湖于1982年列入首批国家重点风景名胜区，1985年入选中国十大风景名胜，2006年成为首批国家5A级旅游景区。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%B9%96",
+    "source_title": "西湖",
+    "source_publisher": "维基百科",
+    "evidence_quote": "西湖在历史上曾被评选为首批国家重点风景名胜区（1982年）、中国十大风景名胜（1985年）和首批国家5A级旅游景区（2006年）。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2011年6月24日，杭州西湖文化景观列入世界遗产名录。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%B9%96",
+    "source_title": "西湖",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2011年6月24日，杭州西湖文化景观列入世界遗产名录。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "唐长庆二年（822年），白居易任杭州刺史，疏浚西湖、修筑堤坝水闸，解决钱塘至盐官间农田灌溉。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%B9%96",
+    "source_title": "西湖",
+    "source_publisher": "维基百科",
+    "evidence_quote": "長慶二年十月（822年），白居易担任杭州刺史期间，兴修水利，拓建石涵，疏浚西湖，修筑堤坝水闸，增加湖水容量，解决了钱塘至盐官（海宁）间农田的灌溉问题。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "元祐五年（1090年），苏轼上《乞开杭州西湖状》，以“杭州之有西湖，如人之有眉目”力主疏浚。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%B9%96",
+    "source_title": "西湖",
+    "source_publisher": "维基百科",
+    "evidence_quote": "元祐五年（1090年），苏轼上《乞开杭州西湖状》于宋哲宗，断言：“杭州之有西湖，如人之有眉目，盖不可废也。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "中国山水美学与文人题咏的典范，2011年列入世界文化遗产",
+  "keywords_en": [
+   "West Lake",
+   "Su Causeway",
+   "Leifeng Pagoda",
+   "UNESCO cultural landscape"
+  ],
+  "imagery": [
+   "苏堤春晓，桃柳夹岸、六桥烟水",
+   "三潭印月石塔倒映湖面",
+   "断桥残雪与远山如黛"
+  ],
+  "best_season": "春（3-5月）、秋（9-11月）"
+ },
+ {
+  "id": "hz-lingyinsi",
+  "name": "灵隐寺·飞来峰",
+  "facts": [
+   "灵隐寺创建于东晋咸和元年（326年），距今已有1600多年历史。",
+   "五代吴越王钱俶时期，灵隐寺达到九楼、十八阁、七十七殿堂、僧众三千的规模。",
+   "灵隐寺自创建以来历经10余次毁坏和重建，1956年和1975年两次大规模整修。",
+   "灵隐寺大雄宝殿为三层重檐构造，高33.6米；殿内释迦牟尼莲花坐像造于1956年，高19.6米、连座24.8米。",
+   "相传清康熙帝南巡时登灵隐寺后山，见云雾缭绕，赐名“云林禅寺”。"
+  ],
+  "fact_records": [
+   {
+    "text": "灵隐寺创建于东晋咸和元年（326年），距今已有1600多年历史。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%81%B5%E9%9A%90%E5%AF%BA",
+    "source_title": "灵隐寺",
+    "source_publisher": "维基百科",
+    "evidence_quote": "灵隐寺创建于东晋咸和元年（326年），距今已有1690多年历史。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "五代吴越王钱俶时期，灵隐寺达到九楼、十八阁、七十七殿堂、僧众三千的规模。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%81%B5%E9%9A%90%E5%AF%BA",
+    "source_title": "灵隐寺",
+    "source_publisher": "维基百科",
+    "evidence_quote": "五代时吴越国王钱俶笃信佛教，对灵隐寺的建设倍加关心。当时灵隐寺达到了九楼、十八阁、七十七殿堂、僧众三千的规模，成为江南地区的佛教名刹。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "灵隐寺自创建以来历经10余次毁坏和重建，1956年和1975年两次大规模整修。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%81%B5%E9%9A%90%E5%AF%BA",
+    "source_title": "灵隐寺",
+    "source_publisher": "维基百科",
+    "evidence_quote": "灵隐寺自创建以来，历经10余次毁坏和重建。最近的两次大规模整修是在1956年和1975年。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "灵隐寺大雄宝殿为三层重檐构造，高33.6米；殿内释迦牟尼莲花坐像造于1956年，高19.6米、连座24.8米。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%81%B5%E9%9A%90%E5%AF%BA",
+    "source_title": "灵隐寺",
+    "source_publisher": "维基百科",
+    "evidence_quote": "该殿为三层重檐构造，高达33.6米，雄伟庄严。殿内正面为释迦牟尼莲花坐像，该像造于1956年，高达19.6米，连座高24.8米，用香樟木仿唐代佛像雕刻而成",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "相传清康熙帝南巡时登灵隐寺后山，见云雾缭绕，赐名“云林禅寺”。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%81%B5%E9%9A%90%E5%AF%BA",
+    "source_title": "灵隐寺",
+    "source_publisher": "维基百科",
+    "evidence_quote": "据说清朝康熙皇帝在南巡时，到灵隐寺后山上登高揽胜，看到山下云雾漫漫，寺院笼罩在云雾和树林中间，便賜名为“云林禅寺”。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "东晋古刹与飞来峰石窟造像并存的江南佛教圣地",
+  "keywords_en": [
+   "Lingyin Temple",
+   "Feilai Peak",
+   "Buddhist grottoes",
+   "Hangzhou"
+  ],
+  "imagery": [
+   "冷泉亭畔古木参天，溪声伴钟磬",
+   "飞来峰崖壁上的五代宋元佛像",
+   "大雄宝殿内香樟木释迦牟尼坐像"
+  ],
+  "best_season": "四季皆宜，春秋最佳"
+ },
+ {
+  "id": "hz-qingminghetu",
+  "name": "良渚古城遗址",
+  "facts": [
+   "1994年良渚遗址列入中国申报世界文化遗产预备名单，1996年被列为第四批全国重点文物保护单位。",
+   "2019年7月6日，良渚古城遗址被列入世界遗产名录。",
+   "良渚遗址保护范围约42.04平方公里，范围内分布135处遗址，重点保护区13.47平方公里。",
+   "良渚古城内城呈圆角长方形，总面积约300公顷，城墙宽约20-60米。",
+   "莫角山台地呈长方形覆斗状，东西长670米、南北宽450米，高9—15米，面积约30公顷。"
+  ],
+  "fact_records": [
+   {
+    "text": "1994年良渚遗址列入中国申报世界文化遗产预备名单，1996年被列为第四批全国重点文物保护单位。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%89%AF%E6%B8%9A%E9%81%97%E5%9D%80",
+    "source_title": "良渚遗址",
+    "source_publisher": "维基百科",
+    "evidence_quote": "1994年良渚遗址列入中国申报世界文化遗产预备名单，1996年，被列为第四批全国重点文物保护单位。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2019年7月6日，良渚古城遗址被列入世界遗产名录。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%89%AF%E6%B8%9A%E9%81%97%E5%9D%80",
+    "source_title": "良渚遗址",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2019年7月6日，被列入世界遗产名录",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "良渚遗址保护范围约42.04平方公里，范围内分布135处遗址，重点保护区13.47平方公里。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%89%AF%E6%B8%9A%E9%81%97%E5%9D%80",
+    "source_title": "良渚遗址",
+    "source_publisher": "维基百科",
+    "evidence_quote": "根据《良渚遗址保护总体规划》划定的保护范围面积约42.04平方公里，其范围内分布着135处遗址；重点保护区面积13.47平方公里。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "良渚古城内城呈圆角长方形，总面积约300公顷，城墙宽约20-60米。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%89%AF%E6%B8%9A%E9%81%97%E5%9D%80",
+    "source_title": "良渚遗址",
+    "source_publisher": "维基百科",
+    "evidence_quote": "内城呈圆角长方形，总面积约300公顷，由宽约20-60米的城墙围合而成。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "莫角山台地呈长方形覆斗状，东西长670米、南北宽450米，高9—15米，面积约30公顷。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%89%AF%E6%B8%9A%E9%81%97%E5%9D%80",
+    "source_title": "良渚遗址",
+    "source_publisher": "维基百科",
+    "evidence_quote": "其中莫角山台地整体呈长方形覆斗状，东西长670米、南北宽450米，高9—15米，面积约30公顷",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "实证中华五千年文明的史前都邑，2019年列入世界遗产",
+  "keywords_en": [
+   "Liangzhu",
+   "Neolithic city",
+   "UNESCO World Heritage",
+   "jade culture"
+  ],
+  "imagery": [
+   "莫角山台地草坡与考古探方",
+   "玉琮、玉璧特写",
+   "古城墙黄土剖面"
+  ],
+  "best_season": "春（3-5月）、秋（9-11月）"
+ },
+ {
+  "id": "hz-xixi",
+  "name": "西溪国家湿地公园",
+  "facts": [
+   "西溪湿地总面积约11.5平方公里，是中国第一个集城市湿地、农耕湿地、文化湿地于一体的国家湿地公园。",
+   "2005年4月30日，西溪湿地挂牌西溪国家湿地公园并正式开园。",
+   "2003年9月，西溪湿地综合保护工程启动，先后实施一、二、三期。",
+   "经综合保护，西溪水质提升至二类，维管束植物达696种，较2005年开园前增加475种。",
+   "西溪约11.3平方公里范围内有桥梁100余座，被称为“桥梁博物馆”。"
+  ],
+  "fact_records": [
+   {
+    "text": "西溪湿地总面积约11.5平方公里，是中国第一个集城市湿地、农耕湿地、文化湿地于一体的国家湿地公园。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%BA%AA%E6%BF%95%E5%9C%B0",
+    "source_title": "西溪濕地",
+    "source_publisher": "维基百科",
+    "evidence_quote": "湿地占地总面积约11.5平方公里，是中国第一个集城市湿地、农耕湿地、文化湿地于一体的国家湿地公园",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2005年4月30日，西溪湿地挂牌西溪国家湿地公园并正式开园。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%BA%AA%E6%BF%95%E5%9C%B0",
+    "source_title": "西溪濕地",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2005年4月30日，西溪湿地挂牌西溪国家湿地公园并正式开园",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2003年9月，西溪湿地综合保护工程启动，先后实施一、二、三期。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%BA%AA%E6%BF%95%E5%9C%B0",
+    "source_title": "西溪濕地",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2003年9月，西溪湿地综合保护工程启动，遵循“生态优先、最小干预、修旧如旧、注重文化、以人为本、可持续发展”六项原则，先后实施一、二、三期",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "经综合保护，西溪水质提升至二类，维管束植物达696种，较2005年开园前增加475种。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%BA%AA%E6%BF%95%E5%9C%B0",
+    "source_title": "西溪濕地",
+    "source_publisher": "维基百科",
+    "evidence_quote": "经综合保护，湿地水质已提升至二类；维管束植物达696种，较2005年开园前增加475种，昆虫增加390种，鸟类增加112种",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "西溪约11.3平方公里范围内有桥梁100余座，被称为“桥梁博物馆”。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%BA%AA%E6%BF%95%E5%9C%B0",
+    "source_title": "西溪濕地",
+    "source_publisher": "维基百科",
+    "evidence_quote": "约11.3平方公里范围内有桥梁100余座，被称为“桥梁博物馆”",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "城市中的次生湿地，芦花、柿林与渔耕文化共生",
+  "keywords_en": [
+   "Xixi Wetland",
+   "Hangzhou",
+   "wetland park",
+   "persimmon trees"
+  ],
+  "imagery": [
+   "摇橹船穿过芦苇荡",
+   "秋日柿子树挂满红果",
+   "水岸人家与青瓦白墙"
+  ],
+  "best_season": "秋（10-11月）芦花与柿子季"
+ },
+ {
+  "id": "hz-qiandaohu",
+  "name": "千岛湖",
+  "facts": [
+   "1959年在新安江建德马铜官峡筑坝兴建水电站，形成面积567.40平方公里的人工湖。",
+   "水库水位108米时，2500平方米以上岛屿共1078个，新安江水库因此得名千岛湖。",
+   "1960年4月22日，新安江水电厂建成，第一台7.25万千瓦机组开始发电。",
+   "1977年，新安江水电厂9台机组全部安装完毕，总容量66.25万千瓦。",
+   "1984年12月15日，经浙江省地名委员会批准，千岛湖作为新安江水库的风景区名。"
+  ],
+  "fact_records": [
+   {
+    "text": "1959年在新安江建德马铜官峡筑坝兴建水电站，形成面积567.40平方公里的人工湖。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%8D%83%E5%B2%9B%E6%B9%96",
+    "source_title": "千岛湖",
+    "source_publisher": "维基百科",
+    "evidence_quote": "1959年在新安江建德马铜官峡筑坝兴建水电站而形成的人工湖，面积达567.40平方公里。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "水库水位108米时，2500平方米以上岛屿共1078个，新安江水库因此得名千岛湖。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%8D%83%E5%B2%9B%E6%B9%96",
+    "source_title": "千岛湖",
+    "source_publisher": "维基百科",
+    "evidence_quote": "水库蓄水后未被淹没的山峰形成岛屿，当水库水位运行于108米高程（黄海）时，2500平方米以上岛屿共1078个，因此新安江水库得名千岛湖。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "1960年4月22日，新安江水电厂建成，第一台7.25万千瓦机组开始发电。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%8D%83%E5%B2%9B%E6%B9%96",
+    "source_title": "千岛湖",
+    "source_publisher": "维基百科",
+    "evidence_quote": "1960年4月22日，新安江水电厂建成，第一台7.25万千瓦机组开始发电。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "1977年，新安江水电厂9台机组全部安装完毕，总容量66.25万千瓦。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%8D%83%E5%B2%9B%E6%B9%96",
+    "source_title": "千岛湖",
+    "source_publisher": "维基百科",
+    "evidence_quote": "1977年，9台机组全部安装完毕，总容量66.25万千瓦。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "1984年12月15日，经浙江省地名委员会批准，千岛湖作为新安江水库的风景区名。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%8D%83%E5%B2%9B%E6%B9%96",
+    "source_title": "千岛湖",
+    "source_publisher": "维基百科",
+    "evidence_quote": "1984年12月15日，经浙江省地名委员会批准，千岛湖作为新安江水库的风景区名。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "新安江水库形成的人工湖，岛屿星罗、湖水澄碧",
+  "keywords_en": [
+   "Qiandao Lake",
+   "Thousand Island Lake",
+   "Xin'an River reservoir",
+   "Hangzhou"
+  ],
+  "imagery": [
+   "梅峰观岛，群岛如碧玉散落",
+   "清晨湖面薄雾与远山",
+   "旅游码头停泊的游船"
+  ],
+  "best_season": "春末至秋初（4-10月）"
+ },
+ {
+  "id": "hz-grandcanal",
+  "name": "京杭大运河杭州段·拱宸桥",
+  "facts": [
+   "京杭大运河北起北京通州五河交汇处，南至杭州，全长1794公里。",
+   "京杭大运河沟通海河、黄河、淮河、长江、钱塘江五大水系。",
+   "2014年，京杭大运河作为大运河的一部分被列入世界遗产名录。",
+   "春秋末年，吴王夫差于前486年修筑邗城并开凿邗沟，沟通长江与淮河。",
+   "隋大业四年（608年），诏发河北诸郡男女百余万开永济渠，引沁水南达于河，北通涿郡。"
+  ],
+  "fact_records": [
+   {
+    "text": "京杭大运河北起北京通州五河交汇处，南至杭州，全长1794公里。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%BA%AC%E6%9D%AD%E5%A4%A7%E8%BF%90%E6%B2%B3",
+    "source_title": "京杭大运河",
+    "source_publisher": "维基百科",
+    "evidence_quote": "京杭大运河北起北京通州五河交汇处，南至杭州，流经北京、天津、河北、山东、江苏和浙江四省二市，沟通海河、黄河、淮河、长江和钱塘江五大水系，全长1794公里。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "京杭大运河沟通海河、黄河、淮河、长江、钱塘江五大水系。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%BA%AC%E6%9D%AD%E5%A4%A7%E8%BF%90%E6%B2%B3",
+    "source_title": "京杭大运河",
+    "source_publisher": "维基百科",
+    "evidence_quote": "京杭大运河北起北京通州五河交汇处，南至杭州，流经北京、天津、河北、山东、江苏和浙江四省二市，沟通海河、黄河、淮河、长江和钱塘江五大水系，全长1794公里。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2014年，京杭大运河作为大运河的一部分被列入世界遗产名录。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%BA%AC%E6%9D%AD%E5%A4%A7%E8%BF%90%E6%B2%B3",
+    "source_title": "京杭大运河",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2014年，京杭大运河作为大运河的一部分，被列入世界遗产名录。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "春秋末年，吴王夫差于前486年修筑邗城并开凿邗沟，沟通长江与淮河。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%BA%AC%E6%9D%AD%E5%A4%A7%E8%BF%90%E6%B2%B3",
+    "source_title": "京杭大运河",
+    "source_publisher": "维基百科",
+    "evidence_quote": "春秋末年，位于太湖流域的吴王夫差为了与中原的晋国争霸，于前486年修筑邗城（今扬州附近），作为北上据点，并在城下开凿运河到末口（今江苏淮安市淮安区城北北辰坊），沟通长江與淮河，以运输军队和辎重。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "隋大业四年（608年），诏发河北诸郡男女百余万开永济渠，引沁水南达于河，北通涿郡。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%BA%AC%E6%9D%AD%E5%A4%A7%E8%BF%90%E6%B2%B3",
+    "source_title": "京杭大运河",
+    "source_publisher": "维基百科",
+    "evidence_quote": "大業四年（608年），“詔發河北諸郡男女百餘萬，開永濟渠，引沁水南達於河，北通涿郡”（《隋書·煬帝紀》上）。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "运河入杭地标，石拱桥与近代工业遗存见证漕运史",
+  "keywords_en": [
+   "Grand Canal",
+   "Gongchen Bridge",
+   "Hangzhou",
+   "canal heritage"
+  ],
+  "imagery": [
+   "拱宸桥石拱与运河倒影",
+   "桥西历史街区白墙黑瓦",
+   "夜航货船灯火掠过桥洞"
+  ],
+  "best_season": "四季皆宜"
+ },
+ {
+  "id": "hz-wuzhen-side",
+  "name": "杭州宋城",
+  "facts": [
+   "宋城位于杭州市西湖区之江路148号，是中国最大的宋朝文化主题公园之一。",
+   "宋城1995年3月奠基，1996年5月18日举行开园典礼。",
+   "2001年1月，宋城获国家4A级旅游景区称号。",
+   "《宋城千古情》于1997年3月推出，以舞台装置演绎良渚、宋皇宫、岳家军、梁祝和白蛇许仙等杭州历史元素。",
+   "景区设东街、西街、北街、市井街、虹桥、风花巷等宋代主题街区及20个剧场与演出场所。"
+  ],
+  "fact_records": [
+   {
+    "text": "宋城位于杭州市西湖区之江路148号，是中国最大的宋朝文化主题公园之一。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E5%9F%8E",
+    "source_title": "宋城",
+    "source_publisher": "维基百科",
+    "evidence_quote": "宋城是杭州市的一个主题公园，位于中华人民共和国浙江省杭州市西湖区之江路148号。是中国最大的宋朝文化主题公园之一。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "宋城1995年3月奠基，1996年5月18日举行开园典礼。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E5%9F%8E",
+    "source_title": "宋城",
+    "source_publisher": "维基百科",
+    "evidence_quote": "1995年3月工地奠基，1996年5月18日举行开园典礼。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2001年1月，宋城获国家4A级旅游景区称号。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E5%9F%8E",
+    "source_title": "宋城",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2001年1月，景区获国家4A级旅游景区称号。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "《宋城千古情》于1997年3月推出，以舞台装置演绎良渚、宋皇宫、岳家军、梁祝和白蛇许仙等杭州历史元素。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E5%9F%8E",
+    "source_title": "宋城",
+    "source_publisher": "维基百科",
+    "evidence_quote": "《宋城千古情》于1997年3月正式推出，是景区打造的一台大型立体全景式歌舞。用舞台装置演绎良渚、宋皇宫、岳家军、梁祝和白蛇许仙的千古绝唱等杭州历史元素。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "景区设东街、西街、北街、市井街、虹桥、风花巷等宋代主题街区及20个剧场与演出场所。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E5%9F%8E",
+    "source_title": "宋城",
+    "source_publisher": "维基百科",
+    "evidence_quote": "景区内设有东街、西街、北街、市井街、虹桥、风花巷等宋朝主题街区，亦设有20个剧场与演出场所",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "以《宋城千古情》为核心的宋文化主题公园",
+  "keywords_en": [
+   "Songcheng",
+   "Song dynasty theme park",
+   "The Romance of the Song Dynasty",
+   "Hangzhou"
+  ],
+  "imagery": [
+   "仿宋街市与酒旗招展",
+   "《宋城千古情》舞台水幕",
+   "身着宋装的游人"
+  ],
+  "best_season": "四季皆宜，夜场演出最佳"
+ },
+ {
+  "id": "hz-sce-b175cd",
+  "name": "超山风景区",
+  "facts": [
+   "超山又名超然山，位于杭州市临平区塘栖镇南部，属天目山余脉。",
+   "超山是观梅胜地，有“十里雪梅海”之名，旧与苏州邓尉、无锡梅园齐名。",
+   "超山景区面积5平方公里，主峰超峰海拔260米。",
+   "超山景点以大明堂为中心，附近有宋梅亭、浮香阁、吴昌硕墓及纪念馆等古建筑。",
+   "2013年成立超山风景名胜区管委会，托管超山、丁山湖两大区块。"
+  ],
+  "fact_records": [
+   {
+    "text": "超山又名超然山，位于杭州市临平区塘栖镇南部，属天目山余脉。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%B6%85%E5%B1%B1",
+    "source_title": "超山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "超山，又名超然山，位于中华人民共和国浙江省杭州市临平区塘栖镇南部，属天目山余脉。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "超山是观梅胜地，有“十里雪梅海”之名，旧与苏州邓尉、无锡梅园齐名。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%B6%85%E5%B1%B1",
+    "source_title": "超山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "超山是观梅胜地，有“十里雪梅海”之名，旧与苏州邓尉、无锡梅园齐名。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "超山景区面积5平方公里，主峰超峰海拔260米。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%B6%85%E5%B1%B1",
+    "source_title": "超山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "超山景区面积5平方公里，主峰超峰，海拔260米",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "超山景点以大明堂为中心，附近有宋梅亭、浮香阁、吴昌硕墓及纪念馆等古建筑。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%B6%85%E5%B1%B1",
+    "source_title": "超山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "超山景点，以大明堂为中心，前有仿塘栖广济桥的大门楼、仿塘栖古街的长廊、以及类似乡村公园的“四季花海”，附近有宋梅亭、浮香阁、吴昌硕墓及纪念馆等古建筑。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2013年成立超山风景名胜区管委会，托管超山、丁山湖两大区块。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%B6%85%E5%B1%B1",
+    "source_title": "超山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2013年，成立超山风景名胜区管委会，托管超山、丁山湖两大区块。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "江南三大赏梅胜地之一，以唐梅宋梅与吴昌硕墓著称",
+  "keywords_en": [
+   "Chaoshan",
+   "plum blossom",
+   "Tang Mei",
+   "Wu Changshuo",
+   "Linping"
+  ],
+  "imagery": [
+   "十里梅海白花如雪",
+   "大明堂前唐梅宋梅",
+   "吴昌硕墓与纪念馆"
+  ],
+  "best_season": "早春（2-3月）梅花季"
+ },
+ {
+  "id": "hz-sce-83b70e",
+  "name": "杭州野生动物世界景区",
+  "facts": [
+   "杭州野生动物世界位于富阳区银湖街道九龙大道1号，是集动物保护、科普教育与游览于一体的综合性生态公园。",
+   "2000年8月动土兴建，2002年4月28日正式开放，总投资2.5亿元。",
+   "园区占地面积3500亩，为华东地区规模最大的野生动物世界。",
+   "园内约有200种、1万多头（只）动物，国外珍稀动物约占70%。",
+   "2019年，因人脸识别入园争议，浙江理工大学副教授郭兵起诉杭州野生动物世界。"
+  ],
+  "fact_records": [
+   {
+    "text": "杭州野生动物世界位于富阳区银湖街道九龙大道1号，是集动物保护、科普教育与游览于一体的综合性生态公园。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E9%87%8E%E7%94%9F%E5%8A%A8%E7%89%A9%E4%B8%96%E7%95%8C",
+    "source_title": "杭州野生动物世界",
+    "source_publisher": "维基百科",
+    "evidence_quote": "杭州野生动物世界位于中华人民共和国浙江省杭州市富阳区银湖街道九龙大道1号，是集动物保护与繁殖、科普教育与研究，以及野生动物资源利用与开发为一体的观光游览、休闲娱乐的综合性生态公园。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2000年8月动土兴建，2002年4月28日正式开放，总投资2.5亿元。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E9%87%8E%E7%94%9F%E5%8A%A8%E7%89%A9%E4%B8%96%E7%95%8C",
+    "source_title": "杭州野生动物世界",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2000年8月动土兴建，2002年4月28日正式开放。总投资2.5亿元。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "园区占地面积3500亩，为华东地区规模最大的野生动物世界。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E9%87%8E%E7%94%9F%E5%8A%A8%E7%89%A9%E4%B8%96%E7%95%8C",
+    "source_title": "杭州野生动物世界",
+    "source_publisher": "维基百科",
+    "evidence_quote": "占地面积3500亩，为华东地区规模最大的野生动物世界，每天能接待6万名游客。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "园内约有200种、1万多头（只）动物，国外珍稀动物约占70%。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E9%87%8E%E7%94%9F%E5%8A%A8%E7%89%A9%E4%B8%96%E7%95%8C",
+    "source_title": "杭州野生动物世界",
+    "source_publisher": "维基百科",
+    "evidence_quote": "园内约有200种、1万多头（只）动物，其中国外珍稀动物约占70%。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2019年，因人脸识别入园争议，浙江理工大学副教授郭兵起诉杭州野生动物世界。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E9%87%8E%E7%94%9F%E5%8A%A8%E7%89%A9%E4%B8%96%E7%95%8C",
+    "source_title": "杭州野生动物世界",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2019年，因不满杭州野生动物世界将年卡用户入园方式从指纹识别升级到人脸识别，浙江理工大学特聘副教授郭兵以侵犯隐私权和服务合同违约为由，将杭州野生动物世界告上法庭。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "华东规模最大的野生动物园，兼具保护、科普与游览",
+  "keywords_en": [
+   "Hangzhou Safari Park",
+   "wildlife park",
+   "Fuyang",
+   "giant panda"
+  ],
+  "imagery": [
+   "车行区成群的长颈鹿",
+   "白虎与白狮",
+   "大熊猫馆"
+  ],
+  "best_season": "4-5月、9月"
+ },
+ {
+  "id": "hz-sce-0193c5",
+  "name": "中国丝绸博物馆",
+  "facts": [
+   "中国丝绸博物馆位于杭州市上城区玉皇山路73-1号，是第一座全国性丝绸专业博物馆，也是世界上最大的丝绸博物馆。",
+   "博物馆占地5公顷，建筑面积8000平方米，陈列面积5000平方米。",
+   "1992年2月26日正式对外开放，2004年起对公众免费开放。",
+   "2012年11月15日，中国丝绸博物馆被国家文物局核定为第二批国家一级博物馆。",
+   "2016年9月23日新馆开放，改扩建后展陈面积一万平方米，总面积四万平方米。"
+  ],
+  "fact_records": [
+   {
+    "text": "中国丝绸博物馆位于杭州市上城区玉皇山路73-1号，是第一座全国性丝绸专业博物馆，也是世界上最大的丝绸博物馆。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E4%B8%9D%E7%BB%B8%E5%8D%9A%E7%89%A9%E9%A6%86",
+    "source_title": "中国丝绸博物馆",
+    "source_publisher": "维基百科",
+    "evidence_quote": "中国丝绸博物馆位于中国浙江省杭州市上城区玉皇山路73-1号(近南山路)，是第一座全国性的丝绸专业博物馆，也是世界上最大的丝绸博物馆。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "博物馆占地5公顷，建筑面积8000平方米，陈列面积5000平方米。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E4%B8%9D%E7%BB%B8%E5%8D%9A%E7%89%A9%E9%A6%86",
+    "source_title": "中国丝绸博物馆",
+    "source_publisher": "维基百科",
+    "evidence_quote": "中国丝绸博物馆占地5公顷，建筑面积8000平方米，陈列面积5000平米。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "1992年2月26日正式对外开放，2004年起对公众免费开放。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E4%B8%9D%E7%BB%B8%E5%8D%9A%E7%89%A9%E9%A6%86",
+    "source_title": "中国丝绸博物馆",
+    "source_publisher": "维基百科",
+    "evidence_quote": "1992年2月26日正式对外开放，2004年起对公众免费开放",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2012年11月15日，中国丝绸博物馆被国家文物局核定为第二批国家一级博物馆。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E4%B8%9D%E7%BB%B8%E5%8D%9A%E7%89%A9%E9%A6%86",
+    "source_title": "中国丝绸博物馆",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2012年11月15日，中国丝绸博物馆被国家文物局核定为第二批国家一级博物馆",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2016年9月23日新馆开放，改扩建后展陈面积一万平方米，总面积四万平方米。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E4%B8%9D%E7%BB%B8%E5%8D%9A%E7%89%A9%E9%A6%86",
+    "source_title": "中国丝绸博物馆",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2016年9月23日，新馆正式对外开放，改扩建后的博物馆有展陈面积一万平米，总面积四万平米。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "中国首座全国性丝绸专业博物馆，展示五千年蚕桑丝织",
+  "keywords_en": [
+   "China National Silk Museum",
+   "silk",
+   "Hangzhou",
+   "textile heritage"
+  ],
+  "imagery": [
+   "丝织文物与织机",
+   "时装馆展陈",
+   "庭院水景与白墙"
+  ],
+  "best_season": "四季皆宜"
+ },
+ {
+  "id": "hz-sce-3abd7a",
+  "name": "良渚博物院",
+  "facts": [
+   "良渚博物院位于余杭区良渚街道美丽洲路1号，是展览、陈列、研究良渚文化的专题博物馆。",
+   "其前身为1994年成立开馆的良渚文化博物馆，新馆2005年3月动工、2008年10月开放。",
+   "新馆由英国建筑师戴卫·奇普菲尔德设计，设计理念为“一把玉锥散落地面”。",
+   "新馆占地4万平方米，建筑面积1万平方米，展览面积4000多平方米。",
+   "2017年8月启动基本陈列改造，2018年6月重新开放。"
+  ],
+  "fact_records": [
+   {
+    "text": "良渚博物院位于余杭区良渚街道美丽洲路1号，是展览、陈列、研究良渚文化的专题博物馆。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%89%AF%E6%B8%9A%E5%8D%9A%E7%89%A9%E9%99%A2",
+    "source_title": "良渚博物院",
+    "source_publisher": "维基百科",
+    "evidence_quote": "良渚博物院位于中华人民共和国浙江省杭州市余杭区良渚街道美丽洲路1号、美丽洲公园内，是一座展览、陈列、研究良渚文化的专题类博物馆",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "其前身为1994年成立开馆的良渚文化博物馆，新馆2005年3月动工、2008年10月开放。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%89%AF%E6%B8%9A%E5%8D%9A%E7%89%A9%E9%99%A2",
+    "source_title": "良渚博物院",
+    "source_publisher": "维基百科",
+    "evidence_quote": "其前身为1994年成立开馆的良渚文化博物馆。新馆于2005年3月动工、2008年10月对外开放，馆名由江泽民题写。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "新馆由英国建筑师戴卫·奇普菲尔德设计，设计理念为“一把玉锥散落地面”。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%89%AF%E6%B8%9A%E5%8D%9A%E7%89%A9%E9%99%A2",
+    "source_title": "良渚博物院",
+    "source_publisher": "维基百科",
+    "evidence_quote": "良渚博物院新馆由英国建筑师戴卫·奇普菲尔德（DavidChipperfield）设计，其设计理念为“一把玉锥散落地面”",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "新馆占地4万平方米，建筑面积1万平方米，展览面积4000多平方米。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%89%AF%E6%B8%9A%E5%8D%9A%E7%89%A9%E9%99%A2",
+    "source_title": "良渚博物院",
+    "source_publisher": "维基百科",
+    "evidence_quote": "新馆占地面积4万平方米，建筑面积1万平方米，展览面积4000多平方米",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2017年8月启动基本陈列改造，2018年6月重新开放。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%89%AF%E6%B8%9A%E5%8D%9A%E7%89%A9%E9%99%A2",
+    "source_title": "良渚博物院",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2017年8月，根据良渚遗址和良渚文化最新考古成果，良渚博物院基本陈列改造升级，于2018年6月重新对外开放。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "展示良渚文明与玉器精华的专题博物馆",
+  "keywords_en": [
+   "Liangzhu Museum",
+   "jade",
+   "Neolithic",
+   "Hangzhou"
+  ],
+  "imagery": [
+   "玉琮王展柜",
+   "“一把玉锥散落地面”的建筑体块",
+   "展厅内的古城复原"
+  ],
+  "best_season": "四季皆宜"
+ },
+ {
+  "id": "hz-sce-9ff33a",
+  "name": "杭州东方文化园景区",
+  "facts": [
+   "杭州东方文化园位于萧山区义桥镇杨岐山南麓，为国家4A级景区。",
+   "东方文化园于1999年8月25日奠基开工。",
+   "2000年9月25日，东方文化园一期景区开园。",
+   "2003年12月15日，东方文化园被国家旅游局评为AAAA级旅游景区。",
+   "景区占地4720亩，由浙江中强建工集团投资逾17亿元开发。",
+   "园内以周易八卦布局，儒、释、道同构建筑，长2728米的彩绘文化艺术长廊贯穿全园。"
+  ],
+  "fact_records": [
+   {
+    "text": "杭州东方文化园位于萧山区义桥镇杨岐山南麓，为国家4A级景区。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E4%B8%9C%E6%96%B9%E6%96%87%E5%8C%96%E5%9B%AD",
+    "source_title": "杭州东方文化园",
+    "source_publisher": "维基百科",
+    "evidence_quote": "杭州东方文化园是位于中華人民共和國杭州市萧山区义桥镇杨岐山南麓的主题乐园，为国家4A级景区。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "东方文化园于1999年8月25日奠基开工。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E4%B8%9C%E6%96%B9%E6%96%87%E5%8C%96%E5%9B%AD",
+    "source_title": "杭州东方文化园",
+    "source_publisher": "维基百科",
+    "evidence_quote": "1999年8月25日奠基开工",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2000年9月25日，东方文化园一期景区开园。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E4%B8%9C%E6%96%B9%E6%96%87%E5%8C%96%E5%9B%AD",
+    "source_title": "杭州东方文化园",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2000年9月25日一期景区开园",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2003年12月15日，东方文化园被国家旅游局评为AAAA级旅游景区。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E4%B8%9C%E6%96%B9%E6%96%87%E5%8C%96%E5%9B%AD",
+    "source_title": "杭州东方文化园",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2003年12月15日被国家旅游局评为AAAA级旅游景区",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "景区占地4720亩，由浙江中强建工集团投资逾17亿元开发。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E4%B8%9C%E6%96%B9%E6%96%87%E5%8C%96%E5%9B%AD",
+    "source_title": "杭州东方文化园",
+    "source_publisher": "维基百科",
+    "evidence_quote": "景区占地4720亩，由浙江中强建工集团投资逾17亿元开发",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "园内以周易八卦布局，儒、释、道同构建筑，长2728米的彩绘文化艺术长廊贯穿全园。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E4%B8%9C%E6%96%B9%E6%96%87%E5%8C%96%E5%9B%AD",
+    "source_title": "杭州东方文化园",
+    "source_publisher": "维基百科",
+    "evidence_quote": "园内以周易八卦布局，儒、释、道同构建筑，长2728米的彩绘文化艺术长廊贯穿全园，展示了东方传统文化的深厚底蕴。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "儒释道同构、以周易八卦布局的主题文化园",
+  "keywords_en": [
+   "Oriental Culture Park",
+   "Xiaoshan",
+   "Buddhist temple",
+   "Zhouyi"
+  ],
+  "imagery": [
+   "观音显圣景观",
+   "杨岐禅寺殿宇",
+   "2728米彩绘长廊"
+  ],
+  "best_season": "四季皆宜"
+ },
+ {
+  "id": "hz-sce-fe7ffb",
+  "name": "杭州乐园景区",
+  "facts": [
+   "杭州乐园位于萧山区湘湖路92号，是集旅游、休闲、娱乐、度假于一体的大型旅游度假区。",
+   "乐园占地800亩，距西湖12公里，位于钱塘江南岸湘湖旅游度假区。",
+   "1999年4月25日举行开园典礼，2002年8月成为国家4A级旅游景区。",
+   "核心区由玛雅部落、冒险岛、失落丛林、吴越古城、杭州乐园大剧院等区块组成。"
+  ],
+  "fact_records": [
+   {
+    "text": "杭州乐园位于萧山区湘湖路92号，是集旅游、休闲、娱乐、度假于一体的大型旅游度假区。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E4%B9%90%E5%9B%AD",
+    "source_title": "杭州乐园",
+    "source_publisher": "维基百科",
+    "evidence_quote": "杭州乐园是位于杭州市萧山区湘湖路92号的游乐主题公园，是集旅游、休闲、娱乐、度假、居住为一体的大型旅游度假区",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "乐园占地800亩，距西湖12公里，位于钱塘江南岸湘湖旅游度假区。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E4%B9%90%E5%9B%AD",
+    "source_title": "杭州乐园",
+    "source_publisher": "维基百科",
+    "evidence_quote": "乐园位于钱塘江南岸湘湖旅游度假区，占地800亩，距西湖12公里。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "1999年4月25日举行开园典礼，2002年8月成为国家4A级旅游景区。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E4%B9%90%E5%9B%AD",
+    "source_title": "杭州乐园",
+    "source_publisher": "维基百科",
+    "evidence_quote": "1999年4月25日举行开园典礼。2002年8月成为国家4A级旅游景区。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "核心区由玛雅部落、冒险岛、失落丛林、吴越古城、杭州乐园大剧院等区块组成。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E4%B9%90%E5%9B%AD",
+    "source_title": "杭州乐园",
+    "source_publisher": "维基百科",
+    "evidence_quote": "其中核心区杭州乐园由玛雅部落（有悬挂过山车、雨神之锤、风神之手）、冒险岛（有高空飞翔、时髦飞人、蹦极，需另付费198元/人/次）、失落丛林（有跳伞塔、穿越云霄、幽灵船、碰碰车、双层转马、音乐船、转转杯等）、吴越古城、杭州乐园大剧院、杭州乐园生态园（2020年起已关闭）等区块组成。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "湘湖畔大型游乐主题公园，宋城集团旗下度假区核心",
+  "keywords_en": [
+   "Hangzhou Paradise",
+   "amusement park",
+   "Xiaoshan",
+   "Songcheng"
+  ],
+  "imagery": [
+   "悬挂过山车俯冲",
+   "玛雅部落主题区",
+   "摩天轮与湖面"
+  ],
+  "best_season": "春、秋（夏季有水上项目）"
+ },
+ {
+  "id": "hz-sce-6546d0",
+  "name": "皋亭山景区",
+  "facts": [
+   "皋亭山与半山在城市文化、历史地理概念上一般指同一山脉，位于杭州城北。",
+   "皋亭山为诸峰最高峰，海拔361.1公尺；老虎山海拔139.6公尺，半山海拔284.2公尺。",
+   "皋亭山诸山东西长约9公里，南北深2.5公里。",
+   "西部现为半山国家森林公园，东部有皋亭山景区，为国家4A级景区。",
+   "历史上皋亭山佛教文化鼎盛，有龙居寺、显宁寺、崇光寺等。"
+  ],
+  "fact_records": [
+   {
+    "text": "皋亭山与半山在城市文化、历史地理概念上一般指同一山脉，位于杭州城北。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%9A%8B%E4%BA%AD%E5%B1%B1",
+    "source_title": "皋亭山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "杭州城北诸山或称皋亭山、或称半山，在城市文化、历史地理概念上一般指同一山脉",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "皋亭山为诸峰最高峰，海拔361.1公尺；老虎山海拔139.6公尺，半山海拔284.2公尺。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%9A%8B%E4%BA%AD%E5%B1%B1",
+    "source_title": "皋亭山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "皋亭山为最高峰，海拔361.1公尺，老虎山海拔139.6公尺，半山海拔284.2公尺，黄鹤山海拔311公尺。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "皋亭山诸山东西长约9公里，南北深2.5公里。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%9A%8B%E4%BA%AD%E5%B1%B1",
+    "source_title": "皋亭山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "东西长约9公里，南北深2.5公里",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "西部现为半山国家森林公园，东部有皋亭山景区，为国家4A级景区。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%9A%8B%E4%BA%AD%E5%B1%B1",
+    "source_title": "皋亭山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "西部现为半山国家森林公园，东部有皋亭山景区，为国家4A级景区。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "历史上皋亭山佛教文化鼎盛，有龙居寺、显宁寺、崇光寺等。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%9A%8B%E4%BA%AD%E5%B1%B1",
+    "source_title": "皋亭山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "佛教：曾经佛教文化鼎盛，有龙居寺，显宁寺，崇光寺等。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "杭州城北群山与半山国家森林公园所在，桃文化悠久",
+  "keywords_en": [
+   "Gaoting Mountain",
+   "Banshan",
+   "Hangzhou",
+   "peach blossom"
+  ],
+  "imagery": [
+   "望宸阁远眺城北",
+   "半山娘娘庙",
+   "春日桃花"
+  ],
+  "best_season": "春（3-4月）"
+ },
+ {
+  "id": "hz-sce-336e47",
+  "name": "杭州长乔极地海洋公园景区",
+  "facts": [
+   "杭州长乔极地海洋公园又名萧山少儿公园，位于萧山区闻堰街道湘湖旅游度假区，2008年10月1日建成开放。",
+   "公园由浙江海洋水族馆投资有限公司与湘湖旅游度假区管委会共同投资10亿元建设，占地340亩。",
+   "海洋馆建筑面积3.5万平方米，是华东地区最大的海洋主题公园。",
+   "公园海水总水体15000吨，展出16种极地动物150余头（只）、鱼类1000种20000余尾。"
+  ],
+  "fact_records": [
+   {
+    "text": "杭州长乔极地海洋公园又名萧山少儿公园，位于萧山区闻堰街道湘湖旅游度假区，2008年10月1日建成开放。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E9%95%BF%E4%B9%94%E6%9E%81%E5%9C%B0%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9B%AD",
+    "source_title": "杭州长乔极地海洋公园",
+    "source_publisher": "维基百科",
+    "evidence_quote": "杭州长乔极地海洋公园又名萧山少儿公园，是位于杭州市萧山区闻堰街道的一个极地海洋公园，地处湘湖旅游度假区区块。2008年10月1日建成开放。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "公园由浙江海洋水族馆投资有限公司与湘湖旅游度假区管委会共同投资10亿元建设，占地340亩。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E9%95%BF%E4%B9%94%E6%9E%81%E5%9C%B0%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9B%AD",
+    "source_title": "杭州长乔极地海洋公园",
+    "source_publisher": "维基百科",
+    "evidence_quote": "公园由浙江海洋水族馆投资有限公司和浙江湘湖旅游度假区管委会共同投资10亿元人民币建设而成，占地面积340亩",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "海洋馆建筑面积3.5万平方米，是华东地区最大的海洋主题公园。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E9%95%BF%E4%B9%94%E6%9E%81%E5%9C%B0%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9B%AD",
+    "source_title": "杭州长乔极地海洋公园",
+    "source_publisher": "维基百科",
+    "evidence_quote": "其中海洋馆建筑面积3.5万平方米，是华东地区最大的海洋主题公园。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "公园海水总水体15000吨，展出16种极地动物150余头（只）、鱼类1000种20000余尾。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E9%95%BF%E4%B9%94%E6%9E%81%E5%9C%B0%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9B%AD",
+    "source_title": "杭州长乔极地海洋公园",
+    "source_publisher": "维基百科",
+    "evidence_quote": "公园海水总水体15000吨，展出有北极熊、北极狼、海狮、北极狐、南极企鹅、海豹、海豚、白鲸等16种极地动物，共150余头（只）；展出鱼类1000种，20000余尾。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "华东大型极地海洋主题公园，白鲸与企鹅为招牌",
+  "keywords_en": [
+   "Hangzhou Polar Ocean Park",
+   "beluga",
+   "penguin",
+   "Xiaoshan"
+  ],
+  "imagery": [
+   "白鲸池水下视角",
+   "企鹅馆",
+   "海豚剧场"
+  ],
+  "best_season": "四季皆宜"
+ },
+ {
+  "id": "hz-sce-904453",
+  "name": "浙西大峡谷景区",
+  "facts": [
+   "浙西大峡谷位于临安区清凉峰国家级自然保护区内，是国家4A级旅游景区。",
+   "旅游区为线型环带状，全长80公里，分龙井峡、上溪峡、浙门峡三个景段。",
+   "已建成开放的第一景段龙井峡，主要景点包括柘林瀑、剑门关、嬉水滩、白马崖等。",
+   "上溪峡长26公里，是昌化鸡血石的唯一产区。"
+  ],
+  "fact_records": [
+   {
+    "text": "浙西大峡谷位于临安区清凉峰国家级自然保护区内，是国家4A级旅游景区。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B5%99%E8%A5%BF%E5%A4%A7%E5%B3%A1%E8%B0%B7",
+    "source_title": "浙西大峡谷",
+    "source_publisher": "维基百科",
+    "evidence_quote": "浙西大峡谷位于浙江省杭州市临安区境内的清凉峰国家级自然保护区内，是国家4A级旅游景区",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "旅游区为线型环带状，全长80公里，分龙井峡、上溪峡、浙门峡三个景段。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B5%99%E8%A5%BF%E5%A4%A7%E5%B3%A1%E8%B0%B7",
+    "source_title": "浙西大峡谷",
+    "source_publisher": "维基百科",
+    "evidence_quote": "旅游区为线型环带状，全长80公里共分三个景段",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "已建成开放的第一景段龙井峡，主要景点包括柘林瀑、剑门关、嬉水滩、白马崖等。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B5%99%E8%A5%BF%E5%A4%A7%E5%B3%A1%E8%B0%B7",
+    "source_title": "浙西大峡谷",
+    "source_publisher": "维基百科",
+    "evidence_quote": "目前已建成开放的仅是第一景段「龙井峡」，其主要景点包括柘林瀑、剑门关、嬉水滩、社门湾、老碓溪、婚育风情文化苑、狮象湾、白马崖等。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "上溪峡长26公里，是昌化鸡血石的唯一产区。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B5%99%E8%A5%BF%E5%A4%A7%E5%B3%A1%E8%B0%B7",
+    "source_title": "浙西大峡谷",
+    "source_publisher": "维基百科",
+    "evidence_quote": "第二景段“上溪峡”长26公里，是昌化鸡血石的唯一产区",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "临安清凉峰保护区内的线型峡谷，以瀑潭与鸡血石闻名",
+  "keywords_en": [
+   "Zhexi Grand Canyon",
+   "Lin'an",
+   "Qingliangfeng",
+   "waterfall"
+  ],
+  "imagery": [
+   "龙井峡栈道与飞瀑",
+   "剑门关峭壁",
+   "昌化鸡血石"
+  ],
+  "best_season": "4-11月"
+ },
+ {
+  "id": "hz-sce-0ac4ad",
+  "name": "径山景区",
+  "facts": [
+   "径山位于余杭区，主峰凌霄峰高约800米，是天目山东北余脉。",
+   "宋代径山被誉为江南五山十刹之首，有“江南第一山”之名。",
+   "唐天宝二年（742年），禅宗牛头宗大师法钦在径山开山建庵。",
+   "唐代宗赐法钦“国一禅师”号，并敕令在旧庵基础上建立径山寺。",
+   "由宋迄元，径山寺都是禅林之冠，名列“五山十刹”之首。"
+  ],
+  "fact_records": [
+   {
+    "text": "径山位于余杭区，主峰凌霄峰高约800米，是天目山东北余脉。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%BE%84%E5%B1%B1",
+    "source_title": "径山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "径山主体在今浙江省杭州市余杭区西北部，主峰凌霄峰高约800米。径山是天目山的东北余脉",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "宋代径山被誉为江南五山十刹之首，有“江南第一山”之名。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%BE%84%E5%B1%B1",
+    "source_title": "径山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "宋代時，被譽為江南五山十剎之首，有「江南第一山」的美名。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "唐天宝二年（742年），禅宗牛头宗大师法钦在径山开山建庵。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%BE%84%E5%B1%B1",
+    "source_title": "径山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "唐天宝二年（742年），禅宗牛头宗大师法钦开山建庵",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "唐代宗赐法钦“国一禅师”号，并敕令在旧庵基础上建立径山寺。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%BE%84%E5%B1%B1",
+    "source_title": "径山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "代宗因遣内侍黄凤持诏召师进京咨询佛法，并赐号法钦“国一禅师”。法钦逾年辞归，代宗敕令杭州地方协助旧庵基础上建立了径山寺。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "由宋迄元，径山寺都是禅林之冠，名列“五山十刹”之首。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%BE%84%E5%B1%B1",
+    "source_title": "径山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "由宋迄元，径山寺都是禅林之冠，名列“五山十刹”之首。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "江南五山十刹之首，禅茶与径山茶宴的发源地",
+  "keywords_en": [
+   "Jingshan",
+   "Zen temple",
+   "tea ceremony",
+   "Yuhang"
+  ],
+  "imagery": [
+   "径山寺殿宇与云海",
+   "茶园梯田",
+   "茶宴点茶仪式"
+  ],
+  "best_season": "春（3-5月）采茶季"
+ },
+ {
+  "id": "hz-longjing",
+  "name": "西湖龙井茶制作技艺",
+  "facts": [
+   "2008年，西湖龙井列入国家级非物质文化遗产。",
+   "2011年，“西湖龙井”商标注册为地理标志证明商标。",
+   "西湖龙井保护区内茶地面积1391.7公顷。",
+   "2021年10月29日，杭州市人大常委会通过《杭州市西湖龙井茶保护管理条例》，打击假冒龙井茶。",
+   "2021年8月，西湖龙井国家地理标志产品保护示范区开始筹建。"
+  ],
+  "fact_records": [
+   {
+    "text": "2008年，西湖龙井列入国家级非物质文化遗产。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%B9%96%E9%BE%99%E4%BA%95",
+    "source_title": "西湖龙井",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2008年，西湖龙井列入国家级非物质文化遗产",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2011年，“西湖龙井”商标注册为地理标志证明商标。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%B9%96%E9%BE%99%E4%BA%95",
+    "source_title": "西湖龙井",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2011年“西湖龙井”商标注册为地理标志证明商标",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "西湖龙井保护区内茶地面积1391.7公顷。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%B9%96%E9%BE%99%E4%BA%95",
+    "source_title": "西湖龙井",
+    "source_publisher": "维基百科",
+    "evidence_quote": "其中茶地1391.7公顷。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2021年10月29日，杭州市人大常委会通过《杭州市西湖龙井茶保护管理条例》，打击假冒龙井茶。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%B9%96%E9%BE%99%E4%BA%95",
+    "source_title": "西湖龙井",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2021年10月29日，杭州市十三届人大常委会通过《杭州市西湖龙井茶保护管理条例》，旨在打击假冒的龙井茶",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2021年8月，西湖龙井国家地理标志产品保护示范区开始筹建。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%B9%96%E9%BE%99%E4%BA%95",
+    "source_title": "西湖龙井",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2021年8月，西湖龙井国家地理标志产品保护示范区确定开始筹建",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "中国名茶之首，炒制技艺列入国家级非遗",
+  "keywords_en": [
+   "Longjing tea",
+   "West Lake",
+   "green tea",
+   "intangible heritage"
+  ],
+  "imagery": [
+   "狮峰山茶园采茶",
+   "铁锅手工炒茶",
+   "龙井茶汤与青瓷"
+  ],
+  "best_season": "清明前后（3-4月）"
+ },
+ {
+  "id": "hz-zhongyi",
+  "name": "胡庆余堂中药文化",
+  "facts": [
+   "胡庆余堂由清末红顶商人胡雪岩于同治十三年（1874年）创办，号称“江南药王”，与北京同仁堂齐名。",
+   "胡庆余堂以“采办务真，修制务精”为制药祖训，以“是乃仁术，真不二价”为经营理念。",
+   "胡庆余堂位于杭州市上城区大井巷95号，1988年被列为第三批全国重点文物保护单位。",
+   "胡庆余堂建筑为清代前店后坊式商业建筑，占地三千余平方米，耗白银三十万两。"
+  ],
+  "fact_records": [
+   {
+    "text": "胡庆余堂由清末红顶商人胡雪岩于同治十三年（1874年）创办，号称“江南药王”，与北京同仁堂齐名。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%83%A1%E6%85%B6%E9%A4%98%E5%A0%82",
+    "source_title": "胡慶餘堂",
+    "source_publisher": "维基百科",
+    "evidence_quote": "胡庆馀堂由清末红顶商人胡雪巖于同治十三年（1874年）创办",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "胡庆余堂以“采办务真，修制务精”为制药祖训，以“是乃仁术，真不二价”为经营理念。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%83%A1%E6%85%B6%E9%A4%98%E5%A0%82",
+    "source_title": "胡慶餘堂",
+    "source_publisher": "维基百科",
+    "evidence_quote": "以“采办务真，修制务精”为制药祖训，以“是乃仁术，真不二价”为经营理念。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "胡庆余堂位于杭州市上城区大井巷95号，1988年被列为第三批全国重点文物保护单位。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%83%A1%E6%85%B6%E9%A4%98%E5%A0%82",
+    "source_title": "胡慶餘堂",
+    "source_publisher": "维基百科",
+    "evidence_quote": "胡慶餘堂位于中华人民共和国浙江省杭州市上城区大井巷95号，1988年被列为第三批全国重点文物保护单位。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "胡庆余堂建筑为清代前店后坊式商业建筑，占地三千余平方米，耗白银三十万两。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%83%A1%E6%85%B6%E9%A4%98%E5%A0%82",
+    "source_title": "胡慶餘堂",
+    "source_publisher": "维基百科",
+    "evidence_quote": "胡庆馀堂整个建筑属于江南庭院风格，吸取了江南住宅园林的优点，建成清代前店后坊式商业建筑，占地三千余平方米，耗白银三十万两。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "清末红顶商人胡雪岩创办的江南药号，中药文化活态传承",
+  "keywords_en": [
+   "Hu Qing Yu Tang",
+   "traditional Chinese medicine",
+   "Hu Xueyan",
+   "Hangzhou"
+  ],
+  "imagery": [
+   "大井巷石库门药号",
+   "“真不二价”匾额",
+   "百子柜与药碾"
+  ],
+  "best_season": "四季皆宜"
+ },
+ {
+  "id": "hz-legend-baishezhuan",
+  "name": "白蛇传传说",
+  "facts": [
+   "《白蛇传》与《孟姜女》《牛郎织女》《梁山伯与祝英台》并称中国四大民间传说。",
+   "白蛇传故事成于南宋或更早，在清代成熟盛行。",
+   "清乾隆三十六年（1771年），方成培改编三十四出《雷峰塔传奇》，新增《断桥》等折。",
+   "白素贞触犯天条，生子后被法海收入钵内，镇压于雷峰塔下。",
+   "明末冯梦龙《警世通言》第二十八卷《白娘子永镇雷峰塔》是现存最早成型的白蛇传故事。"
+  ],
+  "fact_records": [
+   {
+    "text": "《白蛇传》与《孟姜女》《牛郎织女》《梁山伯与祝英台》并称中国四大民间传说。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%99%BD%E8%9B%87%E4%BC%A0",
+    "source_title": "白蛇传",
+    "source_publisher": "维基百科",
+    "evidence_quote": "与《孟姜女》、《牛郎织女》、《梁山伯与祝英台》并称为中国四大民间传说",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "白蛇传故事成于南宋或更早，在清代成熟盛行。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%99%BD%E8%9B%87%E4%BC%A0",
+    "source_title": "白蛇传",
+    "source_publisher": "维基百科",
+    "evidence_quote": "故事成于南宋或更早，在清代成熟盛行，是中国民间集体创作的典范。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "清乾隆三十六年（1771年），方成培改编三十四出《雷峰塔传奇》，新增《断桥》等折。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%99%BD%E8%9B%87%E4%BC%A0",
+    "source_title": "白蛇传",
+    "source_publisher": "维基百科",
+    "evidence_quote": "清朝乾隆三十六年（1771年），方成培改编了三十四齣的《雷峰塔传奇》（水竹居本），共分四卷",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "白素贞触犯天条，生子后被法海收入钵内，镇压于雷峰塔下。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%99%BD%E8%9B%87%E4%BC%A0",
+    "source_title": "白蛇传",
+    "source_publisher": "维基百科",
+    "evidence_quote": "白素贞触犯天条，在生下孩子后被法海收入钵内，镇压于雷峰塔下",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "明末冯梦龙《警世通言》第二十八卷《白娘子永镇雷峰塔》是现存最早成型的白蛇传故事。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%99%BD%E8%9B%87%E4%BC%A0",
+    "source_title": "白蛇传",
+    "source_publisher": "维基百科",
+    "evidence_quote": "目前发现《白蛇传》的最早的成型故事记载于明末冯梦龙的《警世通言》第二十八卷《白娘子永镇雷峰塔》。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "中国四大民间传说之一，以西湖断桥、雷峰塔为标志场景",
+  "keywords_en": [
+   "Legend of the White Snake",
+   "West Lake",
+   "Leifeng Pagoda",
+   "folklore"
+  ],
+  "imagery": [
+   "断桥烟雨中的油纸伞",
+   "雷峰塔夕照",
+   "端午雄黄与白娘子"
+  ],
+  "best_season": "春（3-5月）"
+ },
+ {
+  "id": "hz-legend-liangzhu",
+  "name": "梁祝传说·万松书院",
+  "facts": [
+   "梁祝是中国四大民间传说之一，叙述祝英台女扮男装求学、结识同窗梁山伯的爱情悲剧。",
+   "相传东晋时祝英台女扮男装到杭州游学，途中遇到会稽来的梁山伯，两人相偕同行。",
+   "2006年，梁祝传说被列入第一批国家级非物质文化遗产名录。",
+   "2003年，中国政府将梁祝传说申报联合国教科文组织人类口头和非物质遗产代表作。",
+   "1958年，上海音乐学院学生何占豪、陈钢、俞丽拿以越剧《梁山伯与祝英台》旋律为基础创作《梁祝小提琴协奏曲》。"
+  ],
+  "fact_records": [
+   {
+    "text": "梁祝是中国四大民间传说之一，叙述祝英台女扮男装求学、结识同窗梁山伯的爱情悲剧。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%A2%81%E5%B1%B1%E4%BC%AF%E8%88%87%E7%A5%9D%E8%8B%B1%E5%8F%B0",
+    "source_title": "梁山伯與祝英台",
+    "source_publisher": "维基百科",
+    "evidence_quote": "梁山伯與祝英台，常簡稱梁祝，是中國四大民间傳說之一，是一個口頭傳承的傳說故事，敘述祝英台女扮男裝求學，結識同窗梁山伯，最終卻無法結下姻緣的愛情悲劇。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "相传东晋时祝英台女扮男装到杭州游学，途中遇到会稽来的梁山伯，两人相偕同行。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%A2%81%E5%B1%B1%E4%BC%AF%E8%88%87%E7%A5%9D%E8%8B%B1%E5%8F%B0",
+    "source_title": "梁山伯與祝英台",
+    "source_publisher": "维基百科",
+    "evidence_quote": "相傳東晉時，浙江上虞祝家有一女祝英台（又名：祝九妹），女扮男裝到杭州遊學，途中遇到會稽來的同學梁山伯，兩人便相偕同行。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2006年，梁祝传说被列入第一批国家级非物质文化遗产名录。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%A2%81%E5%B1%B1%E4%BC%AF%E8%88%87%E7%A5%9D%E8%8B%B1%E5%8F%B0",
+    "source_title": "梁山伯與祝英台",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2006年被列入中華人民共和國第一批國家級非物質文化遺產名錄",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2003年，中国政府将梁祝传说申报联合国教科文组织人类口头和非物质遗产代表作。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%A2%81%E5%B1%B1%E4%BC%AF%E8%88%87%E7%A5%9D%E8%8B%B1%E5%8F%B0",
+    "source_title": "梁山伯與祝英台",
+    "source_publisher": "维基百科",
+    "evidence_quote": "中華人民共和國政府在2003年將梁祝傳說申報聯合國教科文組織設立的人類口頭和非物質遺產代表作",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "1958年，上海音乐学院学生何占豪、陈钢、俞丽拿以越剧《梁山伯与祝英台》旋律为基础创作《梁祝小提琴协奏曲》。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%A2%81%E5%B1%B1%E4%BC%AF%E8%88%87%E7%A5%9D%E8%8B%B1%E5%8F%B0",
+    "source_title": "梁山伯與祝英台",
+    "source_publisher": "维基百科",
+    "evidence_quote": "《梁祝小提琴協奏曲》，1958年上海音樂學院學生何占豪、陳鋼、俞麗拿以越剧《梁山伯与祝英台》的旋律为基础所作。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "中国四大民间传说之一，万松书院为其杭州游学地",
+  "keywords_en": [
+   "Butterfly Lovers",
+   "Liang Shanbo",
+   "Zhu Yingtai",
+   "Wansong Academy"
+  ],
+  "imagery": [
+   "万松书院讲堂",
+   "十八相送长亭",
+   "化蝶双飞"
+  ],
+  "best_season": "春（3-5月）"
+ },
+ {
+  "id": "hz-yueju",
+  "name": "越剧",
+  "facts": [
+   "越剧起源于浙江嵊州，兴盛于上海，是中国第二大戏曲剧种。",
+   "清光绪三十二年（1906年）春，落地唱书演变为农村草台演出的戏曲形式。",
+   "1906年农历三月初三，高炳火、李世泉等在东王村演出，这一天被认定为越剧诞生日。",
+   "1917年，小歌班第一次进入上海演出。",
+   "2006年5月，越剧被列为文化部第一批国家级非物质文化遗产。"
+  ],
+  "fact_records": [
+   {
+    "text": "越剧起源于浙江嵊州，兴盛于上海，是中国第二大戏曲剧种。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%B6%8A%E5%89%A7",
+    "source_title": "越剧",
+    "source_publisher": "维基百科",
+    "evidence_quote": "越剧，中国主要戏曲剧种之一，起源于浙江嵊州，兴盛于上海，主要流行于苏浙沪等地区，目前为中国第二大戏曲剧种。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "清光绪三十二年（1906年）春，落地唱书演变为农村草台演出的戏曲形式。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%B6%8A%E5%89%A7",
+    "source_title": "越剧",
+    "source_publisher": "维基百科",
+    "evidence_quote": "于清朝光绪三十二年（1906年）春开始演变为在农村草台",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "1906年农历三月初三，高炳火、李世泉等在东王村演出，这一天被认定为越剧诞生日。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%B6%8A%E5%89%A7",
+    "source_title": "越剧",
+    "source_publisher": "维基百科",
+    "evidence_quote": "1906年农历三月初三（3月27日），高炳火、李世泉等在东王村演出，这是越剧的第一次正式演出，这一天被认定为越剧诞生日，东王村也成为越剧诞生地。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "1917年，小歌班第一次进入上海演出。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%B6%8A%E5%89%A7",
+    "source_title": "越剧",
+    "source_publisher": "维基百科",
+    "evidence_quote": "1917年，小歌班第一次进入上海演出。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2006年5月，越剧被列为文化部第一批国家级非物质文化遗产。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%B6%8A%E5%89%A7",
+    "source_title": "越剧",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2006年5月，越剧被列为中国文化部第一批国家级非物质文化遗产。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "中国第二大戏曲剧种，发源于嵊州、兴盛于杭州上海",
+  "keywords_en": [
+   "Yue opera",
+   "Shaoxing opera",
+   "Chinese opera",
+   "Zhejiang"
+  ],
+  "imagery": [
+   "水袖与折扇",
+   "女子越剧扮相",
+   "江南戏台"
+  ],
+  "best_season": "四季皆宜"
+ },
+ {
+  "id": "hz-legend-jigong",
+  "name": "济公传说",
+  "facts": [
+   "济公（1148—1209），南宋佛教杨岐宗禅师，俗名李修缘，法号道济。",
+   "济公出生于台州，后在杭州灵隐寺出家，拜佛海慧远为师。",
+   "宋嘉定二年（1209年）五月十六日，济公在净慈寺圆寂，享寿61岁。",
+   "清代文人郭小亭集成章回体小说《济公全传》。"
+  ],
+  "fact_records": [
+   {
+    "text": "济公（1148—1209），南宋佛教杨岐宗禅师，俗名李修缘，法号道济。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B5%8E%E5%85%AC",
+    "source_title": "济公",
+    "source_publisher": "维基百科",
+    "evidence_quote": "济公（1148年—1209年），南宋時期佛教楊岐宗禪師，台州（今浙江省台州市天台县赤城街道永宁村）人，法號道濟，又稱濟癫和尚、濟癫祖師、濟公活佛、濟公禪師，俗名李修緣（一名李仁遠）",
+    "fact_type": "person",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "济公出生于台州，后在杭州灵隐寺出家，拜佛海慧远为师。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B5%8E%E5%85%AC",
+    "source_title": "济公",
+    "source_publisher": "维基百科",
+    "evidence_quote": "濟公出生於台州，後在杭州灵隐寺出家，拜佛海慧遠为师，法号「道济」。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "宋嘉定二年（1209年）五月十六日，济公在净慈寺圆寂，享寿61岁。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B5%8E%E5%85%AC",
+    "source_title": "济公",
+    "source_publisher": "维基百科",
+    "evidence_quote": "宋嘉定二年（1209年）五月十六日於净慈寺圆寂，享壽61歲",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "清代文人郭小亭集成章回体小说《济公全传》。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B5%8E%E5%85%AC",
+    "source_title": "济公",
+    "source_publisher": "维基百科",
+    "evidence_quote": "後清代文人郭小亭集成章回體小說《濟公全傳》一書。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "南宋癫僧道济的传说，灵隐寺出家、净慈寺圆寂",
+  "keywords_en": [
+   "Jigong",
+   "Daoji",
+   "Lingyin Temple",
+   "folklore"
+  ],
+  "imagery": [
+   "破扇破帽的济公像",
+   "灵隐寺飞来峰",
+   "净慈寺钟声"
+  ],
+  "best_season": "四季皆宜"
+ },
+ {
+  "id": "hz-xiaorehun",
+  "name": "小热昏",
+  "facts": [
+   "小热昏曾名“小锣书”，是流行于江浙、上海等地的说唱艺术，始创者为清末民初杭州艺人杜宝林。",
+   "小热昏以小锣、三巧板伴奏，主题为讥讽时事；说唱者兼卖梨膏糖，俗称“卖梨膏糖”。",
+   "“小热昏”名称源自清末苏州梨膏糖叫卖者赵阿福，他戏称自己“热昏”以避麻烦。",
+   "小热昏是上海独角戏的起源之一，2006年被列入国家级非物质文化遗产。"
+  ],
+  "fact_records": [
+   {
+    "text": "小热昏曾名“小锣书”，是流行于江浙、上海等地的说唱艺术，始创者为清末民初杭州艺人杜宝林。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E7%83%AD%E6%98%8F",
+    "source_title": "小热昏",
+    "source_publisher": "维基百科",
+    "evidence_quote": "小热昏，曾名“小锣书”，是一种流行于江浙、上海等地的说唱艺术，始创者为清末民初的杭州艺人杜宝林。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "小热昏以小锣、三巧板伴奏，主题为讥讽时事；说唱者兼卖梨膏糖，俗称“卖梨膏糖”。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E7%83%AD%E6%98%8F",
+    "source_title": "小热昏",
+    "source_publisher": "维基百科",
+    "evidence_quote": "小热昏以小锣、三巧板伴奏，主题为讥讽时事。由于说唱者兼卖梨膏糖，因而又俗称“卖梨膏糖”。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "“小热昏”名称源自清末苏州梨膏糖叫卖者赵阿福，他戏称自己“热昏”以避麻烦。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E7%83%AD%E6%98%8F",
+    "source_title": "小热昏",
+    "source_publisher": "维基百科",
+    "evidence_quote": "其名称来源自清末苏州梨膏糖叫卖者赵阿福，因其说唱内容多针砭时弊，为免麻烦，赵阿福戏称自己“热昏”了，意思是头热发昏满口胡言，不必当真，遂沿用至今。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "小热昏是上海独角戏的起源之一，2006年被列入国家级非物质文化遗产。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E7%83%AD%E6%98%8F",
+    "source_title": "小热昏",
+    "source_publisher": "维基百科",
+    "evidence_quote": "小热昏是上海独角戏的起源之一。2006年，杭州小热昏被列入国家级非物质文化遗产",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "杭州街头说唱曲艺，以锣板讥讽时事、兼卖梨膏糖",
+  "keywords_en": [
+   "Xiaorehun",
+   "Hangzhou balladry",
+   "folk performance",
+   "pear syrup candy"
+  ],
+  "imagery": [
+   "艺人敲小锣说唱",
+   "三巧板与梨膏糖摊",
+   "老杭州街巷"
+  ],
+  "best_season": "四季皆宜"
+ },
+ {
+  "id": "hz-int-c8a1a7",
+  "name": "径山茶宴",
+  "facts": [
+   "径山茶宴起源于余杭径山寺，2011年成为国家级非物质文化遗产，2022年入选联合国教科文组织非遗名录。",
+   "唐代径山法钦开山时，径山寺已开始种茶；茶圣陆羽曾在径山隐居写作《茶经》。",
+   "南宋时径山寺“茶汤会”仪轨日益完备，成为各地禅茶典范。",
+   "据18世纪日本《类聚名物考》，南浦绍明1259年游学径山寺，将茶宴仪式引入日本，成为日本茶道渊源之一。",
+   "2008年，径山寺应杭州文旅部门邀请，借第七届中国茶圣节恢复径山茶宴传统。"
+  ],
+  "fact_records": [
+   {
+    "text": "径山茶宴起源于余杭径山寺，2011年成为国家级非物质文化遗产，2022年入选联合国教科文组织非遗名录。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%BE%84%E5%B1%B1%E8%8C%B6%E5%AE%B4",
+    "source_title": "径山茶宴",
+    "source_publisher": "维基百科",
+    "evidence_quote": "徑山茶宴是起源于中国浙江省杭州市餘杭區径山寺的一种民俗活动，作为地方文旅的品牌形象，在2011年成为了国家级非物质文化遗产，2022年入选联合国教科文组织的非物质文化遗产。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "唐代径山法钦开山时，径山寺已开始种茶；茶圣陆羽曾在径山隐居写作《茶经》。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%BE%84%E5%B1%B1%E8%8C%B6%E5%AE%B4",
+    "source_title": "径山茶宴",
+    "source_publisher": "维基百科",
+    "evidence_quote": "早在唐代径山法钦开山时，径山寺便已经开始种植茶叶，唐代的茶圣陆羽也曾在径山隐居写作《茶经》",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "南宋时径山寺“茶汤会”仪轨日益完备，成为各地禅茶典范。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%BE%84%E5%B1%B1%E8%8C%B6%E5%AE%B4",
+    "source_title": "径山茶宴",
+    "source_publisher": "维基百科",
+    "evidence_quote": "随着径山寺在宋代达到了极盛，径山寺的“茶汤会”仪轨作为各地禅茶的典范日益完备、规范、繁复",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "据18世纪日本《类聚名物考》，南浦绍明1259年游学径山寺，将茶宴仪式引入日本，成为日本茶道渊源之一。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%BE%84%E5%B1%B1%E8%8C%B6%E5%AE%B4",
+    "source_title": "径山茶宴",
+    "source_publisher": "维基百科",
+    "evidence_quote": "按18世纪的日本类书《类聚名物考》，今福冈市崇福寺的开山祖师南浦紹明曾在正元年中（1259年）游学于径山寺，并将径山寺的“茶宴”仪式引入日本，径山寺的“茶宴”仪式也成为了后世日本茶道的渊源之一",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2008年，径山寺应杭州文旅部门邀请，借第七届中国茶圣节恢复径山茶宴传统。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%BE%84%E5%B1%B1%E8%8C%B6%E5%AE%B4",
+    "source_title": "径山茶宴",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2008年，径山寺应杭州文旅部门邀请，借由第七届中国茶圣节的茶艺表演恢复径山茶宴传统。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "径山寺禅茶仪轨，2011年列入国家级非遗",
+  "keywords_en": [
+   "Jingshan tea banquet",
+   "Zen tea",
+   "Yuhang",
+   "intangible heritage"
+  ],
+  "imagery": [
+   "茶榜与茶鼓",
+   "点茶、分茶仪式",
+   "径山寺茶室"
+  ],
+  "best_season": "春（3-5月）"
+ },
+ {
+  "id": "hz-int-e4e9d8",
+  "name": "杭州评话",
+  "facts": [
+   "杭州评话俗称“大书”，起源于南宋，是江南评话的一支。",
+   "杭州评话在清末民初达于鼎盛，抗战时期开始衰落。",
+   "1839年，杭州评话艺人首个行会组织杭州评话社成立，后改称杭州评话温古社。",
+   "新中国成立后杭州成立曲艺团，评话温古社并入。",
+   "2008年6月，杭州评话被列入第二批国家级非物质文化遗产名录。"
+  ],
+  "fact_records": [
+   {
+    "text": "杭州评话俗称“大书”，起源于南宋，是江南评话的一支。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E8%AF%84%E8%AF%9D",
+    "source_title": "杭州评话",
+    "source_publisher": "维基百科",
+    "evidence_quote": "杭州评话，俗称“大书”，是起源于南宋的曲艺艺术，为江南评话的一支。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "杭州评话在清末民初达于鼎盛，抗战时期开始衰落。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E8%AF%84%E8%AF%9D",
+    "source_title": "杭州评话",
+    "source_publisher": "维基百科",
+    "evidence_quote": "在清末民初时达于鼎盛。抗战时期，杭州评话开始衰落",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "1839年，杭州评话艺人首个行会组织杭州评话社成立，后改称杭州评话温古社。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E8%AF%84%E8%AF%9D",
+    "source_title": "杭州评话",
+    "source_publisher": "维基百科",
+    "evidence_quote": "1839年杭州评话艺人首个行会组织杭州评话社成立，后改称杭州评话温古社",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "新中国成立后杭州成立曲艺团，评话温古社并入。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E8%AF%84%E8%AF%9D",
+    "source_title": "杭州评话",
+    "source_publisher": "维基百科",
+    "evidence_quote": "新中国成立后杭州成立曲艺团，评话温古社并入",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2008年6月，杭州评话被列入第二批国家级非物质文化遗产名录。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E8%AF%84%E8%AF%9D",
+    "source_title": "杭州评话",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2008年6月，杭州评话被列入第二批国家级非物质文化遗产名录",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "源于南宋的杭州说书艺术，俗称“大书”",
+  "keywords_en": [
+   "Hangzhou storytelling",
+   "Pinghua",
+   "folk art",
+   "Southern Song"
+  ],
+  "imagery": [
+   "醒木与折扇",
+   "茶馆书场",
+   "说书人手势"
+  ],
+  "best_season": "四季皆宜"
+ },
+ {
+  "id": "hz-int-3fde11",
+  "name": "余杭滚灯",
+  "facts": [
+   "余杭滚灯是起源于浙江余杭一带的民间舞蹈，最早可追溯到南宋时期。",
+   "1963年，经临平文化站干部恢复后，余杭滚灯重新回到公众视野。",
+   "2006年，余杭滚灯进入第一批国家级非物质文化遗产名录。",
+   "2008年，余杭滚灯作为浙江省唯一代表节目，在北京奥运会开幕式上演出。",
+   "传统滚灯技艺有九套二十七个动作，舞者抛掷压滚内燃蜡烛、外覆绒布的竹编圆球。"
+  ],
+  "fact_records": [
+   {
+    "text": "余杭滚灯是起源于浙江余杭一带的民间舞蹈，最早可追溯到南宋时期。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%BD%99%E6%9D%AD%E6%BB%9A%E7%81%AF",
+    "source_title": "余杭滚灯",
+    "source_publisher": "维基百科",
+    "evidence_quote": "余杭滚灯是起源并流行于浙江余杭一带的民间舞蹈，最早可以追溯到南宋时期",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "1963年，经临平文化站干部恢复后，余杭滚灯重新回到公众视野。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%BD%99%E6%9D%AD%E6%BB%9A%E7%81%AF",
+    "source_title": "余杭滚灯",
+    "source_publisher": "维基百科",
+    "evidence_quote": "1963年，经临平（现临平区）文化站干部恢复后，余杭滚灯重新回到公众视野。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2006年，余杭滚灯进入第一批国家级非物质文化遗产名录。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%BD%99%E6%9D%AD%E6%BB%9A%E7%81%AF",
+    "source_title": "余杭滚灯",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2006年，余杭滚灯进入第一批国家级非物质文化遗产名录。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2008年，余杭滚灯作为浙江省唯一代表节目，在北京奥运会开幕式上演出。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%BD%99%E6%9D%AD%E6%BB%9A%E7%81%AF",
+    "source_title": "余杭滚灯",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2008年，余杭滚灯作为浙江省的唯一代表节目，在2008年夏季奥林匹克运动会的开幕式上登台演出",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "传统滚灯技艺有九套二十七个动作，舞者抛掷压滚内燃蜡烛、外覆绒布的竹编圆球。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%BD%99%E6%9D%AD%E6%BB%9A%E7%81%AF",
+    "source_title": "余杭滚灯",
+    "source_publisher": "维基百科",
+    "evidence_quote": "传统的余杭滚灯技艺共有九套二十七个动作，舞者需抛掷压滚两只大小相套，内燃蜡烛，外覆绒布的竹编圆球以完成滚灯表演",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "余杭民间灯舞，竹编滚灯内燃烛，2006年列入国家级非遗",
+  "keywords_en": [
+   "Yuhang rolling lantern",
+   "folk dance",
+   "intangible heritage",
+   "Lantern Festival"
+  ],
+  "imagery": [
+   "舞者抛掷滚灯",
+   "竹编灯笼内烛火",
+   "元宵灯会"
+  ],
+  "best_season": "元宵节前后"
+ }
+]

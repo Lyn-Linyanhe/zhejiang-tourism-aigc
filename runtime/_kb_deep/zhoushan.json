@@ -1,0 +1,1052 @@
+[
+  {
+    "id": "zs-putuoshan",
+    "name": "普陀山",
+    "facts": [
+      "普陀山是舟山群岛中的岛屿，为中国四大佛教名山之一、观音菩萨道场，被誉为“海天佛国”“南海圣境”。",
+      "普陀山原名梅岑山，后以观音菩萨在南印度海边的应化道场“补怛洛伽山”之名相称。",
+      "普陀山是中国四大佛教名山中唯一坐落于海上的佛教圣地。",
+      "全岛面积12.5平方公里，其中陆地面积11.85平方公里，最高处佛顶山海拔约300米。",
+      "岛上有普济禅寺、法雨禅寺、慧济禅寺三大寺及南海观音立像、不肯去观音院等数十所禅寺禅院。",
+      "南海观音铜像为世界最大铜制观音塑像，高33米、重70余吨，1997年10月30日开光。"
+    ],
+    "fact_records": [
+      {
+        "text": "普陀山是舟山群岛中的岛屿，为中国四大佛教名山之一、观音菩萨道场，被誉为“海天佛国”“南海圣境”。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E9%99%80%E5%B1%B1",
+        "source_title": "维基百科：普陀山",
+        "source_publisher": "维基百科",
+        "evidence_quote": "普陀山，是中华人民共和国浙江省舟山群岛中的一个岛屿，也是中国四大佛教名山之一，是观音菩萨的道场，被誉为“海天佛国”、“南海圣境”。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "普陀山原名梅岑山，后以观音菩萨在南印度海边的应化道场“补怛洛伽山”之名相称。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E9%99%80%E5%B1%B1",
+        "source_title": "维基百科：普陀山",
+        "source_publisher": "维基百科",
+        "evidence_quote": "普陀山原名梅岑山，后改以观音菩萨在南印度海边的应化道场“补怛洛伽山（Potalaka）”之名相称",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "普陀山是中国四大佛教名山中唯一坐落于海上的佛教圣地。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E9%99%80%E5%B1%B1",
+        "source_title": "维基百科：普陀山",
+        "source_publisher": "维基百科",
+        "evidence_quote": "是中国四大佛教名山中唯一坐落于海上的佛教圣地。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "全岛面积12.5平方公里，其中陆地面积11.85平方公里，最高处佛顶山海拔约300米。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E9%99%80%E5%B1%B1",
+        "source_title": "维基百科：普陀山",
+        "source_publisher": "维基百科",
+        "evidence_quote": "全岛面积仅12.5平方公里（其中陆地面积11.85平方公里，余为潮间带），呈狭长形。最高处为佛顶山，海拔约300米。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "岛上有普济禅寺、法雨禅寺、慧济禅寺三大寺及南海观音立像、不肯去观音院等数十所禅寺禅院。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E9%99%80%E5%B1%B1",
+        "source_title": "维基百科：普陀山",
+        "source_publisher": "维基百科",
+        "evidence_quote": "普陀山建有普陀山南海观音立像、不肯去观音院，以及普济禅寺、法雨禅寺、慧济禅寺等数十所禅寺和禅院。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "南海观音铜像为世界最大铜制观音塑像，高33米、重70余吨，1997年10月30日开光。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E9%99%80%E5%B1%B1",
+        "source_title": "维基百科：普陀山",
+        "source_publisher": "维基百科",
+        "evidence_quote": "普陀山上的观音铜像为世界上最大的铜製观音塑像，高33米，重达70馀吨，由海内外华人信众筹资建造，落成後於1997年10月30日举行开光仪式。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "海上观音道场，四大佛教名山唯一海岛圣地。",
+    "keywords_en": [
+      "Putuoshan",
+      "Guanyin",
+      "Buddhist mountain",
+      "island temple"
+    ],
+    "imagery": [
+      "南海观音立像面向东海",
+      "普济寺前香炉与古樟",
+      "百步沙海浪与礁石"
+    ],
+    "best_season": "春夏秋"
+  },
+  {
+    "id": "zs-sce-ce924a",
+    "name": "嵊泗列岛",
+    "facts": [
+      "嵊泗列岛又称嵊泗群岛，位于浙江东北部海中、舟山群岛北部，属舟山市嵊泗县。",
+      "列岛包括嵊山、泗礁山、黄龙山、花鸟山等196个岛屿，其中泗礁山面积最大。",
+      "附近海域盛产带鱼、墨鱼、大小黄鱼，是著名渔场；黄龙山以产“黄龙米虾”著名。",
+      "基湖沙滩是列岛最主要的旅游景点，大悲山可眺望四周百余岛屿。",
+      "花鸟灯塔位于花鸟山西北角山嘴，1870年由英国人建造，2001年列为国家重点文物保护单位。",
+      "六井头位于泗礁本岛最东侧，是观海上日出、看千舟竞发之处。"
+    ],
+    "fact_records": [
+      {
+        "text": "嵊泗列岛又称嵊泗群岛，位于浙江东北部海中、舟山群岛北部，属舟山市嵊泗县。",
+        "source_url": "https://zh.wikipedia.org/zh-cn/%E5%B5%8A%E6%B3%97%E5%88%97%E5%B2%9B",
+        "source_title": "维基百科：嵊泗列岛",
+        "source_publisher": "维基百科",
+        "evidence_quote": "嵊泗列岛，一称嵊泗群岛，位于浙江东北部海中，舟山群岛北部的岛群，属浙江省舟山市嵊泗县。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "列岛包括嵊山、泗礁山、黄龙山、花鸟山等196个岛屿，其中泗礁山面积最大。",
+        "source_url": "https://zh.wikipedia.org/zh-cn/%E5%B5%8A%E6%B3%97%E5%88%97%E5%B2%9B",
+        "source_title": "维基百科：嵊泗列岛",
+        "source_publisher": "维基百科",
+        "evidence_quote": "包括嵊山、泗礁山、黄龙山、花鸟山等196个岛屿，其中泗礁山面积最大。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "附近海域盛产带鱼、墨鱼、大小黄鱼，是著名渔场；黄龙山以产“黄龙米虾”著名。",
+        "source_url": "https://zh.wikipedia.org/zh-cn/%E5%B5%8A%E6%B3%97%E5%88%97%E5%B2%9B",
+        "source_title": "维基百科：嵊泗列岛",
+        "source_publisher": "维基百科",
+        "evidence_quote": "附近海域盛产带鱼、墨鱼、大小黄鱼，是著名的渔场；黄龙山以产“黄龙米虾”著名。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "基湖沙滩是列岛最主要的旅游景点，大悲山可眺望四周百余岛屿。",
+        "source_url": "https://zh.wikipedia.org/zh-cn/%E5%B5%8A%E6%B3%97%E5%88%97%E5%B2%9B",
+        "source_title": "维基百科：嵊泗列岛",
+        "source_publisher": "维基百科",
+        "evidence_quote": "基湖沙滩。最主要的旅游景点。大悲山。位于泗礁本岛东部，其西连群峰，东滨大海，与基湖沙滩、南长涂沙滩形成三角形。登高远眺，四周花鸟岛、绿华岛、枸杞岛、黄龙岛等大大小小百余岛屿，一览无余",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "花鸟灯塔位于花鸟山西北角山嘴，1870年由英国人建造，2001年列为国家重点文物保护单位。",
+        "source_url": "https://zh.wikipedia.org/zh-cn/%E5%B5%8A%E6%B3%97%E5%88%97%E5%B2%9B",
+        "source_title": "维基百科：嵊泗列岛",
+        "source_publisher": "维基百科",
+        "evidence_quote": "花鸟灯塔。著名的国际级灯塔，位于花鸟山西北角山嘴上，1870年由英国人建造。2001年又被国务院命名为国家重点文物保护单位。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "六井头位于泗礁本岛最东侧，是观海上日出、看千舟竞发之处。",
+        "source_url": "https://zh.wikipedia.org/zh-cn/%E5%B5%8A%E6%B3%97%E5%88%97%E5%B2%9B",
+        "source_title": "维基百科：嵊泗列岛",
+        "source_publisher": "维基百科",
+        "evidence_quote": "六井头。六井头位于嵊泗列岛泗礁本岛之最东侧，面临茫茫东海，是观海上日出、看千舟竞发的最佳之处。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "舟山群岛最北列岛，196岛与百年花鸟灯塔。",
+    "keywords_en": [
+      "Shengsi Islands",
+      "archipelago",
+      "fishing ground",
+      "flower-bird lighthouse"
+    ],
+    "imagery": [
+      "基湖沙滩的弧形海岸",
+      "花鸟灯塔立在礁崖",
+      "渔汛期千舟竞发"
+    ],
+    "best_season": "5-10月"
+  },
+  {
+    "id": "zs-shenjiamen",
+    "name": "沈家门渔港",
+    "facts": [
+      "沈家门位于舟山本岛东南部，辖鲁家峙、马峙、小干等小岛。",
+      "沈家门于民国21年（1932年）始建镇，2001年6月27日撤镇建立沈家门街道。",
+      "2013年8月29日登步乡、蚂蚁岛乡并入沈家门街道。",
+      "调整后街道陆域面积46.07平方公里，辖18个社区、14个村，户籍人口98164人。",
+      "沈家门是中国海洋渔业重要基地和全国渔产品重要批发市场。",
+      "沈家门渔港是中国国家级中心渔港。"
+    ],
+    "fact_records": [
+      {
+        "text": "沈家门位于舟山本岛东南部，辖鲁家峙、马峙、小干等小岛。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%B2%88%E5%AE%B6%E9%97%A8",
+        "source_title": "维基百科：沈家门",
+        "source_publisher": "维基百科",
+        "evidence_quote": "沈家门街道是中华人民共和国浙江省舟山市普陀区下辖的一个街道办事处。位于舟山本岛东南部，另外辖鲁家峙、马峙、小干等小岛。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "沈家门于民国21年（1932年）始建镇，2001年6月27日撤镇建立沈家门街道。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%B2%88%E5%AE%B6%E9%97%A8",
+        "source_title": "维基百科：沈家门",
+        "source_publisher": "维基百科",
+        "evidence_quote": "沈家门于民国21年（1932年）始建镇，2001年6月27日撤镇建立沈家门街道。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "2013年8月29日登步乡、蚂蚁岛乡并入沈家门街道。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%B2%88%E5%AE%B6%E9%97%A8",
+        "source_title": "维基百科：沈家门",
+        "source_publisher": "维基百科",
+        "evidence_quote": "2013年8月29日，舟山市人民政府批复同意撤销登步乡、蚂蚁岛乡，將登步乡、蚂蚁岛乡併入沈家门街道。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "调整后街道陆域面积46.07平方公里，辖18个社区、14个村，户籍人口98164人。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%B2%88%E5%AE%B6%E9%97%A8",
+        "source_title": "维基百科：沈家门",
+        "source_publisher": "维基百科",
+        "evidence_quote": "调整后的沈家门街道陆域面积46.07平方公里，辖18个社区居委会，14个村委会，户籍人口98164人。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "沈家门是中国海洋渔业重要基地和全国渔产品重要批发市场。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%B2%88%E5%AE%B6%E9%97%A8",
+        "source_title": "维基百科：沈家门",
+        "source_publisher": "维基百科",
+        "evidence_quote": "沈家门在中国海洋渔业中占有相当重要的地位，这里是全国渔产品的重要批发市场。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "沈家门渔港是中国国家级中心渔港。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%B2%88%E5%AE%B6%E9%97%A8",
+        "source_title": "维基百科：沈家门",
+        "source_publisher": "维基百科",
+        "evidence_quote": "沈家门渔港是中国国家级中心渔港。",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "中国国家级中心渔港，东海渔货集散地。",
+    "keywords_en": [
+      "Shenjiamen",
+      "fishing port",
+      "Zhoushan",
+      "seafood market"
+    ],
+    "imagery": [
+      "桅杆林立的渔港黄昏",
+      "码头卸鱼与冰鲜筐",
+      "夜排档蒸汽与灯牌"
+    ],
+    "best_season": "9月开渔后"
+  },
+  {
+    "id": "zs-sce-c746a4",
+    "name": "舟山朱家尖南沙景区",
+    "facts": [
+      "朱家尖岛陆地面积61.82平方公里，属舟山市普陀区，距普陀山岛2.5公里。",
+      "朱家尖跨海大桥于1999年5月建成通车，连接舟山岛与朱家尖。",
+      "五连沙景区由南沙、东沙、千沙、里沙、青沙组成，五大沙滩绵延5公里，称“十里金沙”。",
+      "元大德五年（1301年）起，朱家尖岛成为普陀山庙产的一部分和僧侣给养基地。",
+      "岛上所产西瓜被称为“佛瓜”。",
+      "白山景区有高114.9米干丈崖，崖上观音壁画高69米、面积2000平方米，被誉为“海上莫高窟”。"
+    ],
+    "fact_records": [
+      {
+        "text": "朱家尖岛陆地面积61.82平方公里，属舟山市普陀区，距普陀山岛2.5公里。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E5%AE%B6%E5%B0%96%E5%B2%9B",
+        "source_title": "维基百科：朱家尖岛",
+        "source_publisher": "维基百科",
+        "evidence_quote": "朱家尖岛是浙江省舟山群岛的一个岛屿，陆地面积61.82平方公里，人口26,406（五普）。属于舟山市普陀区管辖，上设朱家尖街道。是普陀山风景名胜区的组成部分，距普陀山岛2.5公里。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "朱家尖跨海大桥于1999年5月建成通车，连接舟山岛与朱家尖。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E5%AE%B6%E5%B0%96%E5%B2%9B",
+        "source_title": "维基百科：朱家尖岛",
+        "source_publisher": "维基百科",
+        "evidence_quote": "舟山岛与该岛有朱家尖跨海大桥相连，大桥于1999年5月建成通车。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "五连沙景区由南沙、东沙、千沙、里沙、青沙组成，五大沙滩绵延5公里，称“十里金沙”。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E5%AE%B6%E5%B0%96%E5%B2%9B",
+        "source_title": "维基百科：朱家尖岛",
+        "source_publisher": "维基百科",
+        "evidence_quote": "五连沙景区：南沙、东沙、千沙、里沙、青沙，五大沙滩湾湾相连，绵延5公里，堪称“十里金沙”。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "元大德五年（1301年）起，朱家尖岛成为普陀山庙产的一部分和僧侣给养基地。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E5%AE%B6%E5%B0%96%E5%B2%9B",
+        "source_title": "维基百科：朱家尖岛",
+        "source_publisher": "维基百科",
+        "evidence_quote": "元朝大德五年(1301年)起，朱家尖岛成为普陀山庙产的一部分，成为普陀僧侣的给养基地。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "岛上所产西瓜被称为“佛瓜”。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E5%AE%B6%E5%B0%96%E5%B2%9B",
+        "source_title": "维基百科：朱家尖岛",
+        "source_publisher": "维基百科",
+        "evidence_quote": "至今岛上所产西瓜被称为“佛瓜”。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "白山景区有高114.9米干丈崖，崖上观音壁画高69米、面积2000平方米，被誉为“海上莫高窟”。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E5%AE%B6%E5%B0%96%E5%B2%9B",
+        "source_title": "维基百科：朱家尖岛",
+        "source_publisher": "维基百科",
+        "evidence_quote": "一座高114.9米的干丈崖上彩绘的一尊观音大立像壁画高69米，面积达2000平米，被誉为“海上莫高窟”。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "朱家尖十里金沙核心沙滩，4A滨海景区。",
+    "keywords_en": [
+      "Zhujiajian",
+      "Nansha beach",
+      "sand beach",
+      "Putuo"
+    ],
+    "imagery": [
+      "南沙细沙与蓝色海浪",
+      "沙滩上的沙雕作品",
+      "跨海大桥与渔村"
+    ],
+    "best_season": "夏季"
+  },
+  {
+    "id": "zs-sce-a002b6",
+    "name": "花鸟岛",
+    "facts": [
+      "花鸟岛景区为国家4A级景区，位于浙江省舟山市嵊泗列岛北面。",
+      "海岛形如展翅欲飞的海鸥，花木漫山、繁花似锦，因此得名花鸟。",
+      "岛上终年云雾缭绕，故又名雾岛。",
+      "花鸟岛位于东经122°40′、北纬30°50′，距嵊泗本岛25.9公里。",
+      "花鸟以岛设乡，隶属嵊泗县，下辖花鸟村与灯塔村两个行政村。",
+      "岛上有清代建立的花鸟灯塔，时为远东最大灯塔；2021年花鸟岛被评为国家4A级旅游景区。"
+    ],
+    "fact_records": [
+      {
+        "text": "花鸟岛景区为国家4A级景区，位于浙江省舟山市嵊泗列岛北面。",
+        "source_url": "http://zswglt.zhoushan.gov.cn/art/2022/8/18/art_1676425_58922994.html",
+        "source_title": "嵊泗花鸟岛景区",
+        "source_publisher": "舟山市文化和广电旅游体育局",
+        "evidence_quote": "花鸟岛景区为国家4A级景区。位于浙江省舟山市嵊泗列岛的北面",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "海岛形如展翅欲飞的海鸥，花木漫山、繁花似锦，因此得名花鸟。",
+        "source_url": "http://zswglt.zhoushan.gov.cn/art/2022/8/18/art_1676425_58922994.html",
+        "source_title": "嵊泗花鸟岛景区",
+        "source_publisher": "舟山市文化和广电旅游体育局",
+        "evidence_quote": "这个海岛形如展翅欲飞的海鸥，花木漫山遍野，岛上繁花似锦，因此得名。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "岛上终年云雾缭绕，故又名雾岛。",
+        "source_url": "http://zswglt.zhoushan.gov.cn/art/2022/8/18/art_1676425_58922994.html",
+        "source_title": "嵊泗花鸟岛景区",
+        "source_publisher": "舟山市文化和广电旅游体育局",
+        "evidence_quote": "另由于岛上终年云雾缭绕，故又名雾岛。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "花鸟岛位于东经122°40′、北纬30°50′，距嵊泗本岛25.9公里。",
+        "source_url": "http://zswglt.zhoushan.gov.cn/art/2022/8/18/art_1676425_58922994.html",
+        "source_title": "嵊泗花鸟岛景区",
+        "source_publisher": "舟山市文化和广电旅游体育局",
+        "evidence_quote": "地理位置位于东经122°40′，北纬30°50′，距嵊泗本岛25.9千米。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "花鸟以岛设乡，隶属嵊泗县，下辖花鸟村与灯塔村两个行政村。",
+        "source_url": "http://zswglt.zhoushan.gov.cn/art/2022/8/18/art_1676425_58922994.html",
+        "source_title": "嵊泗花鸟岛景区",
+        "source_publisher": "舟山市文化和广电旅游体育局",
+        "evidence_quote": "花鸟以岛设乡，隶属嵊泗县，下辖花鸟村与灯塔村两个行政村。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "岛上有清代建立的花鸟灯塔，时为远东最大灯塔；2021年花鸟岛被评为国家4A级旅游景区。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E8%8A%B1%E9%B8%9F%E5%B2%9B",
+        "source_title": "维基百科：花鸟岛",
+        "source_publisher": "维基百科",
+        "evidence_quote": "岛上有清代建立的花鸟灯塔，时为远东最大的灯塔。2021年，花鳥島被評為国家4A级旅游景区。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "舟山最北海岛，花鸟灯塔与雾岛渔村。",
+    "keywords_en": [
+      "Huaniao Island",
+      "lighthouse",
+      "Shengsi",
+      "4A scenic area"
+    ],
+    "imagery": [
+      "白色花鸟灯塔立在礁崖",
+      "石屋渔村与野花",
+      "雾中海岸的渔船"
+    ],
+    "best_season": "5-10月"
+  },
+  {
+    "id": "zs-guanyin-chuanshuo",
+    "name": "观音传说",
+    "facts": [
+      "舟山群岛东隅的普陀洛迦山是中国四大佛教名山之一，为闻名海内外的观音道场所在地。",
+      "舟山各地流传的观音传说已有上千年历史，多从普陀山生发出来。",
+      "南宋宝庆年间（1225—1227）《昌国县志》已有“梅岑山（今普陀山）观音宝陀寺”的记载。",
+      "南宋乾道年间《四明图经》载“日僧慧锷送观音”，《不肯去观音》传说流传至今。",
+      "民国十二年（1923年）《普陀洛迦新志》专设“灵异门”，记录观音灵异传说68则。",
+      "2008年列入第二批国家级非遗，项目序号527，编号Ⅰ-40。"
+    ],
+    "fact_records": [
+      {
+        "text": "舟山群岛东隅的普陀洛迦山是中国四大佛教名山之一，为闻名海内外的观音道场所在地。",
+        "source_url": "https://www.ihchina.cn/project_details/12260.html",
+        "source_title": "中国非物质文化遗产网·观音传说",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "浙江省舟山群岛东隅的普陀洛迦山是中国四大佛教名山之一，为闻名海内外的观音道场所在地。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "舟山各地流传的观音传说已有上千年历史，多从普陀山生发出来。",
+        "source_url": "https://www.ihchina.cn/project_details/12260.html",
+        "source_title": "中国非物质文化遗产网·观音传说",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "舟山各地流传的观音传说已有上千年历史，多从普陀山生发出来。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "南宋宝庆年间（1225—1227）《昌国县志》已有“梅岑山（今普陀山）观音宝陀寺”的记载。",
+        "source_url": "https://www.ihchina.cn/project_details/12260.html",
+        "source_title": "中国非物质文化遗产网·观音传说",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "早在南宋宝庆年间（1225—1227）的《昌国县志》中，就有“梅岑山（今普陀山）观音宝陀寺”的记载。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "南宋乾道年间《四明图经》载“日僧慧锷送观音”，《不肯去观音》传说流传至今。",
+        "source_url": "https://www.ihchina.cn/project_details/12260.html",
+        "source_title": "中国非物质文化遗产网·观音传说",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "南宋孝宗乾道年间《四明图经》中“日僧慧锷送观音”的记载则更早。由此开始，《不肯去观音》的传说一直流传至今。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "民国十二年（1923年）《普陀洛迦新志》专设“灵异门”，记录观音灵异传说68则。",
+        "source_url": "https://www.ihchina.cn/project_details/12260.html",
+        "source_title": "中国非物质文化遗产网·观音传说",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "民国十二年（1923）编的《普陀洛迦新志》专设“灵异门”，记录各类观音灵异传说68则。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "2008年列入第二批国家级非遗，项目序号527，编号Ⅰ-40。",
+        "source_url": "https://www.ihchina.cn/project_details/12260.html",
+        "source_title": "中国非物质文化遗产网·观音传说",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "项目序号：527项目编号：Ⅰ-40公布时间：2008(第二批)",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "普陀山生发的千年观音灵异传说群。",
+    "keywords_en": [
+      "Guanyin legend",
+      "Putuoshan",
+      "Buddhist folklore",
+      "intangible heritage"
+    ],
+    "imagery": [
+      "不肯去观音院临海而立",
+      "古志书上的观音灵异图",
+      "香客在潮音洞前合十"
+    ],
+    "best_season": "农历二月十九等香会"
+  },
+  {
+    "id": "zs-luogu",
+    "name": "舟山锣鼓",
+    "facts": [
+      "舟山锣鼓是舟山海洋资源与生产生活习俗孕育的民间艺术代表。",
+      "旧时舟山锣鼓多出现在红白喜事、庙会庆典及渔民祭海活动中。",
+      "1949年后经专业音乐工作者整理，正式定名为“舟山锣鼓”。",
+      "1957年莫斯科世界青年联欢节上，舟山锣鼓获世界民家音乐比赛金质奖章。",
+      "两大主奏乐器为十三面锣组成的排锣和五面鼓组成的排鼓。",
+      "代表曲目《舟山锣鼓》《八仙序》《渔家乐》《沙调》《潮音》均编入《中国民族民间器乐曲集成·浙江卷》。"
+    ],
+    "fact_records": [
+      {
+        "text": "舟山锣鼓是舟山海洋资源与生产生活习俗孕育的民间艺术代表。",
+        "source_url": "https://www.ihchina.cn/project_details/12534.html",
+        "source_title": "中国非物质文化遗产网·舟山锣鼓",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "其丰富的海洋资源是当地民众生产、生活的基础，而特定的生产方式、生活习俗孕育了独特的民间艺术，舟山锣鼓就是其中的代表。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "旧时舟山锣鼓多出现在红白喜事、庙会庆典及渔民祭海活动中。",
+        "source_url": "https://www.ihchina.cn/project_details/12534.html",
+        "source_title": "中国非物质文化遗产网·舟山锣鼓",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "旧时的舟山锣鼓大多出现在民间乡里的红白喜事、庙会庆典及渔民祭海等活动中。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "1949年后经专业音乐工作者整理，正式定名为“舟山锣鼓”。",
+        "source_url": "https://www.ihchina.cn/project_details/12534.html",
+        "source_title": "中国非物质文化遗产网·舟山锣鼓",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "1949年后，这一民间音乐形式在专业音乐工作者的参与和整理下正式定名为“舟山锣鼓”。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "1957年莫斯科世界青年联欢节上，舟山锣鼓获世界民家音乐比赛金质奖章。",
+        "source_url": "https://www.ihchina.cn/project_details/12534.html",
+        "source_title": "中国非物质文化遗产网·舟山锣鼓",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "在1957年莫斯科举办的世界青年联欢节上，舟山锣鼓曾荣获世界民家音乐比赛金质奖章。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "两大主奏乐器为十三面锣组成的排锣和五面鼓组成的排鼓。",
+        "source_url": "https://www.ihchina.cn/project_details/12534.html",
+        "source_title": "中国非物质文化遗产网·舟山锣鼓",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "其中的两大主奏乐器分别是由十三面锣组成的排锣和由五面鼓组成的排鼓",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "代表曲目《舟山锣鼓》《八仙序》《渔家乐》《沙调》《潮音》均编入《中国民族民间器乐曲集成·浙江卷》。",
+        "source_url": "https://www.ihchina.cn/project_details/12534.html",
+        "source_title": "中国非物质文化遗产网·舟山锣鼓",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "代表性的传统曲目有《舟山锣鼓》、《八仙序》、《渔家乐》、《沙调》、《潮音》等，均被编入《中国民族民间器乐曲集成·浙江卷》",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "排锣排鼓齐鸣的舟山海洋锣鼓乐。",
+    "keywords_en": [
+      "Zhoushan gong-drum",
+      "percussion",
+      "fishing festival",
+      "folk music"
+    ],
+    "imagery": [
+      "十三面排锣一字排开",
+      "鼓手挥槌与红绸",
+      "祭海仪式上的锣鼓队"
+    ],
+    "best_season": "庙会、祭海与节庆"
+  },
+  {
+    "id": "zs-haozi",
+    "name": "舟山渔民号子",
+    "facts": [
+      "舟山渔民号子是浙江舟山群岛渔民船工号子的总称。",
+      "舟山渔民号子约形成于唐宋，清康熙至民国两百多年间趋于兴盛。",
+      "按渔业劳动程序可分起锚、拔篷、摇橹、起网等二十多种。",
+      "按作业特点可分十类，按操作力度又分大号和小号。",
+      "《中国民间歌曲集成》（浙江卷）和《中国渔歌选》均记载收录舟山渔民号子。",
+      "2008年列入第二批国家级非遗，项目序号596，编号Ⅱ-97。"
+    ],
+    "fact_records": [
+      {
+        "text": "舟山渔民号子是浙江舟山群岛渔民船工号子的总称。",
+        "source_url": "https://www.ihchina.cn/project_details/12628.html",
+        "source_title": "中国非物质文化遗产网·海洋号子（舟山渔民号子）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "舟山渔民号子是浙江舟山群岛渔民船工号子的总称",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "舟山渔民号子约形成于唐宋，清康熙至民国两百多年间趋于兴盛。",
+        "source_url": "https://www.ihchina.cn/project_details/12628.html",
+        "source_title": "中国非物质文化遗产网·海洋号子（舟山渔民号子）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "据考证，舟山渔民号子约形成于唐宋时期，清代康熙朝至民国的两百多年间趋于兴盛。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "按渔业劳动程序可分起锚、拔篷、摇橹、起网等二十多种。",
+        "source_url": "https://www.ihchina.cn/project_details/12628.html",
+        "source_title": "中国非物质文化遗产网·海洋号子（舟山渔民号子）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "舟山渔民号子按照渔业劳动的程序可分为起锚号子、拔篷号子、摇橹号子、起网号子等二十多种",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "按作业特点可分十类，按操作力度又分大号和小号。",
+        "source_url": "https://www.ihchina.cn/project_details/12628.html",
+        "source_title": "中国非物质文化遗产网·海洋号子（舟山渔民号子）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "按照具体的劳动作业特点又可分为手拔类号子、手摇类号子、手扳类号子、测量类号子、牵拉类号子、抬物类号子、敲打类号子、肩挑类号子、吊货类号子、抛甩类号子等，按操作所需力度的大小又可分为大号和小号两种类型",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "《中国民间歌曲集成》（浙江卷）和《中国渔歌选》均记载收录舟山渔民号子。",
+        "source_url": "https://www.ihchina.cn/project_details/12628.html",
+        "source_title": "中国非物质文化遗产网·海洋号子（舟山渔民号子）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "《中国民间歌曲集成》（浙江卷）和《中国渔歌选》均有记载和收录。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "2008年列入第二批国家级非遗，项目序号596，编号Ⅱ-97。",
+        "source_url": "https://www.ihchina.cn/project_details/12628.html",
+        "source_title": "中国非物质文化遗产网·海洋号子（舟山渔民号子）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "项目序号：596项目编号：Ⅱ-97公布时间：2008(第二批)",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "东海渔民劳作中生成的海洋号子体系。",
+    "keywords_en": [
+      "fishermen work song",
+      "Zhoushan",
+      "sea shanty",
+      "intangible heritage"
+    ],
+    "imagery": [
+      "渔民合力拉网喊号子",
+      "木帆船起锚与拔篷",
+      "老船工领号众人和"
+    ],
+    "best_season": "开渔与海上作业期"
+  },
+  {
+    "id": "zs-int-84343a",
+    "name": "渔歌（嵊泗渔歌）",
+    "facts": [
+      "嵊泗渔歌是以嵊泗县为核心区、流传于舟山群岛的渔业歌谣总称。",
+      "嵊泗位于长江口与杭州湾汇合处，是中国最大渔场舟山渔场中心所在地。",
+      "生产类渔歌有《捕鱼歌谣》《织网谣》《橹谣》《篷谣》《气象歌诀》等。",
+      "生活类渔歌有《五更调》《唱花牌》《怕老婆调》《十二月鱼谣》等。",
+      "晚清陈文份《蓬莱十景》有“唱晚渔歌惊倦鸟，烹鱼沽酒趁斜晖”之句，可见当时渔歌已形成。",
+      "近十几年收集整理60余首传统渔歌，并创作《东西南北风》《我的阿姐囝》等新渔歌。"
+    ],
+    "fact_records": [
+      {
+        "text": "嵊泗渔歌是以嵊泗县为核心区、流传于舟山群岛的渔业歌谣总称。",
+        "source_url": "https://www.ihchina.cn/project_details/23650.html",
+        "source_title": "中国非物质文化遗产网·渔歌（嵊泗渔歌）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "嵊泗渔歌，是以浙江省舟山市嵊泗县为核心区，流传于舟山群岛一带的各种渔业歌谣的总称",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "嵊泗位于长江口与杭州湾汇合处，是中国最大渔场舟山渔场中心所在地。",
+        "source_url": "https://www.ihchina.cn/project_details/23650.html",
+        "source_title": "中国非物质文化遗产网·渔歌（嵊泗渔歌）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "嵊泗县位于浙江省东北部，处于长江口和杭州湾汇合处，海域面积辽阔，是中国最大渔场舟山渔场中心所在地。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "生产类渔歌有《捕鱼歌谣》《织网谣》《橹谣》《篷谣》《气象歌诀》等。",
+        "source_url": "https://www.ihchina.cn/project_details/23650.html",
+        "source_title": "中国非物质文化遗产网·渔歌（嵊泗渔歌）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "生产类渔歌有《捕鱼歌谣》《织网谣》《橹谣》《篷谣》《气象歌诀》等",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "生活类渔歌有《五更调》《唱花牌》《怕老婆调》《十二月鱼谣》等。",
+        "source_url": "https://www.ihchina.cn/project_details/23650.html",
+        "source_title": "中国非物质文化遗产网·渔歌（嵊泗渔歌）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "生活类渔歌有《五更调》《唱花牌》《怕老婆调》《十二月鱼谣》等。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "晚清陈文份《蓬莱十景》有“唱晚渔歌惊倦鸟，烹鱼沽酒趁斜晖”之句，可见当时渔歌已形成。",
+        "source_url": "https://www.ihchina.cn/project_details/23650.html",
+        "source_title": "中国非物质文化遗产网·渔歌（嵊泗渔歌）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "晚清诗人陈文份在描绘舟山地区的《蓬莱十景》中有“唱晚渔歌惊倦鸟，烹鱼沽酒趁斜晖”的诗句，可见当时舟山地区的渔歌已形成。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "近十几年收集整理60余首传统渔歌，并创作《东西南北风》《我的阿姐囝》等新渔歌。",
+        "source_url": "https://www.ihchina.cn/project_details/23650.html",
+        "source_title": "中国非物质文化遗产网·渔歌（嵊泗渔歌）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "近十几年来，嵊泗县积极开展渔歌保护工作，收集整理了60余首传统渔歌，并创作了《东西南北风》《我的阿姐囝》《带鱼煮冬菜》《哥是舢板妹是缆》等新渔歌。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "嵊泗列岛渔场孕育的方言渔歌总集。",
+    "keywords_en": [
+      "Shengsi fishing song",
+      "sea shanty",
+      "Zhoushan",
+      "folk song"
+    ],
+    "imagery": [
+      "渔妇织网时哼唱",
+      "码头渔歌对唱",
+      "海上落日与渔船"
+    ],
+    "best_season": "渔汛与节庆"
+  },
+  {
+    "id": "zs-int-195c70",
+    "name": "传统木船制造技艺",
+    "facts": [
+      "木船曾是水乡生活、出行、劳作的重要工具，长期实践形成独特的木船制造技艺。",
+      "舟山普陀面临东海、渔业发达，岑氏木船作坊是当地修造船舶工匠的代表。",
+      "岑氏打造仿古大型木帆船、渔船、仿古船等系列。",
+      "制作工艺主要包括设计、放样、放龙筋、制配底壳等十六个环节。",
+      "造船使用龙锯、拉缝锯、长短锤等独特工具。",
+      "该技艺2008年列入第二批国家级非遗，项目序号920，编号Ⅷ-137；传承人岑国和生于1956年。"
+    ],
+    "fact_records": [
+      {
+        "text": "木船曾是水乡生活、出行、劳作的重要工具，长期实践形成独特的木船制造技艺。",
+        "source_url": "https://www.ihchina.cn/project_details/14573.html",
+        "source_title": "中国非物质文化遗产网·传统木船制造技艺",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "木船是古代水乡人民生活、出行和劳作的重要工具，在长期的实践过程中，形成了独特的木船制造技艺，一直流传至今。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "舟山普陀面临东海、渔业发达，岑氏木船作坊是当地修造船舶工匠的代表。",
+        "source_url": "https://www.ihchina.cn/project_details/14573.html",
+        "source_title": "中国非物质文化遗产网·传统木船制造技艺",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "舟山市普陀区面临东海，渔业生产发达。千百年来，普陀岛上产生了无数修造船舶的能工巧匠，岑氏木船作坊便是其中的代表。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "岑氏打造仿古大型木帆船、渔船、仿古船等系列。",
+        "source_url": "https://www.ihchina.cn/project_details/14573.html",
+        "source_title": "中国非物质文化遗产网·传统木船制造技艺",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "岑氏打造的木帆船数量品种都很可观，主要有仿古大型木帆船、渔船、仿古船等系列。",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "制作工艺主要包括设计、放样、放龙筋、制配底壳等十六个环节。",
+        "source_url": "https://www.ihchina.cn/project_details/14573.html",
+        "source_title": "中国非物质文化遗产网·传统木船制造技艺",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "其制作工艺主要包括设计、放样、放龙筋、制配底壳等十六个环节",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "造船使用龙锯、拉缝锯、长短锤等独特工具。",
+        "source_url": "https://www.ihchina.cn/project_details/14573.html",
+        "source_title": "中国非物质文化遗产网·传统木船制造技艺",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "造船使用的工具如龙锯、拉缝锯、长短锤等都十分独特。",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "该技艺2008年列入第二批国家级非遗，项目序号920，编号Ⅷ-137；传承人岑国和生于1956年。",
+        "source_url": "https://www.ihchina.cn/project_details/14573.html",
+        "source_title": "中国非物质文化遗产网·传统木船制造技艺",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "项目序号：920项目编号：Ⅷ-137公布时间：2008(第二批)",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "普陀岑氏木帆船营造技艺，东海渔船的活化石。",
+    "keywords_en": [
+      "wooden boat",
+      "Cen family",
+      "Putuo",
+      "shipbuilding"
+    ],
+    "imagery": [
+      "龙锯剖开巨大杉木",
+      "工匠放样与放龙筋",
+      "下水前的木帆船"
+    ],
+    "best_season": "全年"
+  }
+]

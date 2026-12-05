@@ -1,0 +1,542 @@
+[
+ {
+  "entity": "雁荡山",
+  "city": "温州",
+  "entity_id": "wz-yandangshan",
+  "file": "runtime/image_db/files/温州/7056873c80/img1.jpg",
+  "width": 1920,
+  "height": 1440,
+  "title": "雁荡山剪刀峰 - panoramio.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3A%E9%9B%81%E8%8D%A1%E5%B1%B1%E5%89%AA%E5%88%80%E5%B3%B0_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "江上清风1961",
+  "description": "灵峰景区剪刀峰，岩峰如剪对峙",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "雁荡山",
+  "city": "温州",
+  "entity_id": "wz-yandangshan",
+  "file": "runtime/image_db/files/温州/7056873c80/img2.jpg",
+  "width": 1920,
+  "height": 2868,
+  "title": "China2011 Zhejiang YandangShan.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3AChina2011_Zhejiang_YandangShan.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Glasreifen",
+  "description": "雁荡山锐利的流纹岩峰体与植被",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "江心屿",
+  "city": "温州",
+  "entity_id": "wz-jiangxinyu",
+  "file": "runtime/image_db/files/温州/4ccc44720b/img1.jpg",
+  "width": 1920,
+  "height": 1078,
+  "title": "江心屿1.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%B1%9F%E5%BF%83%E5%B1%BF1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "三猎",
+  "description": "瓯江中的江心屿全景与东西双塔",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "江心屿",
+  "city": "温州",
+  "entity_id": "wz-jiangxinyu",
+  "file": "runtime/image_db/files/温州/4ccc44720b/img2.jpg",
+  "width": 1920,
+  "height": 1440,
+  "title": "江心屿全貌 - panoramio.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%B1%9F%E5%BF%83%E5%B1%BF%E5%85%A8%E8%B2%8C_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "江上清风1961",
+  "description": "江心屿全貌，江面环绕孤屿",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "江心屿",
+  "city": "温州",
+  "entity_id": "wz-jiangxinyu",
+  "file": "runtime/image_db/files/温州/4ccc44720b/img3.jpg",
+  "width": 1920,
+  "height": 1080,
+  "title": "Jiangxin Yu Jiangxin si.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3AJiangxin_Yu_Jiangxin_si.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Popolon",
+  "description": "江心屿江心寺临江立面",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "百丈漈",
+  "city": "温州",
+  "entity_id": "wz-sce-0f540d",
+  "file": "runtime/image_db/files/温州/0f540db472/img1.jpg",
+  "width": 1920,
+  "height": 1440,
+  "title": "百丈漈与水濂洞 - panoramio.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3A%E7%99%BE%E4%B8%88%E6%BC%88%E4%B8%8E%E6%B0%B4%E6%BF%82%E6%B4%9E_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "江上清风1961",
+  "description": "百丈漈瀑布与水濂洞崖壁",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "百丈漈",
+  "city": "温州",
+  "entity_id": "wz-sce-0f540d",
+  "file": "runtime/image_db/files/温州/0f540db472/img2.jpg",
+  "width": 1920,
+  "height": 1441,
+  "title": "Baizhangji waterfall 01.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3ABaizhangji_waterfall_01.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "artist": "黑揍红",
+  "description": "百丈漈主瀑从高崖跌落",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "百丈漈",
+  "city": "温州",
+  "entity_id": "wz-sce-0f540d",
+  "file": "runtime/image_db/files/温州/0f540db472/img3.jpg",
+  "width": 1920,
+  "height": 1440,
+  "title": "百丈漈风景名胜区, 2008-10-02 01.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3A%E7%99%BE%E4%B8%88%E6%BC%88%E9%A3%8E%E6%99%AF%E5%90%8D%E8%83%9C%E5%8C%BA%2C_2008-10-02_01.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "江上清风1961",
+  "description": "百丈漈景区峡谷与瀑流",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "廊桥文化园景区",
+  "city": "温州",
+  "entity_id": "wz-sce-7050b2",
+  "file": "runtime/image_db/files/温州/7050b2ee0b/img1.jpg",
+  "width": 1920,
+  "height": 1282,
+  "title": "泰顺溪东桥, 2021-05-03 02.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%B3%B0%E9%A1%BA%E6%BA%AA%E4%B8%9C%E6%A1%A5%2C_2021-05-03_02.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Siyuwj",
+  "description": "泗溪溪东桥木拱廊屋全貌",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "廊桥文化园景区",
+  "city": "温州",
+  "entity_id": "wz-sce-7050b2",
+  "file": "runtime/image_db/files/温州/7050b2ee0b/img2.jpg",
+  "width": 1920,
+  "height": 1276,
+  "title": "Beijian Bridge 027 2019-07.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3ABeijian_Bridge_027_2019-07.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "猫猫的日记本",
+  "description": "泗溪北涧桥与溪畔古树",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "廊桥文化园景区",
+  "city": "温州",
+  "entity_id": "wz-sce-7050b2",
+  "file": "runtime/image_db/files/温州/7050b2ee0b/img3.jpg",
+  "width": 1920,
+  "height": 1276,
+  "title": "Nanxi Bridge 05 2019-07.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3ANanxi_Bridge_05_2019-07.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "猫猫的日记本",
+  "description": "泗溪镇南溪桥木拱廊桥",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "乌岩岭景区",
+  "city": "温州",
+  "entity_id": "wz-sce-ff6ff4",
+  "file": "runtime/image_db/files/温州/ff6ff4571e/img1.jpg",
+  "width": 1920,
+  "height": 2560,
+  "title": "Wuyanling National Nature Reserve stream view.JPG",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3AWuyanling_National_Nature_Reserve_stream_view.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Micromesistius",
+  "description": "保护区内溪流与原始阔叶林",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "乌岩岭景区",
+  "city": "温州",
+  "entity_id": "wz-sce-ff6ff4",
+  "file": "runtime/image_db/files/温州/ff6ff4571e/img2.jpg",
+  "width": 1920,
+  "height": 2560,
+  "title": "Baiyun Peak, Wuyanling National Nature Reserve.JPG",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3ABaiyun_Peak%2C_Wuyanling_National_Nature_Reserve.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Micromesistius",
+  "description": "乌岩岭白云尖山峰",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "泽雅景区",
+  "city": "温州",
+  "entity_id": "wz-sce-749a82",
+  "file": "runtime/image_db/files/温州/749a8259e6/img1.jpg",
+  "width": 1920,
+  "height": 1078,
+  "title": "泽雅水库一角 - panoramio.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%B3%BD%E9%9B%85%E6%B0%B4%E5%BA%93%E4%B8%80%E8%A7%92_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "江上清风1961",
+  "description": "泽雅湖（水库）水面与山影",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "泽雅景区",
+  "city": "温州",
+  "entity_id": "wz-sce-749a82",
+  "file": "runtime/image_db/files/温州/749a8259e6/img2.jpg",
+  "width": 1920,
+  "height": 1440,
+  "title": "七瀑涧的铁拉索桥 - panoramio.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3A%E4%B8%83%E7%80%91%E6%B6%A7%E7%9A%84%E9%93%81%E6%8B%89%E7%B4%A2%E6%A1%A5_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "江上清风1961",
+  "description": "七瀑涧景区的铁索桥与溪谷",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "泽雅景区",
+  "city": "温州",
+  "entity_id": "wz-sce-749a82",
+  "file": "runtime/image_db/files/温州/749a8259e6/img3.jpg",
+  "width": 1920,
+  "height": 1440,
+  "title": "泽雅的早晨 - panoramio.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%B3%BD%E9%9B%85%E7%9A%84%E6%97%A9%E6%99%A8_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "江上清风1961",
+  "description": "泽雅清晨的山村与云雾",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "仙叠岩－半屏山（同心小镇）景区",
+  "city": "温州",
+  "entity_id": "wz-sce-9907c0",
+  "file": "runtime/image_db/files/温州/9907c03601/img1.jpg",
+  "width": 1920,
+  "height": 1277,
+  "title": "仙叠岩4 - panoramio.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3A%E4%BB%99%E5%8F%A0%E5%B2%A94_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "江上清风1961",
+  "description": "仙叠岩临海叠石与海岸",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "仙叠岩－半屏山（同心小镇）景区",
+  "city": "温州",
+  "entity_id": "wz-sce-9907c0",
+  "file": "runtime/image_db/files/温州/9907c03601/img2.jpg",
+  "width": 1920,
+  "height": 1440,
+  "title": "Dongtou 20230702 130402.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3ADongtou_20230702_130402.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "User:CatOnMars",
+  "description": "洞头半屏山临海断崖",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "南麂列岛",
+  "city": "温州",
+  "entity_id": "wz-nanji",
+  "file": "runtime/image_db/files/温州/8517878e6e/img1.jpg",
+  "width": 1920,
+  "height": 1280,
+  "title": "Mei-ling House in Nanji island 02 2026-08.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3AMei-ling_House_in_Nanji_island_02_2026-08.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "猫猫的日记本",
+  "description": "南麂岛东方村美龄居石砌建筑",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "温州鼓词",
+  "city": "温州",
+  "entity_id": "wz-guci",
+  "file": "runtime/image_db/files/温州/8655a56425/img1.jpg",
+  "width": 1920,
+  "height": 1278,
+  "title": "温州鼓词 陈小宝.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%B8%A9%E5%B7%9E%E9%BC%93%E8%AF%8D_%E9%99%88%E5%B0%8F%E5%AE%9D.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "三猎",
+  "description": "温州鼓词艺人陈小宝登台说唱",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "温州鼓词",
+  "city": "温州",
+  "entity_id": "wz-guci",
+  "file": "runtime/image_db/files/温州/8655a56425/img2.jpg",
+  "width": 1920,
+  "height": 1278,
+  "title": "温州鼓词 陈志雄1.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%B8%A9%E5%B7%9E%E9%BC%93%E8%AF%8D_%E9%99%88%E5%BF%97%E9%9B%841.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "三猎",
+  "description": "国家级传承人陈志雄表演温州鼓词",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "温州鼓词",
+  "city": "温州",
+  "entity_id": "wz-guci",
+  "file": "runtime/image_db/files/温州/8655a56425/img3.jpg",
+  "width": 1920,
+  "height": 1278,
+  "title": "温州鼓词 乐器.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%B8%A9%E5%B7%9E%E9%BC%93%E8%AF%8D_%E4%B9%90%E5%99%A8.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "三猎",
+  "description": "温州鼓词所用牛筋琴等乐器",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "瓯剧",
+  "city": "温州",
+  "entity_id": "wz-int-5e9da8",
+  "file": "runtime/image_db/files/温州/5e9da820b4/img1.jpg",
+  "width": 1920,
+  "height": 1280,
+  "title": "杀狗记191847.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%9D%80%E7%8B%97%E8%AE%B0191847.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Augusthaiho",
+  "description": "瓯剧《杀狗记》舞台演出与乐队",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "瓯剧",
+  "city": "温州",
+  "entity_id": "wz-int-5e9da8",
+  "file": "runtime/image_db/files/温州/5e9da820b4/img2.jpg",
+  "width": 1920,
+  "height": 1439,
+  "title": "水牢 20250622 202730.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3A%E6%B0%B4%E7%89%A2_20250622_202730.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Auongkinghe",
+  "description": "瓯剧折子戏《双金印·水牢》剧照",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "刘伯温传说",
+  "city": "温州",
+  "entity_id": "wz-leg-9948d1",
+  "file": "runtime/image_db/files/温州/9948d1260d/img1.jpg",
+  "width": 1920,
+  "height": 1440,
+  "title": "刘基庙全景 - panoramio.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3A%E5%88%98%E5%9F%BA%E5%BA%99%E5%85%A8%E6%99%AF_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "江上清风1961",
+  "description": "文成南田刘基庙全景",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "刘伯温传说",
+  "city": "温州",
+  "entity_id": "wz-leg-9948d1",
+  "file": "runtime/image_db/files/温州/9948d1260d/img2.jpg",
+  "width": 1920,
+  "height": 1282,
+  "title": "Temple of Liu Ji, 2021-05-03 03.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3ATemple_of_Liu_Ji%2C_2021-05-03_03.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Siyuwj",
+  "description": "刘基庙正殿与庭院",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "刘伯温传说",
+  "city": "温州",
+  "entity_id": "wz-leg-9948d1",
+  "file": "runtime/image_db/files/温州/9948d1260d/img3.jpg",
+  "width": 1920,
+  "height": 1440,
+  "title": "刘基庙的帝师牌坊 - panoramio.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File%3A%E5%88%98%E5%9F%BA%E5%BA%99%E7%9A%84%E5%B8%9D%E5%B8%88%E7%89%8C%E5%9D%8A_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "江上清风1961",
+  "description": "刘基庙“帝师”木牌坊",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ }
+]

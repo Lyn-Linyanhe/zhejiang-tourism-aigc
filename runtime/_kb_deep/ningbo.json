@@ -1,0 +1,3362 @@
+[
+ {
+  "id": "nb-sce-116664",
+  "name": "溪口镇",
+  "facts": [
+   "溪口镇是宁波市奉化区下辖的行政建制镇，辖区面积368.14平方公里。",
+   "2010年3月10日，溪口镇被公布为第一批全国特色景观旅游名镇示范名单。",
+   "溪口镇是蒋介石、蒋经国的籍贯地及出生地。",
+   "溪口镇拥有全国重点文物保护单位蒋氏故居，著名景点有雪窦山、千丈岩、蒋家祠堂等。",
+   "雪窦山海拔约800米，是四明山脉支脉的最高峰，山中有雪窦寺、千丈岩、三隐潭、徐凫岩、妙高台等景点。"
+  ],
+  "fact_records": [
+   {
+    "text": "溪口镇是宁波市奉化区下辖的行政建制镇，辖区面积368.14平方公里。",
+    "source_url": "https://zh.wikipedia.org/wiki/溪口镇_(宁波市)",
+    "source_title": "维基百科：溪口镇 (宁波市)",
+    "source_publisher": "维基百科",
+    "evidence_quote": "溪口镇是中华人民共和国浙江省宁波市奉化区下辖的一个行政建制镇，辖区面积368.14平方公里",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2010年3月10日，溪口镇被公布为第一批全国特色景观旅游名镇示范名单。",
+    "source_url": "https://zh.wikipedia.org/wiki/溪口镇_(宁波市)",
+    "source_title": "维基百科：溪口镇 (宁波市)",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2010年3月10日公布为第一批全国特色景观旅游名镇示范名单",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "溪口镇是蒋介石、蒋经国的籍贯地及出生地。",
+    "source_url": "https://zh.wikipedia.org/wiki/溪口镇_(宁波市)",
+    "source_title": "维基百科：溪口镇 (宁波市)",
+    "source_publisher": "维基百科",
+    "evidence_quote": "溪口镇是中華民國前总统、中國國民黨總裁蔣中正，中華民國前總統、中國國民黨前主席蔣經國的籍貫地及出生地",
+    "fact_type": "person",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "溪口镇拥有全国重点文物保护单位蒋氏故居，著名景点有雪窦山、千丈岩、蒋家祠堂等。",
+    "source_url": "https://zh.wikipedia.org/wiki/溪口镇_(宁波市)",
+    "source_title": "维基百科：溪口镇 (宁波市)",
+    "source_publisher": "维基百科",
+    "evidence_quote": "拥有国家重点文物保护单位蒋氏故居。著名景点有雪窦山、千丈岩、蒋家祠堂等",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "雪窦山海拔约800米，是四明山脉支脉的最高峰，山中有雪窦寺、千丈岩、三隐潭、徐凫岩、妙高台等景点。",
+    "source_url": "https://zh.wikipedia.org/wiki/雪窦山",
+    "source_title": "维基百科：雪窦山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "雪窦山，海拔約800米（2,600英尺），位於中國浙江省寧波市奉化區溪口鎮，為四明山脈支脈的最高峰。山中景點包括雪竇寺、御書亭、千丈岩、三隱潭、徐凫岩及妙高台等。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "蒋氏故里与雪窦山佛教名山所在，浙东民国史与山水文化交汇地。",
+  "keywords_en": [
+   "Xikou",
+   "Xuedou Mountain",
+   "Chiang Kai-shek",
+   "Fenghua"
+  ],
+  "imagery": [
+   "剡溪穿镇而过，武岭门与老街",
+   "雪窦山千丈岩飞瀑与弥勒道场"
+  ],
+  "best_season": "春秋两季"
+ },
+ {
+  "id": "nb-sce-acc9a5",
+  "name": "溪口—滕头景区",
+  "facts": [
+   "滕头村距奉化城区中心6公里，距宁波市中心27公里。",
+   "1993年，滕头村入选联合国环境规划署“全球生态500佳”。",
+   "2010年，滕头村与溪口镇组成的“宁波溪口-滕头旅游景区”成为国家5A级旅游景区。",
+   "滕头村的旅游开发始于1998年，主要旅游项目为农家乐、盆景园等生态景观。",
+   "滕头村于2001年成为国家4A级旅游景区。"
+  ],
+  "fact_records": [
+   {
+    "text": "滕头村距奉化城区中心6公里，距宁波市中心27公里。",
+    "source_url": "https://zh.wikipedia.org/wiki/滕头村",
+    "source_title": "维基百科：滕头村",
+    "source_publisher": "维基百科",
+    "evidence_quote": "滕头村距离奉化城区中心6公里，距离宁波市中心27公里",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "1993年，滕头村入选联合国环境规划署“全球生态500佳”。",
+    "source_url": "https://zh.wikipedia.org/wiki/滕头村",
+    "source_title": "维基百科：滕头村",
+    "source_publisher": "维基百科",
+    "evidence_quote": "1993年入选联合国环境规划署“全球生态500佳”",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2010年，滕头村与溪口镇组成的“宁波溪口-滕头旅游景区”成为国家5A级旅游景区。",
+    "source_url": "https://zh.wikipedia.org/wiki/滕头村",
+    "source_title": "维基百科：滕头村",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2010年，滕头村与溪口镇组成的“宁波溪口-滕头旅游景区”成为中国国家5A级旅游景区",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "滕头村的旅游开发始于1998年，主要旅游项目为农家乐、盆景园等生态景观。",
+    "source_url": "https://zh.wikipedia.org/wiki/滕头村",
+    "source_title": "维基百科：滕头村",
+    "source_publisher": "维基百科",
+    "evidence_quote": "滕头村的旅游开发始于1998年，主要旅游项目为农家乐、盆景园等生态景观",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "滕头村于2001年成为国家4A级旅游景区。",
+    "source_url": "https://zh.wikipedia.org/wiki/滕头村",
+    "source_title": "维基百科：滕头村",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2001年成为中国国家4A级旅游景区",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "溪口民国故里与滕头生态乡村联合组成的5A景区，展示浙东人文与乡村生态。",
+  "keywords_en": [
+   "Xikou-Tengtou",
+   "Tengtou Village",
+   "5A scenic area",
+   "ecological village"
+  ],
+  "imagery": [
+   "滕头村整齐的生态农居与盆景园",
+   "溪口雪窦山与武岭老街"
+  ],
+  "best_season": "春秋两季"
+ },
+ {
+  "id": "nb-fes-55d084",
+  "name": "渔民开洋节、谢洋节",
+  "facts": [
+   "“象山祭海”由开洋节、谢洋节两个不可分割的部分组成，开洋节是渔船出海时渔民祈求平安、丰收的民俗活动。",
+   "根据《象山东门岛志略》记载和老渔民回忆，开洋、谢洋节活动距今已有一千多年历史。",
+   "清雍正年间到民国期间是开洋、谢洋节的鼎盛时期，文革期间停止，改革开放后部分地方复苏。",
+   "开洋节祭祀时间一般在农历三月十五至三月二十三之间，须选择每天涨潮时分。",
+   "谢洋节在黄鱼汛结束、渔船平安归来后的农历六月二十日至六月二十三日举行，盛时谢洋戏连演七天七夜。",
+   "2008年6月，象山祭海被文化部列入第二批国家级非物质文化遗产项目。"
+  ],
+  "fact_records": [
+   {
+    "text": "“象山祭海”由开洋节、谢洋节两个不可分割的部分组成，开洋节是渔船出海时渔民祈求平安、丰收的民俗活动。",
+    "source_url": "https://www.ihningbo.cn/directory/show/24",
+    "source_title": "宁波市非物质文化遗产网：渔民开洋节、谢洋节",
+    "source_publisher": "宁波市文化馆（宁波市非物质文化遗产保护中心）",
+    "evidence_quote": "“象山祭海”分为开洋、谢洋节两个不可分割的组成部分：“开洋节”是渔船出海时，渔民祈求平安、丰收的民俗活动",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "根据《象山东门岛志略》记载和老渔民回忆，开洋、谢洋节活动距今已有一千多年历史。",
+    "source_url": "https://www.ihningbo.cn/directory/show/24",
+    "source_title": "宁波市非物质文化遗产网：渔民开洋节、谢洋节",
+    "source_publisher": "宁波市文化馆（宁波市非物质文化遗产保护中心）",
+    "evidence_quote": "根据《象山东门岛志略》记载和当地老渔民回忆，有了渔船就有开洋、谢洋节活动，说明距今已有一千多年历史",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "清雍正年间到民国期间是开洋、谢洋节的鼎盛时期，文革期间停止，改革开放后部分地方复苏。",
+    "source_url": "https://www.ihningbo.cn/directory/show/24",
+    "source_title": "宁波市非物质文化遗产网：渔民开洋节、谢洋节",
+    "source_publisher": "宁波市文化馆（宁波市非物质文化遗产保护中心）",
+    "evidence_quote": "清雍正年间到民国期间是鼎盛时期，后来逐渐衰弱，文革期间停止，改革开放后部分地方又开始复苏",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "开洋节祭祀时间一般在农历三月十五至三月二十三之间，须选择每天涨潮时分。",
+    "source_url": "https://www.ihningbo.cn/directory/show/24",
+    "source_title": "宁波市非物质文化遗产网：渔民开洋节、谢洋节",
+    "source_publisher": "宁波市文化馆（宁波市非物质文化遗产保护中心）",
+    "evidence_quote": "“开洋节”的祭祀时间一般在三月十五至三月二十三之间,必须选择在每天涨潮时分",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "谢洋节在黄鱼汛结束、渔船平安归来后的农历六月二十日至六月二十三日举行，盛时谢洋戏连演七天七夜。",
+    "source_url": "https://www.ihningbo.cn/directory/show/24",
+    "source_title": "宁波市非物质文化遗产网：渔民开洋节、谢洋节",
+    "source_publisher": "宁波市文化馆（宁波市非物质文化遗产保护中心）",
+    "evidence_quote": "“谢洋节”是黄鱼汛结束，渔船平安归来，大约在每年的农历六月二十日至六月二十三",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "2008年6月，象山祭海被文化部列入第二批国家级非物质文化遗产项目。",
+    "source_url": "https://www.ihningbo.cn/directory/show/24",
+    "source_title": "宁波市非物质文化遗产网：渔民开洋节、谢洋节",
+    "source_publisher": "宁波市文化馆（宁波市非物质文化遗产保护中心）",
+    "evidence_quote": "2008年6月被文化部列入第二批国家级非物质文化遗产项目",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "象山渔村祭海传统，承载渔民祈求平安丰收的海洋信仰与社区记忆。",
+  "keywords_en": [
+   "Kaiping Festival",
+   "Xieyang Festival",
+   "Xiangshan",
+   "fishing ritual"
+  ],
+  "imagery": [
+   "东门岛渔民抬着祭品走向天妃宫",
+   "开洋时渔船扬帆、锣鼓鞭炮齐鸣"
+  ],
+  "best_season": "农历三月开洋、六月谢洋"
+ },
+ {
+  "id": "nb-fes-c22510",
+  "name": "石浦-富岗如意信俗",
+  "facts": [
+   "浙江象山县石浦镇渔山渔村与台湾台东县富岗新村共同信奉海上平安孝神如意娘娘。",
+   "民间信奉如意娘娘据传在浙东地区已有几百年历史。",
+   "如意娘娘信仰与妈祖信仰同工异曲，源于宁波、台州、温州沿海近海渔民的劳作状况与祈求平安的精神寄托。",
+   "石浦妈祖信仰及迎亲习俗包括农历三月十五至二十三、六月二十至二十三、七月初六的祭祀和省亲迎亲活动。",
+   "该信俗对民族文化、民俗文化、海洋文化、孝道文化和认宗文化均有保护与研究价值。"
+  ],
+  "fact_records": [
+   {
+    "text": "浙江象山县石浦镇渔山渔村与台湾台东县富岗新村共同信奉海上平安孝神如意娘娘。",
+    "source_url": "https://www.ihningbo.cn/directory/show/25",
+    "source_title": "宁波市非物质文化遗产网：石浦-富岗如意信俗",
+    "source_publisher": "宁波市文化馆（宁波市非物质文化遗产保护中心）",
+    "evidence_quote": "浙江省象山县石浦镇渔山渔村、台湾省台东县富岗新村共同信奉着鲜为人知的海上平安孝神——如意娘娘",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "民间信奉如意娘娘据传在浙东地区已有几百年历史。",
+    "source_url": "https://www.ihningbo.cn/directory/show/25",
+    "source_title": "宁波市非物质文化遗产网：石浦-富岗如意信俗",
+    "source_publisher": "宁波市文化馆（宁波市非物质文化遗产保护中心）",
+    "evidence_quote": "民间信奉如意娘娘据传在浙东地区已有几百年的历史",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "如意娘娘信仰与妈祖信仰同工异曲，源于宁波、台州、温州沿海近海渔民的劳作状况与祈求平安的精神寄托。",
+    "source_url": "https://www.ihningbo.cn/directory/show/25",
+    "source_title": "宁波市非物质文化遗产网：石浦-富岗如意信俗",
+    "source_publisher": "宁波市文化馆（宁波市非物质文化遗产保护中心）",
+    "evidence_quote": "如意娘娘信仰的生成，是由于发生地浙江宁波、台州、温州沿海一带的典型近海渔民劳作状况及祈求平安精神寄托所致，与妈祖信仰同工异曲",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "石浦妈祖信仰及迎亲习俗包括农历三月十五至二十三、六月二十至二十三、七月初六的祭祀和省亲迎亲活动。",
+    "source_url": "https://www.ihningbo.cn/directory/show/25",
+    "source_title": "宁波市非物质文化遗产网：石浦-富岗如意信俗",
+    "source_publisher": "宁波市文化馆（宁波市非物质文化遗产保护中心）",
+    "evidence_quote": "石浦妈祖信仰及迎亲习俗的基本内容包括农历3月15日至23日、农历6月20日至6月23日、农历7月初6的祭祀活动和省亲、迎亲习俗",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "该信俗对民族文化、民俗文化、海洋文化、孝道文化和认宗文化均有保护与研究价值。",
+    "source_url": "https://www.ihningbo.cn/directory/show/25",
+    "source_title": "宁波市非物质文化遗产网：石浦-富岗如意信俗",
+    "source_publisher": "宁波市文化馆（宁波市非物质文化遗产保护中心）",
+    "evidence_quote": "该项目对于民族文化、民俗文化、海洋文化、孝道文化、认宗文化都极富保护价值和研究价值",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "两岸共奉如意娘娘的海洋信俗，连接象山石浦与台东富岗的认宗情感。",
+  "keywords_en": [
+   "Ruyi Goddess",
+   "Shipu",
+   "Fugang",
+   "folk belief"
+  ],
+  "imagery": [
+   "如意娘娘神像巡游石浦港",
+   "两岸信众在东门岛祭拜"
+  ],
+  "best_season": "农历三月、六月、七月祭祀期"
+ },
+ {
+  "id": "nb-fes-3c444a",
+  "name": "前童元宵行会",
+  "facts": [
+   "前童元宵行会是宁海前童塔山童氏族人每年元宵节期间举办的迎神祭祖、欢庆佳节的传统民俗活动。",
+   "前童元宵行会是一场延续五百年的盛会，鼓亭、抬阁、秋千巡游是活动的主要表现形式。",
+   "据《塔山童氏族谱》记载，前童元宵行会始于明中叶，盛于明末清初。",
+   "明正德四年（1508），童氏祖先童濠（1472—1543）发动族人开渠凿砩，自白溪引水灌田。",
+   "前童元宵行会于1995年纪念前童建村761周年时恢复，以后每年举行。",
+   "2014年，前童元宵行会被文化部列入第四批国家级非物质文化遗产项目。"
+  ],
+  "fact_records": [
+   {
+    "text": "前童元宵行会是宁海前童塔山童氏族人每年元宵节期间举办的迎神祭祖、欢庆佳节的传统民俗活动。",
+    "source_url": "https://www.ihningbo.cn/directory/show/21",
+    "source_title": "宁波市非物质文化遗产网：前童元宵行会",
+    "source_publisher": "宁波市文化馆（宁波市非物质文化遗产保护中心）",
+    "evidence_quote": "前童元宵行会，是宁海前童塔山童氏族人每年元宵节期间举办的迎神祭祖、欢庆佳节的传统民俗活动",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "前童元宵行会是一场延续五百年的盛会，鼓亭、抬阁、秋千巡游是活动的主要表现形式。",
+    "source_url": "https://www.ihningbo.cn/directory/show/21",
+    "source_title": "宁波市非物质文化遗产网：前童元宵行会",
+    "source_publisher": "宁波市文化馆（宁波市非物质文化遗产保护中心）",
+    "evidence_quote": "是一场延续五百年的盛会，鼓亭抬阁秋千巡游是活动的主要表现形式",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "据《塔山童氏族谱》记载，前童元宵行会始于明中叶，盛于明末清初。",
+    "source_url": "https://www.ihningbo.cn/directory/show/21",
+    "source_title": "宁波市非物质文化遗产网：前童元宵行会",
+    "source_publisher": "宁波市文化馆（宁波市非物质文化遗产保护中心）",
+    "evidence_quote": "据《塔山童氏族谱》记载，前童元宵行会始于明中叶，盛于明末清初",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "明正德四年（1508），童氏祖先童濠（1472—1543）发动族人开渠凿砩，自白溪引水灌田。",
+    "source_url": "https://www.ihningbo.cn/directory/show/21",
+    "source_title": "宁波市非物质文化遗产网：前童元宵行会",
+    "source_publisher": "宁波市文化馆（宁波市非物质文化遗产保护中心）",
+    "evidence_quote": "明正德四年(1508)，前童童氏祖先童濠(1472-1543)发挥机智，通融豪门，获取田地，发动全村男女老少开渠凿砩，自白溪引水灌田",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "前童元宵行会于1995年纪念前童建村761周年时恢复，以后每年举行。",
+    "source_url": "https://www.ihningbo.cn/directory/show/21",
+    "source_title": "宁波市非物质文化遗产网：前童元宵行会",
+    "source_publisher": "宁波市文化馆（宁波市非物质文化遗产保护中心）",
+    "evidence_quote": "1995年纪念前童建村761周年而恢复，以后每年举行",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "2014年，前童元宵行会被文化部列入第四批国家级非物质文化遗产项目。",
+    "source_url": "https://www.ihningbo.cn/directory/show/21",
+    "source_title": "宁波市非物质文化遗产网：前童元宵行会",
+    "source_publisher": "宁波市文化馆（宁波市非物质文化遗产保护中心）",
+    "evidence_quote": "前童元宵行会2014年被国家文化部列入第四批非物质文化遗产项目",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "以鼓亭抬阁巡游纪念水利先贤童濠，延续五百年的宗族元宵盛会。",
+  "keywords_en": [
+   "Qiantong",
+   "Lantern Festival",
+   "drum pavilion",
+   "ancestral ritual"
+  ],
+  "imagery": [
+   "鼓亭抬阁在卵石老街缓行",
+   "元宵夜灯笼与铳花照亮前童"
+  ],
+  "best_season": "农历正月十四"
+ },
+ {
+  "id": "nb-leg-3b0816",
+  "name": "布袋和尚传说",
+  "facts": [
+   "布袋和尚是唐末五代著名僧人，生长于奉化长汀村，出家圆寂于奉化岳林寺。",
+   "布袋和尚曾在雪窦寺讲经弘法，肉身葬于奉化市区封山之腹。",
+   "布袋和尚传说孕育于五代，至宋代开始流传，经元、明、清、民国不断发展丰富。",
+   "宋代以来，汉传佛教把布袋和尚作为弥勒化身塑成佛像供奉。",
+   "2011年5月，布袋和尚传说被文化部纳入第三批国家级非物质文化遗产名录。"
+  ],
+  "fact_records": [
+   {
+    "text": "布袋和尚是唐末五代著名僧人，生长于奉化长汀村，出家圆寂于奉化岳林寺。",
+    "source_url": "https://www.ihningbo.cn/directory/show/16",
+    "source_title": "宁波市非物质文化遗产网：布袋和尚传说",
+    "source_publisher": "宁波市文化馆（宁波市非物质文化遗产保护中心）",
+    "evidence_quote": "布袋和尚，唐末五代著名僧人，是一位真实的历史人物。他生长于奉化长汀村，出家圆寂于奉化岳林寺",
+    "fact_type": "person",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "布袋和尚曾在雪窦寺讲经弘法，肉身葬于奉化市区封山之腹。",
+    "source_url": "https://www.ihningbo.cn/directory/show/16",
+    "source_title": "宁波市非物质文化遗产网：布袋和尚传说",
+    "source_publisher": "宁波市文化馆（宁波市非物质文化遗产保护中心）",
+    "evidence_quote": "曾在雪窦寺讲经弘法，肉身葬于奉化市区封山之腹",
+    "fact_type": "person",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "布袋和尚传说孕育于五代，至宋代开始流传，经元、明、清、民国不断发展丰富。",
+    "source_url": "https://www.ihningbo.cn/directory/show/16",
+    "source_title": "宁波市非物质文化遗产网：布袋和尚传说",
+    "source_publisher": "宁波市文化馆（宁波市非物质文化遗产保护中心）",
+    "evidence_quote": "布袋和尚传说，孕育于他死后不久的五代，至宋代开始流传，经元、明、清、民国以至新中国发展丰富",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "宋代以来，汉传佛教把布袋和尚作为弥勒化身塑成佛像供奉。",
+    "source_url": "https://www.ihningbo.cn/directory/show/16",
+    "source_title": "宁波市非物质文化遗产网：布袋和尚传说",
+    "source_publisher": "宁波市文化馆（宁波市非物质文化遗产保护中心）",
+    "evidence_quote": "宋代以来，汉传佛教把他作为弥勒化身，塑成佛像，当成弥勒供奉",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "2011年5月，布袋和尚传说被文化部纳入第三批国家级非物质文化遗产名录。",
+    "source_url": "https://www.ihningbo.cn/directory/show/16",
+    "source_title": "宁波市非物质文化遗产网：布袋和尚传说",
+    "source_publisher": "宁波市文化馆（宁波市非物质文化遗产保护中心）",
+    "evidence_quote": "2011年5月，民间文学“布袋和尚传说”被文化部纳入第三批国家级非物质文化遗产名录",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "奉化是布袋和尚故里与弥勒道场，传说塑造了乐观包容的弥勒文化。",
+  "keywords_en": [
+   "Budai",
+   "Maitreya",
+   "Fenghua",
+   "folklore"
+  ],
+  "imagery": [
+   "布袋和尚袒胸笑口、肩背布袋",
+   "雪窦山弥勒大佛与岳林寺"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "nb-leg-0219d6",
+  "name": "徐福东渡传说",
+  "facts": [
+   "徐福东渡传说主要流传于慈溪市三北镇徐福村一带，达蓬山是传说中的徐福东渡成功起航地。",
+   "达蓬山位于浙东翠屏丘陵东端，海拔442米，山脚有徐福村。",
+   "徐福村一带流传近百个故事，叙述秦始皇命徐福率3000童男童女及数百名工匠、兵员从达蓬山出海求仙药。",
+   "达蓬山徐福东渡传说可分为地名传说、地物传说、人物故事、神话故事四类。",
+   "达蓬山保存有十八磨方、小休洞、方士石等传说地物，以及秦渡庵、摩崖石刻、徐福祠、达蓬桥等建筑。"
+  ],
+  "fact_records": [
+   {
+    "text": "徐福东渡传说主要流传于慈溪市三北镇徐福村一带，达蓬山是传说中的徐福东渡成功起航地。",
+    "source_url": "https://www.ihningbo.cn/directory/show/11",
+    "source_title": "宁波市非物质文化遗产网：徐福东渡传说",
+    "source_publisher": "宁波市文化馆（宁波市非物质文化遗产保护中心）",
+    "evidence_quote": "徐福东渡传说主要流传于浙江省慈溪市三北镇徐福村一带，达蓬山就是传说中的徐福东渡的成功起航地",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "达蓬山位于浙东翠屏丘陵东端，海拔442米，山脚有徐福村。",
+    "source_url": "https://www.ihningbo.cn/directory/show/11",
+    "source_title": "宁波市非物质文化遗产网：徐福东渡传说",
+    "source_publisher": "宁波市文化馆（宁波市非物质文化遗产保护中心）",
+    "evidence_quote": "达蓬山位于浙东翠屏丘陵东端，东临宁波市区，南靠四明山脉余姚，西接杭州，北靠大海，海拔442米",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "徐福村一带流传近百个故事，叙述秦始皇命徐福率3000童男童女及数百名工匠、兵员从达蓬山出海求仙药。",
+    "source_url": "https://www.ihningbo.cn/directory/show/11",
+    "source_title": "宁波市非物质文化遗产网：徐福东渡传说",
+    "source_publisher": "宁波市文化馆（宁波市非物质文化遗产保护中心）",
+    "evidence_quote": "有近百个故事，叙述着秦始皇五次东巡时，命徐福率领3000童男童女及数百名工匠、兵员从达蓬山出海，求取长生不老之药",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "达蓬山徐福东渡传说可分为地名传说、地物传说、人物故事、神话故事四类。",
+    "source_url": "https://www.ihningbo.cn/directory/show/11",
+    "source_title": "宁波市非物质文化遗产网：徐福东渡传说",
+    "source_publisher": "宁波市文化馆（宁波市非物质文化遗产保护中心）",
+    "evidence_quote": "达蓬山徐福东渡传说，可分为地名传说、地物传说、人物故事、神话故事四类",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "达蓬山保存有十八磨方、小休洞、方士石等传说地物，以及秦渡庵、摩崖石刻、徐福祠、达蓬桥等建筑。",
+    "source_url": "https://www.ihningbo.cn/directory/show/11",
+    "source_title": "宁波市非物质文化遗产网：徐福东渡传说",
+    "source_publisher": "宁波市文化馆（宁波市非物质文化遗产保护中心）",
+    "evidence_quote": "如十八磨方、小休洞、方士石等，历史上还修建有一批以徐福东渡传闻为依据的人工建筑，如秦渡庵、摩崖石刻、徐福祠、达蓬桥等",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "慈溪达蓬山为徐福东渡起航地传说核心区，连接中日韩徐福文化。",
+  "keywords_en": [
+   "Xu Fu",
+   "Dapeng Mountain",
+   "Cixi",
+   "voyage legend"
+  ],
+  "imagery": [
+   "达蓬山巅远眺东海",
+   "徐福村古井与摩崖石刻"
+  ],
+  "best_season": "春秋两季"
+ },
+ {
+  "id": "nb-int-b79d3e",
+  "name": "四明南词",
+  "facts": [
+   "四明南词俗称“四明文书”“宁波文书”，主要流传于宁波、上海等地，产生于明末清初，已有三百多年历史。",
+   "清代同治、光绪年间的“丝竹歌咏班”是四明南词历史上最有名的行会组织。",
+   "四明南词用宁波方言说唱，唱词基本为七言句，多用【懒画眉】【三五七】等曲牌和腔调。",
+   "四明南词的基本唱腔包括“赋调”“词调”“平湖调”三种。",
+   "四明南词演出通常采用双档形式，一人自弹三弦说唱，一人打扬琴伴奏。",
+   "四明南词于2008年列入第二批国家级非物质文化遗产名录，项目编号Ⅴ-56。"
+  ],
+  "fact_records": [
+   {
+    "text": "四明南词俗称“四明文书”“宁波文书”，主要流传于宁波、上海等地，产生于明末清初，已有三百多年历史。",
+    "source_url": "https://www.ihchina.cn/project_details/13682.html",
+    "source_title": "中国非物质文化遗产网：四明南词",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "四明南词俗称“四明文书”、“宁波文书”，主要流传于宁波、上海等地。它产生于明末清初，至今已有三百多年的历史",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "清代同治、光绪年间的“丝竹歌咏班”是四明南词历史上最有名的行会组织。",
+    "source_url": "https://www.ihchina.cn/project_details/13682.html",
+    "source_title": "中国非物质文化遗产网：四明南词",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "其中最有名的是清代同（治）光（绪）年间的“丝竹歌咏班”",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "四明南词用宁波方言说唱，唱词基本为七言句，多用【懒画眉】【三五七】等曲牌和腔调。",
+    "source_url": "https://www.ihchina.cn/project_details/13682.html",
+    "source_title": "中国非物质文化遗产网：四明南词",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "四明南词用宁波方言说唱，演员集唱、奏、念、白、表于一身，表演上注重对人物动作的模仿，要求较高。唱词基本为七言句，多用【懒画眉】、【三五七】等曲牌和腔调",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "四明南词的基本唱腔包括“赋调”“词调”“平湖调”三种。",
+    "source_url": "https://www.ihchina.cn/project_details/13682.html",
+    "source_title": "中国非物质文化遗产网：四明南词",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "基本唱腔包括“赋调”、“词调”和“平湖调”三种",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "四明南词演出通常采用双档形式，一人自弹三弦说唱，一人打扬琴伴奏。",
+    "source_url": "https://www.ihchina.cn/project_details/13682.html",
+    "source_title": "中国非物质文化遗产网：四明南词",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "四明南词演出通常采用双档形式，两位演员一人自弹三弦说唱，一人打扬琴伴奏",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "四明南词于2008年列入第二批国家级非物质文化遗产名录，项目编号Ⅴ-56。",
+    "source_url": "https://www.ihchina.cn/project_details/13682.html",
+    "source_title": "中国非物质文化遗产网：四明南词",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目序号：749 项目编号：Ⅴ-56 公布时间：2008(第二批)",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "宁波方言说唱的曲艺代表，唱腔清丽，对甬剧、唱新闻等影响深远。",
+  "keywords_en": [
+   "Siming Nanci",
+   "Ningbo dialect",
+   "quyi",
+   "storytelling"
+  ],
+  "imagery": [
+   "三弦与扬琴对坐弹唱",
+   "老票房里艺人拍板说书"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "nb-int-68cdc0",
+  "name": "宁波朱金漆木雕",
+  "facts": [
+   "宁波朱金漆木雕简称“朱金木雕”，主要技艺是在木雕上贴金漆朱，以宁波市为中心，延及慈溪、余姚、奉化、象山、宁海、镇海、鄞州等地。",
+   "宁波髹漆工艺可上溯到新石器时代的河姆渡文化，朱金漆木雕与汉代雕花髹漆盒金箔贴花艺术同源。",
+   "明清以来朱金漆木雕广泛用于婚娶喜事的床和轿，有“千工床”“万工轿”之说。",
+   "“三分雕刻七分漆”是朱金漆木雕艺人的经验总结，关键在生漆漆料与贴金箔、漆朱红等漆艺。",
+   "朱金漆木雕的修磨、刮填、上彩、贴金、描花等工艺流程有18道之多。",
+   "宁波朱金漆木雕于2006年列入第一批国家级非物质文化遗产名录，项目编号Ⅶ-41。"
+  ],
+  "fact_records": [
+   {
+    "text": "宁波朱金漆木雕简称“朱金木雕”，主要技艺是在木雕上贴金漆朱，以宁波市为中心，延及慈溪、余姚、奉化、象山、宁海、镇海、鄞州等地。",
+    "source_url": "https://www.ihchina.cn/project_details/14023.html",
+    "source_title": "中国非物质文化遗产网：宁波朱金漆木雕",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "宁波朱金漆木雕简称“朱金木雕”，主要技艺是在木雕上贴金漆朱，它以浙江省宁波市为中心，延及慈溪、余姚、奉化、象山、宁海、镇海、鄞州等地",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "宁波髹漆工艺可上溯到新石器时代的河姆渡文化，朱金漆木雕与汉代雕花髹漆盒金箔贴花艺术同源。",
+    "source_url": "https://www.ihchina.cn/project_details/14023.html",
+    "source_title": "中国非物质文化遗产网：宁波朱金漆木雕",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "宁波地区的髹漆工艺可上溯到新石器时代的河姆渡文化，而宁波朱金漆木雕则与汉代雕花髹漆盒金箔贴花艺术同源",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "明清以来朱金漆木雕广泛用于婚娶喜事的床和轿，有“千工床”“万工轿”之说。",
+    "source_url": "https://www.ihchina.cn/project_details/14023.html",
+    "source_title": "中国非物质文化遗产网：宁波朱金漆木雕",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "特别是婚娶喜事中的“床”和“轿”都用到朱金木雕，既讲究又排场，以致有“千工床”、“万工轿”之说",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "“三分雕刻七分漆”是朱金漆木雕艺人的经验总结，关键在生漆漆料与贴金箔、漆朱红等漆艺。",
+    "source_url": "https://www.ihchina.cn/project_details/14023.html",
+    "source_title": "中国非物质文化遗产网：宁波朱金漆木雕",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "“三分雕刻七分漆”是朱金漆木雕艺人的经验总结，由此可见朱金漆木雕的特色主要在于漆而不在于雕。其关键一在漆料（生漆），二在漆艺，即贴金箔、漆朱红",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "朱金漆木雕的修磨、刮填、上彩、贴金、描花等工艺流程有18道之多。",
+    "source_url": "https://www.ihchina.cn/project_details/14023.html",
+    "source_title": "中国非物质文化遗产网：宁波朱金漆木雕",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "工艺流程有18道之多",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "宁波朱金漆木雕于2006年列入第一批国家级非物质文化遗产名录，项目编号Ⅶ-41。",
+    "source_url": "https://www.ihchina.cn/project_details/14023.html",
+    "source_title": "中国非物质文化遗产网：宁波朱金漆木雕",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目序号：340 项目编号：Ⅶ-41 公布时间：2006(第一批)",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "以贴金漆朱为特征的宁波传统木雕，富丽堂皇，常见于万工轿与佛像。",
+  "keywords_en": [
+   "Zhu Jin lacquer woodcarving",
+   "Ningbo",
+   "gold leaf",
+   "folk craft"
+  ],
+  "imagery": [
+   "万工轿金碧辉煌的雕花轿身",
+   "匠人给木雕上漆贴金箔"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "nb-int-15b2dc",
+  "name": "骨木镶嵌",
+  "facts": [
+   "骨木镶嵌是流行于宁波地区的传统装饰艺术，先后经历木嵌、骨木和嵌等阶段，形成稳定的工艺传统。",
+   "明末清初，铜丝锯的应用对宁波骨木镶嵌艺术的形成和发展起了重要促进作用。",
+   "宁波骨木镶嵌有高嵌、平嵌、高平混嵌三种工艺形式。",
+   "骨木镶嵌制作先取牛骨、木片预制纹样，在木坯上起槽，以黄鱼胶粘结嵌入花纹，再雕刻、打磨和髹漆。",
+   "骨木镶嵌题材多表现历史故事、民间传说、生活风俗及梅兰竹菊等吉祥图案。",
+   "骨木镶嵌于2008年列入第二批国家级非物质文化遗产名录，项目编号Ⅶ-91。"
+  ],
+  "fact_records": [
+   {
+    "text": "骨木镶嵌是流行于宁波地区的传统装饰艺术，先后经历木嵌、骨木和嵌等阶段，形成稳定的工艺传统。",
+    "source_url": "https://www.ihchina.cn/project_details/14210.html",
+    "source_title": "中国非物质文化遗产网：骨木镶嵌",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "骨木镶嵌是流行于浙江省宁波地区的一种传统装饰艺术，它历史悠久，在长期的发展过程中先后经历了木嵌、骨木和嵌等阶段，最终形成稳定的工艺传统和风格面貌",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "明末清初，铜丝锯的应用对宁波骨木镶嵌艺术的形成和发展起了重要促进作用。",
+    "source_url": "https://www.ihchina.cn/project_details/14210.html",
+    "source_title": "中国非物质文化遗产网：骨木镶嵌",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "明末清初，铜丝锯的应用对宁波骨木镶嵌艺术的形成和发展起了重要的促进作用",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "宁波骨木镶嵌有高嵌、平嵌、高平混嵌三种工艺形式。",
+    "source_url": "https://www.ihchina.cn/project_details/14210.html",
+    "source_title": "中国非物质文化遗产网：骨木镶嵌",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "宁波骨木镶嵌有高嵌、平嵌、高平混嵌三种工艺形式",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "骨木镶嵌制作先取牛骨、木片预制纹样，在木坯上起槽，以黄鱼胶粘结嵌入花纹，再雕刻、打磨和髹漆。",
+    "source_url": "https://www.ihchina.cn/project_details/14210.html",
+    "source_title": "中国非物质文化遗产网：骨木镶嵌",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "制作时通常先取牛骨、木片等原料预制出一定的纹样，然后在木坯上起槽，再以黄鱼胶粘结嵌入的花纹，最后进行雕刻、打磨和髹漆的工作",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "骨木镶嵌题材多表现历史故事、民间传说、生活风俗及梅兰竹菊等吉祥图案。",
+    "source_url": "https://www.ihchina.cn/project_details/14210.html",
+    "source_title": "中国非物质文化遗产网：骨木镶嵌",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "宁波骨木镶嵌题材丰富，多表现历史故事、民间传说、生活风俗及梅兰竹菊等带有吉祥寓意的图案",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "骨木镶嵌于2008年列入第二批国家级非物质文化遗产名录，项目编号Ⅶ-91。",
+    "source_url": "https://www.ihchina.cn/project_details/14210.html",
+    "source_title": "中国非物质文化遗产网：骨木镶嵌",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目序号：867 项目编号：Ⅶ-91 公布时间：2008(第二批)",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "宁波传统镶嵌工艺，黑白对比鲜明，广泛用于家具与建筑装饰。",
+  "keywords_en": [
+   "bone-and-wood inlay",
+   "Ningbo",
+   "traditional furniture",
+   "inlay craft"
+  ],
+  "imagery": [
+   "红木柜门上骨片嵌出的戏曲人物",
+   "匠人用铜丝锯切割骨片"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "nb-int-7ab2e1",
+  "name": "宁波泥金彩漆",
+  "facts": [
+   "泥金彩漆是以泥金工艺与彩漆工艺相结合为特征的髹漆工艺，是宁波传统“三金”工艺之一，主要分布于宁海县及周边。",
+   "泥金彩漆的起源可追溯到余姚河姆渡遗址出土的七千多年历史的木胎朱漆碗。",
+   "《浙江通志》记载“大明宣德年间，宁波泥金彩漆、描金漆器闻名中外”。",
+   "1953年全国首届民间美术工艺展览会上，宁波泥金彩漆的双龙提桶、饭盂、粉斗等作品受到行家赞扬。",
+   "泥金彩漆因制作方法不同分为堆泥（堆塑）、沥粉、泥金彩绘三种，堆泥是最独特的工艺方法。",
+   "泥金彩漆于2011年列入第三批国家级非物质文化遗产名录，项目编号Ⅶ-109。"
+  ],
+  "fact_records": [
+   {
+    "text": "泥金彩漆是以泥金工艺与彩漆工艺相结合为特征的髹漆工艺，是宁波传统“三金”工艺之一，主要分布于宁海县及周边。",
+    "source_url": "https://www.ihchina.cn/project_details/14243.html",
+    "source_title": "中国非物质文化遗产网：宁波泥金彩漆",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "泥金彩漆是一种以泥金工艺和彩漆工艺相结合为主要特征的髹漆工艺，是宁波传统的“三金”工艺之一。现主要分布于宁波市宁海县及其周边地区",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "泥金彩漆的起源可追溯到余姚河姆渡遗址出土的七千多年历史的木胎朱漆碗。",
+    "source_url": "https://www.ihchina.cn/project_details/14243.html",
+    "source_title": "中国非物质文化遗产网：宁波泥金彩漆",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "其起源可以追溯到余姚河姆渡遗址出土的有七千多年历史的木胎朱漆碗",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "《浙江通志》记载“大明宣德年间，宁波泥金彩漆、描金漆器闻名中外”。",
+    "source_url": "https://www.ihchina.cn/project_details/14243.html",
+    "source_title": "中国非物质文化遗产网：宁波泥金彩漆",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "至“大明宣德年间，宁波泥金彩漆、描金漆器闻名中外”（《浙江通志》）",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "1953年全国首届民间美术工艺展览会上，宁波泥金彩漆的双龙提桶、饭盂、粉斗等作品受到行家赞扬。",
+    "source_url": "https://www.ihchina.cn/project_details/14243.html",
+    "source_title": "中国非物质文化遗产网：宁波泥金彩漆",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "在1953年举办的“全国首届民间美术工艺展览会”上，宁波泥金彩漆的双龙提桶、饭盂、粉斗等作品受到了行家的赞扬",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "泥金彩漆因制作方法不同分为堆泥（堆塑）、沥粉、泥金彩绘三种，堆泥是最独特的工艺方法。",
+    "source_url": "https://www.ihchina.cn/project_details/14243.html",
+    "source_title": "中国非物质文化遗产网：宁波泥金彩漆",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "因制作方法之差别分为“堆泥（堆塑）”、“沥粉”、“泥金彩绘”三种。可以用一种工艺技法单独制作器物，也可三种方法综合使用，制作成一个工艺丰富的产品。堆泥是泥金彩漆最为独特的工艺方法",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "泥金彩漆于2011年列入第三批国家级非物质文化遗产名录，项目编号Ⅶ-109。",
+    "source_url": "https://www.ihchina.cn/project_details/14243.html",
+    "source_title": "中国非物质文化遗产网：宁波泥金彩漆",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目序号：1166 项目编号：Ⅶ-109 公布时间：2011(第三批)",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "宁海髹漆绝技，以堆泥贴金营造典雅绚丽的立体装饰。",
+  "keywords_en": [
+   "mud-gold lacquer",
+   "Ninghai",
+   "lacquerware",
+   "three-gold craft"
+  ],
+  "imagery": [
+   "提桶上堆塑的山水花鸟贴金",
+   "朱红漆面与金箔交映的妆奁"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "nb-int-3369fc",
+  "name": "海洋号子（象山渔民号子）",
+  "facts": [
+   "象山渔民号子由渔业生产中的渔民号子和海洋运输业中的船工号子组成，石浦（东门）、爵溪是主要发源地和传承地。",
+   "象山渔民号子在唐宋时期已初步形成，清康熙年间至民国期间达到繁荣。",
+   "20世纪60年代中期，手工捕鱼被机械化替代，渔民号子的生存空间不断萎缩。",
+   "象山渔民号子按工序分为起锚号子、拔篷号子、摇橹号子等二十多种。",
+   "象山渔民号子按操作力度分为大号、一六号和小号。"
+  ],
+  "fact_records": [
+   {
+    "text": "象山渔民号子由渔业生产中的渔民号子和海洋运输业中的船工号子组成，石浦（东门）、爵溪是主要发源地和传承地。",
+    "source_url": "https://www.ihchina.cn/project_details/12631.html",
+    "source_title": "中国非物质文化遗产网：海洋号子（象山渔民号子）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "象山渔民号子，由传统渔业生产中的渔民号子和海洋运输业中的船工号子等组成，统称“渔民号子”。石浦（东门）、爵溪是象山渔民号子的主要发源地和传承地",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "象山渔民号子在唐宋时期已初步形成，清康熙年间至民国期间达到繁荣。",
+    "source_url": "https://www.ihchina.cn/project_details/12631.html",
+    "source_title": "中国非物质文化遗产网：海洋号子（象山渔民号子）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "象山渔民号子在唐宋时期已经初步形成，清康熙年间至民国期间达到繁荣",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "20世纪60年代中期，手工捕鱼被机械化替代，渔民号子的生存空间不断萎缩。",
+    "source_url": "https://www.ihchina.cn/project_details/12631.html",
+    "source_title": "中国非物质文化遗产网：海洋号子（象山渔民号子）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "20世纪60年代中期，由于手工化捕鱼作业逐渐被机械化所替代，繁重的劳动逐渐变得轻松，号子的生存空间不断萎缩",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "象山渔民号子按工序分为起锚号子、拔篷号子、摇橹号子等二十多种。",
+    "source_url": "https://www.ihchina.cn/project_details/12631.html",
+    "source_title": "中国非物质文化遗产网：海洋号子（象山渔民号子）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "象山渔民号子按工序分为：起锚号子、拔篷号子、摇橹号子等二十多种",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "象山渔民号子按操作力度分为大号、一六号和小号。",
+    "source_url": "https://www.ihchina.cn/project_details/12631.html",
+    "source_title": "中国非物质文化遗产网：海洋号子（象山渔民号子）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "按操作所需要的力度大小又可分为：大号、一六号和小号",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "象山渔场劳动号子的活态遗存，记录风帆时代的集体劳作节奏。",
+  "keywords_en": [
+   "fishermen's work songs",
+   "Xiangshan",
+   "Shupu",
+   "maritime heritage"
+  ],
+  "imagery": [
+   "渔民合力拔篷时领号与应和",
+   "石浦港渔船起锚出海"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "nb-int-78c817",
+  "name": "龙舞（奉化布龙）",
+  "facts": [
+   "奉化布龙因起源和流布于浙江奉化而得名，是全国颇有影响的代表性龙舞之一。",
+   "奉化布龙由敬神、请神、娱神的民间仪式逐渐演变为民间舞蹈，迄今已有八百多年历史。",
+   "奉化布龙传统套路多达四十余个，为一般龙舞所罕见。",
+   "1990年，奉化布龙入选《中国民族民间舞蹈集成（浙江卷）》。",
+   "1996年奉化市被文化部命名为“中国民间艺术之乡”，2005年奉化布龙列入浙江省首批非物质文化遗产代表作名录。",
+   "奉化布龙于2006年列入第一批国家级非物质文化遗产名录，项目编号Ⅲ-4。"
+  ],
+  "fact_records": [
+   {
+    "text": "奉化布龙因起源和流布于浙江奉化而得名，是全国颇有影响的代表性龙舞之一。",
+    "source_url": "https://www.ihchina.cn/project_details/12827.html",
+    "source_title": "中国非物质文化遗产网：龙舞（奉化布龙）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "奉化布龙因起源和流布于浙江奉化而得名，是全国颇有影响的代表性龙舞之一",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "奉化布龙由敬神、请神、娱神的民间仪式逐渐演变为民间舞蹈，迄今已有八百多年历史。",
+    "source_url": "https://www.ihchina.cn/project_details/12827.html",
+    "source_title": "中国非物质文化遗产网：龙舞（奉化布龙）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "它由敬神、请神、娱神的民间仪式逐渐演变成为富有特色的民间舞蹈，迄今已有八百多年历史",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "奉化布龙传统套路多达四十余个，为一般龙舞所罕见。",
+    "source_url": "https://www.ihchina.cn/project_details/12827.html",
+    "source_title": "中国非物质文化遗产网：龙舞（奉化布龙）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "奉化布龙传统套路多达四十余个，为一般龙舞所罕见",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "1990年，奉化布龙入选《中国民族民间舞蹈集成（浙江卷）》。",
+    "source_url": "https://www.ihchina.cn/project_details/12827.html",
+    "source_title": "中国非物质文化遗产网：龙舞（奉化布龙）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "1990年，奉化布龙入选《中国民族民间舞蹈集成（浙江卷）》",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "1996年奉化市被文化部命名为“中国民间艺术之乡”，2005年奉化布龙列入浙江省首批非物质文化遗产代表作名录。",
+    "source_url": "https://www.ihchina.cn/project_details/12827.html",
+    "source_title": "中国非物质文化遗产网：龙舞（奉化布龙）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "1996年，奉化市被文化部命名为“中国民间艺术之乡”；2005年，奉化布龙被浙江省政府列入首批非物质文化遗产代表作名录",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "奉化布龙于2006年列入第一批国家级非物质文化遗产名录，项目编号Ⅲ-4。",
+    "source_url": "https://www.ihchina.cn/project_details/12827.html",
+    "source_title": "中国非物质文化遗产网：龙舞（奉化布龙）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目序号：107 项目编号：Ⅲ-4 公布时间：2006(第一批)",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "奉化布龙以套路多、速度快、龙身圆著称，是江南龙舞代表。",
+  "keywords_en": [
+   "Fenghua cloth dragon",
+   "dragon dance",
+   "Zhejiang",
+   "folk performance"
+  ],
+  "imagery": [
+   "九节布龙盘旋成圆",
+   "舞龙队在田埂上翻腾奔走"
+  ],
+  "best_season": "春节、元宵及庙会"
+ },
+ {
+  "id": "nb-int-8b032d",
+  "name": "甬剧",
+  "facts": [
+   "甬剧是用浙江宁波方言演唱的地方戏曲剧种，音乐声腔属于滩簧。",
+   "甬剧流布区域早期集中在鄞县、奉化一带，后逐步遍及整个宁波地区及舟山一带乡镇。",
+   "1938年后，这一戏曲剧种正式被称为“甬剧”或“改良甬剧”。",
+   "甬剧传统戏《半把剪刀》《天要落雨娘要嫁》《双玉蝉》等经典剧目广受欢迎。",
+   "目前甬剧专业表演团体仅存宁波市甬剧团一家。",
+   "甬剧于2008年列入第二批国家级非物质文化遗产名录，项目编号Ⅳ-107。"
+  ],
+  "fact_records": [
+   {
+    "text": "甬剧是用浙江宁波方言演唱的地方戏曲剧种，音乐声腔属于滩簧。",
+    "source_url": "https://www.ihchina.cn/project_details/13488.html",
+    "source_title": "中国非物质文化遗产网：甬剧",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "甬剧是用浙江宁波方言演唱的地方戏曲剧种，音乐声腔属于滩簧",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "甬剧流布区域早期集中在鄞县、奉化一带，后逐步遍及整个宁波地区及舟山一带乡镇。",
+    "source_url": "https://www.ihchina.cn/project_details/13488.html",
+    "source_title": "中国非物质文化遗产网：甬剧",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "它的流布区域早期集中在鄞县、奉化一带，后逐步遍及整个宁波地区及舟山一带乡镇",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "1938年后，这一戏曲剧种正式被称为“甬剧”或“改良甬剧”。",
+    "source_url": "https://www.ihchina.cn/project_details/13488.html",
+    "source_title": "中国非物质文化遗产网：甬剧",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "1938年后，这一戏曲剧种正式被人称为“甬剧”或“改良甬剧”",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "甬剧传统戏《半把剪刀》《天要落雨娘要嫁》《双玉蝉》等经典剧目广受欢迎。",
+    "source_url": "https://www.ihchina.cn/project_details/13488.html",
+    "source_title": "中国非物质文化遗产网：甬剧",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "其传统戏《半把剪刀》、《天要落雨娘要嫁》、《双玉蝉》，现代戏《王鲲》、《亮眼哥》等经典剧目在反映现实方面都有出色的表现，受到广大观众的欢迎",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "目前甬剧专业表演团体仅存宁波市甬剧团一家。",
+    "source_url": "https://www.ihchina.cn/project_details/13488.html",
+    "source_title": "中国非物质文化遗产网：甬剧",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "目前甬剧已出现衰落趋势，专业表演团体仅存宁波市甬剧团一家",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "甬剧于2008年列入第二批国家级非物质文化遗产名录，项目编号Ⅳ-107。",
+    "source_url": "https://www.ihchina.cn/project_details/13488.html",
+    "source_title": "中国非物质文化遗产网：甬剧",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目序号：708 项目编号：Ⅳ-107 公布时间：2008(第二批)",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "宁波方言滩簧剧种，贴近市井生活，是浙东地方戏曲代表。",
+  "keywords_en": [
+   "Yong opera",
+   "Ningbo dialect",
+   "tanhuang",
+   "local opera"
+  ],
+  "imagery": [
+   "旗袍戏服的水袖与江南堂景",
+   "老戏台下的宁波观众"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "nb-int-445107",
+  "name": "唱新闻",
+  "facts": [
+   "唱新闻又称“锣鼓书”，广泛流传于象山县及周边北仑、鄞州等地。",
+   "唱新闻所唱内容多为当下发生的时事，象山境内皆用象山土腔土调说唱。",
+   "唱新闻唱词多为七字句，也有长短句，双句押韵。",
+   "唱新闻演出方式分单口和双口两种，单口艺人自敲小锣、竹板与腰鼓说唱。",
+   "唱新闻常用曲调除基本调《新闻调》外，还有《镇海调》《词调》《赋调》等。",
+   "唱新闻于2011年列入第三批国家级非物质文化遗产名录，项目编号Ⅴ-104。"
+  ],
+  "fact_records": [
+   {
+    "text": "唱新闻又称“锣鼓书”，广泛流传于象山县及周边北仑、鄞州等地。",
+    "source_url": "https://www.ihchina.cn/project_details/13749.html",
+    "source_title": "中国非物质文化遗产网：唱新闻",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "唱新闻又称“锣鼓书”，是广泛流传于浙江省宁波市所属象山县及周边北仑、鄞州等地的古老曲艺品种",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "唱新闻所唱内容多为当下发生的时事，象山境内皆用象山土腔土调说唱。",
+    "source_url": "https://www.ihchina.cn/project_details/13749.html",
+    "source_title": "中国非物质文化遗产网：唱新闻",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "之所以称之为“唱新闻”，是因为所唱内容多为当下发生的时事",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "唱新闻唱词多为七字句，也有长短句，双句押韵。",
+    "source_url": "https://www.ihchina.cn/project_details/13749.html",
+    "source_title": "中国非物质文化遗产网：唱新闻",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "唱词多为七字句，也有长短句，双句押韵",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "唱新闻演出方式分单口和双口两种，单口艺人自敲小锣、竹板与腰鼓说唱。",
+    "source_url": "https://www.ihchina.cn/project_details/13749.html",
+    "source_title": "中国非物质文化遗产网：唱新闻",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "演出方式分单口（一人演出）与双口（两人演出）两种",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "唱新闻常用曲调除基本调《新闻调》外，还有《镇海调》《词调》《赋调》等。",
+    "source_url": "https://www.ihchina.cn/project_details/13749.html",
+    "source_title": "中国非物质文化遗产网：唱新闻",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "除了基本曲调《新闻调》，还有《镇海调》、《词调》、《赋调》等",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "唱新闻于2011年列入第三批国家级非物质文化遗产名录，项目编号Ⅴ-104。",
+    "source_url": "https://www.ihchina.cn/project_details/13749.html",
+    "source_title": "中国非物质文化遗产网：唱新闻",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目序号：1128 项目编号：Ⅴ-104 公布时间：2011(第三批)",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "象山说唱曲艺，以土腔唱时事，是浙东渔农村的民间新闻载体。",
+  "keywords_en": [
+   "Chang Xinwen",
+   "Xiangshan",
+   "drum-story",
+   "quyi"
+  ],
+  "imagery": [
+   "艺人左腿架腰鼓、手敲小锣说唱",
+   "村口晒场上围坐的听众"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "nb-int-da3c8c",
+  "name": "装裱修复技艺（天一阁古籍修复技艺）",
+  "facts": [
+   "天一阁古籍修复技艺是在宁波天一阁藏书楼及其周边世代相传的传统手工技艺，是我国传统装裱修复技艺的组成部分。",
+   "宁波近海潮湿，古籍多虫蛀、鼠咬、雨淋、霉变，古籍修复技艺由此逐渐诞生并以天一阁为核心。",
+   "整册古籍修复需经历病害调查、制定方案、选配补纸、拆揭书叶等28道工序。",
+   "拆解和修补书叶是核心工艺，有干揭、湿揭、蒸揭、粘揭4种分揭手法。",
+   "天一阁现有13人专职从事古籍修复保护工作。",
+   "该技艺于2021年列入第五批国家级非物质文化遗产名录，项目编号Ⅷ-136。"
+  ],
+  "fact_records": [
+   {
+    "text": "天一阁古籍修复技艺是在宁波天一阁藏书楼及其周边世代相传的传统手工技艺，是我国传统装裱修复技艺的组成部分。",
+    "source_url": "https://www.ihchina.cn/project_details/23769.html",
+    "source_title": "中国非物质文化遗产网：装裱修复技艺（天一阁古籍修复技艺）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "天一阁古籍修复技艺是在浙江省宁波市天一阁藏书楼及其周边地区世代相传的传统手工技艺，是我国传统装裱修复技艺的组成部分",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "宁波近海潮湿，古籍多虫蛀、鼠咬、雨淋、霉变，古籍修复技艺由此逐渐诞生并以天一阁为核心。",
+    "source_url": "https://www.ihchina.cn/project_details/23769.html",
+    "source_title": "中国非物质文化遗产网：装裱修复技艺（天一阁古籍修复技艺）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "宁波属亚热带季风气候，且近海，水脉丰富，降雨量大,常年环境潮湿，宁波地区所藏古籍较北方多虫蛀、鼠咬、雨淋、霉变等问题，古籍修复技艺由此逐渐诞生",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "整册古籍修复需经历病害调查、制定方案、选配补纸、拆揭书叶等28道工序。",
+    "source_url": "https://www.ihchina.cn/project_details/23769.html",
+    "source_title": "中国非物质文化遗产网：装裱修复技艺（天一阁古籍修复技艺）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "整册古籍修复需经历病害调查、制定方案、选配补纸、拆揭书叶、清洗书叶、修补书叶、润湿压平、折叶修剪、捶平书叶、齐栏压实、穿捻捆结、加装书皮、丝线装订、粘贴书签等28道工序",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "拆解和修补书叶是核心工艺，有干揭、湿揭、蒸揭、粘揭4种分揭手法。",
+    "source_url": "https://www.ihchina.cn/project_details/23769.html",
+    "source_title": "中国非物质文化遗产网：装裱修复技艺（天一阁古籍修复技艺）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "其中，拆解和修补书叶是核心工艺，有干揭、湿揭、蒸揭、粘揭4种不同的分揭手法",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "天一阁现有13人专职从事古籍修复保护工作。",
+    "source_url": "https://www.ihchina.cn/project_details/23769.html",
+    "source_title": "中国非物质文化遗产网：装裱修复技艺（天一阁古籍修复技艺）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "有13人专职从事古籍修复保护工作",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "该技艺于2021年列入第五批国家级非物质文化遗产名录，项目编号Ⅷ-136。",
+    "source_url": "https://www.ihchina.cn/project_details/23769.html",
+    "source_title": "中国非物质文化遗产网：装裱修复技艺（天一阁古籍修复技艺）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目序号：919 项目编号：Ⅷ-136 公布时间：2021(第五批)",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "为江南潮湿环境而生的古籍修复体系，守护天一阁藏书文脉。",
+  "keywords_en": [
+   "Tianyige",
+   "book restoration",
+   "ancient books",
+   "Ningbo"
+  ],
+  "imagery": [
+   "修复师用镊子揭起霉变书叶",
+   "天一阁藏书楼与晾晒的古籍"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "nb-int-2bdd0c",
+  "name": "晒盐技艺（海盐晒制技艺）",
+  "facts": [
+   "海盐晒制技艺以海水为原料，利用海边滩涂咸泥，结合日光和风力蒸发，经淋、泼等手工劳作制成盐卤。",
+   "海盐晒制整个流程有十几道工序，纯以手工操作。",
+   "《新唐书·地理志》等书已有象山晒盐的历史记载。",
+   "清代嘉庆以后，象山盐业从舟山引进板晒结晶和缸坦晒结晶方法，实现制盐工艺的重大变革。",
+   "20世纪60年代后，平摊晒法在象山试验成功，海盐生产开始采用新技术。",
+   "海盐晒制技艺于2008年列入第二批国家级非物质文化遗产名录，项目编号Ⅷ-153。"
+  ],
+  "fact_records": [
+   {
+    "text": "海盐晒制技艺以海水为原料，利用海边滩涂咸泥，结合日光和风力蒸发，经淋、泼等手工劳作制成盐卤。",
+    "source_url": "https://www.ihchina.cn/project_details/14629.html",
+    "source_title": "中国非物质文化遗产网：晒盐技艺（海盐晒制技艺）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "海盐晒制技艺以海水为基本原料，利用海边滩涂及其咸泥（或人工制作掺杂的灰土），结合日光和风力蒸发，通过淋、泼等手工劳作制成盐卤",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "海盐晒制整个流程有十几道工序，纯以手工操作。",
+    "source_url": "https://www.ihchina.cn/project_details/14629.html",
+    "source_title": "中国非物质文化遗产网：晒盐技艺（海盐晒制技艺）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "整个晒制过程有十几道工序，纯以手工操作",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "《新唐书·地理志》等书已有象山晒盐的历史记载。",
+    "source_url": "https://www.ihchina.cn/project_details/14629.html",
+    "source_title": "中国非物质文化遗产网：晒盐技艺（海盐晒制技艺）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "《新唐书•地理志》等书中已有象山晒盐的历史记载",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "清代嘉庆以后，象山盐业从舟山引进板晒结晶和缸坦晒结晶方法，实现制盐工艺的重大变革。",
+    "source_url": "https://www.ihchina.cn/project_details/14629.html",
+    "source_title": "中国非物质文化遗产网：晒盐技艺（海盐晒制技艺）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "清代嘉庆以后，象山盐业从舟山引进板晒结晶和缸坦晒结晶方法，实现了制盐工艺的巨大变革",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "20世纪60年代后，平摊晒法在象山试验成功，海盐生产开始采用新技术。",
+    "source_url": "https://www.ihchina.cn/project_details/14629.html",
+    "source_title": "中国非物质文化遗产网：晒盐技艺（海盐晒制技艺）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "20世纪60年代后，平摊晒法试验成功，象山的海盐生产开始采用新技术",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "海盐晒制技艺于2008年列入第二批国家级非物质文化遗产名录，项目编号Ⅷ-153。",
+    "source_url": "https://www.ihchina.cn/project_details/14629.html",
+    "source_title": "中国非物质文化遗产网：晒盐技艺（海盐晒制技艺）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目序号：936 项目编号：Ⅷ-153 公布时间：2008(第二批)",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "象山千年盐业的活态技艺，浓缩中国海盐手工晒制的工序智慧。",
+  "keywords_en": [
+   "sea-salt making",
+   "Xiangshan",
+   "salt pans",
+   "traditional craft"
+  ],
+  "imagery": [
+   "盐田里盐工用木耙推盐",
+   "烈日下结晶的白色盐粒"
+  ],
+  "best_season": "夏季晒盐期"
+ },
+ {
+  "id": "nb-int-5308cc",
+  "name": "中医诊疗法（董氏儿科医术）",
+  "facts": [
+   "董氏儿科是海派中医儿科主要流派，起源于宁波市鄞州姜山镇董家跳村，现以上海和宁波两地为主。",
+   "董氏儿科创立“推理论病、推理论治”的学术思想，提出“论治九诀”。",
+   "董氏儿科主张用药精细，强调“轻、巧、简、活、廉、效”六字要诀，每张处方至多八九味药。",
+   "董氏儿科历经董氏七代家族传承，至今已有200多年历史。",
+   "董氏儿科于2014年列入第四批国家级非物质文化遗产名录，项目编号Ⅸ-2。"
+  ],
+  "fact_records": [
+   {
+    "text": "董氏儿科是海派中医儿科主要流派，起源于宁波市鄞州姜山镇董家跳村，现以上海和宁波两地为主。",
+    "source_url": "https://www.ihchina.cn/project_details/14781.html",
+    "source_title": "中国非物质文化遗产网：中医诊疗法（董氏儿科医术）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "董氏儿科是我国海派中医儿科的主要流派，起源于浙江省宁波市鄞州姜山镇董家跳村，现以上海市和浙江省宁波市两地为主",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "董氏儿科创立“推理论病、推理论治”的学术思想，提出“论治九诀”。",
+    "source_url": "https://www.ihchina.cn/project_details/14781.html",
+    "source_title": "中国非物质文化遗产网：中医诊疗法（董氏儿科医术）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "创立“推理论病、推理论治”的学术思想，提出“论治九诀”",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "董氏儿科主张用药精细，强调“轻、巧、简、活、廉、效”六字要诀，每张处方至多八九味药。",
+    "source_url": "https://www.ihchina.cn/project_details/14781.html",
+    "source_title": "中国非物质文化遗产网：中医诊疗法（董氏儿科医术）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "主张用药精细，强调“轻、巧、简、活、廉、效”六字要诀，每张处方至多八九味药",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "董氏儿科历经董氏七代家族传承，至今已有200多年历史。",
+    "source_url": "https://www.ihchina.cn/project_details/14781.html",
+    "source_title": "中国非物质文化遗产网：中医诊疗法（董氏儿科医术）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "董氏儿科历经董氏七代家族传承，至今已有200多年历史",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "董氏儿科于2014年列入第四批国家级非物质文化遗产名录，项目编号Ⅸ-2。",
+    "source_url": "https://www.ihchina.cn/project_details/14781.html",
+    "source_title": "中国非物质文化遗产网：中医诊疗法（董氏儿科医术）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目序号：441 项目编号：Ⅸ-2 公布时间：2014(第四批)",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "海派中医儿科代表，七代传承，以用药轻灵简廉著称。",
+  "keywords_en": [
+   "Dong's pediatrics",
+   "traditional Chinese medicine",
+   "Ningbo",
+   "medical heritage"
+  ],
+  "imagery": [
+   "老中医为患儿望诊",
+   "药柜前按方抓药"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "nb-sce-c4fef8",
+  "name": "象山影视城景区",
+  "facts": [
+   "象山影视城位于宁波市象山县新桥镇，2005年1月10日启用。",
+   "象山影视城最初为拍摄张纪中电视剧《神雕侠侣》依照宋代风格建设。",
+   "2006年象山影视城被评为“中国十大影视基地”，2012年评为国家4A级旅游景区。",
+   "截至2020年底，象山影视城已建成江湖小镇、玄幻世界、星梦工场、武侠天地、唐城、民国城等功能区。",
+   "象山影视城目前拥有摄影棚35万平方米。",
+   "《赵氏孤儿》《盖世英雄曹操》《王的盛宴》等影视作品曾在象山影视城拍摄。"
+  ],
+  "fact_records": [
+   {
+    "text": "象山影视城位于宁波市象山县新桥镇，2005年1月10日启用。",
+    "source_url": "https://zh.wikipedia.org/wiki/象山影视城",
+    "source_title": "维基百科：象山影视城",
+    "source_publisher": "维基百科",
+    "evidence_quote": "象山影视城是位于浙江省宁波市象山县新桥镇的一处影视基地，位于大塘港生态旅游区境内，于2005年1月10日启用",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "象山影视城最初为拍摄张纪中电视剧《神雕侠侣》依照宋代风格建设。",
+    "source_url": "https://zh.wikipedia.org/wiki/象山影视城",
+    "source_title": "维基百科：象山影视城",
+    "source_publisher": "维基百科",
+    "evidence_quote": "最初为拍摄张纪中电视剧《神雕侠侣》依照宋代风格建设",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2006年象山影视城被评为“中国十大影视基地”，2012年评为国家4A级旅游景区。",
+    "source_url": "https://zh.wikipedia.org/wiki/象山影视城",
+    "source_title": "维基百科：象山影视城",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2006年被评为“中国十大影视基地”。2012年评为国家4A级旅游景区",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "截至2020年底，象山影视城已建成江湖小镇、玄幻世界、星梦工场、武侠天地、唐城、民国城等功能区。",
+    "source_url": "https://zh.wikipedia.org/wiki/象山影视城",
+    "source_title": "维基百科：象山影视城",
+    "source_publisher": "维基百科",
+    "evidence_quote": "截至2020年底，已建成的功能区包括江湖小镇、玄幻世界、星梦工场、武侠天地、唐城、民国城",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "象山影视城目前拥有摄影棚35万平方米。",
+    "source_url": "https://zh.wikipedia.org/wiki/象山影视城",
+    "source_title": "维基百科：象山影视城",
+    "source_publisher": "维基百科",
+    "evidence_quote": "目前拥有摄影棚35万平方米",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "《赵氏孤儿》《盖世英雄曹操》《王的盛宴》等影视作品曾在象山影视城拍摄。",
+    "source_url": "https://zh.wikipedia.org/wiki/象山影视城",
+    "source_title": "维基百科：象山影视城",
+    "source_publisher": "维基百科",
+    "evidence_quote": "此后亦拍摄了《赵氏孤儿》、《盖世英雄曹操》、《王的盛宴》等多部影视作品",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "依托宋城、唐城、民国城等实景的影视基地，带动象山滨海旅游。",
+  "keywords_en": [
+   "Xiangshan Film Studio",
+   "movie set",
+   "Song dynasty",
+   "Ningbo"
+  ],
+  "imagery": [
+   "唐宋城墙与仿古街市",
+   "剧组在摄影棚内布景打灯"
+  ],
+  "best_season": "春秋两季"
+ },
+ {
+  "id": "nb-sce-7ff4f7",
+  "name": "宁波博物馆景区",
+  "facts": [
+   "宁波博物馆建筑面积30325平方米，2008年12月5日正式开馆。",
+   "宁波博物馆建筑是首位中国籍普利兹克建筑奖得主王澍教授的代表作，倡导“新乡土主义”理念。",
+   "宁波博物馆展厅总面积8000平方米，二至三楼常设展厅总面积5400平方米。",
+   "宁波博物馆馆藏涵盖青铜器、瓷器、竹刻、玉器、书画等文物7万余件。",
+   "宁波博物馆先后创建成为全国最年轻的国家一级博物馆、2014年度全国最具创新力博物馆和全国4A级旅游景区。"
+  ],
+  "fact_records": [
+   {
+    "text": "宁波博物馆建筑面积30325平方米，2008年12月5日正式开馆。",
+    "source_url": "https://www.nbmuseum.cn/art/2016/6/20/art_20377_5413.html",
+    "source_title": "宁波博物院：本馆简介",
+    "source_publisher": "宁波博物院",
+    "evidence_quote": "建筑面积30325平方米，2008年12月5日正式开馆",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "宁波博物馆建筑是首位中国籍普利兹克建筑奖得主王澍教授的代表作，倡导“新乡土主义”理念。",
+    "source_url": "https://www.nbmuseum.cn/art/2016/6/20/art_20377_5413.html",
+    "source_title": "宁波博物院：本馆简介",
+    "source_publisher": "宁波博物院",
+    "evidence_quote": "宁波博物馆建筑为首位中国籍普利兹克建筑奖得主王澍教授的代表作，建筑设计倡导“新乡土主义”理念",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "宁波博物馆展厅总面积8000平方米，二至三楼常设展厅总面积5400平方米。",
+    "source_url": "https://www.nbmuseum.cn/art/2016/6/20/art_20377_5413.html",
+    "source_title": "宁波博物院：本馆简介",
+    "source_publisher": "宁波博物院",
+    "evidence_quote": "展厅总面积8000平方米，其中一楼设临时展厅，总面积2600平方米；二至三楼为常设展厅，总面积5400平方米",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "宁波博物馆馆藏涵盖青铜器、瓷器、竹刻、玉器、书画等文物7万余件。",
+    "source_url": "https://www.nbmuseum.cn/art/2016/6/20/art_20377_5413.html",
+    "source_title": "宁波博物院：本馆简介",
+    "source_publisher": "宁波博物院",
+    "evidence_quote": "馆内藏品丰富，囊括了从史前河姆渡文化至新中国成立以来的青铜器、瓷器、竹刻、玉器、书画、金银器、民俗等文物7万余件",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "宁波博物馆先后创建成为全国最年轻的国家一级博物馆、2014年度全国最具创新力博物馆和全国4A级旅游景区。",
+    "source_url": "https://www.nbmuseum.cn/art/2016/6/20/art_20377_5413.html",
+    "source_title": "宁波博物院：本馆简介",
+    "source_publisher": "宁波博物院",
+    "evidence_quote": "先后创建成为全国最年轻的国家一级博物馆、2014年度全国最具创新力博物馆和全国4A级旅游景区",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "王澍“新乡土主义”代表作，以瓦爿墙收藏展示宁波七千年文脉。",
+  "keywords_en": [
+   "Ningbo Museum",
+   "Wang Shu",
+   "Pritzker",
+   "new vernacular"
+  ],
+  "imagery": [
+   "瓦爿墙与天井投下的光影",
+   "展厅里的河姆渡文物"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "nb-sce-81c530",
+  "name": "宁波中国港口博物馆",
+  "facts": [
+   "中国港口博物馆位于宁波市北仑区梅山湾新城，建筑面积40987平方米，2014年10月建成开馆。",
+   "中国港口博物馆是国家一级博物馆和国家4A级旅游景区。",
+   "中国港口博物馆是以港口文化为主题，集展示、教育、收藏、科研、旅游、国际交流于一体的我国规模最大、等级最高的大型港口专题博物馆。",
+   "“港通天下”中国港口历史陈列按远古、古代、近代、现代四个历史阶段展示，展区总面积2950平方米。",
+   "“水下考古在中国”专题陈列展区约1800平方米，设有观看“小白礁Ⅰ号”沉船保护的舷窗区。"
+  ],
+  "fact_records": [
+   {
+    "text": "中国港口博物馆位于宁波市北仑区梅山湾新城，建筑面积40987平方米，2014年10月建成开馆。",
+    "source_url": "http://www.portmuseum.cn/doc/gk/jj/index.shtml",
+    "source_title": "宁波中国港口博物馆：港博简介",
+    "source_publisher": "宁波中国港口博物馆",
+    "evidence_quote": "中国港口博物馆位于浙江省宁波市北仑区梅山湾新城，建筑面积40987平方米，于2014年10月建成开馆",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "中国港口博物馆是国家一级博物馆和国家4A级旅游景区。",
+    "source_url": "http://www.portmuseum.cn/doc/gk/jj/index.shtml",
+    "source_title": "宁波中国港口博物馆：港博简介",
+    "source_publisher": "宁波中国港口博物馆",
+    "evidence_quote": "是国家一级博物馆和国家4A级旅游景区",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "中国港口博物馆是以港口文化为主题，集展示、教育、收藏、科研、旅游、国际交流于一体的我国规模最大、等级最高的大型港口专题博物馆。",
+    "source_url": "http://www.portmuseum.cn/doc/gk/jj/index.shtml",
+    "source_title": "宁波中国港口博物馆：港博简介",
+    "source_publisher": "宁波中国港口博物馆",
+    "evidence_quote": "我国规模最大、等级最高的大型港口专题博物馆",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "“港通天下”中国港口历史陈列按远古、古代、近代、现代四个历史阶段展示，展区总面积2950平方米。",
+    "source_url": "http://www.portmuseum.cn/doc/gk/jj/index.shtml",
+    "source_title": "宁波中国港口博物馆：港博简介",
+    "source_publisher": "宁波中国港口博物馆",
+    "evidence_quote": "此陈列以历史时间顺序为主线，按照远古、古代（夏商周至1840年前）、近代（1840年至1949年前）、现代（1949年至2017年）四个历史阶段，展示我国港口的发展变化，展区总面积2950平方米",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "“水下考古在中国”专题陈列展区约1800平方米，设有观看“小白礁Ⅰ号”沉船保护的舷窗区。",
+    "source_url": "http://www.portmuseum.cn/doc/gk/jj/index.shtml",
+    "source_title": "宁波中国港口博物馆：港博简介",
+    "source_publisher": "宁波中国港口博物馆",
+    "evidence_quote": "“水下考古在中国”专题陈列。 展区面积约1800平方米。陈列内容分“寻梦”“筑基”“蝶变”三个阶段，详细梳理了中国水下考古起步、发展和跨越的历史脉络。展现中国水下考古事业从浅水走向深海，从国内走向国际的非凡历程。此外展厅内设有“舷窗区”，公众可以透过玻璃，观看“小白礁Ⅰ号”为代表的沉船保护场景与修复流程",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "以港口文化为主题的国家一级博物馆，串联海上丝绸之路与海洋文明。",
+  "keywords_en": [
+   "China Port Museum",
+   "Beilun",
+   "maritime Silk Road",
+   "port history"
+  ],
+  "imagery": [
+   "港博临海而建的现代建筑",
+   "“小白礁Ⅰ号”沉船保护舱"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "nb-sce-fee593",
+  "name": "宁波市保国寺古建筑博物馆（景区）",
+  "facts": [
+   "保国寺位于宁波市江北区洪塘街道鞍山村灵山南麓，始建于东汉，初名灵山寺，唐广明五年（880年）更名为保国寺。",
+   "保国寺大殿建于北宋大中祥符六年（1013年），是长江以南现存为数不多的北宋木构建筑之一，也是宋《营造法式》的重要实例。",
+   "保国寺以“鸟不入，虫不蛀，蜘蛛不结网，灰尘不上梁”闻名。",
+   "1961年，保国寺被列入第一批全国重点文物保护单位。",
+   "至2017年，保国寺已无宗教活动，由保国寺古建筑博物馆管理，并成为清华大学、同济大学等多所高校的教学研究基地。"
+  ],
+  "fact_records": [
+   {
+    "text": "保国寺位于宁波市江北区洪塘街道鞍山村灵山南麓，始建于东汉，初名灵山寺，唐广明五年（880年）更名为保国寺。",
+    "source_url": "https://zh.wikipedia.org/wiki/保国寺",
+    "source_title": "维基百科：保国寺",
+    "source_publisher": "维基百科",
+    "evidence_quote": "寺院位于江北区洪塘街道鞍山村境内的灵山南麓，始建于东汉，初名灵山寺，唐广明五年（880年）更名为保国寺",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "保国寺大殿建于北宋大中祥符六年（1013年），是长江以南现存为数不多的北宋木构建筑之一，也是宋《营造法式》的重要实例。",
+    "source_url": "https://zh.wikipedia.org/wiki/保国寺",
+    "source_title": "维基百科：保国寺",
+    "source_publisher": "维基百科",
+    "evidence_quote": "保国寺大殿为全寺现存历史最悠久的建筑，建于北宋大中祥符六年（1013年），是长江以南现存为数不多的北宋木构建筑之一，宋《营造法式》的重要实例",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "保国寺以“鸟不入，虫不蛀，蜘蛛不结网，灰尘不上梁”闻名。",
+    "source_url": "https://zh.wikipedia.org/wiki/保国寺",
+    "source_title": "维基百科：保国寺",
+    "source_publisher": "维基百科",
+    "evidence_quote": "亦以“鸟不入，虫不蛀，蜘蛛不结网，灰尘不上梁”闻名",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "1961年，保国寺被列入第一批全国重点文物保护单位。",
+    "source_url": "https://zh.wikipedia.org/wiki/保国寺",
+    "source_title": "维基百科：保国寺",
+    "source_publisher": "维基百科",
+    "evidence_quote": "1961年，保国寺被列入第一批全国重点文物保护单位",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "至2017年，保国寺已无宗教活动，由保国寺古建筑博物馆管理，并成为清华大学、同济大学等多所高校的教学研究基地。",
+    "source_url": "https://zh.wikipedia.org/wiki/保国寺",
+    "source_title": "维基百科：保国寺",
+    "source_publisher": "维基百科",
+    "evidence_quote": "至2017年，保国寺已无宗教活动，由保国寺古建筑博物馆管理，并成为清华大学、同济大学等多所一流建筑专业高校的教学研究基地",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "江南现存重要北宋木构大殿，是《营造法式》研究的关键实例。",
+  "keywords_en": [
+   "Baoguo Temple",
+   "Northern Song",
+   "wooden architecture",
+   "Ningbo"
+  ],
+  "imagery": [
+   "大殿瓜棱柱与斗拱细部",
+   "灵山香道古松与山门"
+  ],
+  "best_season": "春秋两季"
+ },
+ {
+  "id": "nb-sce-8ebd35",
+  "name": "慈城古县城旅游景区",
+  "facts": [
+   "慈城镇是宁波市江北区行政建制镇，因原为慈溪县城（简称慈城）所在地而得名。",
+   "2005年9月16日，慈城镇被公布为中国历史文化名镇。",
+   "唐开元二十六年（738年）设立慈溪县，县治设今慈城镇浮碧山下。",
+   "慈城古建筑群是慈城镇中代表性古建筑的统称，城内建筑多建于明清两朝。",
+   "慈城古建筑群列入文物保护单位的共计32处。",
+   "2006年5月25日，慈城古建筑群中的孔庙、甲第世家、福字门头、布政房、冯宅、冯岳彩绘台门公布为第六批全国重点文物保护单位。"
+  ],
+  "fact_records": [
+   {
+    "text": "慈城镇是宁波市江北区行政建制镇，因原为慈溪县城（简称慈城）所在地而得名。",
+    "source_url": "https://zh.wikipedia.org/wiki/慈城镇",
+    "source_title": "维基百科：慈城镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "慈城镇是中华人民共和国浙江省宁波市江北区的一个行政建制镇，东与洪塘街道接边，东北与镇海区九龙湖镇接界，南临姚江，与鄞州区隔江相望；西及西北分别与余姚市河姆渡镇、三七市镇接壤，北与慈溪市隔山为邻。辖区面积102.57平方米，因原为慈溪县城（简称慈城）所在地而得名",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2005年9月16日，慈城镇被公布为中国历史文化名镇。",
+    "source_url": "https://zh.wikipedia.org/wiki/慈城镇",
+    "source_title": "维基百科：慈城镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2005年9月16日公布为中国历史文化名镇",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "唐开元二十六年（738年）设立慈溪县，县治设今慈城镇浮碧山下。",
+    "source_url": "https://zh.wikipedia.org/wiki/慈城镇",
+    "source_title": "维基百科：慈城镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "开元二十六年（738年）设立慈溪县，县治设今慈城镇浮碧山下",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "慈城古建筑群是慈城镇中代表性古建筑的统称，城内建筑多建于明清两朝。",
+    "source_url": "https://zh.wikipedia.org/wiki/慈城古建筑群",
+    "source_title": "维基百科：慈城古建筑群",
+    "source_publisher": "维基百科",
+    "evidence_quote": "慈城古建筑群位于浙江省宁波市江北区慈城镇，是慈城镇中具有代表性古建筑的统称",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "慈城古建筑群列入文物保护单位的共计32处。",
+    "source_url": "https://zh.wikipedia.org/wiki/慈城古建筑群",
+    "source_title": "维基百科：慈城古建筑群",
+    "source_publisher": "维基百科",
+    "evidence_quote": "目前列入文物保护单位的共计32处",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2006年5月25日，慈城古建筑群中的孔庙、甲第世家、福字门头、布政房、冯宅、冯岳彩绘台门公布为第六批全国重点文物保护单位。",
+    "source_url": "https://zh.wikipedia.org/wiki/慈城古建筑群",
+    "source_title": "维基百科：慈城古建筑群",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2006年5月25日慈城古建筑群中的孔庙、甲第世家、福字门头、布政房、冯宅、冯岳彩绘台门公布为第六批全国重点文物保护单位",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "保存完整的明清古县城，孔庙、县衙与成片民居构成浙东县城标本。",
+  "keywords_en": [
+   "Cicheng",
+   "historic town",
+   "Confucius Temple",
+   "Ming-Qing architecture"
+  ],
+  "imagery": [
+   "慈城孔庙大成殿前古柏",
+   "县衙前青石板街与马头墙"
+  ],
+  "best_season": "春秋两季"
+ },
+ {
+  "id": "nb-sce-296df6",
+  "name": "前童古镇旅游区",
+  "facts": [
+   "前童古镇始建于南宋绍定六年（1233年），童氏始迁祖童潢自黄岩上岙迁来结庐定居。",
+   "前童因最初居住于惠民寺前，故称“寺前童”，后省称“前童”。",
+   "经过近八百年发展，前童居民多为童姓，约占八成。",
+   "前童古镇今存建筑多建于明清时期，基本保持着原来的面貌。",
+   "童氏宗祠建造于明洪武十八年（1385年），相传为方孝孺设计。"
+  ],
+  "fact_records": [
+   {
+    "text": "前童古镇始建于南宋绍定六年（1233年），童氏始迁祖童潢自黄岩上岙迁来结庐定居。",
+    "source_url": "https://zh.wikipedia.org/wiki/前童镇",
+    "source_title": "维基百科：前童镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "前童古镇始建于南宋绍定六年（公元1233年）。是年，童氏始迁祖童潢自黄岩上岙而来，因迷恋此地风景而结庐定居",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "前童因最初居住于惠民寺前，故称“寺前童”，后省称“前童”。",
+    "source_url": "https://zh.wikipedia.org/wiki/前童镇",
+    "source_title": "维基百科：前童镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "因最初居住于惠民寺前，故被称为“寺前童”，后省称“前童”",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "经过近八百年发展，前童居民多为童姓，约占八成。",
+    "source_url": "https://zh.wikipedia.org/wiki/前童镇",
+    "source_title": "维基百科：前童镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "经过近八百年发展，今居民多为童姓（约八成）",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "前童古镇今存建筑多建于明清时期，基本保持着原来的面貌。",
+    "source_url": "https://zh.wikipedia.org/wiki/前童镇",
+    "source_title": "维基百科：前童镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "今存建筑多建于明清时期，基本体现着原来的面貌",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "童氏宗祠建造于明洪武十八年（1385年），相传为方孝孺设计。",
+    "source_url": "https://zh.wikipedia.org/wiki/前童镇",
+    "source_title": "维基百科：前童镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "建造于明洪武十八年（公元1385年），相传为方孝孺设计",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "童姓聚居近八百年的明清古镇，宗祠、水系与卵石巷保存完整。",
+  "keywords_en": [
+   "Qiantong",
+   "ancient town",
+   "Tong clan",
+   "Ming-Qing architecture"
+  ],
+  "imagery": [
+   "白溪水穿村而过的卵石小巷",
+   "童氏宗祠戏台与天井"
+  ],
+  "best_season": "春秋两季，元宵看行会"
+ },
+ {
+  "id": "nb-sce-1dfbfe",
+  "name": "鸣鹤古镇景区",
+  "facts": [
+   "鸣鹤古镇始建于唐朝开元年间，迄今已有1200多年历史，名称因虞世南之孙虞九皋而得。",
+   "虞九皋字鸣鹤，中进士后不久死于长安，乡人为纪念他，称其故里为鸣鹤。",
+   "东汉至宋代千余年间，鸣鹤是“海上丝绸之路”的通道之一，当地现存窑址不下10处。",
+   "鸣鹤是古代产盐之地，北宋咸平年间设鸣鹤买纳场，宋元之际产盐量占浙江地区总量的三成。",
+   "鸣鹤古镇位于慈溪市五磊山下，杜湖、白洋湖之滨。",
+   "2019年1月21日，鸣鹤公布为中国历史文化名镇。"
+  ],
+  "fact_records": [
+   {
+    "text": "鸣鹤古镇始建于唐朝开元年间，迄今已有1200多年历史，名称因虞世南之孙虞九皋而得。",
+    "source_url": "https://zh.wikipedia.org/wiki/鸣鹤镇",
+    "source_title": "维基百科：鸣鹤镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "鸣鹤古镇始建于唐朝开元年间，迄今已有1200多年的历史，其名称因虞世南之孙虞九皋而得",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "虞九皋字鸣鹤，中进士后不久死于长安，乡人为纪念他，称其故里为鸣鹤。",
+    "source_url": "https://zh.wikipedia.org/wiki/鸣鹤镇",
+    "source_title": "维基百科：鸣鹤镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "虞九皋，字鸣鹤，第进士后不久死于长安，乡人为纪念他，称其故里为鸣鹤",
+    "fact_type": "person",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "东汉至宋代千余年间，鸣鹤是“海上丝绸之路”的通道之一，当地现存窑址不下10处。",
+    "source_url": "https://zh.wikipedia.org/wiki/鸣鹤镇",
+    "source_title": "维基百科：鸣鹤镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "东汉至宋代的千余年间，鸣鹤也曾属于的“海上丝绸之路”的通道。当地盛产瓷器，现存窑址不下10处",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "鸣鹤是古代产盐之地，北宋咸平年间设鸣鹤买纳场，宋元之际产盐量占浙江地区总量的三成。",
+    "source_url": "https://zh.wikipedia.org/wiki/鸣鹤镇",
+    "source_title": "维基百科：鸣鹤镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "北宋咸平年间被设立为鸣鹤买纳场，所以鸣鹤也被当地人成为“鸣鹤场”。其产盐量在宋元之际达到顶峰，占浙江地区总量的三成",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "鸣鹤古镇位于慈溪市五磊山下，杜湖、白洋湖之滨。",
+    "source_url": "https://zh.wikipedia.org/wiki/鸣鹤镇",
+    "source_title": "维基百科：鸣鹤镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "鸣鹤古镇位于慈溪市五磊山下，杜湖、白洋湖之滨",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2019年1月21日，鸣鹤公布为中国历史文化名镇。",
+    "source_url": "https://zh.wikipedia.org/wiki/观海卫镇",
+    "source_title": "维基百科：观海卫镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2019年1月21日观海卫镇鸣鹤公布为中国历史文化名镇",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "依山傍湖的千年盐镇，国药商帮故里，越窑与海丝遗存丰富。",
+  "keywords_en": [
+   "Minghe",
+   "ancient town",
+   "salt town",
+   "Yue kiln"
+  ],
+  "imagery": [
+   "鸣鹤街河桥与临水骑楼",
+   "杜湖白洋湖间的古巷老宅"
+  ],
+  "best_season": "春秋两季"
+ },
+ {
+  "id": "nb-sce-84707f",
+  "name": "石浦渔港古城景区",
+  "facts": [
+   "石浦镇是象山县南部经济中心，中国历史文化名镇，石浦渔港是国家级中心渔港和全国二类对外开放口岸。",
+   "石浦镇总面积119.4平方公里，包括大陆部分及檀头山、渔山列岛、东门岛等海岛，是象山县岛屿数量最多的乡镇。",
+   "石浦镇有人口8.13万人，包括外来暂住人口则超过10万。",
+   "石浦渔民有“三月三，踏沙滩”“祭海”等习俗。",
+   "当地将民间祭海组织成“开渔节”，每年9月15日举办。"
+  ],
+  "fact_records": [
+   {
+    "text": "石浦镇是象山县南部经济中心，中国历史文化名镇，石浦渔港是国家级中心渔港和全国二类对外开放口岸。",
+    "source_url": "https://zh.wikipedia.org/wiki/石浦镇",
+    "source_title": "维基百科：石浦镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "石浦镇是浙江省象山县内一重镇，为该县南部的经济中心，全县最大的港口和对外贸易中心。中国历史文化名镇。石浦渔港是国家级中心渔港，全国二类对外开放口岸",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "石浦镇总面积119.4平方公里，包括大陆部分及檀头山、渔山列岛、东门岛等海岛，是象山县岛屿数量最多的乡镇。",
+    "source_url": "https://zh.wikipedia.org/wiki/石浦镇",
+    "source_title": "维基百科：石浦镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "石浦镇总面积119.4平方公里，包括象山半岛东南部石浦港北岸的大陆部分，以及檀头山、渔山列岛、东门岛、对面山、铜钱礁、半招列岛等海岛，是象山县岛屿数量最多的乡镇",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "石浦镇有人口8.13万人，包括外来暂住人口则超过10万。",
+    "source_url": "https://zh.wikipedia.org/wiki/石浦镇",
+    "source_title": "维基百科：石浦镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "石浦镇有人口8.13万人，包括外来暂住人口在内则超过10万",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "石浦渔民有“三月三，踏沙滩”“祭海”等习俗。",
+    "source_url": "https://zh.wikipedia.org/wiki/石浦镇",
+    "source_title": "维基百科：石浦镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "石浦渔民有“三月三，踏沙滩”、“祭海”等习俗",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "当地将民间祭海组织成“开渔节”，每年9月15日举办。",
+    "source_url": "https://zh.wikipedia.org/wiki/石浦镇",
+    "source_title": "维基百科：石浦镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "当地政府和旅游部门将原来民间的“祭海”活动组织成节庆活动，称之为“开渔节”。在每年9月15日举办",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "中国历史文化名镇与中心渔港，古城依山临港，开渔节闻名全国。",
+  "keywords_en": [
+   "Shipu",
+   "fishing port",
+   "historic town",
+   "Kaiyu Festival"
+  ],
+  "imagery": [
+   "石浦港千帆归港",
+   "古城石阶巷与渔行老宅"
+  ],
+  "best_season": "9月开渔节、春秋两季"
+ },
+ {
+  "id": "nb-sce-a6e4a9",
+  "name": "梁祝文化园",
+  "facts": [
+   "梁祝文化园位于宁波市海曙区高桥镇，是一处以梁祝传说为主要内容的主题公园。",
+   "梁祝文化园是中国大陆首座爱情主题公园。",
+   "公园以原梁山伯墓和梁山伯庙为基础兴建，开园于1999年。",
+   "2010年10月底公园开始扩建，并于2012年11月重新开放。"
+  ],
+  "fact_records": [
+   {
+    "text": "梁祝文化园位于宁波市海曙区高桥镇，是一处以梁祝传说为主要内容的主题公园。",
+    "source_url": "https://zh.wikipedia.org/wiki/梁祝文化公园",
+    "source_title": "维基百科：梁祝文化公园",
+    "source_publisher": "维基百科",
+    "evidence_quote": "梁祝文化公园位于中华人民共和国浙江省宁波市海曙区高桥镇，是一处以梁祝传说为主要内容的主题公园",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "梁祝文化园是中国大陆首座爱情主题公园。",
+    "source_url": "https://zh.wikipedia.org/wiki/梁祝文化公园",
+    "source_title": "维基百科：梁祝文化公园",
+    "source_publisher": "维基百科",
+    "evidence_quote": "为中国大陆首座爱情主题公园",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "公园以原梁山伯墓和梁山伯庙为基础兴建，开园于1999年。",
+    "source_url": "https://zh.wikipedia.org/wiki/梁祝文化公园",
+    "source_title": "维基百科：梁祝文化公园",
+    "source_publisher": "维基百科",
+    "evidence_quote": "公园以原梁山伯墓和梁山伯庙为基础兴建，开园于1999年",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2010年10月底公园开始扩建，并于2012年11月重新开放。",
+    "source_url": "https://zh.wikipedia.org/wiki/梁祝文化公园",
+    "source_title": "维基百科：梁祝文化公园",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2010年10月底，公园开始扩建，并于2012年11月重新开放",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "依托梁山伯墓庙而建的爱情主题园，是梁祝传说的重要物质载体。",
+  "keywords_en": [
+   "Liangzhu",
+   "Butterfly Lovers",
+   "love park",
+   "Ningbo"
+  ],
+  "imagery": [
+   "梁山伯庙与双蝶雕塑",
+   "祝家庄式的江南园林水景"
+  ],
+  "best_season": "春季、秋季"
+ },
+ {
+  "id": "nb-sce-bb1334",
+  "name": "宁波帮博物馆景区",
+  "facts": [
+   "宁波帮博物馆建筑面积23927平方米，2009年10月22日建成开馆。",
+   "宁波帮博物馆建筑设计由中国工程院院士、首届“梁思成奖”获得者何镜堂主持，主建筑群为“甬”字型结构。",
+   "宁波帮博物馆展区总面积5800平方米，其中综合展区3800平方米。",
+   "宁波帮博物馆综合展区包含序厅、筚路蓝缕、建功立业、赤子情怀、群星璀璨、薪火永传6个章节。",
+   "宁波帮博物馆先后创建成为国家二级博物馆、国家4A级旅游景区、全国青年文明号等。"
+  ],
+  "fact_records": [
+   {
+    "text": "宁波帮博物馆建筑面积23927平方米，2009年10月22日建成开馆。",
+    "source_url": "https://www.nbmuseum.cn/art/2016/6/20/art_20377_5413.html",
+    "source_title": "宁波博物院：本馆简介",
+    "source_publisher": "宁波博物院",
+    "evidence_quote": "建筑面积23927平方米，2009年10月22日建成开馆",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "宁波帮博物馆建筑设计由中国工程院院士、首届“梁思成奖”获得者何镜堂主持，主建筑群为“甬”字型结构。",
+    "source_url": "https://www.nbmuseum.cn/art/2016/6/20/art_20377_5413.html",
+    "source_title": "宁波博物院：本馆简介",
+    "source_publisher": "宁波博物院",
+    "evidence_quote": "宁波帮博物馆建筑设计由中国工程院院士、首届“梁思成奖”获得者何镜堂主持。主建筑群为“甬”字型结构",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "宁波帮博物馆展区总面积5800平方米，其中综合展区3800平方米。",
+    "source_url": "https://www.nbmuseum.cn/art/2016/6/20/art_20377_5413.html",
+    "source_title": "宁波博物院：本馆简介",
+    "source_publisher": "宁波博物院",
+    "evidence_quote": "展区总面积5800平方米，其中，综合展区3800平方米",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "宁波帮博物馆综合展区包含序厅、筚路蓝缕、建功立业、赤子情怀、群星璀璨、薪火永传6个章节。",
+    "source_url": "https://www.nbmuseum.cn/art/2016/6/20/art_20377_5413.html",
+    "source_title": "宁波博物院：本馆简介",
+    "source_publisher": "宁波博物院",
+    "evidence_quote": "包含序厅、筚路蓝缕、建功立业、赤子情怀、群星璀璨、薪火永传6个章节",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "宁波帮博物馆先后创建成为国家二级博物馆、国家4A级旅游景区、全国青年文明号等。",
+    "source_url": "https://www.nbmuseum.cn/art/2016/6/20/art_20377_5413.html",
+    "source_title": "宁波博物院：本馆简介",
+    "source_publisher": "宁波博物院",
+    "evidence_quote": "先后创建成为国家二级博物馆、国家4A级旅游景区、全国青年文明号、中国华侨国际文化交流基地等",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "以“甬”字建筑展示宁波帮商帮史诗，连接海内外宁波籍人士。",
+  "keywords_en": [
+   "Ningbobang Museum",
+   "He Jingtang",
+   "merchant guild",
+   "Zhenhai"
+  ],
+  "imagery": [
+   "“甬”字形建筑与水面倒影",
+   "航运金融展柜里的老账册"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "nb-sce-76fe86",
+  "name": "招宝山旅游风景区",
+  "facts": [
+   "招宝山古称候涛山，又名鳌柱山，位于宁波市镇海区，属于天台山余脉。",
+   "招宝山位于甬江口，山名取自“当海口，商舶所经，百珍交集”“招财进宝”之意。",
+   "招宝山与对岸金鸡山扼住甬江口，成为“全浙江之关键”的水陆要冲。",
+   "招宝山及周围完整保留了明代至近代抗倭、抗英、抗法、抗日的历史遗迹。",
+   "招宝山现为国家4A级旅游景区，海防遗迹为全国重点文物保护单位。"
+  ],
+  "fact_records": [
+   {
+    "text": "招宝山古称候涛山，又名鳌柱山，位于宁波市镇海区，属于天台山余脉。",
+    "source_url": "https://zh.wikipedia.org/wiki/招宝山",
+    "source_title": "维基百科：招宝山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "招宝山古称候涛山，又名鳌柱山，是中华人民共和国浙江省宁波市镇海区山峰和旅游景点",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "招宝山位于甬江口，山名取自“当海口，商舶所经，百珍交集”“招财进宝”之意。",
+    "source_url": "https://zh.wikipedia.org/wiki/招宝山",
+    "source_title": "维基百科：招宝山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "山名来源于地理位置“当海口，商舶所经，百珍交集”，“招财进宝”",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "招宝山与对岸金鸡山扼住甬江口，成为“全浙江之关键”的水陆要冲。",
+    "source_url": "https://zh.wikipedia.org/wiki/招宝山",
+    "source_title": "维基百科：招宝山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "招宝山与对岸金鸡山扼住甬江口，成为“全浙江之关键”的水陆要冲，为兵家必争之地",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "招宝山及周围完整保留了明代至近代抗倭、抗英、抗法、抗日的历史遗迹。",
+    "source_url": "https://zh.wikipedia.org/wiki/招宝山",
+    "source_title": "维基百科：招宝山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "山上及其周围地区完整保留了明代至近代抗倭、抗英、抗法、抗日的历史遗迹",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "招宝山现为国家4A级旅游景区，海防遗迹为全国重点文物保护单位。",
+    "source_url": "https://zh.wikipedia.org/wiki/招宝山",
+    "source_title": "维基百科：招宝山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "目前，招宝山为中国国家4A级旅游景区，海防遗迹为全国重点文物保护单位",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "甬江口海防要冲，集抗倭抗英抗法遗迹与招财进宝民俗于一身。",
+  "keywords_en": [
+   "Zhaobao Mountain",
+   "Zhenhai",
+   "coastal defense",
+   "Yong River"
+  ],
+  "imagery": [
+   "招宝山巅远眺甬江入海口",
+   "威远城古炮台与海防遗迹"
+  ],
+  "best_season": "春秋两季"
+ },
+ {
+  "id": "nb-sce-d18918",
+  "name": "天宫庄园景区",
+  "facts": [
+   "天宫庄园景区是湾底村集体所属企业，湾底村村域面积1.05平方公里，在册户数400户，户籍人口1080人。",
+   "2003年9月24日，时任浙江省委书记的习近平到湾底村调研“千村示范、万村整治”工作。",
+   "天宫庄园位于宁波市鄞州区下应街道湾底村，是国家4A级旅游景区、全国农业旅游示范点、全国十佳休闲农庄。",
+   "天宫庄园已形成三条特色旅游线路、二十多个旅游景点。",
+   "天宫庄园拥有浙江省内单体面积最大、智能化程度最高、植物种类最全的热带植物园，以及宁波唯一一家儿童职业体验馆。"
+  ],
+  "fact_records": [
+   {
+    "text": "天宫庄园景区是湾底村集体所属企业，湾底村村域面积1.05平方公里，在册户数400户，户籍人口1080人。",
+    "source_url": "http://www.nbtgzy.cn/about/?1.html",
+    "source_title": "宁波天宫庄园：天宫简介",
+    "source_publisher": "宁波天宫庄园休闲旅游有限公司",
+    "evidence_quote": "天宫庄园景区是湾底村集体所属企业。湾底村地处宁波鄞州中心区，地理位置优越、交通十分便捷，是“三大5-8公里范围、10-20分钟通达城市生活圈”，即离东部新城、南部商务区、东钱湖均在5至8公里范围内，车程十余至二十分钟可达。村域面积1.05平方公里，在册户数400户，户籍人口1080人",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "2003年9月24日，时任浙江省委书记的习近平到湾底村调研“千村示范、万村整治”工作。",
+    "source_url": "http://www.nbtgzy.cn/about/?1.html",
+    "source_title": "宁波天宫庄园：天宫简介",
+    "source_publisher": "宁波天宫庄园休闲旅游有限公司",
+    "evidence_quote": "2003年9月24日时任浙江省委书记的习近平同志到湾底村调研“千村示范、万村整治”工作",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "天宫庄园位于宁波市鄞州区下应街道湾底村，是国家4A级旅游景区、全国农业旅游示范点、全国十佳休闲农庄。",
+    "source_url": "http://www.nbtgzy.cn/about/?1.html",
+    "source_title": "宁波天宫庄园：天宫简介",
+    "source_publisher": "宁波天宫庄园休闲旅游有限公司",
+    "evidence_quote": "天宫庄园位于宁波市鄞州区下应街道湾底村，是国家AAAA级旅游景区，全国农业旅游示范点，全国十佳休闲农庄",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "天宫庄园已形成三条特色旅游线路、二十多个旅游景点。",
+    "source_url": "http://www.nbtgzy.cn/about/?1.html",
+    "source_title": "宁波天宫庄园：天宫简介",
+    "source_publisher": "宁波天宫庄园休闲旅游有限公司",
+    "evidence_quote": "现已形成三条特色旅游线路，二十多个旅游景点",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "天宫庄园拥有浙江省内单体面积最大、智能化程度最高、植物种类最全的热带植物园，以及宁波唯一一家儿童职业体验馆。",
+    "source_url": "http://www.nbtgzy.cn/about/?1.html",
+    "source_title": "宁波天宫庄园：天宫简介",
+    "source_publisher": "宁波天宫庄园休闲旅游有限公司",
+    "evidence_quote": "涵有浙江省内单体面积最大、智能化程度最高、植物种类最全的热带植物园、宁波唯一一家儿童职业体验馆",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "湾底村集体经营的都市农庄，集热带植物园、采摘与乡村研学于一体。",
+  "keywords_en": [
+   "Tiangong Manor",
+   "Wandi Village",
+   "agritourism",
+   "Yinzhou"
+  ],
+  "imagery": [
+   "热带植物园高大温室与棕榈",
+   "桑果园里采摘的游客"
+  ],
+  "best_season": "春末夏初采桑果，全年"
+ },
+ {
+  "id": "nb-sce-e4beb9",
+  "name": "五龙潭景区",
+  "facts": [
+   "五龙潭景区位于宁波市海曙区龙观乡，距宁波市区约35公里，距溪口约10公里。",
+   "五龙潭景区面积16.17平方公里，属山地型旅游区，以溪流飞瀑、怪石险峰为特色。",
+   "五龙潭景区以中华龙文化、浙东山乡风情和民俗文化为内涵。",
+   "五龙潭观瀑水景玻璃天桥是宁波市首座5D全景高空玻璃桥，连接平台、悬瀑、吊桥三个景观点。",
+   "五龙潭青云峡漂流位于青云天瀑景区内，景区海拔500多米，漂流全程约2公里。",
+   "五龙潭景区为国家4A级旅游景区。"
+  ],
+  "fact_records": [
+   {
+    "text": "五龙潭景区位于宁波市海曙区龙观乡，距宁波市区约35公里，距溪口约10公里。",
+    "source_url": "http://www.nbwulongtan.com/pc/goinformation.html",
+    "source_title": "宁波五龙潭景区：五龙潭简介",
+    "source_publisher": "宁波五龙潭旅游开发有限公司",
+    "evidence_quote": "宁波五龙潭景区是国家AAAA级旅游景区、位于宁波市海曙区龙观乡，东联鄞江，南通溪口，西接四明山，距宁波市区约35公里，距国家级风景区溪口约10公里",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "五龙潭景区面积16.17平方公里，属山地型旅游区，以溪流飞瀑、怪石险峰为特色。",
+    "source_url": "http://www.nbwulongtan.com/pc/goinformation.html",
+    "source_title": "宁波五龙潭景区：五龙潭简介",
+    "source_publisher": "宁波五龙潭旅游开发有限公司",
+    "evidence_quote": "是一处以自然风光为依托，中华龙文化、浙东山乡风情、民俗文化内涵、以溪流飞瀑、怪石险峰为特色的风景名胜区。景区面积16.17平方公里，属山地型旅游区，区内群山环抱，峰峦挺拔，悬崖耸立，溪谷幽深，地形变化丰富",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "五龙潭景区以中华龙文化、浙东山乡风情和民俗文化为内涵。",
+    "source_url": "http://www.nbwulongtan.com/pc/goinformation.html",
+    "source_title": "宁波五龙潭景区：五龙潭简介",
+    "source_publisher": "宁波五龙潭旅游开发有限公司",
+    "evidence_quote": "是一处以自然风光为依托，中华龙文化、浙东山乡风情、民俗文化内涵、以溪流飞瀑、怪石险峰为特色的风景名胜区",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "五龙潭观瀑水景玻璃天桥是宁波市首座5D全景高空玻璃桥，连接平台、悬瀑、吊桥三个景观点。",
+    "source_url": "http://www.nbwulongtan.com/pc/goinformation.html",
+    "source_title": "宁波五龙潭景区：五龙潭简介",
+    "source_publisher": "宁波五龙潭旅游开发有限公司",
+    "evidence_quote": "五龙潭观瀑水景玻璃天桥位于龙潭飞瀑景区内，是宁波市首座5D全景高空玻璃桥",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "五龙潭青云峡漂流位于青云天瀑景区内，景区海拔500多米，漂流全程约2公里。",
+    "source_url": "http://www.nbwulongtan.com/pc/goinformation.html",
+    "source_title": "宁波五龙潭景区：五龙潭简介",
+    "source_publisher": "宁波五龙潭旅游开发有限公司",
+    "evidence_quote": "五龙潭青云峡漂流位于青云天瀑景区内，是一处以自然风光为依托，以溪流飞瀑、怪石险峰为特色的激情漂流胜地。景区海拔500多米，漂流全程约2公里左右",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "五龙潭景区为国家4A级旅游景区。",
+    "source_url": "http://www.nbwulongtan.com/pc/goinformation.html",
+    "source_title": "宁波五龙潭景区：五龙潭简介",
+    "source_publisher": "宁波五龙潭旅游开发有限公司",
+    "evidence_quote": "宁波五龙潭景区是国家AAAA级旅游景区",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "浙东龙文化山水景区，五潭串联飞瀑，玻璃天桥与峡谷漂流添新体验。",
+  "keywords_en": [
+   "Wulongtan",
+   "dragon culture",
+   "waterfall",
+   "Haishu"
+  ],
+  "imagery": [
+   "五潭碧水叠瀑与龙形石刻",
+   "玻璃天桥横跨龙潭飞瀑"
+  ],
+  "best_season": "夏季避暑漂流，春秋登山"
+ },
+ {
+  "id": "nb-sce-7e928b",
+  "name": "丹山赤水景区",
+  "facts": [
+   "丹山赤水风景名胜区位于余姚市大岚镇柿林村，距余姚市区45公里，景区面积6.05平方公里，是余姚市第一个风景名胜区。",
+   "丹山赤水地处四明山腹地，以峡谷景观为依托，以道教文化、浙东古山村风情为文化内涵，道家尊之为第九洞天。",
+   "景区由丹山赤水、鹰岩洞天、狮王悟道、淡瀑飞水、八卦仙台、仙人指路、秋水长滩、四明道观为代表的“丹山八景”和三十多处景点组成。",
+   "景区所在柿林村全村只有沈氏一姓，有“一村一姓一家人，一口古井饮一村”之说。",
+   "柿林村年产柿子二十多万斤，柿树有的树龄达三百年以上，最大一棵单株产量一千多斤。",
+   "丹山赤水是“中国道教第九洞天”，夏季最高气温不超过28℃。"
+  ],
+  "fact_records": [
+   {
+    "text": "丹山赤水风景名胜区位于余姚市大岚镇柿林村，距余姚市区45公里，景区面积6.05平方公里，是余姚市第一个风景名胜区。",
+    "source_url": "https://www.ce.cn/cysc/ztpd/08/yuyao/yuyaomeijing/200810/24/t20081024_17174901.shtml",
+    "source_title": "中国经济网：国家4A级景区－丹山赤水风景区",
+    "source_publisher": "中国经济网",
+    "evidence_quote": "丹山赤水风景名胜区位于大岚镇柿林村，距余姚市区45公里。景区面积6.05平方公里，为余姚市第一个风景名胜区",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "丹山赤水地处四明山腹地，以峡谷景观为依托，以道教文化、浙东古山村风情为文化内涵，道家尊之为第九洞天。",
+    "source_url": "https://www.ce.cn/cysc/ztpd/08/yuyao/yuyaomeijing/200810/24/t20081024_17174901.shtml",
+    "source_title": "中国经济网：国家4A级景区－丹山赤水风景区",
+    "source_publisher": "中国经济网",
+    "evidence_quote": "风景区地处四明山腹地，气候宜人，是一处以峡谷景观为依托，以道教文化、浙东古山村风情为文化内涵，以绝壁、奇岩、古桥、流溪、飞瀑为特色的风景名胜区，道家尊之为第九洞天",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区由丹山赤水、鹰岩洞天、狮王悟道、淡瀑飞水、八卦仙台、仙人指路、秋水长滩、四明道观为代表的“丹山八景”和三十多处景点组成。",
+    "source_url": "https://www.ce.cn/cysc/ztpd/08/yuyao/yuyaomeijing/200810/24/t20081024_17174901.shtml",
+    "source_title": "中国经济网：国家4A级景区－丹山赤水风景区",
+    "source_publisher": "中国经济网",
+    "evidence_quote": "景区由丹山赤水、鹰岩洞天、狮王悟道、淡瀑飞水、八卦仙台、仙人指路、秋水长滩、四明道观为代表的“丹山八景”和三十多处其它景点组成",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "景区所在柿林村全村只有沈氏一姓，有“一村一姓一家人，一口古井饮一村”之说。",
+    "source_url": "https://www.ce.cn/cysc/ztpd/08/yuyao/yuyaomeijing/200810/24/t20081024_17174901.shtml",
+    "source_title": "中国经济网：国家4A级景区－丹山赤水风景区",
+    "source_publisher": "中国经济网",
+    "evidence_quote": "全村只有沈氏一姓",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "柿林村年产柿子二十多万斤，柿树有的树龄达三百年以上，最大一棵单株产量一千多斤。",
+    "source_url": "https://www.ce.cn/cysc/ztpd/08/yuyao/yuyaomeijing/200810/24/t20081024_17174901.shtml",
+    "source_title": "中国经济网：国家4A级景区－丹山赤水风景区",
+    "source_publisher": "中国经济网",
+    "evidence_quote": "全村年产柿子二十多万斤。柿树有的参天合抱，树龄达三百年以上，最大的一棵单株产量一千多斤",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "丹山赤水是“中国道教第九洞天”，夏季最高气温不超过28℃。",
+    "source_url": "https://www.yy.gov.cn/art/2020/5/15/art_1229133419_47910715.html",
+    "source_title": "余姚市人民政府：丹山赤水漂流",
+    "source_publisher": "余姚市人民政府",
+    "evidence_quote": "丹山赤水地处四明山腹地，是“中国道教第九洞天”，夏季最高气温不超过28℃",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "四明山道教第九洞天，红岩溪谷与柿林古村构成浙东山村画卷。",
+  "keywords_en": [
+   "Danshan Chishui",
+   "Siming Mountain",
+   "Taoist ninth cave",
+   "Shilin Village"
+  ],
+  "imagery": [
+   "红层峡谷与赤水溪",
+   "柿林村百年柿树挂满红柿"
+  ],
+  "best_season": "秋季看红柿，夏季漂流"
+ },
+ {
+  "id": "nb-sce-b8a7ad",
+  "name": "九龙湖旅游区",
+  "facts": [
+   "九龙湖即十字路水库，位于宁波市镇海区九龙湖镇。",
+   "十字路水库1958年开工，1977年10月21日重新开工，1983年11月2日蓄水，1988年7月22日完工交付使用。",
+   "九龙湖水库总库容量2300万立方米，正常库容2030万立方米。",
+   "九龙湖1991年起功能以供水、防洪为主，兼顾养殖和休闲旅游。",
+   "九龙湖2008年成为中国国家4A级旅游景区，2014年成为浙江省省级旅游度假区。"
+  ],
+  "fact_records": [
+   {
+    "text": "九龙湖即十字路水库，位于宁波市镇海区九龙湖镇。",
+    "source_url": "https://zh.wikipedia.org/wiki/十字路水库",
+    "source_title": "维基百科：十字路水库",
+    "source_publisher": "维基百科",
+    "evidence_quote": "十字路水库，又称九龙湖，是中华人民共和国浙江省宁波市一个水库。水库位于镇海区九龙湖镇",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "十字路水库1958年开工，1977年10月21日重新开工，1983年11月2日蓄水，1988年7月22日完工交付使用。",
+    "source_url": "https://zh.wikipedia.org/wiki/十字路水库",
+    "source_title": "维基百科：十字路水库",
+    "source_publisher": "维基百科",
+    "evidence_quote": "于1958年开工，1959年因调整基建规模停工，1977年10月21日重新开工，1983年11月2日蓄水，1988年7月22日完工交付使用",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "九龙湖水库总库容量2300万立方米，正常库容2030万立方米。",
+    "source_url": "https://zh.wikipedia.org/wiki/十字路水库",
+    "source_title": "维基百科：十字路水库",
+    "source_publisher": "维基百科",
+    "evidence_quote": "水库总库容量2300万立方米，正常库容2030万立方米",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "九龙湖1991年起功能以供水、防洪为主，兼顾养殖和休闲旅游。",
+    "source_url": "https://zh.wikipedia.org/wiki/十字路水库",
+    "source_title": "维基百科：十字路水库",
+    "source_publisher": "维基百科",
+    "evidence_quote": "1991年起功能以供水、防洪为主，兼顾养殖和休闲旅游等",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "九龙湖2008年成为中国国家4A级旅游景区，2014年成为浙江省省级旅游度假区。",
+    "source_url": "https://zh.wikipedia.org/wiki/十字路水库",
+    "source_title": "维基百科：十字路水库",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2008年成为中国国家4A级旅游景区，2014年成为浙江省省级旅游度假区",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "镇海山水度假区，湖岛相拥，兼具水源地与省级旅游度假区功能。",
+  "keywords_en": [
+   "Jiulong Lake",
+   "Zhenhai",
+   "reservoir",
+   "resort"
+  ],
+  "imagery": [
+   "九龙湖湖面岛屿与环湖绿道",
+   "湖畔山坡茶园与竹林"
+  ],
+  "best_season": "春秋两季"
+ },
+ {
+  "id": "nb-sce-871767",
+  "name": "宁波松兰山旅游度假区",
+  "facts": [
+   "松兰山位于象山县丹东街道和爵溪街道境内海岸，距象山县城9千米，规划面积31.22平方千米。",
+   "松兰山为国家4A级旅游景区、浙江省级旅游度假区。",
+   "松兰山景区内山峰为天台山余脉，形成多处岛礁、岬角。",
+   "岬间海湾内有小块沙滩，形成东沙滩、南沙滩、白沙湾等沙滩。",
+   "松兰山曾为宁波市水上运动训练基地，2022年亚运会帆船帆板比赛在浙江海洋运动中心举行。"
+  ],
+  "fact_records": [
+   {
+    "text": "松兰山位于象山县丹东街道和爵溪街道境内海岸，距象山县城9千米，规划面积31.22平方千米。",
+    "source_url": "https://zh.wikipedia.org/wiki/松兰山",
+    "source_title": "维基百科：松兰山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "景区位于丹东街道和爵溪街道境内海岸，距离象山县城9千米，规划面积31.22平方千米",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "松兰山为国家4A级旅游景区、浙江省级旅游度假区。",
+    "source_url": "https://zh.wikipedia.org/wiki/松兰山",
+    "source_title": "维基百科：松兰山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "为国家4A级旅游景区、浙江省级旅游度假区",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "松兰山景区内山峰为天台山余脉，形成多处岛礁、岬角。",
+    "source_url": "https://zh.wikipedia.org/wiki/松兰山",
+    "source_title": "维基百科：松兰山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "景区内山峰为天台山余脉，形成多处岛礁、岬角",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "岬间海湾内有小块沙滩，形成东沙滩、南沙滩、白沙湾等沙滩。",
+    "source_url": "https://zh.wikipedia.org/wiki/松兰山",
+    "source_title": "维基百科：松兰山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "岬间海湾内有小块沙滩，形成东沙滩、南沙滩、白沙湾等沙滩",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "松兰山曾为宁波市水上运动训练基地，2022年亚运会帆船帆板比赛在浙江海洋运动中心举行。",
+    "source_url": "https://zh.wikipedia.org/wiki/松兰山",
+    "source_title": "维基百科：松兰山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "松兰山曾为宁波市水上运动训练基地，为宁波市、浙江省帆船、帆板运动训练场所。2022年亚洲运动会帆船帆板比赛也将在位于松兰山的浙江海洋运动中心举行",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "象山滨海度假区，沙滩岬角相连，兼作帆船帆板运动基地。",
+  "keywords_en": [
+   "Songlanshan",
+   "Xiangshan",
+   "beach resort",
+   "sailing"
+  ],
+  "imagery": [
+   "松兰山东沙滩弧形海湾",
+   "帆船从浙江海洋运动中心出海"
+  ],
+  "best_season": "夏季海滨，秋季观潮"
+ },
+ {
+  "id": "nb-sce-aaaec8",
+  "name": "伍山石窟景区",
+  "facts": [
+   "伍山海滨石窟国家矿山公园位于宁海县长街镇东海之滨的三门湾畔，景区面积3.17平方公里。",
+   "伍山石窟自隋唐以来已有千年采石历史，现存14个洞窟群、800多个形态各异的洞窟。",
+   "伍山石窟洞窟上下相叠、左右相通、洞洞相连，曲折回环，幽深莫测。",
+   "伍山石窟洞窟内气温常年保持在22度左右，洞内通风、采光良好，是夏季避暑地。",
+   "伍山石窟分为不周神山十景和聪明山水六景，包括长亭怀古、半壁江山、剑门雄风、石泄龙吟等。"
+  ],
+  "fact_records": [
+   {
+    "text": "伍山海滨石窟国家矿山公园位于宁海县长街镇东海之滨的三门湾畔，景区面积3.17平方公里。",
+    "source_url": "https://www.ninghai.gov.cn/art/2024/10/30/art_1229827096_59179558.html",
+    "source_title": "宁海县人民政府：伍山石窟",
+    "source_publisher": "宁海县人民政府办公室",
+    "evidence_quote": "伍山海滨石窟国家矿山公园地处浙江省宁海县长街镇东海之滨的三门湾畔。景区面积3.17平方公里",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "伍山石窟自隋唐以来已有千年采石历史，现存14个洞窟群、800多个形态各异的洞窟。",
+    "source_url": "https://www.ninghai.gov.cn/art/2024/10/30/art_1229827096_59179558.html",
+    "source_title": "宁海县人民政府：伍山石窟",
+    "source_publisher": "宁海县人民政府办公室",
+    "evidence_quote": "自隋唐以来，已有千年采石历史，现存14个洞窟群，800多个形态各异的洞窟",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "伍山石窟洞窟上下相叠、左右相通、洞洞相连，曲折回环，幽深莫测。",
+    "source_url": "https://www.ninghai.gov.cn/art/2024/10/30/art_1229827096_59179558.html",
+    "source_title": "宁海县人民政府：伍山石窟",
+    "source_publisher": "宁海县人民政府办公室",
+    "evidence_quote": "洞窟上下相叠,左右相通,洞洞相连,洞洞生奇,曲折回环,幽深莫测",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "伍山石窟洞窟内气温常年保持在22度左右，洞内通风、采光良好，是夏季避暑地。",
+    "source_url": "https://www.ninghai.gov.cn/art/2024/10/30/art_1229827096_59179558.html",
+    "source_title": "宁海县人民政府：伍山石窟",
+    "source_publisher": "宁海县人民政府办公室",
+    "evidence_quote": "洞窟内气温常年保持在22度左右，夏天去非常清凉",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "伍山石窟分为不周神山十景和聪明山水六景，包括长亭怀古、半壁江山、剑门雄风、石泄龙吟等。",
+    "source_url": "https://www.ninghai.gov.cn/art/2024/10/30/art_1229827096_59179558.html",
+    "source_title": "宁海县人民政府：伍山石窟",
+    "source_publisher": "宁海县人民政府办公室",
+    "evidence_quote": "不周神山十景分为：长亭怀古、半壁江山、剑门雄风、石泄龙吟、瑶池染翠、重门秀水、石破天惊、琼台问天、愚谷追日、沧海桑田。聪明山水六景分为：海韵神工、碧池空山、灵岩乐水、绿野仙踪、天开异象、聪明绝顶",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "隋唐采石遗存的洞窟群，洞内藤萝与海光交织，是国内罕见采石景观。",
+  "keywords_en": [
+   "Wushan Grottoes",
+   "Ninghai",
+   "quarry caves",
+   "mine park"
+  ],
+  "imagery": [
+   "洞窟天窗斜射的光柱",
+   "洞壁藤萝与碧水潭"
+  ],
+  "best_season": "夏季避暑，春秋游览"
+ }
+]

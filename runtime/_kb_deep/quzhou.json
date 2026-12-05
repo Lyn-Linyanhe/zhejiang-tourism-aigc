@@ -1,0 +1,1850 @@
+[
+  {
+    "id": "qz-jianglangshan",
+    "name": "江郎山",
+    "facts": [
+      "江郎山位于浙江省江山市南部石门镇，距江山市区25公里，为国家级风景名胜区与世界自然遗产地。",
+      "2010年8月2日第34届世界遗产大会将“中国丹霞”列入《世界遗产名录》，江郎山为联合申报地之一。",
+      "2017年，江郎山·廿八都景区被评为国家5A级旅游景区。",
+      "江郎山属晚期高位孤峰型丹霞地貌，三峰自北向南呈“川”字形，俗称“三爿石”，依次为郎峰、亚峰、灵峰。",
+      "主峰郎峰海拔816.8米。"
+    ],
+    "fact_records": [
+      {
+        "text": "江郎山位于浙江省江山市南部石门镇，距江山市区25公里，为国家级风景名胜区与世界自然遗产地。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E9%83%8E%E5%B1%B1",
+        "source_title": "维基百科：江郎山",
+        "source_publisher": "维基百科",
+        "evidence_quote": "江郎山位于中华人民共和国浙江省江山市南部石门镇，距江山市区25公里；为国家级风景名胜区，也是世界自然遗产地",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "2010年8月2日第34届世界遗产大会将“中国丹霞”列入《世界遗产名录》，江郎山为联合申报地之一。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E9%83%8E%E5%B1%B1",
+        "source_title": "维基百科：江郎山",
+        "source_publisher": "维基百科",
+        "evidence_quote": "2010年8月2日，在巴西利亚举行的第34届世界遗产大会将“中国丹霞”正式列入《世界遗产名录》，联合申报该项目的江郎山名列其中。",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "2017年，江郎山·廿八都景区被评为国家5A级旅游景区。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E9%83%8E%E5%B1%B1",
+        "source_title": "维基百科：江郎山",
+        "source_publisher": "维基百科",
+        "evidence_quote": "2017年，江郎山·廿八都景区被评为国家5A级旅游景区。",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "江郎山属晚期高位孤峰型丹霞地貌，三峰自北向南呈“川”字形，俗称“三爿石”，依次为郎峰、亚峰、灵峰。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E9%83%8E%E5%B1%B1",
+        "source_title": "维基百科：江郎山",
+        "source_publisher": "维基百科",
+        "evidence_quote": "江郎山属于典型的晚期高位孤峰型丹霞地貌。三峰自北向南呈“川”字形排列，当地人又称“三爿石”，依次为：郎峰、亚峰、灵峰。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "主峰郎峰海拔816.8米。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E9%83%8E%E5%B1%B1",
+        "source_title": "维基百科：江郎山",
+        "source_publisher": "维基百科",
+        "evidence_quote": "其中主峰郎峰海拔816.8米。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "世界自然遗产中国丹霞组成地，浙江丹霞孤峰代表。",
+    "keywords_en": [
+      "Jianglang Mountain",
+      "Danxia landform",
+      "world heritage",
+      "three peaks"
+    ],
+    "imagery": [
+      "三爿石在晨雾中拔地而起",
+      "郎峰绝壁上的石阶与一线天",
+      "山脚溪流与稻田"
+    ],
+    "best_season": "春秋两季"
+  },
+  {
+    "id": "qz-nianbadu",
+    "name": "廿八都古镇",
+    "facts": [
+      "廿八都镇是中国历史文化名镇，也是江南罕见的军事要寨与入闽千年古道。",
+      "古镇拥有142种姓氏、13种方言，被称为文化飞地。",
+      "古镇保存2公里长古街与36幢明清古民居，构成建筑博览园。",
+      "北宋熙宁四年（1071年）江山设都四十四，此地排为廿八，因而得名，至今已有千年历史。",
+      "明末徐霞客曾由此地入闽，并载于《徐霞客游记》。",
+      "1997年列浙江省历史文化名镇，2007年列中国历史文化名镇，2017年成为国家5A级景区组成部分。"
+    ],
+    "fact_records": [
+      {
+        "text": "廿八都镇是中国历史文化名镇，也是江南罕见的军事要寨与入闽千年古道。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E5%BB%BF%E5%85%AB%E9%83%BD%E9%95%87",
+        "source_title": "维基百科：廿八都镇",
+        "source_publisher": "维基百科",
+        "evidence_quote": "廿八都镇是中国浙江省江山市下属的一个镇，中国历史文化名镇之一。廿八都镇是江南地区罕见的军事要寨，入闽的千年古道",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "古镇拥有142种姓氏、13种方言，被称为文化飞地。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E5%BB%BF%E5%85%AB%E9%83%BD%E9%95%87",
+        "source_title": "维基百科：廿八都镇",
+        "source_publisher": "维基百科",
+        "evidence_quote": "拥有142种姓氏、13种方言的文化飞地",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "古镇保存2公里长古街与36幢明清古民居，构成建筑博览园。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E5%BB%BF%E5%85%AB%E9%83%BD%E9%95%87",
+        "source_title": "维基百科：廿八都镇",
+        "source_publisher": "维基百科",
+        "evidence_quote": "保存了2公里长的古街和36幢明清古民居的建筑博览园",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "北宋熙宁四年（1071年）江山设都四十四，此地排为廿八，因而得名，至今已有千年历史。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E5%BB%BF%E5%85%AB%E9%83%BD%E9%95%87",
+        "source_title": "维基百科：廿八都镇",
+        "source_publisher": "维基百科",
+        "evidence_quote": "北宋熙宁四年（1071年），江山设都四十四，此地排为廿八，由此得名，至今已有千年历史。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "明末徐霞客曾由此地入闽，并载于《徐霞客游记》。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E5%BB%BF%E5%85%AB%E9%83%BD%E9%95%87",
+        "source_title": "维基百科：廿八都镇",
+        "source_publisher": "维基百科",
+        "evidence_quote": "明末徐霞客曾经由此地入闽，并载于《徐霞客游记》当中。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "1997年列浙江省历史文化名镇，2007年列中国历史文化名镇，2017年成为国家5A级景区组成部分。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E5%BB%BF%E5%85%AB%E9%83%BD%E9%95%87",
+        "source_title": "维基百科：廿八都镇",
+        "source_publisher": "维基百科",
+        "evidence_quote": "1997年被公布为浙江省历史文化名镇，2007年被公布为中国历史文化名镇。2017年，江郎山·廿八都景区被评为国家5A级旅游景区。",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "三省交界的方言姓氏飞地，仙霞古道军事商旅名镇。",
+    "keywords_en": [
+      "Nianbadu",
+      "ancient town",
+      "Xianxia ancient road",
+      "dialect island"
+    ],
+    "imagery": [
+      "枫溪穿镇而过的青石老街",
+      "徽式马头墙与闽式土墙并置",
+      "清晨门楼下的挑担老人"
+    ],
+    "best_season": "四季皆宜，秋季最佳"
+  },
+  {
+    "id": "qz-longyoushiku",
+    "name": "龙游石窟",
+    "facts": [
+      "龙游石窟又名小南海石室，位于衢州市龙游县，是巨大人工石穴群，推测开凿于春秋至汉朝之间。",
+      "龙游石窟是迄今所发现的世界上最大的古代地下人工建筑群。",
+      "2003年12月被国家旅游局命名为4A级旅游区，成为衢州市首个国家4A级景区。",
+      "2005年3月16日列入浙江省文物保护单位，2013年5月列入第七批全国重点文物保护单位。",
+      "石窟地处金衢盆地，位于龙游县城衢江北岸3公里凤凰山、衢江与灵山江交汇处。",
+      "1992年6月9日村民抽水17天，石窟内部工程结构才重见天日。"
+    ],
+    "fact_records": [
+      {
+        "text": "龙游石窟又名小南海石室，位于衢州市龙游县，是巨大人工石穴群，推测开凿于春秋至汉朝之间。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E9%BE%99%E6%B8%B8%E7%9F%B3%E7%AA%9F",
+        "source_title": "维基百科：龙游石窟",
+        "source_publisher": "维基百科",
+        "evidence_quote": "龍游石窟，又名小南海石室，是位于中华人民共和国浙江省衢州市龙游县的一處古蹟群，為巨大人工石穴群。推測為春秋至漢朝間開鑿",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "龙游石窟是迄今所发现的世界上最大的古代地下人工建筑群。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E9%BE%99%E6%B8%B8%E7%9F%B3%E7%AA%9F",
+        "source_title": "维基百科：龙游石窟",
+        "source_publisher": "维基百科",
+        "evidence_quote": "龙游石窟是迄今所发现的世界上最大的古代地下人工建筑群。",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "2003年12月被国家旅游局命名为4A级旅游区，成为衢州市首个国家4A级景区。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E9%BE%99%E6%B8%B8%E7%9F%B3%E7%AA%9F",
+        "source_title": "维基百科：龙游石窟",
+        "source_publisher": "维基百科",
+        "evidence_quote": "2003年12月，龙游石窟被国家旅游局命名为4A级旅游区，成为衢州市首個国家4A级景区。",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "2005年3月16日列入浙江省文物保护单位，2013年5月列入第七批全国重点文物保护单位。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E9%BE%99%E6%B8%B8%E7%9F%B3%E7%AA%9F",
+        "source_title": "维基百科：龙游石窟",
+        "source_publisher": "维基百科",
+        "evidence_quote": "2005年3月16日列入浙江省文物保护单位，2013年5月列入第七批全国重点文物保护单位。",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "石窟地处金衢盆地，位于龙游县城衢江北岸3公里凤凰山、衢江与灵山江交汇处。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E9%BE%99%E6%B8%B8%E7%9F%B3%E7%AA%9F",
+        "source_title": "维基百科：龙游石窟",
+        "source_publisher": "维基百科",
+        "evidence_quote": "龙游石窟地处金衢盆地，位於龙游县城衢江北岸3公里处的凤凰山，钱塘江流域衢江和灵山江交汇处。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "1992年6月9日村民抽水17天，石窟内部工程结构才重见天日。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E9%BE%99%E6%B8%B8%E7%9F%B3%E7%AA%9F",
+        "source_title": "维基百科：龙游石窟",
+        "source_publisher": "维基百科",
+        "evidence_quote": "直到1992年6月9日吴阿奶与其他三个村民抽水撈魚，利用四台抽水機抽了17天將水抽乾，露出了浩瀚的內部工程結構。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "世界最大古代地下人工石穴群，开凿与用途成谜。",
+    "keywords_en": [
+      "Longyou Caves",
+      "underground quarry",
+      "grottoes",
+      "mystery"
+    ],
+    "imagery": [
+      "石窟穹顶整齐的凿痕",
+      "洞内水面倒影与石柱",
+      "入口处向下延伸的石阶"
+    ],
+    "best_season": "四季"
+  },
+  {
+    "id": "qz-sce-4eb3d9",
+    "name": "仙霞关景区",
+    "facts": [
+      "仙霞关位于江山市保安乡南部，是仙霞古道重要关隘、浙闽赣三地要冲。",
+      "仙霞关素有“东南锁钥，八闽咽喉”之称，是目前保存最完整的唐末黄巢起义遗址。",
+      "现存四道关门和五公里麻石垒砌的古道。",
+      "仙霞关与雁门关、函谷关、剑门关并称中国四大古关口。",
+      "1942年5月，105师在保安乡、仙霞岭一带构筑3道防线抵御日军。",
+      "此役历时10天，中国军队以伤亡500余人的代价击退日军，歼敌1000余人。"
+    ],
+    "fact_records": [
+      {
+        "text": "仙霞关位于江山市保安乡南部，是仙霞古道重要关隘、浙闽赣三地要冲。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E4%BB%99%E9%9C%9E%E5%85%B3",
+        "source_title": "维基百科：仙霞关",
+        "source_publisher": "维基百科",
+        "evidence_quote": "仙霞关位于中国浙江省江山市保安乡南部，为穿越仙霞岭的仙霞古道上的重要关隘，为浙、闽、赣三地要冲",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "仙霞关素有“东南锁钥，八闽咽喉”之称，是目前保存最完整的唐末黄巢起义遗址。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E4%BB%99%E9%9C%9E%E5%85%B3",
+        "source_title": "维基百科：仙霞关",
+        "source_publisher": "维基百科",
+        "evidence_quote": "素有“东南锁钥，八闽咽喉”之称，是目前保存最完整的唐末黄巢起义遗址",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "现存四道关门和五公里麻石垒砌的古道。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E4%BB%99%E9%9C%9E%E5%85%B3",
+        "source_title": "维基百科：仙霞关",
+        "source_publisher": "维基百科",
+        "evidence_quote": "现存四道关门和五公里麻石垒砌的古道。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "仙霞关与雁门关、函谷关、剑门关并称中国四大古关口。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E4%BB%99%E9%9C%9E%E5%85%B3",
+        "source_title": "维基百科：仙霞关",
+        "source_publisher": "维基百科",
+        "evidence_quote": "与雁门关、函谷关、剑门关并称中国四大古关口。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "1942年5月，105师在保安乡、仙霞岭一带构筑3道防线抵御日军。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E4%BB%99%E9%9C%9E%E5%85%B3",
+        "source_title": "维基百科：仙霞关",
+        "source_publisher": "维基百科",
+        "evidence_quote": "1942年5月，105師曾在保安乡、仙霞岭一带构筑3道防线",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "此役历时10天，中国军队以伤亡500余人的代价击退日军，歼敌1000余人。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E4%BB%99%E9%9C%9E%E5%85%B3",
+        "source_title": "维基百科：仙霞关",
+        "source_publisher": "维基百科",
+        "evidence_quote": "在历时10天的战斗中，中国军队以伤亡500余人的代价，击退日军进攻，歼敌1000余人。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "仙霞古道核心关隘，黄巢起义遗址与抗战战场。",
+    "keywords_en": [
+      "Xianxia Pass",
+      "ancient road",
+      "Huang Chao",
+      "mountain pass"
+    ],
+    "imagery": [
+      "麻石古道穿过竹林",
+      "四道关门依山而建",
+      "关墙青苔与远山"
+    ],
+    "best_season": "春秋"
+  },
+  {
+    "id": "qz-sce-a1675a",
+    "name": "古田山风景旅游区",
+    "facts": [
+      "古田山位于开化县，属白际山脉一部分，与江西婺源、德兴毗邻。",
+      "保护区总面积8107公顷，主峰青尖海拔1258米。",
+      "主要保护对象为白颈长尾雉、黑麂及典型亚热带常绿阔叶林。",
+      "年均温15.3℃，无霜期约250天，年均降水量1963.7毫米。",
+      "古田山为典型江南古陆强烈上升的山地地貌，属中亚热带湿润季风区。"
+    ],
+    "fact_records": [
+      {
+        "text": "古田山位于开化县，属白际山脉一部分，与江西婺源、德兴毗邻。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%94%B0%E5%B1%B1",
+        "source_title": "维基百科：古田山",
+        "source_publisher": "维基百科",
+        "evidence_quote": "古田山国家级自然保护区位于中国浙江省开化县，属于白际山脉的一部分，与江西省婺源县、德兴市毗邻",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "保护区总面积8107公顷，主峰青尖海拔1258米。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%94%B0%E5%B1%B1",
+        "source_title": "维基百科：古田山",
+        "source_publisher": "维基百科",
+        "evidence_quote": "总面积8,107公顷。主峰青尖海拔1,258米",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "主要保护对象为白颈长尾雉、黑麂及典型亚热带常绿阔叶林。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%94%B0%E5%B1%B1",
+        "source_title": "维基百科：古田山",
+        "source_publisher": "维基百科",
+        "evidence_quote": "主要保护对象是白颈长尾雉和黑麂,以及典型的亚热带常绿阔叶林。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "年均温15.3℃，无霜期约250天，年均降水量1963.7毫米。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%94%B0%E5%B1%B1",
+        "source_title": "维基百科：古田山",
+        "source_publisher": "维基百科",
+        "evidence_quote": "古田山年平均温度15.3℃，无霜期约250天。年平均降水量1,963.7毫米",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "古田山为典型江南古陆强烈上升的山地地貌，属中亚热带湿润季风区。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%94%B0%E5%B1%B1",
+        "source_title": "维基百科：古田山",
+        "source_publisher": "维基百科",
+        "evidence_quote": "为典型的江南古陆强烈上升的山地地貌，属中亚热带湿润季风区。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "浙西常绿阔叶林与白颈长尾雉、黑麂的庇护所。",
+    "keywords_en": [
+      "Gutian Mountain",
+      "nature reserve",
+      "broad-leaved forest",
+      "black muntjac"
+    ],
+    "imagery": [
+      "云雾中的青尖主峰",
+      "溪谷边的原始阔叶林",
+      "白颈长尾雉掠过林下"
+    ],
+    "best_season": "春夏"
+  },
+  {
+    "id": "qz-sce-67fa53",
+    "name": "浮盖山景区",
+    "facts": [
+      "浮盖山位于江山市廿八都镇与福建浦城县盘亭乡交界处。",
+      "浮盖山又名盖仙山，为仙霞岭余脉。",
+      "顶峰海拔1146.4米，位于浦城县境内。",
+      "1998年7月列为福建省第四批风景名胜区。",
+      "江山境内浮盖山景区开发较好，建有游步道，并作为江郎山4A景区重要组成部分推介。"
+    ],
+    "fact_records": [
+      {
+        "text": "浮盖山位于江山市廿八都镇与福建浦城县盘亭乡交界处。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%B5%AE%E7%9B%96%E5%B1%B1",
+        "source_title": "维基百科：浮盖山",
+        "source_publisher": "维基百科",
+        "evidence_quote": "浮盖山位于浙江省江山市廿八都镇与福建省浦城县盘亭乡交界处。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "浮盖山又名盖仙山，为仙霞岭余脉。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%B5%AE%E7%9B%96%E5%B1%B1",
+        "source_title": "维基百科：浮盖山",
+        "source_publisher": "维基百科",
+        "evidence_quote": "又名盖仙山，为仙霞岭余脉。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "顶峰海拔1146.4米，位于浦城县境内。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%B5%AE%E7%9B%96%E5%B1%B1",
+        "source_title": "维基百科：浮盖山",
+        "source_publisher": "维基百科",
+        "evidence_quote": "顶峰海拔1146.4米，位于浦城县境内。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "1998年7月列为福建省第四批风景名胜区。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%B5%AE%E7%9B%96%E5%B1%B1",
+        "source_title": "维基百科：浮盖山",
+        "source_publisher": "维基百科",
+        "evidence_quote": "1998年7月列为福建省第四批风景名胜区。",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "江山境内浮盖山景区开发较好，建有游步道，并作为江郎山4A景区重要组成部分推介。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E6%B5%AE%E7%9B%96%E5%B1%B1",
+        "source_title": "维基百科：浮盖山",
+        "source_publisher": "维基百科",
+        "evidence_quote": "现位于江山市境内的浮盖山景区开发较好，建有游步道。江山市已将其作为国家4A级风景名胜区——江郎山景区的重要组成部分推介。",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "浙闽界山，仙霞岭余脉的怪石与古道门户。",
+    "keywords_en": [
+      "Fugai Mountain",
+      "Xianxialing",
+      "border mountain",
+      "boulders"
+    ],
+    "imagery": [
+      "山顶巨岩堆叠如盖",
+      "浙闽界碑与山脊步道",
+      "山腰竹林与云海"
+    ],
+    "best_season": "春秋"
+  },
+  {
+    "id": "qz-sce-a2e382",
+    "name": "龙游民居苑景区",
+    "facts": [
+      "龙游民居苑又称鸡鸣山民居苑，位于龙游镇南郊鸡鸣山，占地6.6万平方米。",
+      "1991年起，民居苑将龙游缺乏就地保护条件的明清古建筑集中迁建。",
+      "现有高岗起凤、翊秀亭、巫氏厅、汪氏民居、邵氏小厅、灵山花厅六座迁入古建筑。",
+      "1997年8月29日列入浙江省文物保护单位，2013年5月列入第七批全国重点文物保护单位。",
+      "巫氏厅是书画家余绍宋写字作画场所，梁斗共体结构具独特防震功能，国内罕见。",
+      "鸡鸣塔建于明代，为七级六边形砖石仿木楼阁式塔。"
+    ],
+    "fact_records": [
+      {
+        "text": "龙游民居苑又称鸡鸣山民居苑，位于龙游镇南郊鸡鸣山，占地6.6万平方米。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E9%BE%99%E6%B8%B8%E6%B0%91%E5%B1%85%E8%8B%91",
+        "source_title": "维基百科：龙游民居苑",
+        "source_publisher": "维基百科",
+        "evidence_quote": "鸡鸣山民居苑又称龙游民居苑，位于浙江省衢州市龙游县龙游镇南郊鸡鸣山，占地6.6万平方米。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "1991年起，民居苑将龙游缺乏就地保护条件的明清古建筑集中迁建。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E9%BE%99%E6%B8%B8%E6%B0%91%E5%B1%85%E8%8B%91",
+        "source_title": "维基百科：龙游民居苑",
+        "source_publisher": "维基百科",
+        "evidence_quote": "从1991年起，鸡鸣山民居苑将龙游地区部分缺乏就地保护条件的明、清古建筑集中迁建。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "现有高岗起凤、翊秀亭、巫氏厅、汪氏民居、邵氏小厅、灵山花厅六座迁入古建筑。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E9%BE%99%E6%B8%B8%E6%B0%91%E5%B1%85%E8%8B%91",
+        "source_title": "维基百科：龙游民居苑",
+        "source_publisher": "维基百科",
+        "evidence_quote": "现有迁入古建筑“高岗起凤”、“翊秀亭”、“巫氏厅”、“汪氏民居”、“邵氏小厅”、“灵山花厅”等六座。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "1997年8月29日列入浙江省文物保护单位，2013年5月列入第七批全国重点文物保护单位。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E9%BE%99%E6%B8%B8%E6%B0%91%E5%B1%85%E8%8B%91",
+        "source_title": "维基百科：龙游民居苑",
+        "source_publisher": "维基百科",
+        "evidence_quote": "1997年8月29日列入浙江省文物保护单位，2013年5月列入第七批全国重点文物保护单位。",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "巫氏厅是书画家余绍宋写字作画场所，梁斗共体结构具独特防震功能，国内罕见。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E9%BE%99%E6%B8%B8%E6%B0%91%E5%B1%85%E8%8B%91",
+        "source_title": "维基百科：龙游民居苑",
+        "source_publisher": "维基百科",
+        "evidence_quote": "“巫氏厅”是龙游乡贤、著名书画家余绍宋写字作画的场所，这座建筑的价值在于它梁斗共体的结构，具有独特的防震功能，国内罕见。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "鸡鸣塔建于明代，为七级六边形砖石仿木楼阁式塔。",
+        "source_url": "https://zh.wikipedia.org/wiki/%E9%BE%99%E6%B8%B8%E6%B0%91%E5%B1%85%E8%8B%91",
+        "source_title": "维基百科：龙游民居苑",
+        "source_publisher": "维基百科",
+        "evidence_quote": "鸡鸣塔建于明代，七级，平面六边形，砖石仿木结构楼阁式塔。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "迁建保护的龙游明清民居博物馆，4A景区。",
+    "keywords_en": [
+      "Longyou Folk House",
+      "Ming-Qing architecture",
+      "Jiming Mountain",
+      "relocated village"
+    ],
+    "imagery": [
+      "白墙黛瓦的迁建民居群",
+      "鸡鸣塔倒映池中",
+      "木雕花窗与天井光影"
+    ],
+    "best_season": "四季"
+  },
+  {
+    "id": "qz-xian-gaoqiang",
+    "name": "西安高腔",
+    "facts": [
+      "高腔由明代弋阳腔与后来的青阳腔流变派生而成，是诸声腔剧种。",
+      "西安高腔形成于衢州，因衢州古称西安而得名。",
+      "西安高腔最迟形成于明嘉靖年间，以衢州为中心流传温州、金华及赣东南、闽西北。",
+      "传统剧目有《槐荫树》《合珠记》《芦花絮》等。",
+      "其唱腔“大吼大叫”、表演“大蹦大跳”、舞美“大红大绿”、乐器“大鼓大号”。",
+      "2006年列入第一批国家级非遗，项目序号151，编号Ⅳ-7。"
+    ],
+    "fact_records": [
+      {
+        "text": "高腔由明代弋阳腔与后来的青阳腔流变派生而成，是诸声腔剧种。",
+        "source_url": "https://www.ihchina.cn/project_details/13149.html",
+        "source_title": "中国非物质文化遗产网·高腔（西安高腔）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "高腔是明代弋阳腔与后来的青阳腔流变派生形成的诸声腔剧种。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "西安高腔形成于衢州，因衢州古称西安而得名。",
+        "source_url": "https://www.ihchina.cn/project_details/13149.html",
+        "source_title": "中国非物质文化遗产网·高腔（西安高腔）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "西安高腔形成于浙江衢州，因衢州古称西安而得名。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "西安高腔最迟形成于明嘉靖年间，以衢州为中心流传温州、金华及赣东南、闽西北。",
+        "source_url": "https://www.ihchina.cn/project_details/13149.html",
+        "source_title": "中国非物质文化遗产网·高腔（西安高腔）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "最迟形成于明代嘉靖年间，以衢州为中心，流传于浙江的温州、金华及江西东南部、福建西北部等地。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "传统剧目有《槐荫树》《合珠记》《芦花絮》等。",
+        "source_url": "https://www.ihchina.cn/project_details/13149.html",
+        "source_title": "中国非物质文化遗产网·高腔（西安高腔）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "有《槐荫树》、《合珠记》、《芦花絮》等一批传统剧目。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "其唱腔“大吼大叫”、表演“大蹦大跳”、舞美“大红大绿”、乐器“大鼓大号”。",
+        "source_url": "https://www.ihchina.cn/project_details/13149.html",
+        "source_title": "中国非物质文化遗产网·高腔（西安高腔）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "现存的西安高腔唱腔上“大吼大叫”，表演上“大蹦大跳”，舞美上“大红大绿”，乐器上“大鼓大号”",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "2006年列入第一批国家级非遗，项目序号151，编号Ⅳ-7。",
+        "source_url": "https://www.ihchina.cn/project_details/13149.html",
+        "source_title": "中国非物质文化遗产网·高腔（西安高腔）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "项目序号：151项目编号：Ⅳ-7公布时间：2006(第一批)",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "衢州古称西安，弋阳腔遗韵的活态高腔。",
+    "keywords_en": [
+      "Xi'an Gaoqiang",
+      "Gaoqiang opera",
+      "Yiyang tune",
+      "Quzhou opera"
+    ],
+    "imagery": [
+      "高腔演员勾脸亮相",
+      "锣鼓与帮腔的戏台",
+      "红绿浓烈的戏曲服饰"
+    ],
+    "best_season": "全年，节庆演出较多"
+  },
+  {
+    "id": "qz-hecai",
+    "name": "常山喝彩歌谣",
+    "facts": [
+      "常山喝彩歌谣流传于常山县，在结婚、上梁、祝寿、春种、秋收、开业等场合表演。",
+      "喝彩歌谣分上梁、婚庆、生日祝寿、丧事及其他生产生活五类。",
+      "其歌词前后句末字基本押韵，字数相同、句式整齐、节奏感强。",
+      "喝彩者须为当地德高望重、品行端正的老者。",
+      "明万历十三年（1585年）《常山县志》等记载，球川镇闹新房唱喝彩歌谣已有四五百年历史。",
+      "现存彩词不少于1000条、20多万字，多由父子师徒口传心授。"
+    ],
+    "fact_records": [
+      {
+        "text": "常山喝彩歌谣流传于常山县，在结婚、上梁、祝寿、春种、秋收、开业等场合表演。",
+        "source_url": "https://www.ihchina.cn/project_details/12407.html",
+        "source_title": "中国非物质文化遗产网·常山喝彩歌谣",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "常山喝彩歌谣是流传于浙江省衢州市常山县境内的一种在结婚、上梁、祝寿、春种、秋收、开业时表演的热闹、喜庆的民间歌谣。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "喝彩歌谣分上梁、婚庆、生日祝寿、丧事及其他生产生活五类。",
+        "source_url": "https://www.ihchina.cn/project_details/12407.html",
+        "source_title": "中国非物质文化遗产网·常山喝彩歌谣",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "常山喝彩歌谣可分为五类：一是上梁喝彩，是新房竣工前安装屋梁时举行的祈福祛邪的祭祀喝彩仪式；二是婚庆喝彩，是在接新娘、结婚拜堂、喝交杯酒、闹洞房等仪式中表演的喝彩歌谣；三是生日或祝寿喝彩，是逢十生日或祝寿时的喝彩；四是丧事喝彩，是在丧事中表演的喝彩，既祝福已故之人登上极乐世界，在仙堂享福，也祈求保佑后代平安；五是其他与生产生活相关的喝彩歌谣。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "其歌词前后句末字基本押韵，字数相同、句式整齐、节奏感强。",
+        "source_url": "https://www.ihchina.cn/project_details/12407.html",
+        "source_title": "中国非物质文化遗产网·常山喝彩歌谣",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "歌谣前后句的最后一个字基本押韵，且前后字数相同、句式整齐、节奏感强、朗朗上口。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "喝彩者须为当地德高望重、品行端正的老者。",
+        "source_url": "https://www.ihchina.cn/project_details/12407.html",
+        "source_title": "中国非物质文化遗产网·常山喝彩歌谣",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "喝彩者必须是当地德高望重的老者，品行不端的人无法成为喝彩者。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "明万历十三年（1585年）《常山县志》等记载，球川镇闹新房唱喝彩歌谣已有四五百年历史。",
+        "source_url": "https://www.ihchina.cn/project_details/12407.html",
+        "source_title": "中国非物质文化遗产网·常山喝彩歌谣",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "据明万历十三年（1585年）《常山县志》和《球川镇志》及诸多家谱记载，民间闹新房唱喝彩歌谣在浙江省常山县球川镇已有四五百年历史。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "现存彩词不少于1000条、20多万字，多由父子师徒口传心授。",
+        "source_url": "https://www.ihchina.cn/project_details/12407.html",
+        "source_title": "中国非物质文化遗产网·常山喝彩歌谣",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "现存彩词不少于1000多条，20多万字。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "常山礼俗伴生的喝彩歌谣，五类仪式活态传承。",
+    "keywords_en": [
+      "Changshan cheers",
+      "ritual songs",
+      "folk ballad",
+      "wedding custom"
+    ],
+    "imagery": [
+      "上梁时众人齐声喝彩",
+      "老者在堂屋前领唱",
+      "红纸彩词与喜宴"
+    ],
+    "best_season": "春节与婚寿吉日"
+  },
+  {
+    "id": "qz-wuzhouyao",
+    "name": "婺州窑陶瓷烧制技艺",
+    "facts": [
+      "衢州白瓷烧制技艺是婺州窑陶瓷烧制技艺的代表之一，主要流布衢州，金华、武义、东阳也有流布。",
+      "衢州白瓷以金衢盆地西部瓷土、长石为原料，经薄坯剔雕等技艺烧制。",
+      "其胎体3毫米厚可制50厘米高产品，成品呈高透明度。",
+      "成品有“薄如锦、洁如玉、滑如脂、明如莹”之誉。",
+      "技艺源于东汉，唐宋为繁荣期；最早传承记载为清康熙三十年（1691年）曾毓鸾在沟溪碗窑烧窑。",
+      "明确传承谱系从清代曾繁泰至今已六代。"
+    ],
+    "fact_records": [
+      {
+        "text": "衢州白瓷烧制技艺是婺州窑陶瓷烧制技艺的代表之一，主要流布衢州，金华、武义、东阳也有流布。",
+        "source_url": "https://www.ihchina.cn/project_details/23808.html",
+        "source_title": "中国非物质文化遗产网·婺州窑陶瓷烧制技艺",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "衢州白瓷烧制技艺是婺州窑陶瓷烧制技艺的代表之一，主要流布于浙江省衢州市境内，金华、武义、东阳等周边县市也有流布。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "衢州白瓷以金衢盆地西部瓷土、长石为原料，经薄坯剔雕等技艺烧制。",
+        "source_url": "https://www.ihchina.cn/project_details/23808.html",
+        "source_title": "中国非物质文化遗产网·婺州窑陶瓷烧制技艺",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "衢州白瓷以金衢盆地西部特有的瓷土、长石为原料，加工成特定配方，经薄坯剔雕等特有技艺装饰后再经特殊工艺烧制而成。",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "其胎体3毫米厚可制50厘米高产品，成品呈高透明度。",
+        "source_url": "https://www.ihchina.cn/project_details/23808.html",
+        "source_title": "中国非物质文化遗产网·婺州窑陶瓷烧制技艺",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "能克服变形（3毫米胎厚可制50厘米高度产品），可支撑巨大挂件，呈现出高透明度外观",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "成品有“薄如锦、洁如玉、滑如脂、明如莹”之誉。",
+        "source_url": "https://www.ihchina.cn/project_details/23808.html",
+        "source_title": "中国非物质文化遗产网·婺州窑陶瓷烧制技艺",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "有“薄如锦、洁如玉、滑如脂、明如莹”的美誉",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "技艺源于东汉，唐宋为繁荣期；最早传承记载为清康熙三十年（1691年）曾毓鸾在沟溪碗窑烧窑。",
+        "source_url": "https://www.ihchina.cn/project_details/23808.html",
+        "source_title": "中国非物质文化遗产网·婺州窑陶瓷烧制技艺",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "衢州白瓷烧制技艺是婺州窑的重要支系，源于东汉。唐宋时期是该技艺的发展繁荣期。关于衢州白瓷烧制技艺传承人的最早记载，是清代康熙三十年（公元1691年）曾毓鸾在衢州沟溪碗窑烧窑制瓷，迄今已有400余年。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "明确传承谱系从清代曾繁泰至今已六代。",
+        "source_url": "https://www.ihchina.cn/project_details/23808.html",
+        "source_title": "中国非物质文化遗产网·婺州窑陶瓷烧制技艺",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "其明确的传承谱系从清代曾繁泰至今，已至6代。",
+        "fact_type": "person",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "婺州窑衢州白瓷支系，薄坯剔雕与高透明瓷。",
+    "keywords_en": [
+      "Wuzhou kiln",
+      "Quzhou white porcelain",
+      "celadon",
+      "ceramic craft"
+    ],
+    "imagery": [
+      "薄胎白瓷对着光透亮",
+      "匠人持刀剔雕坯体",
+      "龙窑火光映红作坊"
+    ],
+    "best_season": "全年"
+  },
+  {
+    "id": "qz-mabing",
+    "name": "邵永丰麻饼",
+    "facts": [
+      "邵永丰麻饼制作技艺流布衢州柯城及龙游、江山、开化，并辐射周边区域。",
+      "麻饼以黑白芝麻为主料，辅以面粉、饴糖、瓜仁、果仁，百余道工序全部手工完成。",
+      "双面上麻借助抽板、麻匾、米筛，空中翻饼上麻，麻饼转磨空翻时保持正六边形。",
+      "吊炉分两层，上为旺火、下为文火，用白炭火双面烘烤。",
+      "烤制以“白边红心”为起锅标准，即表面芝麻金黄、饼缘现白芝麻本色。",
+      "邵永丰麻饼店由邵芳恭始创于清光绪二十二年（1896年），2006年获“中华老字号”，技艺已传五代。"
+    ],
+    "fact_records": [
+      {
+        "text": "邵永丰麻饼制作技艺流布衢州柯城及龙游、江山、开化，并辐射周边区域。",
+        "source_url": "https://www.ihchina.cn/project_details/23790.html",
+        "source_title": "中国非物质文化遗产网·传统面食制作技艺（邵永丰麻饼制作技艺）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "邵永丰麻饼制作技艺是我国传统面食制作技艺的代表之一，流布于浙江省衢州市柯城区及周边龙游县、江山市、开化县等县市，并辐射至其他区域。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "麻饼以黑白芝麻为主料，辅以面粉、饴糖、瓜仁、果仁，百余道工序全部手工完成。",
+        "source_url": "https://www.ihchina.cn/project_details/23790.html",
+        "source_title": "中国非物质文化遗产网·传统面食制作技艺（邵永丰麻饼制作技艺）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "邵永丰麻饼以黑、白芝麻为主料，辅以面粉、饴糖、瓜仁、果仁等制成，从食材处理到麻饼成品，前后百余道工序全部由麻饼师傅手工完成。",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "双面上麻借助抽板、麻匾、米筛，空中翻饼上麻，麻饼转磨空翻时保持正六边形。",
+        "source_url": "https://www.ihchina.cn/project_details/23790.html",
+        "source_title": "中国非物质文化遗产网·传统面食制作技艺（邵永丰麻饼制作技艺）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "双面上麻借助抽板、麻匾、米筛三大工具，展现出饼手分离、空中翻饼上麻的绝技，麻饼在转磨和空翻时均保持正六边形",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "吊炉分两层，上为旺火、下为文火，用白炭火双面烘烤。",
+        "source_url": "https://www.ihchina.cn/project_details/23790.html",
+        "source_title": "中国非物质文化遗产网·传统面食制作技艺（邵永丰麻饼制作技艺）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "烘烤采用的吊炉形制独特，分为两层，上为旺火，下为文火，用白炭火双面烘烤，烘烤时间全凭艺人的经验积累掌握。",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "烤制以“白边红心”为起锅标准，即表面芝麻金黄、饼缘现白芝麻本色。",
+        "source_url": "https://www.ihchina.cn/project_details/23790.html",
+        "source_title": "中国非物质文化遗产网·传统面食制作技艺（邵永丰麻饼制作技艺）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "以“白边红心”为起锅标准，即表面芝麻金黄，饼缘芝麻显现白芝麻本色。",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "邵永丰麻饼店由邵芳恭始创于清光绪二十二年（1896年），2006年获“中华老字号”，技艺已传五代。",
+        "source_url": "https://www.ihchina.cn/project_details/23790.html",
+        "source_title": "中国非物质文化遗产网·传统面食制作技艺（邵永丰麻饼制作技艺）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "衢州邵永丰麻饼店由师从麻饼师徐大丰的邵芳恭始创于清代光绪二十二年（公元1896年）。2006年邵永丰成正食品厂获评“中华老字号”荣誉。该技艺主要以师徒传承为主，至今已历五代。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "衢州百年麻饼老字号，吊炉与空中上麻绝技。",
+    "keywords_en": [
+      "Shaoyongfeng",
+      "sesame cake",
+      "old brand",
+      "Quzhou pastry"
+    ],
+    "imagery": [
+      "师傅空中翻饼上麻",
+      "吊炉炭火与金黄麻饼",
+      "纸包麻饼与中秋礼盒"
+    ],
+    "best_season": "中秋前后"
+  },
+  {
+    "id": "qz-int-288223",
+    "name": "南孔祭典",
+    "facts": [
+      "南宗祭孔是居住南方的孔氏宗亲在衢州孔氏南宗家庙举行的例行祭祀仪式。",
+      "南宋建炎二年（1128年）孔端友扈跸南渡，建炎三年（1129年）到衢州，受诏“权以州学为庙”祭祀孔子。",
+      "南宗祭孔以“东南阙里”衢州为中心，广泛分布于孔氏南宗在南方的各居住地。",
+      "祭祀包括四大祭（四季仲月上丁日）、四仲丁、八小祭、节气祭及初一十五祭拜等。",
+      "南宗祭孔在衢州延续八百余年，解放后一度中断，2004年由孔祥楷倡议恢复。",
+      "2011年列入第三批国家级非遗，项目序号483，编号Ⅹ-35。"
+    ],
+    "fact_records": [
+      {
+        "text": "南宗祭孔是居住南方的孔氏宗亲在衢州孔氏南宗家庙举行的例行祭祀仪式。",
+        "source_url": "https://www.ihchina.cn/project_details/14983.html",
+        "source_title": "中国非物质文化遗产网·祭孔大典（南孔祭典）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "南宗祭孔是指居住南方的孔氏宗亲在衢州孔氏南宗家庙举行的例行祭祀仪式。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "南宋建炎二年（1128年）孔端友扈跸南渡，建炎三年（1129年）到衢州，受诏“权以州学为庙”祭祀孔子。",
+        "source_url": "https://www.ihchina.cn/project_details/14983.html",
+        "source_title": "中国非物质文化遗产网·祭孔大典（南孔祭典）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "南宋建炎二年（1128），孔子第四十八代嫡长孙、衍圣公孔端友奉宋高宗赵构之命赴扬州陪皇帝进行郊祀后，扈跸南渡，于建炎三年（1129）来到浙江衢州，受诏“权以州学为庙”祭祀孔子",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "南宗祭孔以“东南阙里”衢州为中心，广泛分布于孔氏南宗在南方的各居住地。",
+        "source_url": "https://www.ihchina.cn/project_details/14983.html",
+        "source_title": "中国非物质文化遗产网·祭孔大典（南孔祭典）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "南宗祭孔活动以“东南阙里”衢州为中心，广泛分布于孔氏南宗在南方的各居住地。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "祭祀包括四大祭（四季仲月上丁日）、四仲丁、八小祭、节气祭及初一十五祭拜等。",
+        "source_url": "https://www.ihchina.cn/project_details/14983.html",
+        "source_title": "中国非物质文化遗产网·祭孔大典（南孔祭典）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "祭祀活动包括四大祭（四季仲月上丁日）、四仲丁（大祭后十天）、八小祭、节气祭以及生日、祭日的特别祭和逢初一、十五的一般祭拜等等",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "南宗祭孔在衢州延续八百余年，解放后一度中断，2004年由孔祥楷倡议恢复。",
+        "source_url": "https://www.ihchina.cn/project_details/14983.html",
+        "source_title": "中国非物质文化遗产网·祭孔大典（南孔祭典）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "南宗祭孔在衢州一直延续八百余年，解放后一度中断。2004年由南宗嫡长孙孔祥楷先生倡议恢复。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "2011年列入第三批国家级非遗，项目序号483，编号Ⅹ-35。",
+        "source_url": "https://www.ihchina.cn/project_details/14983.html",
+        "source_title": "中国非物质文化遗产网·祭孔大典（南孔祭典）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "项目序号：483项目编号：Ⅹ-35公布时间：2011(第三批)",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "孔氏南宗家庙的官祭、家祭、民祭合一祭孔礼。",
+    "keywords_en": [
+      "Southern Confucius",
+      "Confucius memorial",
+      "Quzhou",
+      "ritual"
+    ],
+    "imagery": [
+      "家庙大成殿前的祭孔队列",
+      "佾舞与编钟",
+      "孔氏南宗家庙红墙"
+    ],
+    "best_season": "每年9月28日前后"
+  },
+  {
+    "id": "qz-int-e30bfc",
+    "name": "廿八都木偶戏",
+    "facts": [
+      "廿八都素称“八闽咽喉”“枫溪锁钥”，当地木偶戏为提线木偶，明代自江西传入。",
+      "廿八都木偶戏以师徒相授形式传承18代。",
+      "解放前戏班活跃于浙闽赣边境仙霞山区，人称“戏祖”。",
+      "戏班保存部分明清木偶头像道具、手抄剧本和弋阳高腔遗韵。",
+      "流行剧目有《清官册》《九龙谷口》《破洪》等。",
+      "目前在浙闽赣边界仅存一个木偶剧团，艺人年过古稀，后继乏人。"
+    ],
+    "fact_records": [
+      {
+        "text": "廿八都素称“八闽咽喉”“枫溪锁钥”，当地木偶戏为提线木偶，明代自江西传入。",
+        "source_url": "https://www.ihchina.cn/project_details/13450.html",
+        "source_title": "中国非物质文化遗产网·木偶戏（廿八都木偶戏）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "廿八都是浙西名镇，素有“八闽咽喉”、“枫溪锁钥”之称。该地木偶戏系提线木偶，于明代自江西传入",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "廿八都木偶戏以师徒相授形式传承18代。",
+        "source_url": "https://www.ihchina.cn/project_details/13450.html",
+        "source_title": "中国非物质文化遗产网·木偶戏（廿八都木偶戏）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "以师徒相授形式传承18代。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "解放前戏班活跃于浙闽赣边境仙霞山区，人称“戏祖”。",
+        "source_url": "https://www.ihchina.cn/project_details/13450.html",
+        "source_title": "中国非物质文化遗产网·木偶戏（廿八都木偶戏）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "解放前，廿八都木偶戏班活跃在浙、闽、赣三省边境的仙霞山区，人称“戏祖”。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "戏班保存部分明清木偶头像道具、手抄剧本和弋阳高腔遗韵。",
+        "source_url": "https://www.ihchina.cn/project_details/13450.html",
+        "source_title": "中国非物质文化遗产网·木偶戏（廿八都木偶戏）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "保存有部分明、清木偶头像道具、传统木偶的手抄剧本和弋阳高腔遗韵",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "流行剧目有《清官册》《九龙谷口》《破洪》等。",
+        "source_url": "https://www.ihchina.cn/project_details/13450.html",
+        "source_title": "中国非物质文化遗产网·木偶戏（廿八都木偶戏）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "流行剧目有《清官册》、《九龙谷口》、《破洪》等。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "目前在浙闽赣边界仅存一个木偶剧团，艺人年过古稀，后继乏人。",
+        "source_url": "https://www.ihchina.cn/project_details/13450.html",
+        "source_title": "中国非物质文化遗产网·木偶戏（廿八都木偶戏）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "目前在浙闽赣边界仅存一个木偶剧团，艺人年过古稀，学习木偶戏的年轻人很少，后继乏人，濒临灭绝。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "明代传入廿八都的提线木偶，18代师徒传承。",
+    "keywords_en": [
+      "Nianbadu puppetry",
+      "string puppet",
+      "Zhejiang opera",
+      "intangible heritage"
+    ],
+    "imagery": [
+      "老艺人提线操纵木偶",
+      "斑驳的明清木偶头",
+      "临时戏台与锣鼓"
+    ],
+    "best_season": "节庆与农闲"
+  },
+  {
+    "id": "qz-int-28c4d2",
+    "name": "龙舞（开化香火草龙）",
+    "facts": [
+      "舞香火草龙是开化县18个乡镇中秋节期间的民间习俗，尤以苏庄镇富户村最精彩。",
+      "草龙用稻草扎成龙身并插满香火，舞龙时点燃全部香，草龙变成火龙。",
+      "舞龙前先“祭神龙”：摆猪头香案、焚香燃烛、诵祭词、放炮奏乐。",
+      "龙舞结束要将草龙抛入河流，意为龙归大海。",
+      "据康熙二十八年《汪氏宗谱》，元至正二十二年（1362年）朱元璋在云台观草龙，称其为“神龙”。",
+      "洪武六年（1373年）朱元璋派叶琛封金溪村为富楼村，村民增制宝扇、桂花树等与草龙伴舞。"
+    ],
+    "fact_records": [
+      {
+        "text": "舞香火草龙是开化县18个乡镇中秋节期间的民间习俗，尤以苏庄镇富户村最精彩。",
+        "source_url": "https://www.ihchina.cn/project_details/12853.html",
+        "source_title": "中国非物质文化遗产网·龙舞（开化香火草龙）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "舞香火草龙是开化县18个乡镇中秋节期间的一种民间习俗，尤以苏庄镇富户村的香火草龙最为精彩。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "草龙用稻草扎成龙身并插满香火，舞龙时点燃全部香，草龙变成火龙。",
+        "source_url": "https://www.ihchina.cn/project_details/12853.html",
+        "source_title": "中国非物质文化遗产网·龙舞（开化香火草龙）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "开化香火草龙是用稻草扎成龙身，并插上密匝匝的香火，舞龙时点燃全部香，草龙变成火龙",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "舞龙前先“祭神龙”：摆猪头香案、焚香燃烛、诵祭词、放炮奏乐。",
+        "source_url": "https://www.ihchina.cn/project_details/12853.html",
+        "source_title": "中国非物质文化遗产网·龙舞（开化香火草龙）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "在舞龙前先要“祭神龙”：摆猪头香案，焚香燃烛、诵祭祠、放炮奏乐，仪式隆重。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "龙舞结束要将草龙抛入河流，意为龙归大海。",
+        "source_url": "https://www.ihchina.cn/project_details/12853.html",
+        "source_title": "中国非物质文化遗产网·龙舞（开化香火草龙）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "龙舞结束，要将草龙送（抛）入河流，意为龙归大海。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "据康熙二十八年《汪氏宗谱》，元至正二十二年（1362年）朱元璋在云台观草龙，称其为“神龙”。",
+        "source_url": "https://www.ihchina.cn/project_details/12853.html",
+        "source_title": "中国非物质文化遗产网·龙舞（开化香火草龙）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "据苏庄镇汪氏宗谱（康熙二十八年所修谱）记载：元至正二十二年（1362），红巾军首领朱元璋与陈友谅交战于江西九江，受挫后退至浙江云台（即今开化苏庄镇）休整。恰逢中秋，当地百姓杀猪宰羊、舞香火草龙犒劳红巾军将士。朱元璋观看后，称草龙为“神龙”。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "洪武六年（1373年）朱元璋派叶琛封金溪村为富楼村，村民增制宝扇、桂花树等与草龙伴舞。",
+        "source_url": "https://www.ihchina.cn/project_details/12853.html",
+        "source_title": "中国非物质文化遗产网·龙舞（开化香火草龙）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "洪武六年（1373），朱元璋派中书舍人叶琛到苏庄封金溪村为富楼村。村民认为“神龙”应有銮驾相伴，便扎制了“宝扇”、“桂花树”、“人物像”、“吉字匾”，还有“蝴蝶”、“飞鸟”、“天鹅”、“鱼、虾、蚌、鳖”等动物与草龙伴舞",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "开化中秋夜点燃香火的草龙巡游。",
+    "keywords_en": [
+      "incense straw dragon",
+      "Kaihua",
+      "Mid-Autumn",
+      "dragon dance"
+    ],
+    "imagery": [
+      "夜色中香火点点的草龙",
+      "村民举龙穿过稻田",
+      "河面送龙的火光倒影"
+    ],
+    "best_season": "中秋节"
+  },
+  {
+    "id": "qz-int-695b87",
+    "name": "针灸（杨继洲针灸）",
+    "facts": [
+      "杨继洲针灸发源于衢州，历经四百年，形成完整理论和疗法体系。",
+      "该针灸从衢州传至杭州、金华、绍兴，并南传福建广东、北传黑龙江、西北传河南山西陕西、西南传四川。",
+      "其家传与独创操作手法有“下手八法”“十二字次第手法”。",
+      "杨继洲（1522—1620年）为衢州六都杨人，主张针、灸、药三者并用。",
+      "1601年杨继洲《针灸大成》问世，总结明以前中国针灸主要学术经验。",
+      "临证涵盖内、外、妇、儿、五官等各科疾病。"
+    ],
+    "fact_records": [
+      {
+        "text": "杨继洲针灸发源于衢州，历经四百年，形成完整理论和疗法体系。",
+        "source_url": "https://www.ihchina.cn/project_details/14837.html",
+        "source_title": "中国非物质文化遗产网·针灸（杨继洲针灸）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "杨继洲针灸发源于浙江省衢州市，历经四百年，形成了完整的理论和疗法体系。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "该针灸从衢州传至杭州、金华、绍兴，并南传福建广东、北传黑龙江、西北传河南山西陕西、西南传四川。",
+        "source_url": "https://www.ihchina.cn/project_details/14837.html",
+        "source_title": "中国非物质文化遗产网·针灸（杨继洲针灸）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "在世代传承过程中，杨继洲针灸从衢州逐渐流传到杭州、金华、绍兴等地，而后向南由福建南平、建宁等地区传到广东；向北流传到黑龙江；向西北流传到河南、山西，陕西等地；向西南流传到四川。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "其家传与独创操作手法有“下手八法”“十二字次第手法”。",
+        "source_url": "https://www.ihchina.cn/project_details/14837.html",
+        "source_title": "中国非物质文化遗产网·针灸（杨继洲针灸）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "家传与独创的操作手法有“下手八法”“十二字次第手法”等。",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "杨继洲（1522—1620年）为衢州六都杨人，主张针、灸、药三者并用。",
+        "source_url": "https://www.ihchina.cn/project_details/14837.html",
+        "source_title": "中国非物质文化遗产网·针灸（杨继洲针灸）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "杨继洲（1522—1620年）是浙江衢州六都杨人，既精通针灸技术，又不偏废药物治疗，主张针、灸、药三者并用，各取所长。",
+        "fact_type": "person",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "1601年杨继洲《针灸大成》问世，总结明以前中国针灸主要学术经验。",
+        "source_url": "https://www.ihchina.cn/project_details/14837.html",
+        "source_title": "中国非物质文化遗产网·针灸（杨继洲针灸）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "1601年，杨继洲《针灸大成》问世，该著作总结了明以前我国针灸主要学术经验",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "临证涵盖内、外、妇、儿、五官等各科疾病。",
+        "source_url": "https://www.ihchina.cn/project_details/14837.html",
+        "source_title": "中国非物质文化遗产网·针灸（杨继洲针灸）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "临证涵盖内、外、妇、儿、五官等各科疾病。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "以《针灸大成》为宗的衢州杨氏针灸流派。",
+    "keywords_en": [
+      "Yang Jizhou",
+      "acupuncture",
+      "Zhenjiu Dacheng",
+      "TCM"
+    ],
+    "imagery": [
+      "细细银针与艾炷",
+      "泛黄的《针灸大成》书页",
+      "中医诊室里的持针手"
+    ],
+    "best_season": "全年"
+  },
+  {
+    "id": "qz-int-62abe9",
+    "name": "龙游皮纸制作技艺",
+    "facts": [
+      "明万历《龙游县志》有“多烧纸，纸胜于别县”之誉，龙游皮纸至今有一千四百多年历史。",
+      "龙游皮纸以山桠皮、野棉皮、青檀皮为主要原料，制作分2个流程、三十多道工序。",
+      "皮料制作含砍条、蒸料、剥皮等，成品制作含捞纸、榨纸、焙纸、检纸等工序。",
+      "制作需烍山刀、刮皮刀、铡刀、蒸锅、纸帘、帘床、槽角等五十余种工具。",
+      "捞纸时帘床入池深浅、打起浪花大小全凭眼观手感，决定成品纸质量。",
+      "该技艺还可加工画仙纸、笺纸、国色纸、特种纸等三十多个品种。"
+    ],
+    "fact_records": [
+      {
+        "text": "明万历《龙游县志》有“多烧纸，纸胜于别县”之誉，龙游皮纸至今有一千四百多年历史。",
+        "source_url": "https://www.ihchina.cn/project_details/19632.html",
+        "source_title": "中国非物质文化遗产网·皮纸制作技艺（龙游皮纸制作技艺）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "明万历《龙游县志》有“多烧纸，纸胜于别县”之誉，至今有一千四百多年的历史。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "龙游皮纸以山桠皮、野棉皮、青檀皮为主要原料，制作分2个流程、三十多道工序。",
+        "source_url": "https://www.ihchina.cn/project_details/19632.html",
+        "source_title": "中国非物质文化遗产网·皮纸制作技艺（龙游皮纸制作技艺）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "龙游皮纸以山桠皮、野棉皮、青檀皮为主要原料，制作有2个流程三十多道工序。",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "皮料制作含砍条、蒸料、剥皮等，成品制作含捞纸、榨纸、焙纸、检纸等工序。",
+        "source_url": "https://www.ihchina.cn/project_details/19632.html",
+        "source_title": "中国非物质文化遗产网·皮纸制作技艺（龙游皮纸制作技艺）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "一是皮料制作流程，主要有砍条、蒸料、剥皮、蒸皮、踏洗、摊晾、制皮坯、撕选、蒸煮、揉洗、挤压、摊晒、洗涤、打料、选皮、洗涤、晾干、袋料等工序；二是成品制成流程，有榨料、皮料下槽、划槽、加汁、搅拌、捞纸、榨纸、焙纸、检纸、切纸、包装等工序。",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "制作需烍山刀、刮皮刀、铡刀、蒸锅、纸帘、帘床、槽角等五十余种工具。",
+        "source_url": "https://www.ihchina.cn/project_details/19632.html",
+        "source_title": "中国非物质文化遗产网·皮纸制作技艺（龙游皮纸制作技艺）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "制作中需要烍山刀、刮皮刀、铡刀、蒸锅、纸帘、帘床、槽角等五十余种具有不同功能的工具。",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "捞纸时帘床入池深浅、打起浪花大小全凭眼观手感，决定成品纸质量。",
+        "source_url": "https://www.ihchina.cn/project_details/19632.html",
+        "source_title": "中国非物质文化遗产网·皮纸制作技艺（龙游皮纸制作技艺）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "如捞纸工序中帘床入池的深浅、打起的浪花大小，只能凭眼观和手感进行操作，以此决定成品纸的质量。",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "该技艺还可加工画仙纸、笺纸、国色纸、特种纸等三十多个品种。",
+        "source_url": "https://www.ihchina.cn/project_details/19632.html",
+        "source_title": "中国非物质文化遗产网·皮纸制作技艺（龙游皮纸制作技艺）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "以皮纸制作技艺，还可以加工出画仙纸、笺纸、国色纸、特种纸等三十多个品种",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "龙游千年手工皮纸，捞纸靠眼观手感的活技艺。",
+    "keywords_en": [
+      "Longyou paper",
+      "bark paper",
+      "handmade paper",
+      "papermaking"
+    ],
+    "imagery": [
+      "纸帘从纸槽中抬起",
+      "湿纸贴在焙墙上烘干",
+      "成摞的米色皮纸"
+    ],
+    "best_season": "全年"
+  },
+  {
+    "id": "qz-int-360de1",
+    "name": "农历二十四节气（九华立春祭）",
+    "facts": [
+      "九华立春祭是柯城区九华乡外陈村保存较完好的传统农时节令习俗。",
+      "农历立春日为祭祀日，九华梧桐祖殿是立春祭主要活动场所。",
+      "主要活动有祭拜春神句芒、迎春接福、供祭品、扮芒神、扎春牛、鞭春牛等。",
+      "鞭春牛是立春祭重要环节，由选定的人扮成芒神鞭打春牛。",
+      "地方行政主管官员行进士香之礼，表示劝农春耕开始。",
+      "2011年列入第三批国家级非遗，项目序号516，编号Ⅹ-68。"
+    ],
+    "fact_records": [
+      {
+        "text": "九华立春祭是柯城区九华乡外陈村保存较完好的传统农时节令习俗。",
+        "source_url": "https://www.ihchina.cn/project_details/15060.html",
+        "source_title": "中国非物质文化遗产网·农历二十四节气（九华立春祭）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "九华立春祭是浙江省衢州市柯城区九华乡外陈村比较完好地保留下来的传统农时节令习俗。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "农历立春日为祭祀日，九华梧桐祖殿是立春祭主要活动场所。",
+        "source_url": "https://www.ihchina.cn/project_details/15060.html",
+        "source_title": "中国非物质文化遗产网·农历二十四节气（九华立春祭）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "农历立春日为祭祀日，九华梧桐祖殿是立春祭主要活动场所。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "主要活动有祭拜春神句芒、迎春接福、供祭品、扮芒神、扎春牛、鞭春牛等。",
+        "source_url": "https://www.ihchina.cn/project_details/15060.html",
+        "source_title": "中国非物质文化遗产网·农历二十四节气（九华立春祭）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "主要祭祀活动有：祭拜春神句芒、迎春接福赐求五谷丰登、供祭品、扮芒神、焚香迎奉、扎春牛、演戏酬神、踏青、鞭春牛等。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "鞭春牛是立春祭重要环节，由选定的人扮成芒神鞭打春牛。",
+        "source_url": "https://www.ihchina.cn/project_details/15060.html",
+        "source_title": "中国非物质文化遗产网·农历二十四节气（九华立春祭）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "鞭春牛是整个立春祭活动的重要环节，由选定的人装扮成芒神鞭打春牛。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "地方行政主管官员行进士香之礼，表示劝农春耕开始。",
+        "source_url": "https://www.ihchina.cn/project_details/15060.html",
+        "source_title": "中国非物质文化遗产网·农历二十四节气（九华立春祭）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "地方行政主管官员行进香之礼，表示劝农春耕的开始。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "2011年列入第三批国家级非遗，项目序号516，编号Ⅹ-68。",
+        "source_url": "https://www.ihchina.cn/project_details/15060.html",
+        "source_title": "中国非物质文化遗产网·农历二十四节气（九华立春祭）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "项目序号：516项目编号：Ⅹ-68公布时间：2011(第三批)",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "柯城九华梧桐祖殿的立春鞭春牛古礼。",
+    "keywords_en": [
+      "Lichun",
+      "Jiuhua",
+      "spring ox",
+      "solar terms"
+    ],
+    "imagery": [
+      "梧桐祖殿前鞭打春牛",
+      "芒神面具与彩纸春牛",
+      "村民踏青迎春"
+    ],
+    "best_season": "立春"
+  },
+  {
+    "id": "qz-sce-bc7887",
+    "name": "根宫佛国文化旅游区",
+    "facts": [
+      "根宫佛国文化旅游区位于钱塘江源头开化县，由衢州醉根艺品有限公司投资、工艺美术大师徐谷青创作。",
+      "景区处在黄山、三清山、千岛湖旅游金三角中心，是皖浙赣闽四省旅游集散中心之一。",
+      "景区是世界唯一根文化主题旅游区，为国家5A级旅游景区。",
+      "旅游区占地面积3.03平方公里，资源涵盖地方景观、水域风光、遗址遗迹、建筑设施、人文活动、气候景观六大主类48个基本类型。",
+      "景区陈列世界最大根艺释迦牟尼佛造像和680米长的巨型根雕五百罗汉阵。",
+      "景区有福门祥光、云湖禅心、天工博物馆、根雕佛国、醉根宝塔等近三十个景点。"
+    ],
+    "fact_records": [
+      {
+        "text": "根宫佛国文化旅游区位于钱塘江源头开化县，由衢州醉根艺品有限公司投资、工艺美术大师徐谷青创作。",
+        "source_url": "http://www.qzzg.com/yuanqujianjie/",
+        "source_title": "园区简介_根宫佛国文化旅游区",
+        "source_publisher": "根宫佛国文化旅游区官网",
+        "evidence_quote": "根宫佛国文化旅游区位于钱塘江的源头——开化县，由衢州醉根艺品有限公司投资开发，工艺美术大师徐谷青先生精心创作。",
+        "fact_type": "person",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "景区处在黄山、三清山、千岛湖旅游金三角中心，是皖浙赣闽四省旅游集散中心之一。",
+        "source_url": "http://www.qzzg.com/yuanqujianjie/",
+        "source_title": "园区简介_根宫佛国文化旅游区",
+        "source_publisher": "根宫佛国文化旅游区官网",
+        "evidence_quote": "处在黄山、三清山、千岛湖等旅游区的旅游金三角中心，是皖浙赣闽四省旅游集散中心之一。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "景区是世界唯一根文化主题旅游区，为国家5A级旅游景区。",
+        "source_url": "http://www.qzzg.com/yuanqujianjie/",
+        "source_title": "园区简介_根宫佛国文化旅游区",
+        "source_publisher": "根宫佛国文化旅游区官网",
+        "evidence_quote": "是让人震撼的世界唯一的根文化主题旅游区，国家AAAAA级旅游景区。",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "旅游区占地面积3.03平方公里，资源涵盖地方景观、水域风光、遗址遗迹、建筑设施、人文活动、气候景观六大主类48个基本类型。",
+        "source_url": "http://www.qzzg.com/yuanqujianjie/",
+        "source_title": "园区简介_根宫佛国文化旅游区",
+        "source_publisher": "根宫佛国文化旅游区官网",
+        "evidence_quote": "旅游区占地面积3．03平方公里，资源体量巨大，类型丰富，涵盖地方景观、水域风光、遗址遗迹、建筑设施、人文活动、气候景观等六大主类，48个基本类型",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "景区陈列世界最大根艺释迦牟尼佛造像和680米长的巨型根雕五百罗汉阵。",
+        "source_url": "http://www.qzzg.com/yuanqujianjie/",
+        "source_title": "园区简介_根宫佛国文化旅游区",
+        "source_publisher": "根宫佛国文化旅游区官网",
+        "evidence_quote": "陈列有世界上最大的根艺释迦牟尼佛造像和680米长的巨型根雕五佰罗汉阵",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "景区有福门祥光、云湖禅心、天工博物馆、根雕佛国、醉根宝塔等近三十个景点。",
+        "source_url": "http://www.qzzg.com/yuanqujianjie/",
+        "source_title": "园区简介_根宫佛国文化旅游区",
+        "source_publisher": "根宫佛国文化旅游区官网",
+        "evidence_quote": "有福门祥光、云湖禅心、集趣斋、天工博物馆、根雕佛国、醉根宝塔、历史文化长河等近三十个景点",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "开化根雕佛国，世界唯一根文化主题5A景区。",
+    "keywords_en": [
+      "Gengong Foguo",
+      "root carving",
+      "Kaihua",
+      "5A scenic area"
+    ],
+    "imagery": [
+      "巨型根雕释迦牟尼像",
+      "680米罗汉阵长廊",
+      "根雕与园林古建交错"
+    ],
+    "best_season": "四季"
+  }
+]

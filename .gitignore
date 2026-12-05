@@ -124,3 +124,29 @@ runtime/db/*.bak*
 # 验证/评测产生的隔离数据目录（accept/eval/explore/video-test 等），不入库
 runtime-*/
 runtime-eval/
+
+# --- 2026-12-05 知识库收口：备份、试片与一次性脚本 ---
+data_zhejiang_kb/*.bak-*
+runtime/_kb_bak_preserve/
+runtime/_kb_titles_test.json
+runtime/_last_task.txt
+runtime/_tts_probe/
+runtime/_mix_check/
+# 宣传片试片与 PPT 中间产物（成片走交付目录，不随仓库）
+runtime/_promo_preview/
+runtime/_promo_vertical/
+runtime/_ppt_slide6_work/
+runtime/_screenshots/
+out/
+# 一次性扩库/核验脚本（结果已并入 _kb_add / _kb_deep 与审计报告）
+runtime/_hz_verify_*.json
+runtime/_hz_page_map.json
+runtime/_seven_city_fetch.py
+runtime/_*_expand*.py
+_fix_last.py
+# 本次上游同步用的临时合并工具
+runtime/_merge_upstream.py
+runtime/_resolve_conflicts.py
+
+
+runtime/_run_with_env.py

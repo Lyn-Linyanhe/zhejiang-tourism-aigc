@@ -1,0 +1,2732 @@
+[
+  {
+    "id": "tz-fucheng",
+    "name": "台州府城墙",
+    "facts": [
+      "台州府城文化旅游区位于浙江省临海市，2022年入选国家5A级旅游景区。",
+      "景区总面积3.12平方公里，包括台州府城墙、紫阳古街、东湖公园、巾山、龙兴寺等主要景点。",
+      "台州府城墙始建于东晋，距今1600余年，是我国保存较为完整的元代以前古城墙。",
+      "台州府城墙全长6280米，现存4730米，东起揽胜门，沿北固山山脊延伸至灵江东岸、巾山西麓。",
+      "戚继光在临海驻守八年，与知府谭纶加高加厚城墙并创新建造十三座二层空心敌台。",
+      "台州府城墙至今保留8座戚继光首创的双层空心敌台。"
+    ],
+    "fact_records": [
+      {
+        "text": "台州府城文化旅游区位于浙江省临海市，2022年入选国家5A级旅游景区。",
+        "source_url": "https://zh.wikipedia.org/wiki/台州府城墙",
+        "source_title": "维基百科：台州府城墙",
+        "source_publisher": "维基百科",
+        "evidence_quote": "台州府城，全称台州府城文化旅游区，是位于今中华人民共和国浙江省临海市的文化保护及风景旅游区。2022年入选国家5A级旅游景区。",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "景区总面积3.12平方公里，包括台州府城墙、紫阳古街、东湖公园、巾山、龙兴寺等主要景点。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2022/7/18/art_1229052967_58906469.html",
+        "source_title": "不负初心，逐梦前行，台州府城文化旅游区成功晋级国家AAAAA级旅游景区！",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "台州府城文化旅游区位于临海市古城区，总面积3.12平方公里，包括台州府城墙、紫阳古街、东湖公园、巾山、龙兴寺等主要景点。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "台州府城墙始建于东晋，距今1600余年，是我国保存较为完整的元代以前古城墙。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2022/7/18/art_1229052967_58906469.html",
+        "source_title": "不负初心，逐梦前行，台州府城文化旅游区成功晋级国家AAAAA级旅游景区！",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "台州府城墙是台州府城文化旅游区的核心景点。始建于东晋年间，距今1600余年，也是目前我国保存较为完整的元代以前的古城墙，具有极高的文化历史价值。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "台州府城墙全长6280米，现存4730米，东起揽胜门，沿北固山山脊延伸至灵江东岸、巾山西麓。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2022/7/18/art_1229052967_58906469.html",
+        "source_title": "不负初心，逐梦前行，台州府城文化旅游区成功晋级国家AAAAA级旅游景区！",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "台州府城墙全长6280米，现存4730米，东起揽胜门，沿北固山山脊逶迤至烟霞阁，于山岩陡峭间直抵灵江东岸，延伸至巾山西麓。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "戚继光在临海驻守八年，与知府谭纶加高加厚城墙并创新建造十三座二层空心敌台。",
+        "source_url": "https://zh.wikipedia.org/wiki/台州府城墙",
+        "source_title": "维基百科：台州府城墙",
+        "source_publisher": "维基百科",
+        "evidence_quote": "明代名将戚继光在临海驻守八年期间，联同知府谭纶对台州府城墙进行加高加厚改造，以增强对倭寇的防御力。他们还创新建造了十三座二层空心敌台，显著提升了城墙的防御功能，塑造了城墙的现有形态。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "台州府城墙至今保留8座戚继光首创的双层空心敌台。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2022/7/18/art_1229052967_58906469.html",
+        "source_title": "不负初心，逐梦前行，台州府城文化旅游区成功晋级国家AAAAA级旅游景区！",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "由明朝民族英雄戚继光首创的双层空心敌台，台州府城墙至今留有8座",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "江南长城，兼具军事防御与防洪功能的宋代府城标本。",
+    "keywords_en": [
+      "Jiangnan Great Wall",
+      "Linhai",
+      "ancient city wall",
+      "Ming dynasty"
+    ],
+    "imagery": [
+      "北固山脊蜿蜒的城墙与灵江",
+      "紫阳街夜色与瓮城",
+      "戚继光空心敌台"
+    ],
+    "best_season": "春秋两季（3-5月、9-11月）"
+  },
+  {
+    "id": "tz-shenxianju",
+    "name": "神仙居",
+    "facts": [
+      "神仙居位于浙江省台州市仙居县境内，以奇山、奇峰、奇岩、奇石、奇瀑著称。",
+      "景区内的如意桥于2020年10月对外开放。",
+      "神仙居是国家5A级景区、国家级风景名胜区，拥有世界规模最大、最具典型的流纹质火山岩地貌集群。",
+      "2023年，浙江神仙居旅游集团入选第二批国家级文明旅游示范单位，为浙江两家入选单位之一。",
+      "仙居县2002年5月获国家重点风景名胜区称号，景区面积187.8平方公里，包括神仙居、景星岩、十三都、公盂、淡竹五大景区。",
+      "神仙居景区等级为5A，地址为仙居县白塔镇神仙居景区。"
+    ],
+    "fact_records": [
+      {
+        "text": "神仙居位于浙江省台州市仙居县境内，以奇山、奇峰、奇岩、奇石、奇瀑著称。",
+        "source_url": "https://zh.wikipedia.org/wiki/神仙居",
+        "source_title": "维基百科：神仙居",
+        "source_publisher": "维基百科",
+        "evidence_quote": "神仙居为中國一風景区名，在浙江台州市仙居县境内，當地號稱擁有奇山、奇峰、奇岩、奇石、奇瀑等風景。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "景区内的如意桥于2020年10月对外开放。",
+        "source_url": "https://zh.wikipedia.org/wiki/神仙居",
+        "source_title": "维基百科：神仙居",
+        "source_publisher": "维基百科",
+        "evidence_quote": "如意橋，2020年10月開始對外開放。",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "神仙居是国家5A级景区、国家级风景名胜区，拥有世界规模最大、最具典型的流纹质火山岩地貌集群。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2023/5/17/art_1229052968_58907371.html",
+        "source_title": "国家级文明旅游示范单位！神仙居旅游集团斩获”国字头”金字招牌",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "神仙居景区是国家AAAAA级景区、国家级风景名胜区。山峦起伏，沟壑纵横，是世界上规模最大、最具典型的流纹质火山岩地貌集群，千峰林立，风光秀美，气象恢弘。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "2023年，浙江神仙居旅游集团入选第二批国家级文明旅游示范单位，为浙江两家入选单位之一。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2023/5/17/art_1229052968_58907371.html",
+        "source_title": "国家级文明旅游示范单位！神仙居旅游集团斩获”国字头”金字招牌",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "66家单位为第二批国家级文明旅游示范单位（包括2021年因疫情原因未开展实地评定的9家单位和2022年申报的57家单位）。浙江共有两家单位入选，其中一个就是浙江神仙居旅游集团。",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "仙居县2002年5月获国家重点风景名胜区称号，景区面积187.8平方公里，包括神仙居、景星岩、十三都、公盂、淡竹五大景区。",
+        "source_url": "https://zh.wikipedia.org/wiki/仙居县",
+        "source_title": "维基百科：仙居县",
+        "source_publisher": "维基百科",
+        "evidence_quote": "2002年5月，获国家重点风景名胜区称号，景区面积187.8平方公里，包括神仙居、景星岩、十三都、公盂、淡竹五大景区。",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "神仙居景区等级为5A，地址为仙居县白塔镇神仙居景区。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2024/6/28/art_1229889090_58910344.html",
+        "source_title": "浙江省台州市神仙居景区",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "景区等级:5A地址:仙居县白塔镇神仙居景区",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "流纹岩峰林与云海构成的道教仙山景观。",
+    "keywords_en": [
+      "Shenxianju",
+      "rhyolite landform",
+      "glass bridge",
+      "Xianju"
+    ],
+    "imagery": [
+      "如意桥横跨云海",
+      "观音峰落日",
+      "悬崖栈道与飞瀑"
+    ],
+    "best_season": "4-6月、9-11月"
+  },
+  {
+    "id": "tz-tiantaishan",
+    "name": "天台山",
+    "facts": [
+      "天台山主要位于浙江省台州市天台县境内，是甬江、曹娥江和灵江的分水岭，主峰华顶山海拔1138米。",
+      "天台山为佛教天台宗的发源地。",
+      "国清寺始建于隋开皇十八年，初名天台寺，后改名国清寺，是天台宗发源地。",
+      "国清寺占地2万余平方米，按4条南北轴线布列600多间古建筑，面积超过1.3万平方米。",
+      "2023年3月17日，天台山文化申遗工作领导小组第一次会议召开。",
+      "天台山景区等级为5A，地址为台州市天台山景区。"
+    ],
+    "fact_records": [
+      {
+        "text": "天台山主要位于浙江省台州市天台县境内，是甬江、曹娥江和灵江的分水岭，主峰华顶山海拔1138米。",
+        "source_url": "https://zh.wikipedia.org/wiki/天台山_(浙江)",
+        "source_title": "维基百科：天台山 (浙江)",
+        "source_publisher": "维基百科",
+        "evidence_quote": "天台（tāi）山主要位于浙江省台州市天台县境内，甬江、曹娥江和灵江的分水岭；东北-西南走向，南连仙霞岭；主峰华顶山，海拔1,138米，在天台县城东北，为花岗岩组成。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "天台山为佛教天台宗的发源地。",
+        "source_url": "https://zh.wikipedia.org/wiki/天台山_(浙江)",
+        "source_title": "维基百科：天台山 (浙江)",
+        "source_publisher": "维基百科",
+        "evidence_quote": "多懸崖飛瀑等名勝，為佛教天台宗的發源地。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "国清寺始建于隋开皇十八年，初名天台寺，后改名国清寺，是天台宗发源地。",
+        "source_url": "https://zh.wikipedia.org/wiki/天台县",
+        "source_title": "维基百科：天台县",
+        "source_publisher": "维基百科",
+        "evidence_quote": "国清寺是我国创立的第一个佛教宗派天台宗的发源地，位于浙江省天台县城关镇北。始建于隋开皇十八年，初名天台寺，后改名国清寺。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "国清寺占地2万余平方米，按4条南北轴线布列600多间古建筑，面积超过1.3万平方米。",
+        "source_url": "https://zh.wikipedia.org/wiki/天台县",
+        "source_title": "维基百科：天台县",
+        "source_publisher": "维基百科",
+        "evidence_quote": "寺院占地2万余平方米，按4条南北轴线布列600多间古建筑，面积超过1.3万平方米。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "2023年3月17日，天台山文化申遗工作领导小组第一次会议召开。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2023/3/22/art_1229052967_58907192.html",
+        "source_title": "天台山文化申遗工作领导小组第一次会议召开",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "3月17日下午，开天台山文化申遗工作领导小组第一次会议召开。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "天台山景区等级为5A，地址为台州市天台山景区。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2024/6/28/art_1229889090_58910347.html",
+        "source_title": "浙江省台州市天台山景区",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "景区等级:5A地址:台州市天台山景区",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "佛教天台宗祖庭与唐诗之路核心地标。",
+    "keywords_en": [
+      "Tiantai Mountain",
+      "Guoqing Temple",
+      "Tiantai Buddhism",
+      "Tang poetry"
+    ],
+    "imagery": [
+      "国清寺隋塔",
+      "华顶山云锦杜鹃",
+      "石梁飞瀑"
+    ],
+    "best_season": "4-5月杜鹃季、10-11月"
+  },
+  {
+    "id": "tz-sce-c8d5d6",
+    "name": "台州市黄岩博物馆景区",
+    "facts": [
+      "黄岩区博物馆位于黄岩区二环南路288号，开放时间为9:00-16:30，周一闭馆（法定节假日除外）。",
+      "黄岩博物馆成立于1984年6月，新馆于2017年5月正式开馆。",
+      "黄岩博物馆馆藏文物8500余件，其中国家一级文物101件。",
+      "黄岩博物馆设有青瓷展厅，并与全国重点文物保护单位沙埠窑遗址联合开展瓷器制作研学。",
+      "黄岩博物馆文创“Q版赵伯澐IP系列”以南宋赵伯澐为原型，是2022年原创展的随展文创。",
+      "黄岩博物馆景区等级为4A，地址为台州市黄岩区二环南路288号。"
+    ],
+    "fact_records": [
+      {
+        "text": "黄岩区博物馆位于黄岩区二环南路288号，开放时间为9:00-16:30，周一闭馆（法定节假日除外）。",
+        "source_url": "https://www.zjhy.gov.cn/art/2024/11/20/art_1633710_59113698.html",
+        "source_title": "台州市黄岩区文博单位名录",
+        "source_publisher": "台州市黄岩区人民政府",
+        "evidence_quote": "黄岩区博物馆浙江省台州市黄岩区二环南路288号0576–811206169:00-16:30（16:00停止入馆）周一闭馆，法定节假日除外",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "黄岩博物馆成立于1984年6月，新馆于2017年5月正式开馆。",
+        "source_url": "https://www.hybwg.com.cn/home/single/single_hbgk",
+        "source_title": "黄博简介-黄岩博物馆",
+        "source_publisher": "黄岩博物馆",
+        "evidence_quote": "黄岩博物馆成立于1984年6月。新馆位于黄岩二环南路288号，于2017年5月正式开馆。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "黄岩博物馆馆藏文物8500余件，其中国家一级文物101件。",
+        "source_url": "https://www.hybwg.com.cn/home/single/single_hbgk",
+        "source_title": "黄博简介-黄岩博物馆",
+        "source_publisher": "黄岩博物馆",
+        "evidence_quote": "是地方综合性博物馆，馆藏文物8500余件，其中国家一级文物101件。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "黄岩博物馆设有青瓷展厅，并与全国重点文物保护单位沙埠窑遗址联合开展瓷器制作研学。",
+        "source_url": "https://www.zjhy.gov.cn/art/2024/5/24/art_1633710_59108365.html",
+        "source_title": "黄岩博物馆举办5·18国际博物馆日系列活动",
+        "source_publisher": "台州市黄岩区人民政府",
+        "evidence_quote": "黄博工作人员带领学生参观了黄岩博物馆青瓷展厅以及全国重点文物保护单位沙埠窑遗址并参与瓷器制作",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "黄岩博物馆文创“Q版赵伯澐IP系列”以南宋赵伯澐为原型，是2022年原创展的随展文创。",
+        "source_url": "https://www.zjhy.gov.cn/art/2023/1/10/art_1633710_59054778.html",
+        "source_title": "喜报 | 黄岩博物馆文创“Q版赵伯澐IP系列”荣获2022年浙江省博物馆文创大赛金奖",
+        "source_publisher": "台州市黄岩区人民政府",
+        "evidence_quote": "Q版赵伯澐IP系列文创，为黄岩博物馆2022年举办的原创展“等闲识得宋人面——宋代器物风情展”所开发的随展文创，以黄岩南宋赵伯澐为原型",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "黄岩博物馆景区等级为4A，地址为台州市黄岩区二环南路288号。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2024/6/28/art_1229889090_58910326.html",
+        "source_title": "黄岩博物馆",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "景区等级:4A地址:台州市黄岩区二环南路288号",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "以南宋赵伯澐服饰与沙埠青瓷为特色的地方博物馆。",
+    "keywords_en": [
+      "Huangyan Museum",
+      "Zhao Bodun",
+      "celadon",
+      "Song dynasty"
+    ],
+    "imagery": [
+      "Q版赵伯澐文创",
+      "青瓷展厅",
+      "沙埠窑遗址研学"
+    ],
+    "best_season": "全年"
+  },
+  {
+    "id": "tz-sce-c99035",
+    "name": "天台山大瀑布（琼台仙谷）",
+    "facts": [
+      "景区位于天台县桐柏山西麓，主体大瀑布总落差325米、最大宽度100米，是罕见的高落差亲水梯级瀑布群，号称“中华第一高瀑”。",
+      "景区总面积11.31平方公里，包括大瀑布区块、九龙湖区块、桐柏宫区块、琼台仙谷区块。",
+      "景区通过观景电梯、索桥、玻璃吊桥、金庭湖环湖绿道等把各区块串点成片。",
+      "大瀑布在县城西北8公里处，是典型的花岗岩峡谷景区，素有小黄山之誉。",
+      "景区融峡谷景观、瀑布景观、悬空栈道、时尚体验、仙道文化于一体，是大型山岳型景区。",
+      "天台山大瀑布（琼台仙谷）景区等级为4A，地址为天台县赤城街道。"
+    ],
+    "fact_records": [
+      {
+        "text": "景区位于天台县桐柏山西麓，主体大瀑布总落差325米、最大宽度100米，是罕见的高落差亲水梯级瀑布群，号称“中华第一高瀑”。",
+        "source_url": "http://www.ttsdpb.com/",
+        "source_title": "天台山大瀑布景区官方网站",
+        "source_publisher": "天台山大瀑布景区",
+        "evidence_quote": "天台山大瀑布景区位于天台境内的桐柏山西麓，主体大瀑布总落差325米，最大宽度100米，是个罕见的高落差亲水梯级瀑布群，堪称中华第一高瀑。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "景区总面积11.31平方公里，包括大瀑布区块、九龙湖区块、桐柏宫区块、琼台仙谷区块。",
+        "source_url": "http://www.ttsdpb.com/",
+        "source_title": "天台山大瀑布景区官方网站",
+        "source_publisher": "天台山大瀑布景区",
+        "evidence_quote": "大瀑布景区围绕诗仙道文化主题，打造极具视觉震撼力和文化影响力的核心龙头景区，总面积11.31平方公里包括大瀑布区块、九龙湖区块、桐柏宫区块、琼台仙谷区块",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "景区通过观景电梯、索桥、玻璃吊桥、金庭湖环湖绿道等把各区块串点成片。",
+        "source_url": "http://www.ttsdpb.com/",
+        "source_title": "天台山大瀑布景区官方网站",
+        "source_publisher": "天台山大瀑布景区",
+        "evidence_quote": "几个点通过观景电梯、索桥、玻璃吊桥、金庭湖环湖绿道等串点成片",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "大瀑布在县城西北8公里处，是典型的花岗岩峡谷景区，素有小黄山之誉。",
+        "source_url": "http://www.ttsdpb.com/",
+        "source_title": "天台山大瀑布景区官方网站",
+        "source_publisher": "天台山大瀑布景区",
+        "evidence_quote": "大瀑布在县城西北8公里处，这里是典型的花岗岩峡谷景区，素有小黄山之誉.",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "景区融峡谷景观、瀑布景观、悬空栈道、时尚体验、仙道文化于一体，是大型山岳型景区。",
+        "source_url": "http://www.ttsdpb.com/",
+        "source_title": "天台山大瀑布景区官方网站",
+        "source_publisher": "天台山大瀑布景区",
+        "evidence_quote": "天台山大瀑布景区是一个融峡谷景观、瀑布景观、悬空栈道、时尚体验、仙道文化于一体的大型山岳型景区。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "天台山大瀑布（琼台仙谷）景区等级为4A，地址为天台县赤城街道。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2024/6/28/art_1229889090_58910328.html",
+        "source_title": "天台山大瀑布（琼台仙谷）",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "景区等级:4A地址:天台县赤城街道",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "325米落差梯级瀑布与仙道文化峡谷。",
+    "keywords_en": [
+      "Tiantai Waterfall",
+      "325m drop",
+      "Qiongtai Valley",
+      "Taoism"
+    ],
+    "imagery": [
+      "325米高瀑",
+      "琼台仙谷栈道",
+      "桐柏宫云雾"
+    ],
+    "best_season": "5-9月丰水期"
+  },
+  {
+    "id": "tz-sce-b68eb8",
+    "name": "玉环漩门湾湿地景区",
+    "facts": [
+      "漩门湾国家湿地公园是国家4A级旅游景区，也是浙江省首个滨海型国家湿地公园。",
+      "园区总面积4.7万亩，水域面积2.4万亩，由近海与海岸湿地、河流湿地、沼泽湿地、人工湿地等组合而成。",
+      "园区记录有鸟类230种、野生和栽培植物475种，是全国最大的野生黑嘴鸥栖息地和黑脸琵鹭越冬区之一。",
+      "公园分为生态保育区、恢复重建区、科普宣教区、合理利用区和管理服务区五大功能区块，现有琵鹭家园、分水西流等八大主景点。",
+      "漩门湾湿地景区等级为4A，地址为玉环经济开发区滨江大道1号。"
+    ],
+    "fact_records": [
+      {
+        "text": "漩门湾国家湿地公园是国家4A级旅游景区，也是浙江省首个滨海型国家湿地公园。",
+        "source_url": "https://www.yuhuan.gov.cn/art/2025/10/30/art_1588998_59093938.html",
+        "source_title": "风景旅游",
+        "source_publisher": "玉环市人民政府",
+        "evidence_quote": "漩门湾国家湿地公园是国家4A级旅游景区、浙江省首个滨海型国家湿地公园",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "园区总面积4.7万亩，水域面积2.4万亩，由近海与海岸湿地、河流湿地、沼泽湿地、人工湿地等组合而成。",
+        "source_url": "https://www.yuhuan.gov.cn/art/2025/10/30/art_1588998_59093938.html",
+        "source_title": "风景旅游",
+        "source_publisher": "玉环市人民政府",
+        "evidence_quote": "园区总面积4.7万亩，水域面积2.4万亩，由近海与海岸湿地、河流湿地、沼泽湿地、人工湿地等湿地资源组合而成",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "园区记录有鸟类230种、野生和栽培植物475种，是全国最大的野生黑嘴鸥栖息地和黑脸琵鹭越冬区之一。",
+        "source_url": "https://www.yuhuan.gov.cn/art/2025/10/30/art_1588998_59093938.html",
+        "source_title": "风景旅游",
+        "source_publisher": "玉环市人民政府",
+        "evidence_quote": "记录有鸟类230种，野生和栽培植物475种，是全国最大的野生黑嘴鸥栖息地和全球濒危珍稀鸟类黑脸琵鹭越冬区之一。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "公园分为生态保育区、恢复重建区、科普宣教区、合理利用区和管理服务区五大功能区块，现有琵鹭家园、分水西流等八大主景点。",
+        "source_url": "https://www.yuhuan.gov.cn/art/2025/10/30/art_1588998_59093938.html",
+        "source_title": "风景旅游",
+        "source_publisher": "玉环市人民政府",
+        "evidence_quote": "公园分为生态保育区、恢复重建区、科普宣教区、合理利用区和管理服务区等五大功能区块，现有八大主景点，分别为：琵鹭家园、分水西流、鹰公数帆、水墨东方、海上花田、荷塘听雨、芦花秋韵、海上长城。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "漩门湾湿地景区等级为4A，地址为玉环经济开发区滨江大道1号。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2024/6/28/art_1229889090_58910329.html",
+        "source_title": "玉环漩门湾湿地景区",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "景区等级:4A地址:玉环经济开发区滨江大道1号",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "浙江首个滨海型国家湿地公园与候鸟越冬地。",
+    "keywords_en": [
+      "Xuanmen Bay",
+      "coastal wetland",
+      "black-faced spoonbill",
+      "Yuhuan"
+    ],
+    "imagery": [
+      "海上花田",
+      "黑脸琵鹭越冬",
+      "芦花秋韵"
+    ],
+    "best_season": "10月-次年3月候鸟季"
+  },
+  {
+    "id": "tz-sce-30df62",
+    "name": "仙居氧吧小镇景区",
+    "facts": [
+      "仙居氧吧小镇景区等级为4A，地址为神仙居旅游度假区。",
+      "仙居县森林覆盖率79.6%，是全省大花园示范县、全省首批生物多样性体验地。",
+      "神仙居景区负氧离子含量最高可达每立方厘米8.8万个，被称为“天然氧吧”。",
+      "仙居县地处浙江东南，县域面积2002平方公里，呈“八山一水一分田”格局，下辖17个乡镇、3个街道。"
+    ],
+    "fact_records": [
+      {
+        "text": "仙居氧吧小镇景区等级为4A，地址为神仙居旅游度假区。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2024/6/28/art_1229889090_58910330.html",
+        "source_title": "仙居氧吧小镇",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "景区等级:4A地址:神仙居旅游度假区",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "仙居县森林覆盖率79.6%，是全省大花园示范县、全省首批生物多样性体验地。",
+        "source_url": "https://www.zjxj.gov.cn/art/2025/11/4/art_1562645_59033751.html",
+        "source_title": "仙居县旅游概况",
+        "source_publisher": "仙居县人民政府",
+        "evidence_quote": "森林覆盖率79.6%，是全省大花园示范县、全省首批生物多样性体验地、生态文明建设实践体验地",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "神仙居景区负氧离子含量最高可达每立方厘米8.8万个，被称为“天然氧吧”。",
+        "source_url": "https://www.zjxj.gov.cn/art/2025/11/4/art_1562645_59033751.html",
+        "source_title": "仙居县旅游概况",
+        "source_publisher": "仙居县人民政府",
+        "evidence_quote": "景区负氧离子含量奇高，每立方厘米最高可达8.8万个，被称为“天然氧吧”",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "仙居县地处浙江东南，县域面积2002平方公里，呈“八山一水一分田”格局，下辖17个乡镇、3个街道。",
+        "source_url": "https://www.zjxj.gov.cn/art/2025/11/4/art_1562645_59033751.html",
+        "source_title": "仙居县旅游概况",
+        "source_publisher": "仙居县人民政府",
+        "evidence_quote": "仙居地处浙江东南，“八山一水一分田”，县域面积2002平方公里，户籍人口52万，常住人口43万，下辖17个乡镇、3个街道，306个行政村和21个社区。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "依托神仙居负氧离子资源的康养度假小镇。",
+    "keywords_en": [
+      "Oxygen Bar Town",
+      "negative oxygen ions",
+      "Xianju",
+      "wellness"
+    ],
+    "imagery": [
+      "山林云海",
+      "度假区绿道",
+      "民宿与溪谷"
+    ],
+    "best_season": "5-10月"
+  },
+  {
+    "id": "tz-sce-b32f24",
+    "name": "漩门湾观光农业园景区",
+    "facts": [
+      "漩门湾观光农业园是国家4A级旅游景区、全国农业科普示范基地，总面积近万亩。",
+      "园区集现代与生态农业示范、农业科学研究、科普教育和观光休闲于一体。",
+      "园内建有神农广场、水景园、嘻哈农园、演艺广场、农展馆、水果与瓜果采摘园等。",
+      "漩门湾观光农业园景区等级为4A，地址为玉环县清港镇迎宾西路。"
+    ],
+    "fact_records": [
+      {
+        "text": "漩门湾观光农业园是国家4A级旅游景区、全国农业科普示范基地，总面积近万亩。",
+        "source_url": "https://www.yuhuan.gov.cn/art/2025/10/30/art_1588998_59093938.html",
+        "source_title": "风景旅游",
+        "source_publisher": "玉环市人民政府",
+        "evidence_quote": "漩门湾观光农业园是国家4A级旅游景区、全国农业科普示范基地，总面积近万亩",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "园区集现代与生态农业示范、农业科学研究、科普教育和观光休闲于一体。",
+        "source_url": "https://www.yuhuan.gov.cn/art/2025/10/30/art_1588998_59093938.html",
+        "source_title": "风景旅游",
+        "source_publisher": "玉环市人民政府",
+        "evidence_quote": "是集现代与生态农业示范、农业科学研究、科普教育和观光休闲于一体的综合性园区。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "园内建有神农广场、水景园、嘻哈农园、演艺广场、农展馆、水果与瓜果采摘园等。",
+        "source_url": "https://www.yuhuan.gov.cn/art/2025/10/30/art_1588998_59093938.html",
+        "source_title": "风景旅游",
+        "source_publisher": "玉环市人民政府",
+        "evidence_quote": "建有神农广场、水景园、嘻哈农园、演艺广场、农展馆、水果与瓜果采摘园等",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "漩门湾观光农业园景区等级为4A，地址为玉环县清港镇迎宾西路。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2024/6/28/art_1229889090_58910339.html",
+        "source_title": "台州市玉环漩门湾农业观光园景区",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "景区等级:4A地址:玉环县清港镇迎宾西路",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "近万亩的滨海农业科普与观光园区。",
+    "keywords_en": [
+      "Xuanmen Bay",
+      "agricultural park",
+      "agritourism",
+      "Yuhuan"
+    ],
+    "imagery": [
+      "神农广场",
+      "瓜果采摘园",
+      "江南水乡水景"
+    ],
+    "best_season": "3-11月"
+  },
+  {
+    "id": "tz-sce-a6f7df",
+    "name": "永安溪休闲绿道景区",
+    "facts": [
+      "永安溪是灵江—椒江的源头，全流域水质均达到二类标准以上，被评为全国“最美家乡河”。",
+      "沿溪而建的绿道是免费开放的国家4A级景区，获中国人居环境范例奖、世界休闲组织国际创新奖，有中国“最美绿道”之称。",
+      "永安溪自西向东贯穿仙居全境，流域内形成横溪、田市、城关、下各四个河谷冲蚀平原。",
+      "永安溪休闲绿道景区等级为4A，地址为仙居县永安公园至清口园村。"
+    ],
+    "fact_records": [
+      {
+        "text": "永安溪是灵江—椒江的源头，全流域水质均达到二类标准以上，被评为全国“最美家乡河”。",
+        "source_url": "https://www.zjxj.gov.cn/art/2025/11/4/art_1562645_59033751.html",
+        "source_title": "仙居县旅游概况",
+        "source_publisher": "仙居县人民政府",
+        "evidence_quote": "母亲河永安溪为浙江八大水系之一——灵江-椒江的源头，全流域水质均达到二类标准以上，被评为全国“最美家乡河”。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "沿溪而建的绿道是免费开放的国家4A级景区，获中国人居环境范例奖、世界休闲组织国际创新奖，有中国“最美绿道”之称。",
+        "source_url": "https://www.zjxj.gov.cn/art/2025/11/4/art_1562645_59033751.html",
+        "source_title": "仙居县旅游概况",
+        "source_publisher": "仙居县人民政府",
+        "evidence_quote": "沿溪而建的绿道，是免费开放的国家4A级景区，荣获中国人居环境范例奖、世界休闲组织国际创新奖，有中国“最美绿道”之称。",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "永安溪自西向东贯穿仙居全境，流域内形成横溪、田市、城关、下各四个河谷冲蚀平原。",
+        "source_url": "https://zh.wikipedia.org/wiki/仙居县",
+        "source_title": "维基百科：仙居县",
+        "source_publisher": "维基百科",
+        "evidence_quote": "永安溪自西向东贯穿全境，流域内横溪、田市、城关、下各四个河谷冲蚀平原为仙居县最重要的产粮区和人口聚居区。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "永安溪休闲绿道景区等级为4A，地址为仙居县永安公园至清口园村。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2024/6/28/art_1229889090_58910335.html",
+        "source_title": "台州仙居永安溪休闲绿道",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "景区等级:4A地址:仙居县永安公园至清口园村",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "沿最美家乡河而建的国家4A级免费绿道。",
+    "keywords_en": [
+      "Yong'an River",
+      "greenway",
+      "most beautiful hometown river",
+      "Xianju"
+    ],
+    "imagery": [
+      "溪水与绿道并行",
+      "永安溪晨雾",
+      "骑行者在林荫道"
+    ],
+    "best_season": "3-11月"
+  },
+  {
+    "id": "tz-sce-26cf87",
+    "name": "后岸乡居旅游",
+    "facts": [
+      "后岸村是2016年度浙江省美丽乡村特色精品村之一。",
+      "后岸乡居旅游景区等级为4A，地址为天台县街头镇后岸村。",
+      "天台县辖3街道7镇5乡。",
+      "后岸乡居景区信息由台州市文化广电旅游体育局于2024年6月28日发布。"
+    ],
+    "fact_records": [
+      {
+        "text": "后岸村是2016年度浙江省美丽乡村特色精品村之一。",
+        "source_url": "https://zh.wikipedia.org/wiki/天台县",
+        "source_title": "维基百科：天台县",
+        "source_publisher": "维基百科",
+        "evidence_quote": "塔后、沸头、山头下、后岸等四个乡村被评为“2016年度浙江省美丽乡村特色精品村”",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "后岸乡居旅游景区等级为4A，地址为天台县街头镇后岸村。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2024/6/28/art_1229889090_58910336.html",
+        "source_title": "台州天台后岸乡居旅游景区",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "景区等级:4A地址:天台县街头镇后岸村",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "天台县辖3街道7镇5乡。",
+        "source_url": "https://zh.wikipedia.org/wiki/天台县",
+        "source_title": "维基百科：天台县",
+        "source_publisher": "维基百科",
+        "evidence_quote": "全县辖3街道7镇5乡",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "后岸乡居景区信息由台州市文化广电旅游体育局于2024年6月28日发布。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2024/6/28/art_1229889090_58910336.html",
+        "source_title": "台州天台后岸乡居旅游景区",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "发布日期：2024-06-28",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "天台街头镇岩壁环抱的美丽乡村与乡居样本。",
+    "keywords_en": [
+      "Hou'an Village",
+      "rural tourism",
+      "Tiantai",
+      "homestay"
+    ],
+    "imagery": [
+      "十里铁甲龙岩壁",
+      "桃花林与村舍",
+      "始丰溪畔民宿"
+    ],
+    "best_season": "3-4月桃花、6-9月避暑"
+  },
+  {
+    "id": "tz-sce-bda150",
+    "name": "蛇蟠岛景区",
+    "facts": [
+      "蛇蟠岛是国家4A级旅游景区，地处浙东沿海三门湾畔，面积19.68平方公里，为台州市第一大岛。",
+      "岛上有国内规模最大的海岛采石场遗址，千年开采遗下1360余个洞窟，有“千洞岛”之称。",
+      "“千洞连环洞”有大洞小洞、横洞竖洞、水洞旱洞、直洞弯洞，且支洞旁出、洞中套洞。",
+      "景区拥有海盗村、野人洞、滑泥公园、黄泥洞古村、狮子岭观景平台等景点。",
+      "蛇蟠岛景区等级为4A，地址为三门县蛇蟠乡。"
+    ],
+    "fact_records": [
+      {
+        "text": "蛇蟠岛是国家4A级旅游景区，地处浙东沿海三门湾畔，面积19.68平方公里，为台州市第一大岛。",
+        "source_url": "http://www.shepandao.com/",
+        "source_title": "蛇蟠岛旅游官方网站",
+        "source_publisher": "浙江蛇蟠岛旅游开发有限公司",
+        "evidence_quote": "蛇蟠岛是国家AAAA级旅游景区，地处浙东沿海三门湾畔，面积19.68平方公里，为台州市第一大岛。",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "岛上有国内规模最大的海岛采石场遗址，千年开采遗下1360余个洞窟，有“千洞岛”之称。",
+        "source_url": "http://www.shepandao.com/",
+        "source_title": "蛇蟠岛旅游官方网站",
+        "source_publisher": "浙江蛇蟠岛旅游开发有限公司",
+        "evidence_quote": "这里，有国内规模最大的海岛采石场遗址。千年开采，遗下1360余个洞窟，有“千洞岛”之美称。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "“千洞连环洞”有大洞小洞、横洞竖洞、水洞旱洞、直洞弯洞，且支洞旁出、洞中套洞。",
+        "source_url": "http://www.shepandao.com/",
+        "source_title": "蛇蟠岛旅游官方网站",
+        "source_publisher": "浙江蛇蟠岛旅游开发有限公司",
+        "evidence_quote": "有大洞小洞、横洞竖洞、水洞旱洞、直洞弯洞，且支洞旁出，洞中套洞。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "景区拥有海盗村、野人洞、滑泥公园、黄泥洞古村、狮子岭观景平台等景点。",
+        "source_url": "http://www.shepandao.com/",
+        "source_title": "蛇蟠岛旅游官方网站",
+        "source_publisher": "浙江蛇蟠岛旅游开发有限公司",
+        "evidence_quote": "海盗村野人洞滑泥公园黄泥洞古村狮子岭观景平台",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "蛇蟠岛景区等级为4A，地址为三门县蛇蟠乡。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2024/6/28/art_1229889090_58910338.html",
+        "source_title": "台州市三门蛇蟠岛景区",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "景区等级:4A地址:三门县蛇蟠乡",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "千年采石遗下1360余洞窟的“千洞岛”。",
+    "keywords_en": [
+      "Shepan Island",
+      "quarry caves",
+      "pirates' village",
+      "Sanmen Bay"
+    ],
+    "imagery": [
+      "海盗村洞窟",
+      "野人洞石窗",
+      "滑泥公园滩涂"
+    ],
+    "best_season": "5-10月"
+  },
+  {
+    "id": "tz-sce-8dba09",
+    "name": "九峰景区",
+    "facts": [
+      "九峰公园现占地112万平方米，是国家4A级旅游景区。",
+      "九峰公园前身为宋代瑞隆感应院和清代九峰书院，1959年正式建园，是浙江省开园最早的县级公园。",
+      "公园主要景点包括瑞隆感应塔、方山双塔、九峰烈士墓、丫髻岩、铁米筛井、陈叔亮书画馆、马尾飞瀑等。",
+      "瑞隆感应塔建于963年，为楼阁式仿木结构、八面七级砖塔。",
+      "九峰公园素有一石、二潭、三井、八亭和三塔、九峰、十二景之说。",
+      "九峰景区等级为4A，地址为黄岩区九峰路295号。"
+    ],
+    "fact_records": [
+      {
+        "text": "九峰公园现占地112万平方米，是国家4A级旅游景区。",
+        "source_url": "https://zh.wikipedia.org/wiki/九峰公园",
+        "source_title": "维基百科：九峰公园",
+        "source_publisher": "维基百科",
+        "evidence_quote": "九峰公园是中华人民共和国浙江省台州市黄岩区的一座公园，现占地112万平方米，是国家4A级旅游景区。",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "九峰公园前身为宋代瑞隆感应院和清代九峰书院，1959年正式建园，是浙江省开园最早的县级公园。",
+        "source_url": "https://zh.wikipedia.org/wiki/九峰公园",
+        "source_title": "维基百科：九峰公园",
+        "source_publisher": "维基百科",
+        "evidence_quote": "九峰公园的前身为宋代的瑞隆感应院和清代的九峰书院，正式建园的时间在1959年，是浙江省开园最早的县级公园。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "公园主要景点包括瑞隆感应塔、方山双塔、九峰烈士墓、丫髻岩、铁米筛井、陈叔亮书画馆、马尾飞瀑等。",
+        "source_url": "https://zh.wikipedia.org/wiki/九峰公园",
+        "source_title": "维基百科：九峰公园",
+        "source_publisher": "维基百科",
+        "evidence_quote": "九峰公园的主要景点有：瑞隆感应塔、方山双塔、九峰烈士墓、丫髻岩、铁米筛井、陈叔亮书画馆、马尾飞瀑、报春园、桃花潭、龙珠湖、三叠瀑、魁字岩摩崖石刻、珍珠泉、瓢羹池等。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "瑞隆感应塔建于963年，为楼阁式仿木结构、八面七级砖塔。",
+        "source_url": "http://www.jfpark.com/",
+        "source_title": "九峰公园官方网站",
+        "source_publisher": "黄岩九峰公园",
+        "evidence_quote": "三塔是瑞隆感应塔和望娘双塔，其中瑞隆感应塔为北宁建隆四年（963年）所建系楼阁式仿木结构，八面七级传塔",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "九峰公园素有一石、二潭、三井、八亭和三塔、九峰、十二景之说。",
+        "source_url": "http://www.jfpark.com/",
+        "source_title": "九峰公园官方网站",
+        "source_publisher": "黄岩九峰公园",
+        "evidence_quote": "九峰公园素有一石，二潭，三井和八亭之说；又有三塔，九峰和十二景之称。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "九峰景区等级为4A，地址为黄岩区九峰路295号。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2024/6/28/art_1229889090_58910331.html",
+        "source_title": "黄岩九峰景区",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "景区等级:4A地址:黄岩区九峰路295号",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "浙江省开园最早的县级公园，三塔九峰十二景。",
+    "keywords_en": [
+      "Jiufeng Park",
+      "Huangyan",
+      "Ruiling Pagoda",
+      "county park"
+    ],
+    "imagery": [
+      "瑞隆感应塔",
+      "九峰山云雾",
+      "桃花潭与古亭"
+    ],
+    "best_season": "2-4月梅花、10-11月秋色"
+  },
+  {
+    "id": "tz-sce-97bdb9",
+    "name": "柔川景区",
+    "facts": [
+      "柔川景区等级为4A，地址为黄岩区屿头乡沙滩村。",
+      "柔川景区所在的黄岩区是台州市3个市辖区之一。",
+      "柔川景区信息由台州市文化广电旅游体育局于2024年6月28日发布。",
+      "2018年1月5日，黄岩区文广新局批复同意屿头乡沙滩文化礼堂筹建民办非企业单位。"
+    ],
+    "fact_records": [
+      {
+        "text": "柔川景区等级为4A，地址为黄岩区屿头乡沙滩村。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2024/6/28/art_1229889090_58910333.html",
+        "source_title": "黄岩柔川景区",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "景区等级:4A地址:黄岩区屿头乡沙滩村",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "柔川景区所在的黄岩区是台州市3个市辖区之一。",
+        "source_url": "https://zh.wikipedia.org/wiki/台州市",
+        "source_title": "维基百科：台州市",
+        "source_publisher": "维基百科",
+        "evidence_quote": "市辖区：椒江区、黄岩区、路桥区",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "柔川景区信息由台州市文化广电旅游体育局于2024年6月28日发布。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2024/6/28/art_1229889090_58910333.html",
+        "source_title": "黄岩柔川景区",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "发布日期：2024-06-28",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "2018年1月5日，黄岩区文广新局批复同意屿头乡沙滩文化礼堂筹建民办非企业单位。",
+        "source_url": "https://www.zjhy.gov.cn/art/2018/12/29/art_1633710_31478026.html",
+        "source_title": "关于同意黄岩区屿头乡沙滩文化礼堂筹建民办非企业单位的批复",
+        "source_publisher": "台州市黄岩区人民政府",
+        "evidence_quote": "黄岩区文化广电新闻出版局2018年1月5日",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "屿头乡沙滩村溪谷间的乡野景区。",
+    "keywords_en": [
+      "Rouchuan",
+      "Yutou",
+      "Huangyan",
+      "rural scenic area"
+    ],
+    "imagery": [
+      "柔极溪溪谷",
+      "沙滩村古屋",
+      "山地竹林"
+    ],
+    "best_season": "4-10月"
+  },
+  {
+    "id": "tz-sce-092abe",
+    "name": "南屏乡旅游景区",
+    "facts": [
+      "南屏乡旅游景区等级为4A，地址为天台县南屏乡。",
+      "南屏乡人民政府驻天台县南屏乡前杨村前杨庵。",
+      "天台县辖3街道7镇5乡。",
+      "南屏乡旅游景区信息由台州市文化广电旅游体育局于2024年6月28日发布。"
+    ],
+    "fact_records": [
+      {
+        "text": "南屏乡旅游景区等级为4A，地址为天台县南屏乡。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2024/6/28/art_1229889090_58910334.html",
+        "source_title": "天台南屏旅游景区",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "景区等级:4A地址:天台县南屏乡",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "南屏乡人民政府驻天台县南屏乡前杨村前杨庵。",
+        "source_url": "https://www.zjtt.gov.cn/art/2024/10/24/art_1229807156_14455.html",
+        "source_title": "天台县南屏乡人民政府信息公开指南（2024年）",
+        "source_publisher": "天台县人民政府",
+        "evidence_quote": "工作机构名称：天台县南屏乡人民政府党政综合办公室办公地址：天台县南屏乡前杨村前杨庵",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "天台县辖3街道7镇5乡。",
+        "source_url": "https://zh.wikipedia.org/wiki/天台县",
+        "source_title": "维基百科：天台县",
+        "source_publisher": "维基百科",
+        "evidence_quote": "全县辖3街道7镇5乡",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "南屏乡旅游景区信息由台州市文化广电旅游体育局于2024年6月28日发布。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2024/6/28/art_1229889090_58910334.html",
+        "source_title": "天台南屏旅游景区",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "发布日期：2024-06-28",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "天台山南麓的梯田古村与南山秋色。",
+    "keywords_en": [
+      "Nanping",
+      "Tiantai",
+      "terraced fields",
+      "ancient village"
+    ],
+    "imagery": [
+      "南黄古道",
+      "梯田稻浪",
+      "前杨村古祠堂"
+    ],
+    "best_season": "10-11月秋色"
+  },
+  {
+    "id": "tz-sce-bc6308",
+    "name": "台州海洋世界",
+    "facts": [
+      "台州海洋世界位于台州市椒江区台州市民广场西北侧，占地约15.5亩。",
+      "场馆建筑面积8903平方米，共分五层，是全世界为数不多的从上往下参观的水族馆之一。",
+      "馆内海洋生物约10000余只（尾），设有热带雨林馆、珊瑚礁生物馆、海底隧道馆等展示区。",
+      "台州海洋世界于2005年5月1日正式对外开放。",
+      "台州海洋世界等级为4A，地址为椒江区广场中路37号。"
+    ],
+    "fact_records": [
+      {
+        "text": "台州海洋世界位于台州市椒江区台州市民广场西北侧，占地约15.5亩。",
+        "source_url": "https://zh.wikipedia.org/wiki/台州海洋世界",
+        "source_title": "维基百科：台州海洋世界",
+        "source_publisher": "维基百科",
+        "evidence_quote": "台州海洋世界位于浙江省台州市椒江區台州市民广场西北侧，占地约15.5亩",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "场馆建筑面积8903平方米，共分五层，是全世界为数不多的从上往下参观的水族馆之一。",
+        "source_url": "https://zh.wikipedia.org/wiki/台州海洋世界",
+        "source_title": "维基百科：台州海洋世界",
+        "source_publisher": "维基百科",
+        "evidence_quote": "建筑面积8903平方米，共分五层，是全世界为数不多的从上往下参观的水族馆之一",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "馆内海洋生物约10000余只（尾），设有热带雨林馆、珊瑚礁生物馆、海底隧道馆等展示区。",
+        "source_url": "https://zh.wikipedia.org/wiki/台州海洋世界",
+        "source_title": "维基百科：台州海洋世界",
+        "source_publisher": "维基百科",
+        "evidence_quote": "内有海洋生物约10000余只（尾），分为热带雨林馆、珊瑚礁生物馆、海底隧道馆、等海洋生物展示和游乐设施",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "台州海洋世界于2005年5月1日正式对外开放。",
+        "source_url": "https://zh.wikipedia.org/wiki/台州海洋世界",
+        "source_title": "维基百科：台州海洋世界",
+        "source_publisher": "维基百科",
+        "evidence_quote": "于2005年5月1日正式对外开放",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "台州海洋世界等级为4A，地址为椒江区广场中路37号。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2024/6/28/art_1229889090_58910340.html",
+        "source_title": "台州市海洋世界",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "景区等级:4A地址:椒江区广场中路37号",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "台州市区以海洋生物展示与表演为主的都市水族馆。",
+    "keywords_en": [
+      "Taizhou Ocean World",
+      "aquarium",
+      "Jiaojiang",
+      "marine life"
+    ],
+    "imagery": [
+      "海底隧道",
+      "人鲨共舞",
+      "珊瑚礁展缸"
+    ],
+    "best_season": "全年"
+  },
+  {
+    "id": "tz-sce-ad43f0",
+    "name": "灵湖景区",
+    "facts": [
+      "灵湖景区于2020年2月19日恢复开放，是台州率先重新开放的A级景区之一。",
+      "灵湖景区等级为4A，地址为临海市灵湖景区。",
+      "灵湖景区信息由台州市文化广电旅游体育局于2024年6月28日发布。",
+      "灵湖景区所在的临海市是1994年国务院公布的国家历史文化名城。"
+    ],
+    "fact_records": [
+      {
+        "text": "灵湖景区于2020年2月19日恢复开放，是台州率先重新开放的A级景区之一。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2020/2/21/art_1229052968_44397742.html",
+        "source_title": "临海市台州府城文化旅游区、灵湖景区今起恢复开放",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "临海市台州府城文化旅游区（江南长城、东湖公园），灵湖景区于今天（2月19日）正式恢复开放，成为台州率先重新开放的A级景区。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "灵湖景区等级为4A，地址为临海市灵湖景区。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2024/6/28/art_1229889090_58910332.html",
+        "source_title": "临海灵湖景区",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "景区等级:4A地址:临海市灵湖景区",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "灵湖景区信息由台州市文化广电旅游体育局于2024年6月28日发布。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2024/6/28/art_1229889090_58910332.html",
+        "source_title": "临海灵湖景区",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "发布日期：2024-06-28",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "灵湖景区所在的临海市是1994年国务院公布的国家历史文化名城。",
+        "source_url": "https://zh.wikipedia.org/wiki/临海市",
+        "source_title": "维基百科：临海市",
+        "source_publisher": "维基百科",
+        "evidence_quote": "1994年被国务院公布为国家历史文化名城。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "临海新城的环湖生态景区与城市会客厅。",
+    "keywords_en": [
+      "Linghu",
+      "Linhai",
+      "lake park",
+      "urban green space"
+    ],
+    "imagery": [
+      "灵湖音乐喷泉",
+      "环湖绿道",
+      "得月园画展"
+    ],
+    "best_season": "3-5月、9-11月"
+  },
+  {
+    "id": "tz-sce-4e4f51",
+    "name": "长屿硐天旅游区",
+    "facts": [
+      "长屿硐天位于温岭市新河镇长屿，由双门硐、观夕硐、水云硐、灵霄硐、熊猫馆等景点组成。",
+      "长屿硐群是自南北朝以来人工开采石板后留下的景观，迄今已有1500多年历史。",
+      "风景区总面积16.18平方公里，由八仙岩、双门硐、崇国寺和野山四大景区组成。",
+      "观夕硐位于长屿硐天凤凰山北麓，水云硐也位于凤凰山北麓。",
+      "2020年“五一”假期首日，长屿硐天景区接待游客13780人次，未超过景区日最大承载量的30%。",
+      "长屿硐天旅游区等级为4A，地址为温岭市新河镇长屿硐天景区。"
+    ],
+    "fact_records": [
+      {
+        "text": "长屿硐天位于温岭市新河镇长屿，由双门硐、观夕硐、水云硐、灵霄硐、熊猫馆等景点组成。",
+        "source_url": "https://zh.wikipedia.org/wiki/温岭市",
+        "source_title": "维基百科：温岭市",
+        "source_publisher": "维基百科",
+        "evidence_quote": "长屿硐天-长屿硐天位于新河镇的长屿，由双门硐、观夕硐、水云硐、灵霄硐、熊猫馆等景点组成",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "长屿硐群是自南北朝以来人工开采石板后留下的景观，迄今已有1500多年历史。",
+        "source_url": "https://zh.wikipedia.org/wiki/温岭市",
+        "source_title": "维基百科：温岭市",
+        "source_publisher": "维基百科",
+        "evidence_quote": "长屿硐群是自南北朝以来人工开采石板后留下来的景观，迄今已有1500多年的历史。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "风景区总面积16.18平方公里，由八仙岩、双门硐、崇国寺和野山四大景区组成。",
+        "source_url": "http://www.changyudongtian.com/",
+        "source_title": "长屿硐天风景区官方网站",
+        "source_publisher": "长屿硐天风景区",
+        "evidence_quote": "风景区总面积为16.18平方公里,由八仙岩、双门硐、崇国寺和野山四大景区组成",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "观夕硐位于长屿硐天凤凰山北麓，水云硐也位于凤凰山北麓。",
+        "source_url": "http://www.changyudongtian.com/",
+        "source_title": "长屿硐天风景区官方网站",
+        "source_publisher": "长屿硐天风景区",
+        "evidence_quote": "观夕硐位于长屿硐天凤凰山北麓水云硐位于长屿硐天凤凰山北麓",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "2020年“五一”假期首日，长屿硐天景区接待游客13780人次，未超过景区日最大承载量的30%。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2020/5/2/art_1229052967_51799156.html",
+        "source_title": "“五一”假期长屿硐天景区严格疫情防控措施 有序接待游客出行游玩",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "首日，景区共接待游客13780人次，未超过景区日最大承载量的30%。",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "长屿硐天旅游区等级为4A，地址为温岭市新河镇长屿硐天景区。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2024/6/28/art_1229889090_58910342.html",
+        "source_title": "温岭长屿硐天",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "景区等级:4A地址:温岭市新河镇长屿硐天景区",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "南北朝以来人工采石留下的千年硐窟群。",
+    "keywords_en": [
+      "Changyu Dongtian",
+      "quarry caves",
+      "Wenling",
+      "stone culture"
+    ],
+    "imagery": [
+      "观夕硐岩洞音乐厅",
+      "水云硐石文化馆",
+      "双门硐石窗"
+    ],
+    "best_season": "全年（夏季洞内清凉）"
+  },
+  {
+    "id": "tz-sce-16b4b1",
+    "name": "方山景区",
+    "facts": [
+      "方山位于温岭市大溪镇，由方山、南嵩岩、狮峰三大景区组成。",
+      "方山—长屿硐天是国家4A级旅游景区。",
+      "方山景区等级为4A，地址为温岭市大溪镇滥田湖塘头岗村。",
+      "方山景区信息由台州市文化广电旅游体育局于2024年6月28日发布。"
+    ],
+    "fact_records": [
+      {
+        "text": "方山位于温岭市大溪镇，由方山、南嵩岩、狮峰三大景区组成。",
+        "source_url": "https://zh.wikipedia.org/wiki/温岭市",
+        "source_title": "维基百科：温岭市",
+        "source_publisher": "维基百科",
+        "evidence_quote": "方山-方山位于大溪镇，由方山、南嵩岩、狮峰三大景区组成。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "方山—长屿硐天是国家4A级旅游景区。",
+        "source_url": "https://zh.wikipedia.org/wiki/台州市",
+        "source_title": "维基百科：台州市",
+        "source_publisher": "维基百科",
+        "evidence_quote": "方山—长屿硐天（国家4A级旅游景区）",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "方山景区等级为4A，地址为温岭市大溪镇滥田湖塘头岗村。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2024/6/28/art_1229889090_58910337.html",
+        "source_title": "台州温岭方山景区",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "景区等级:4A地址:温岭市大溪镇滥田湖塘头岗村",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "方山景区信息由台州市文化广电旅游体育局于2024年6月28日发布。",
+        "source_url": "https://wgltj.zjtz.gov.cn/art/2024/6/28/art_1229889090_58910337.html",
+        "source_title": "台州温岭方山景区",
+        "source_publisher": "台州市文化广电旅游体育局",
+        "evidence_quote": "发布日期：2024-06-28",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "温岭大溪的方山—南嵩岩火山岩峰林。",
+    "keywords_en": [
+      "Fangshan",
+      "Wenling",
+      "volcanic rock",
+      "Nansongyan"
+    ],
+    "imagery": [
+      "方山平台远眺",
+      "南嵩岩峡谷",
+      "羊角洞道观"
+    ],
+    "best_season": "3-5月、9-11月"
+  },
+  {
+    "id": "tz-shitang",
+    "name": "石塘",
+    "facts": [
+      "石塘镇位于温岭市东南沿海，由原石塘、箬山、钓浜三镇于2001年合并重组而成，全镇面积28.47平方公里，海岸线长5.5公里。",
+      "镇内建筑多用岩石垒成，温岭中心渔港位于境内，是国家级中心渔港。",
+      "箬山一带居民属闽南民系。",
+      "2013年8月，里箬村获批第二批中国传统村落。",
+      "1999年11月16日，经中国科学院院士王绶绾测算确定，2000年祖国大陆第一道阳光照射地点为温岭石塘。"
+    ],
+    "fact_records": [
+      {
+        "text": "石塘镇位于温岭市东南沿海，由原石塘、箬山、钓浜三镇于2001年合并重组而成，全镇面积28.47平方公里，海岸线长5.5公里。",
+        "source_url": "https://zh.wikipedia.org/wiki/石塘镇_(温岭市)",
+        "source_title": "维基百科：石塘镇 (温岭市)",
+        "source_publisher": "维基百科",
+        "evidence_quote": "石塘镇位于浙江省温岭市东南沿海，由原温岭市石塘、箬山、钓浜三镇于2001年合并重组而成，全镇面积28.47平方公里，海岸线长5.5公里",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "镇内建筑多用岩石垒成，温岭中心渔港位于境内，是国家级中心渔港。",
+        "source_url": "https://zh.wikipedia.org/wiki/石塘镇_(温岭市)",
+        "source_title": "维基百科：石塘镇 (温岭市)",
+        "source_publisher": "维基百科",
+        "evidence_quote": "镇内的建筑多用岩石垒成，与温岭市松门镇相邻。温岭中心渔港位于境内，是国家级中心渔港。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "箬山一带居民属闽南民系。",
+        "source_url": "https://zh.wikipedia.org/wiki/石塘镇_(温岭市)",
+        "source_title": "维基百科：石塘镇 (温岭市)",
+        "source_publisher": "维基百科",
+        "evidence_quote": "箬山镇是閩南民系。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "2013年8月，里箬村获批第二批中国传统村落。",
+        "source_url": "https://zh.wikipedia.org/wiki/石塘镇_(温岭市)",
+        "source_title": "维基百科：石塘镇 (温岭市)",
+        "source_publisher": "维基百科",
+        "evidence_quote": "2013年8月，里箬村获批第二批中国传统村落。",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      },
+      {
+        "text": "1999年11月16日，经中国科学院院士王绶绾测算确定，2000年祖国大陆第一道阳光照射地点为温岭石塘。",
+        "source_url": "https://zh.wikipedia.org/wiki/温岭市",
+        "source_title": "维基百科：温岭市",
+        "source_publisher": "维基百科",
+        "evidence_quote": "1999年11月16日，经中国科学院院士王绶绾测算确定，2000年祖国大陆第一道阳光照射地点为温岭石塘。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+        "reuse_status": "fact-only-cc-by-sa-attribution",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "东海石屋渔村与千年曙光首照地。",
+    "keywords_en": [
+      "Shitang",
+      "stone houses",
+      "fishing port",
+      "first sunrise"
+    ],
+    "imagery": [
+      "石屋石街依山面海",
+      "千年曙光碑",
+      "箬山闽南渔村"
+    ],
+    "best_season": "5-10月"
+  },
+  {
+    "id": "tz-xianju-huadeng",
+    "name": "仙居花灯",
+    "facts": [
+      "灯彩（仙居花灯）2006年列入第一批国家级非遗名录，项目编号Ⅶ-50，申报地区为浙江省仙居县。",
+      "仙居针刺无骨花灯因灯面图案由刀凿针刺成孔、灯身无骨而得名，发源地在仙居县皤滩。",
+      "相传无骨花灯始于唐代，俗称“唐灯”，明清时技艺趋于成熟。",
+      "1996年，仙居针刺无骨花灯获中国民间艺术作品金奖、澳门第四届国际艺术博览会金奖。",
+      "2000年，仙居县被文化部命名为“中国民间艺术之乡”。",
+      "无骨花灯花色品种曾多达八十余种，现已抢救恢复27种。"
+    ],
+    "fact_records": [
+      {
+        "text": "灯彩（仙居花灯）2006年列入第一批国家级非遗名录，项目编号Ⅶ-50，申报地区为浙江省仙居县。",
+        "source_url": "https://www.ihchina.cn/project_details/14058.html",
+        "source_title": "中国非物质文化遗产网·灯彩（仙居花灯）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "项目序号：349项目编号：Ⅶ-50公布时间：2006(第一批)类别：传统美术所属地区：浙江省类型：新增项目申报地区或单位：浙江省仙居县",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "仙居针刺无骨花灯因灯面图案由刀凿针刺成孔、灯身无骨而得名，发源地在仙居县皤滩。",
+        "source_url": "https://www.ihchina.cn/project_details/14058.html",
+        "source_title": "中国非物质文化遗产网·灯彩（仙居花灯）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "仙居针刺无骨花灯系因灯面图案由刀凿针刺成孔、灯身无骨而得名，其发源地在浙江省仙居县皤滩",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "相传无骨花灯始于唐代，俗称“唐灯”，明清时技艺趋于成熟。",
+        "source_url": "https://www.ihchina.cn/project_details/14058.html",
+        "source_title": "中国非物质文化遗产网·灯彩（仙居花灯）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "相传无骨花灯始于唐代，俗称“唐灯”，明清时技艺趋于成熟。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "1996年，仙居针刺无骨花灯获中国民间艺术作品金奖、澳门第四届国际艺术博览会金奖。",
+        "source_url": "https://www.ihchina.cn/project_details/14058.html",
+        "source_title": "中国非物质文化遗产网·灯彩（仙居花灯）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "1996年，仙居针刺无骨花灯荣获中国民间艺术作品金奖、澳门第四届国际艺术博览会金奖。",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "2000年，仙居县被文化部命名为“中国民间艺术之乡”。",
+        "source_url": "https://www.ihchina.cn/project_details/14058.html",
+        "source_title": "中国非物质文化遗产网·灯彩（仙居花灯）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "2000年，仙居县被文化部命名为“中国民间艺术之乡”。",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "无骨花灯花色品种曾多达八十余种，现已抢救恢复27种。",
+        "source_url": "https://www.ihchina.cn/project_details/14058.html",
+        "source_title": "中国非物质文化遗产网·灯彩（仙居花灯）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "无骨花灯的花色品种曾经多达八十余种，现已抢救恢复27种",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "针刺无骨、灯面透光的唐代“唐灯”技艺。",
+    "keywords_en": [
+      "Xianju lantern",
+      "needle-pricked",
+      "bamboo-free lantern",
+      "intangible heritage"
+    ],
+    "imagery": [
+      "针刺灯面透光",
+      "皤滩古街花灯",
+      "组灯夜游"
+    ],
+    "best_season": "春节、元宵"
+  },
+  {
+    "id": "tz-fanhuang-zhudiao",
+    "name": "黄岩翻簧竹雕",
+    "facts": [
+      "竹刻（黄岩翻簧竹雕）2008年列入第二批国家级非遗扩展项目，项目编号Ⅶ-46，申报地区为台州市黄岩区。",
+      "黄岩翻簧竹雕始创于清代同治九年（1870），黄岩是国内最早创制翻簧竹雕的地区之一。",
+      "其工艺将毛竹去青取簧，经煮、压、刨、晒后胶合或镶嵌在木胎、竹片上，再磨光雕刻。",
+      "浅浮雕和线雕是主要装饰手法，能在厚度不到半毫米的簧面上表现画面层次。",
+      "制作翻簧时保留竹节翻出竹簧，采用三棱雕刀雕刻，是黄岩翻簧竹雕独有的技艺。"
+    ],
+    "fact_records": [
+      {
+        "text": "竹刻（黄岩翻簧竹雕）2008年列入第二批国家级非遗扩展项目，项目编号Ⅶ-46，申报地区为台州市黄岩区。",
+        "source_url": "https://www.ihchina.cn/project_details/14035.html",
+        "source_title": "中国非物质文化遗产网·竹刻（黄岩翻簧竹雕）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "项目序号：345项目编号：Ⅶ-46公布时间：2008(第二批)类别：传统美术所属地区：浙江省类型：扩展项目申报地区或单位：浙江省台州市黄岩区",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "黄岩翻簧竹雕始创于清代同治九年（1870），黄岩是国内最早创制翻簧竹雕的地区之一。",
+        "source_url": "https://www.ihchina.cn/project_details/14035.html",
+        "source_title": "中国非物质文化遗产网·竹刻（黄岩翻簧竹雕）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "黄岩翻簧竹雕是浙江省黄岩地区民间传统的工艺品种，它始创于清代同治九年（1870），至今已有百余年历史。黄岩是国内最早创制翻簧竹雕的地区之一",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "其工艺将毛竹去青取簧，经煮、压、刨、晒后胶合或镶嵌在木胎、竹片上，再磨光雕刻。",
+        "source_url": "https://www.ihchina.cn/project_details/14035.html",
+        "source_title": "中国非物质文化遗产网·竹刻（黄岩翻簧竹雕）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "其工艺是将毛竹去青取簧，经过煮、压、刨、晒等工序后，胶合或镶嵌在木胎、竹片上，然后磨光",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "浅浮雕和线雕是主要装饰手法，能在厚度不到半毫米的簧面上表现画面层次。",
+        "source_url": "https://www.ihchina.cn/project_details/14035.html",
+        "source_title": "中国非物质文化遗产网·竹刻（黄岩翻簧竹雕）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "浅浮雕和线雕是翻簧制品的主要装饰手法，线条粗中有细、疏密结合，能在厚度不到半毫米的簧面上表现出画面的不同层次，精致异常。",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "制作翻簧时保留竹节翻出竹簧，采用三棱雕刀雕刻，是黄岩翻簧竹雕独有的技艺。",
+        "source_url": "https://www.ihchina.cn/project_details/14035.html",
+        "source_title": "中国非物质文化遗产网·竹刻（黄岩翻簧竹雕）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "制作翻簧时保留竹节翻出竹簧，采用三棱雕刀进行雕刻，这是黄岩翻簧竹雕独有的技艺。",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "取毛竹内簧雕刻、色泽如象牙的黄岩绝艺。",
+    "keywords_en": [
+      "Huangyan bamboo carving",
+      "fanhuang",
+      "bamboo veneer",
+      "intangible heritage"
+    ],
+    "imagery": [
+      "半毫米簧面浅浮雕",
+      "翻簧茶叶盒",
+      "三棱雕刀特写"
+    ],
+    "best_season": "全年"
+  },
+  {
+    "id": "tz-liuruan",
+    "name": "刘阮传说",
+    "facts": [
+      "刘阮传说2014年列入第四批国家级非遗名录，项目编号Ⅰ-129，申报地区为天台县。",
+      "传说以刘晨、阮肇采药遇仙、与仙女结为姻缘为主要内容，主要流传于天台县桃源周边村落。",
+      "刘阮传说始于东汉，东晋干宝《搜神记》、南朝刘义庆《幽明录》等都有记录。",
+      "2013年，天台县与新昌县整理出59篇传说和19则歌谣，编印《刘阮传说》一书。",
+      "刘阮传说以天台山实景为依托，传奇情节与实地山水景观一一对应。"
+    ],
+    "fact_records": [
+      {
+        "text": "刘阮传说2014年列入第四批国家级非遗名录，项目编号Ⅰ-129，申报地区为天台县。",
+        "source_url": "https://www.ihchina.cn/project_details/12378.html",
+        "source_title": "中国非物质文化遗产网·刘阮传说",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "项目序号：1223项目编号：Ⅰ-129公布时间：2014(第四批)类别：民间文学所属地区：浙江省类型：新增项目申报地区或单位：浙江省天台县",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "传说以刘晨、阮肇采药遇仙、与仙女结为姻缘为主要内容，主要流传于天台县桃源周边村落。",
+        "source_url": "https://www.ihchina.cn/project_details/12378.html",
+        "source_title": "中国非物质文化遗产网·刘阮传说",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "刘阮传说是以刘晨、阮肇采药遇仙，与仙女结为姻缘为主要内容的神话爱情故事，主要流传于浙江省天台县桃源周边的上宝相、下宝相、水磨坑、白岩等村",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "刘阮传说始于东汉，东晋干宝《搜神记》、南朝刘义庆《幽明录》等都有记录。",
+        "source_url": "https://www.ihchina.cn/project_details/12378.html",
+        "source_title": "中国非物质文化遗产网·刘阮传说",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "刘阮传说始于东汉，在民间口耳相传，是流传甚广的神话爱情故事。东晋干宝《搜神记》、南朝刘义庆《幽明录》等都有记录。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "2013年，天台县与新昌县整理出59篇传说和19则歌谣，编印《刘阮传说》一书。",
+        "source_url": "https://www.ihchina.cn/project_details/12378.html",
+        "source_title": "中国非物质文化遗产网·刘阮传说",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "2013年，天台县与新昌县整理出59篇传说和19则歌谣，编印了《刘阮传说》一书。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "刘阮传说以天台山实景为依托，传奇情节与实地山水景观一一对应。",
+        "source_url": "https://www.ihchina.cn/project_details/12378.html",
+        "source_title": "中国非物质文化遗产网·刘阮传说",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "一是以天台山实景为依托，传奇情节与实地山水景观一一对应",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "刘晨阮肇天台采药遇仙的东汉神话爱情传说。",
+    "keywords_en": [
+      "Liu Ruan legend",
+      "Tiantai",
+      "immortal tale",
+      "intangible heritage"
+    ],
+    "imagery": [
+      "桃源双女峰",
+      "刘阮采药山径",
+      "古书《幽明录》"
+    ],
+    "best_season": "3-5月桃花"
+  },
+  {
+    "id": "tz-int-34d8d8",
+    "name": "龙舞（坎门花龙）",
+    "facts": [
+      "龙舞（坎门花龙）2011年列入第三批国家级非遗扩展项目，项目编号Ⅲ-4，申报地区为玉环县。",
+      "坎门花龙是流传于玉环坎门渔乡的龙舞，俗称“滚龙”或“挵龙”（闽南话），过去只在闽籍渔民中流传。",
+      "花龙龙口衔珠而舞，被渔民视为“海龙”，舞花龙有“祭海”“祈佑”的意蕴。",
+      "“吉日起档”（腊月择吉日扎制龙头、龙尾）、“化龙归海”（正月十八烧掉龙头、龙尾）是坎门花龙的重要仪轨。",
+      "表演最具特色的是“龙绕柱”，八段龙节和龙尾在数十根龙柱间穿插迂回。"
+    ],
+    "fact_records": [
+      {
+        "text": "龙舞（坎门花龙）2011年列入第三批国家级非遗扩展项目，项目编号Ⅲ-4，申报地区为玉环县。",
+        "source_url": "https://www.ihchina.cn/project_details/12854.html",
+        "source_title": "中国非物质文化遗产网·龙舞（坎门花龙）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "项目序号：107项目编号：Ⅲ-4公布时间：2011(第三批)类别：传统舞蹈所属地区：浙江省类型：扩展项目申报地区或单位：浙江省玉环县",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "坎门花龙是流传于玉环坎门渔乡的龙舞，俗称“滚龙”或“挵龙”（闽南话），过去只在闽籍渔民中流传。",
+        "source_url": "https://www.ihchina.cn/project_details/12854.html",
+        "source_title": "中国非物质文化遗产网·龙舞（坎门花龙）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "坎门花龙是流传于玉环县坎门渔乡的一种“龙舞”，俗称“滚龙”或“挵龙”（闽南话）。过去，该舞只在海边岙口居住的从事捕鱼的闽籍渔民中流传。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "花龙龙口衔珠而舞，被渔民视为“海龙”，舞花龙有“祭海”“祈佑”的意蕴。",
+        "source_url": "https://www.ihchina.cn/project_details/12854.html",
+        "source_title": "中国非物质文化遗产网·龙舞（坎门花龙）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "花龙龙口衔珠而舞，被渔民认为是“海龙”，是“已经成正果的海里的龙”，舞花龙有着渔民“祭海”、“祈佑”的意蕴。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "“吉日起档”（腊月择吉日扎制龙头、龙尾）、“化龙归海”（正月十八烧掉龙头、龙尾）是坎门花龙的重要仪轨。",
+        "source_url": "https://www.ihchina.cn/project_details/12854.html",
+        "source_title": "中国非物质文化遗产网·龙舞（坎门花龙）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "“吉日起档”（农历腊月择吉日扎制龙头、龙尾）、“化龙归海”（正月十八将龙头、龙尾烧掉）等，是坎门花龙活动中不可或缺的仪轨和风俗",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "表演最具特色的是“龙绕柱”，八段龙节和龙尾在数十根龙柱间穿插迂回。",
+        "source_url": "https://www.ihchina.cn/project_details/12854.html",
+        "source_title": "中国非物质文化遗产网·龙舞（坎门花龙）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "坎门花龙表演时，最具特色的是“龙绕柱”：八段龙节和龙尾在龙头的带领下，于海滩（或村庙、人家天井廊柱）竖立的数十根龙柱间穿插迂回",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "玉环坎门渔乡祭海祈佑的闽南龙舞。",
+    "keywords_en": [
+      "Kanmen flower dragon",
+      "Yuhuan",
+      "fishing village",
+      "dragon dance"
+    ],
+    "imagery": [
+      "龙绕柱阵",
+      "龙头挂红",
+      "化龙归海"
+    ],
+    "best_season": "春节至正月十八"
+  },
+  {
+    "id": "tz-int-cfe587",
+    "name": "狮舞（黄沙狮子）",
+    "facts": [
+      "狮舞（黄沙狮子）2006年列入第一批国家级非遗名录，项目编号Ⅲ-5，申报地区为临海市。",
+      "黄沙狮子始创于北宋年间，主要活动于临海市西北山区白水洋镇黄沙洋一带。",
+      "黄沙狮子最大特点是把民间精湛武艺与传统舞狮表演结合，舞武一体。",
+      "跳桌是难度最高的动作，四十几张桌子呈梯形相叠，最高九重约三丈二尺。",
+      "从大年三十到二月初二，黄沙狮子艺人走村串乡表演。"
+    ],
+    "fact_records": [
+      {
+        "text": "狮舞（黄沙狮子）2006年列入第一批国家级非遗名录，项目编号Ⅲ-5，申报地区为临海市。",
+        "source_url": "https://www.ihchina.cn/project_details/12868.html",
+        "source_title": "中国非物质文化遗产网·狮舞（黄沙狮子）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "项目序号：108项目编号：Ⅲ-5公布时间：2006(第一批)类别：传统舞蹈所属地区：浙江省类型：新增项目申报地区或单位：浙江省临海市",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "黄沙狮子始创于北宋年间，主要活动于临海市西北山区白水洋镇黄沙洋一带。",
+        "source_url": "https://www.ihchina.cn/project_details/12868.html",
+        "source_title": "中国非物质文化遗产网·狮舞（黄沙狮子）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "“黄沙狮子”始创于北宋年间，主要活动于浙江临海市西北山区白水洋镇的黄沙洋一带。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "黄沙狮子最大特点是把民间精湛武艺与传统舞狮表演结合，舞武一体。",
+        "source_url": "https://www.ihchina.cn/project_details/12868.html",
+        "source_title": "中国非物质文化遗产网·狮舞（黄沙狮子）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "这项传统表演艺术的最大特点是把民间精湛武艺与传统舞狮表演巧妙地结合起来，舞武一体。",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "跳桌是难度最高的动作，四十几张桌子呈梯形相叠，最高九重约三丈二尺。",
+        "source_url": "https://www.ihchina.cn/project_details/12868.html",
+        "source_title": "中国非物质文化遗产网·狮舞（黄沙狮子）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "跳桌是整个表演中难度较高的，四十几张桌子呈梯形相叠，跳桌到最高时，由九重桌子堆叠起来约有三丈二尺高",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "从大年三十到二月初二，黄沙狮子艺人走村串乡表演。",
+        "source_url": "https://www.ihchina.cn/project_details/12868.html",
+        "source_title": "中国非物质文化遗产网·狮舞（黄沙狮子）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "从大年三十开始到二月初二这一段时间，艺人们要走村串乡地去表演。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "临海白水洋舞武一体、九重跳桌的狮舞绝技。",
+    "keywords_en": [
+      "Huangsha lion",
+      "Linhai",
+      "lion dance",
+      "martial arts"
+    ],
+    "imagery": [
+      "九重桌跳桌",
+      "狮子过堂",
+      "八仙桌翻飞"
+    ],
+    "best_season": "春节至二月初二"
+  },
+  {
+    "id": "tz-int-c010b8",
+    "name": "鼓舞（大奏鼓）",
+    "facts": [
+      "鼓舞（大奏鼓）2008年列入第二批国家级非遗名录，项目编号Ⅲ-42，申报地区为温岭市。",
+      "大奏鼓原名“车鼓亭”，是温岭石塘镇一带的渔村传统舞蹈，随福建惠安渔民迁移流传到石塘，至今三百多年。",
+      "大奏鼓最初由八九人表演，后发展到数十人，最多时可达60人。",
+      "男扮女装是大奏鼓最独特之处，男演员重彩化妆、戴羊角状装饰和大耳环、赤脚扮“渔婆”。",
+      "大奏鼓舞步有马蹲跃步、摆浪步、颤肩四方步等，常用队形有“一箭绕八”“双箭翻浪”等。"
+    ],
+    "fact_records": [
+      {
+        "text": "鼓舞（大奏鼓）2008年列入第二批国家级非遗名录，项目编号Ⅲ-42，申报地区为温岭市。",
+        "source_url": "https://www.ihchina.cn/project_details/12990.html",
+        "source_title": "中国非物质文化遗产网·鼓舞（大奏鼓）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "项目序号：639项目编号：Ⅲ-42公布时间：2008(第二批)类别：传统舞蹈所属地区：浙江省类型：新增项目申报地区或单位：浙江省温岭市",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "大奏鼓原名“车鼓亭”，是温岭石塘镇一带的渔村传统舞蹈，随福建惠安渔民迁移流传到石塘，至今三百多年。",
+        "source_url": "https://www.ihchina.cn/project_details/12990.html",
+        "source_title": "中国非物质文化遗产网·鼓舞（大奏鼓）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "大奏鼓原名“车鼓亭”，是浙江省温岭市石塘镇一带流行的一种渔村传统舞蹈。据说大奏鼓随福建惠安渔民迁移流传到石塘，至今已有三百多年的历史。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "大奏鼓最初由八九人表演，后发展到数十人，最多时可达60人。",
+        "source_url": "https://www.ihchina.cn/project_details/12990.html",
+        "source_title": "中国非物质文化遗产网·鼓舞（大奏鼓）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "大奏鼓最初由八九人表演，后来发展到数十人，最多时可达60人。",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "男扮女装是大奏鼓最独特之处，男演员重彩化妆、戴羊角状装饰和大耳环、赤脚扮“渔婆”。",
+        "source_url": "https://www.ihchina.cn/project_details/12990.html",
+        "source_title": "中国非物质文化遗产网·鼓舞（大奏鼓）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "男扮女装是大奏鼓表演最为独特之处。演出过程中，男演员脸部以重彩化妆，头戴羊角状装饰和大耳环，赤脚扮成“渔婆”",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "大奏鼓舞步有马蹲跃步、摆浪步、颤肩四方步等，常用队形有“一箭绕八”“双箭翻浪”等。",
+        "source_url": "https://www.ihchina.cn/project_details/12990.html",
+        "source_title": "中国非物质文化遗产网·鼓舞（大奏鼓）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "大奏鼓有马蹲跃步、摆浪步、颤肩四方步、小踏步等舞步，队形变化十分丰富，常用的队形图案包括“一箭绕八”、“双箭翻浪”、“双箭门”、“元宝阵”、“半月绕八字”、“滚浪翻花”、“十门阵”、“龙门阵”等。",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "石塘渔村男扮女装、且行且奏的海洋鼓舞。",
+    "keywords_en": [
+      "Dazougu",
+      "Shitang",
+      "fishing dance",
+      "drum dance"
+    ],
+    "imagery": [
+      "男扮渔婆重彩",
+      "两支唢呐领奏",
+      "海滩行进表演"
+    ],
+    "best_season": "春节、重大节庆"
+  },
+  {
+    "id": "tz-int-f5a4aa",
+    "name": "临海词调",
+    "facts": [
+      "临海词调2008年列入第二批国家级非遗名录，项目编号Ⅴ-55，申报地区为临海市。",
+      "临海词调又称“才子调”“仙鹤调”，流行于临海及周边地区，至今已有三百多年历史。",
+      "临海词调有【男工】【女工】【平和】等四十余个曲牌，讲究“字清、腔圆、音雅、板稳”。",
+      "表演者均为男子，小嗓子唱旦角，粗嗓子唱花腔，道白一律采用台州府官话。",
+      "传统保留曲目有《三国》《水浒》《貂蝉拜月》《断桥》等三十余种，《大庆寿》包含12支曲牌。"
+    ],
+    "fact_records": [
+      {
+        "text": "临海词调2008年列入第二批国家级非遗名录，项目编号Ⅴ-55，申报地区为临海市。",
+        "source_url": "https://www.ihchina.cn/project_details/13681.html",
+        "source_title": "中国非物质文化遗产网·临海词调",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "项目序号：748项目编号：Ⅴ-55公布时间：2008(第二批)类别：曲艺所属地区：浙江省类型：新增项目申报地区或单位：浙江省临海市",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "临海词调又称“才子调”“仙鹤调”，流行于临海及周边地区，至今已有三百多年历史。",
+        "source_url": "https://www.ihchina.cn/project_details/13681.html",
+        "source_title": "中国非物质文化遗产网·临海词调",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "临海词调又称“才子调”、“仙鹤调”，流行于浙江省临海市及周边地区，至今已有三百多年的历史。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "临海词调有【男工】【女工】【平和】等四十余个曲牌，讲究“字清、腔圆、音雅、板稳”。",
+        "source_url": "https://www.ihchina.cn/project_details/13681.html",
+        "source_title": "中国非物质文化遗产网·临海词调",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "临海词调有【男工】、【女工】、【平和】等四十余个曲牌，曲调讲究韵律，幽雅清逸，婉转动听。演唱时行腔自然，圆润舒展，韵味无穷，讲究“字清、腔圆、音雅、板稳”",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "表演者均为男子，小嗓子唱旦角，粗嗓子唱花腔，道白一律采用台州府官话。",
+        "source_url": "https://www.ihchina.cn/project_details/13681.html",
+        "source_title": "中国非物质文化遗产网·临海词调",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "表演者均为男子，其中的小嗓子唱旦角，粗嗓子唱花腔，道白一律采用台州府官话。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "传统保留曲目有《三国》《水浒》《貂蝉拜月》《断桥》等三十余种，《大庆寿》包含12支曲牌。",
+        "source_url": "https://www.ihchina.cn/project_details/13681.html",
+        "source_title": "中国非物质文化遗产网·临海词调",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "传统保留曲目有《三国》、《水浒》、《貂蝉拜月》、《断桥》等三十余种",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "明代海盐腔演变而来的台州府坐唱曲艺。",
+    "keywords_en": [
+      "Linhai cidiao",
+      "quyi",
+      "Haoyan tune",
+      "Taizhou dialect"
+    ],
+    "imagery": [
+      "长衫围坐自奏自唱",
+      "檀板与丝竹",
+      "《大庆寿》曲牌"
+    ],
+    "best_season": "民俗节日、农闲"
+  },
+  {
+    "id": "tz-int-219b7d",
+    "name": "易筋经（天台山易筋经）",
+    "facts": [
+      "易筋经（天台山易筋经）2021年列入第五批国家级非遗名录，项目编号Ⅵ-93，申报地区为天台县。",
+      "天台山易筋经原属道家功法，源于明代，在道教南宗祖庭桐柏宫道士中代代相传。",
+      "天台山易筋经以桐柏宫紫凝八势为代表，包括沐浴守中、铁牛犁地、海底归元等八势。",
+      "天台山易筋经可考的传承谱系至今已有二十八代。",
+      "天台山易筋经融合佛教参禅、儒家修身养气、医家导引等养生之道。"
+    ],
+    "fact_records": [
+      {
+        "text": "易筋经（天台山易筋经）2021年列入第五批国家级非遗名录，项目编号Ⅵ-93，申报地区为天台县。",
+        "source_url": "https://www.ihchina.cn/project_details/23519.html",
+        "source_title": "中国非物质文化遗产网·易筋经（天台山易筋经）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "项目序号：1454项目编号：Ⅵ-93公布时间：2021(第五批)类别：传统体育、游艺与杂技所属地区：浙江省类型：新增项目申报地区或单位：浙江省台州市天台县",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "天台山易筋经原属道家功法，源于明代，在道教南宗祖庭桐柏宫道士中代代相传。",
+        "source_url": "https://www.ihchina.cn/project_details/23519.html",
+        "source_title": "中国非物质文化遗产网·易筋经（天台山易筋经）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "天台山易筋经原属道家功法，是一种根据人体经脉特征，通过吐纳贯气、肢体延伸、引筋舒脉、内外兼修，以达到强身健体、祛病延年的方法。它源于明代，在道教南宗祖庭桐柏宫道士中代代相传",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "天台山易筋经以桐柏宫紫凝八势为代表，包括沐浴守中、铁牛犁地、海底归元等八势。",
+        "source_url": "https://www.ihchina.cn/project_details/23519.html",
+        "source_title": "中国非物质文化遗产网·易筋经（天台山易筋经）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "天台山易筋经以桐柏宫紫凝八势为代表。第一势沐浴守中，双手合十，冥心泯意；第二势铁牛犁地，双手握拳，拇指力挺；第三势海底归元，双手推下，真意贯充",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "天台山易筋经可考的传承谱系至今已有二十八代。",
+        "source_url": "https://www.ihchina.cn/project_details/23519.html",
+        "source_title": "中国非物质文化遗产网·易筋经（天台山易筋经）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "可考的传承谱系至今已有二十八代。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "天台山易筋经融合佛教参禅、儒家修身养气、医家导引等养生之道。",
+        "source_url": "https://www.ihchina.cn/project_details/23519.html",
+        "source_title": "中国非物质文化遗产网·易筋经（天台山易筋经）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "集中体现了中国道教南宗修身养性的思想，融合佛教的参禅、儒家的修身养气、医家的导引等我国众多的养生之道",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "桐柏宫道传八势、内外兼修的天台养生功法。",
+    "keywords_en": [
+      "Yijinjing",
+      "Tongbai Palace",
+      "Taoist exercise",
+      "Tiantai"
+    ],
+    "imagery": [
+      "紫凝八势",
+      "桐柏宫晨练",
+      "道士吐纳"
+    ],
+    "best_season": "全年"
+  },
+  {
+    "id": "tz-int-5353e9",
+    "name": "天台山干漆夹苎技艺",
+    "facts": [
+      "天台山干漆夹苎技艺2006年列入第一批国家级非遗名录，项目编号Ⅷ-53，申报地区为天台县。",
+      "早在东晋时期，干漆夹苎已在天台民间应用；唐代中期僧人思托在日本用此法制作鉴真坐像，被日本奉为国宝。",
+      "干漆夹苎制作由48道工序组成，采用苎麻、生漆、古瓦粉、火山灰、桐油、朱砂等天然材料。",
+      "成品主要用于佛教造像，具有经久不蛀、光泽润亮、不开裂、不变形等特点。",
+      "宋代张延皎、延裘兄弟所作的释迦牟尼像供奉于日本清淳寺。"
+    ],
+    "fact_records": [
+      {
+        "text": "天台山干漆夹苎技艺2006年列入第一批国家级非遗名录，项目编号Ⅷ-53，申报地区为天台县。",
+        "source_url": "https://www.ihchina.cn/project_details/14361.html",
+        "source_title": "中国非物质文化遗产网·天台山干漆夹苎技艺",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "项目序号：403项目编号：Ⅷ-53公布时间：2006(第一批)类别：传统技艺所属地区：浙江省类型：新增项目申报地区或单位：浙江省天台县",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "早在东晋时期，干漆夹苎已在天台民间应用；唐代中期僧人思托在日本用此法制作鉴真坐像，被日本奉为国宝。",
+        "source_url": "https://www.ihchina.cn/project_details/14361.html",
+        "source_title": "中国非物质文化遗产网·天台山干漆夹苎技艺",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "早在东晋时期，干漆夹苎已在天台民间得到应用，经历代工匠不断努力，技艺逐步成熟。唐代中期，僧人思托在日本用此法制作了鉴真坐像，被日本奉为国宝。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "干漆夹苎制作由48道工序组成，采用苎麻、生漆、古瓦粉、火山灰、桐油、朱砂等天然材料。",
+        "source_url": "https://www.ihchina.cn/project_details/14361.html",
+        "source_title": "中国非物质文化遗产网·天台山干漆夹苎技艺",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "干漆夹苎有完整的技艺流程，其制作由48道工序组成，从型模、上灰、夹苎、披灰到上漆、砂光、上朱、磨光、贴金，均采用苎麻、生漆、古瓦粉、火山灰、桐油、朱砂、五彩石等天然材料。",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "成品主要用于佛教造像，具有经久不蛀、光泽润亮、不开裂、不变形等特点。",
+        "source_url": "https://www.ihchina.cn/project_details/14361.html",
+        "source_title": "中国非物质文化遗产网·天台山干漆夹苎技艺",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "干漆夹苎的成品主要用于佛教造像，宫殿、庙宇建筑物的装饰、保护及民间器材的制作，具有经久不蛀、光泽润亮、不开裂、不变形等特点。",
+        "fact_type": "craft",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "宋代张延皎、延裘兄弟所作的释迦牟尼像供奉于日本清淳寺。",
+        "source_url": "https://www.ihchina.cn/project_details/14361.html",
+        "source_title": "中国非物质文化遗产网·天台山干漆夹苎技艺",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "还有供奉于日本清淳寺的由宋代张延皎、延裘兄弟所作的释迦牟尼像",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "48道工序、千年不蛀的天台佛教造像技艺。",
+    "keywords_en": [
+      "dry lacquer",
+      "jiazhu",
+      "Buddhist statue",
+      "Tiantai"
+    ],
+    "imagery": [
+      "苎麻裹胎",
+      "生漆打磨",
+      "鉴真坐像"
+    ],
+    "best_season": "全年"
+  },
+  {
+    "id": "tz-int-9a185b",
+    "name": "农历二十四节气（三门祭冬）",
+    "facts": [
+      "农历二十四节气（三门祭冬）2014年列入第四批国家级非遗扩展项目，项目编号Ⅹ-68，申报地区为三门县。",
+      "三门祭冬是传承于三门县各乡镇聚族而居村落、在冬至节举行的拜冬祭祖民俗活动。",
+      "尤以亭旁镇杨家村、海游镇上坑村、健跳镇小莆村宗族祭冬规模最大、程式最完整、传承最完好。",
+      "三门祭冬包含取长流水、祷告祈天、祭祖、演祝寿戏、行敬老礼、设老人宴等环节。",
+      "三门民间流传“冬至大如年”“清明吃苦燕，冬至吃甜圆”之说。"
+    ],
+    "fact_records": [
+      {
+        "text": "农历二十四节气（三门祭冬）2014年列入第四批国家级非遗扩展项目，项目编号Ⅹ-68，申报地区为三门县。",
+        "source_url": "https://www.ihchina.cn/project_details/15063.html",
+        "source_title": "中国非物质文化遗产网·农历二十四节气（三门祭冬）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "项目序号：516项目编号：Ⅹ-68公布时间：2014(第四批)类别：民俗所属地区：浙江省类型：扩展项目申报地区或单位：浙江省三门县",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "三门祭冬是传承于三门县各乡镇聚族而居村落、在冬至节举行的拜冬祭祖民俗活动。",
+        "source_url": "https://www.ihchina.cn/solarname_details/50.html",
+        "source_title": "中国非物质文化遗产网·三门祭冬",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "三门祭冬是传承于浙江省三门县各乡镇聚族而居村落之中、在冬至节举行的隆重而庄严的拜冬祭祖民俗活动。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "尤以亭旁镇杨家村、海游镇上坑村、健跳镇小莆村宗族祭冬规模最大、程式最完整、传承最完好。",
+        "source_url": "https://www.ihchina.cn/solarname_details/50.html",
+        "source_title": "中国非物质文化遗产网·三门祭冬",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "尤以亭旁镇杨家村、海游镇上坑村与健跳镇小莆村宗族祭冬规模最大、程式最完整、传承最完好。",
+        "fact_type": "geography",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "三门祭冬包含取长流水、祷告祈天、祭祖、演祝寿戏、行敬老礼、设老人宴等环节。",
+        "source_url": "https://www.ihchina.cn/project_details/15063.html",
+        "source_title": "中国非物质文化遗产网·农历二十四节气（三门祭冬）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "三门祭冬包含取长流水、祷告祈天、祭祖、演祝寿戏、行敬老礼、设老人宴等环节",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "三门民间流传“冬至大如年”“清明吃苦燕，冬至吃甜圆”之说。",
+        "source_url": "https://www.ihchina.cn/project_details/15063.html",
+        "source_title": "中国非物质文化遗产网·农历二十四节气（三门祭冬）",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "民间流传“冬至大如年”“清明吃苦燕，冬至吃甜圆”之说。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "三门湾村落冬至祭祖、敬老宴的宗族礼俗。",
+    "keywords_en": [
+      "Sanmen",
+      "winter solstice",
+      "ancestor worship",
+      "intangible heritage"
+    ],
+    "imagery": [
+      "祠堂祭祖",
+      "老人宴",
+      "祝寿戏台"
+    ],
+    "best_season": "冬至"
+  },
+  {
+    "id": "tz-leg-274ca9",
+    "name": "济公传说",
+    "facts": [
+      "济公传说2006年列入第一批国家级非遗名录，项目编号Ⅰ-11，申报地区为天台县。",
+      "济公传说是以南宋禅宗高僧道济的故事发展演变而来的民间口头文学，以天台为中心辐射全国。",
+      "南宋早期，道济降生于天台，佯狂济世，人称“济癫”。",
+      "明清以来，济公传说广泛流传于全国各地，成为家喻户晓的民间故事。",
+      "济公传说依附真实历史人物，具有地域原生性，同时突出神秘超自然力，具有情节神奇性。"
+    ],
+    "fact_records": [
+      {
+        "text": "济公传说2006年列入第一批国家级非遗名录，项目编号Ⅰ-11，申报地区为天台县。",
+        "source_url": "https://www.ihchina.cn/project_details/12205.html",
+        "source_title": "中国非物质文化遗产网·济公传说",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "项目序号：11项目编号：Ⅰ-11公布时间：2006(第一批)类别：民间文学所属地区：浙江省类型：新增项目申报地区或单位：浙江省天台县",
+        "fact_type": "designation",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "济公传说是以南宋禅宗高僧道济的故事发展演变而来的民间口头文学，以天台为中心辐射全国。",
+        "source_url": "https://www.ihchina.cn/project_details/12205.html",
+        "source_title": "中国非物质文化遗产网·济公传说",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "济公传说是以南宋禅宗高僧道济的故事发展演变而来的一种民间口头文学，以天台为中心分布于浙江省境内，并由此辐射全国，影响世界。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "南宋早期，道济降生于天台，佯狂济世，人称“济癫”。",
+        "source_url": "https://www.ihchina.cn/project_details/12205.html",
+        "source_title": "中国非物质文化遗产网·济公传说",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "南宋早期，道济降生于天台，佯狂济世，人称“济癫”。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "明清以来，济公传说广泛流传于全国各地，成为家喻户晓的民间故事。",
+        "source_url": "https://www.ihchina.cn/project_details/12205.html",
+        "source_title": "中国非物质文化遗产网·济公传说",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "明清以来，济公传说广泛流传于全国各地，成为家喻户晓的民间故事。",
+        "fact_type": "history",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      },
+      {
+        "text": "济公传说依附真实历史人物，具有地域原生性，同时突出神秘超自然力，具有情节神奇性。",
+        "source_url": "https://www.ihchina.cn/project_details/12205.html",
+        "source_title": "中国非物质文化遗产网·济公传说",
+        "source_publisher": "中国非物质文化遗产网",
+        "evidence_quote": "济公传说依附于真实的历史人物，具有地域的原生性，同时突出神秘的超自然力，具有情节的神奇性。",
+        "fact_type": "culture",
+        "retrieved_at": "2026-12-05",
+        "checked_at": "2026-12-05",
+        "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+        "reuse_status": "fact-only-pending-license-review",
+        "notes": ""
+      }
+    ],
+    "cultural_significance": "以南宋道济禅师为核心的天台民间口头文学。",
+    "keywords_en": [
+      "Jigong legend",
+      "Tiantai",
+      "folk literature",
+      "Zen"
+    ],
+    "imagery": [
+      "济公故居",
+      "赤城山霞光",
+      "说书人讲济公"
+    ],
+    "best_season": "全年"
+  }
+]

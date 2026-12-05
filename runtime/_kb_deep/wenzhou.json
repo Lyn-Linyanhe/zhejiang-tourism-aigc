@@ -1,0 +1,3635 @@
+[
+ {
+  "id": "wz-yandangshan",
+  "name": "雁荡山",
+  "facts": [
+   "雁荡山位于中国浙江省温州市北部的乐清市境内。",
+   "雁荡山海拔500至600米，主峰百岗尖西峰海拔1108米。",
+   "雁荡山形成于距今1.28亿至1.08亿年间的四次火山喷发，为世界地质公园、首批中国国家重点风景名胜区和国家5A级旅游景区。",
+   "明代地理学家徐霞客曾三游雁荡山，写下两篇《游雁荡山日记》。",
+   "雁荡山开发始于南北朝，留下400多处摩崖石刻，风景区东西长25千米、南北宽19千米，面积约450平方千米。",
+   "雁荡山分为灵峰、三折瀑、灵岩、大龙湫等9个景区共380多处景点，其中灵峰、灵岩和大龙湫被称为“雁荡三绝”。"
+  ],
+  "fact_records": [
+   {
+    "text": "雁荡山位于中国浙江省温州市北部的乐清市境内。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E9%9B%81%E8%8D%A1%E5%B1%B1",
+    "source_title": "维基百科：雁荡山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "雁荡山，是中国浙江省温州市北部乐清市境内的一座山峰。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "雁荡山海拔500至600米，主峰百岗尖西峰海拔1108米。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E9%9B%81%E8%8D%A1%E5%B1%B1",
+    "source_title": "维基百科：雁荡山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "海拔500至600米，主峰百岗尖西峰海拔1108米。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "雁荡山形成于距今1.28亿至1.08亿年间的四次火山喷发，为世界地质公园、首批中国国家重点风景名胜区和国家5A级旅游景区。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E9%9B%81%E8%8D%A1%E5%B1%B1",
+    "source_title": "维基百科：雁荡山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "形成于距今1.28亿至1.08亿年间的四次火山喷发，为世界地质公园、首批中国国家重点风景名胜区和国家5A级旅游景区。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "明代地理学家徐霞客曾三游雁荡山，写下两篇《游雁荡山日记》。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E9%9B%81%E8%8D%A1%E5%B1%B1",
+    "source_title": "维基百科：雁荡山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "明代地理学家徐霞客曾三游雁荡山，写下两篇《游雁荡山日记》。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "雁荡山开发始于南北朝，留下400多处摩崖石刻，风景区东西长25千米、南北宽19千米，面积约450平方千米。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E9%9B%81%E8%8D%A1%E5%B1%B1",
+    "source_title": "维基百科：雁荡山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "雁荡山开发始于南北朝，留下400多处摩崖石刻，风景区东西长25千米，南北宽19千米，面积约450平方千米",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "雁荡山分为灵峰、三折瀑、灵岩、大龙湫等9个景区共380多处景点，其中灵峰、灵岩和大龙湫被称为“雁荡三绝”。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E9%9B%81%E8%8D%A1%E5%B1%B1",
+    "source_title": "维基百科：雁荡山",
+    "source_publisher": "维基百科",
+    "evidence_quote": "分为灵峰、三折瀑、灵岩、大龙湫、小龙湫、雁湖、显圣门、仙人桥、羊角洞9个景区共380多处景点，其中灵峰、灵岩和大龙湫被称为“雁荡三绝”。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "世界地质公园、首批国家重点风景名胜区，以火山岩峰嶂与“雁荡三绝”著称",
+  "keywords_en": [
+   "Yandang Mountain",
+   "volcanic geopark",
+   "Lingfeng",
+   "Dalongqiu waterfall"
+  ],
+  "imagery": [
+   "灵峰夜景中合掌峰剪影",
+   "大龙湫瀑布从百米崖顶跌落",
+   "云雾中的锐利流纹岩峰林"
+  ],
+  "best_season": "四季皆宜，5—6月与9—10月最佳；雨后观瀑"
+ },
+ {
+  "id": "wz-jiangxinyu",
+  "name": "江心屿",
+  "facts": [
+   "江心屿又称江心孤屿、孤屿，是浙江省温州市区北面瓯江之中的一处岛屿。",
+   "江心屿岛屿东西长、南北窄，总面积为70万平方米。",
+   "江心屿为中国四大孤屿之一，有东西双塔、江心寺、文信国公祠、浩然楼、谢公亭等人文景观。",
+   "因谢灵运、孟浩然等文人留下近千首诗词，江心屿被称为“诗之岛”。",
+   "2002年，江心屿景区获批AAAA级风景旅游区。",
+   "绍兴七年（1137年），僧人青了率众填塞两岛之间的中川，两屿由此连成一体，并在填塞处建中川寺（俗称江心寺）。"
+  ],
+  "fact_records": [
+   {
+    "text": "江心屿又称江心孤屿、孤屿，是浙江省温州市区北面瓯江之中的一处岛屿。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E5%BF%83%E5%B1%BF",
+    "source_title": "维基百科：江心屿",
+    "source_publisher": "维基百科",
+    "evidence_quote": "又称江心孤屿、孤屿，是中國浙江省温州市的一处岛屿，位于市区北面的瓯江之中。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "江心屿岛屿东西长、南北窄，总面积为70万平方米。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E5%BF%83%E5%B1%BF",
+    "source_title": "维基百科：江心屿",
+    "source_publisher": "维基百科",
+    "evidence_quote": "岛屿东西长，南北窄，总面积为70万平方米。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "江心屿为中国四大孤屿之一，有东西双塔、江心寺、文信国公祠、浩然楼、谢公亭等人文景观。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E5%BF%83%E5%B1%BF",
+    "source_title": "维基百科：江心屿",
+    "source_publisher": "维基百科",
+    "evidence_quote": "江心屿为中国四大孤屿之一，也是温州城市的象征和标志，有东西双塔、江心寺、文信国公祠、浩然楼、谢公亭等诸多人文景观",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "因谢灵运、孟浩然等文人留下近千首诗词，江心屿被称为“诗之岛”。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E5%BF%83%E5%B1%BF",
+    "source_title": "维基百科：江心屿",
+    "source_publisher": "维基百科",
+    "evidence_quote": "因历史上谢灵运、孟浩然等文人墨客留下近千首相关诗词被称为“诗之岛”。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2002年，江心屿景区获批AAAA级风景旅游区。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E5%BF%83%E5%B1%BF",
+    "source_title": "维基百科：江心屿",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2002年，江心屿景区获批AAAA级风景旅游区。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "绍兴七年（1137年），僧人青了率众填塞两岛之间的中川，两屿由此连成一体，并在填塞处建中川寺（俗称江心寺）。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E5%BF%83%E5%B1%BF",
+    "source_title": "维基百科：江心屿",
+    "source_publisher": "维基百科",
+    "evidence_quote": "绍兴七年（1137年），僧人青了率众填塞两岛之间的中川，两屿由此连成一体，并在填塞处建中川寺，俗称江心寺。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "瓯江中的“诗之岛”，东西双塔与江心寺构成温州城市地标",
+  "keywords_en": [
+   "Jiangxin Island",
+   "Oujiang River",
+   "twin pagodas",
+   "Jiangxin Temple"
+  ],
+  "imagery": [
+   "瓯江暮色中的东西双塔",
+   "江心寺黄墙与古榕",
+   "渡船驶向孤屿的水面"
+  ],
+  "best_season": "春秋两季；傍晚看双塔倒影"
+ },
+ {
+  "id": "wz-sce-0f540d",
+  "name": "百丈漈",
+  "facts": [
+   "百丈漈位于浙江省温州市文成县，是一处大瀑布。",
+   "2004年，百丈漈及附近景区被列为国家重点风景名胜区，现为国家4A级景区。",
+   "百丈漈地处洞宫山脉，周围海拔800米的高山环绕，瀑布位于“V”形深谷内，涧长1200米，总落差365米。",
+   "瀑布呈阶梯形分为三级，俗称头漈、二漈、三漈，有“一漈百丈高，二漈百丈深，三漈百丈宽”之说。",
+   "一漈单级落差达207米、宽30多米，为中国最高的瀑布，号称“天下第一高瀑”。",
+   "瀑布上游数百米处建有百丈漈水库，水面海拔约620米，现称天顶湖。"
+  ],
+  "fact_records": [
+   {
+    "text": "百丈漈位于浙江省温州市文成县，是一处大瀑布。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%99%BE%E4%B8%88%E6%BC%88",
+    "source_title": "维基百科：百丈漈",
+    "source_publisher": "维基百科",
+    "evidence_quote": "百丈漈，位于浙江省温州市文成县的大瀑布。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "采集时条目页返回 429，引文按条目源码（action=raw）逐字核对"
+   },
+   {
+    "text": "2004年，百丈漈及附近景区被列为国家重点风景名胜区，现为国家4A级景区。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%99%BE%E4%B8%88%E6%BC%88",
+    "source_title": "维基百科：百丈漈",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2004年，百丈漈及附近景区被列为国家重点风景名胜区，是国家4A级景区。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "采集时条目页返回 429，引文按条目源码（action=raw）逐字核对"
+   },
+   {
+    "text": "百丈漈地处洞宫山脉，周围海拔800米的高山环绕，瀑布位于“V”形深谷内，涧长1200米，总落差365米。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%99%BE%E4%B8%88%E6%BC%88",
+    "source_title": "维基百科：百丈漈",
+    "source_publisher": "维基百科",
+    "evidence_quote": "百丈漈地处洞宫山脉，周围海拔800米的高山环绕。瀑布位于“V”形深谷内，涧长1200米，总落差365米",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "采集时条目页返回 429，引文按条目源码（action=raw）逐字核对"
+   },
+   {
+    "text": "瀑布呈阶梯形分为三级，俗称头漈、二漈、三漈，有“一漈百丈高，二漈百丈深，三漈百丈宽”之说。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%99%BE%E4%B8%88%E6%BC%88",
+    "source_title": "维基百科：百丈漈",
+    "source_publisher": "维基百科",
+    "evidence_quote": "共分三级，俗称头漈、二漈、三漈，并有“一漈百丈高，二漈百丈深，三漈百丈宽”之说。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "采集时条目页返回 429，引文按条目源码（action=raw）逐字核对"
+   },
+   {
+    "text": "一漈单级落差达207米、宽30多米，为中国最高的瀑布，号称“天下第一高瀑”。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%99%BE%E4%B8%88%E6%BC%88",
+    "source_title": "维基百科：百丈漈",
+    "source_publisher": "维基百科",
+    "evidence_quote": "一漈，单级落差达207米，宽30多米，为中国最高的瀑布，因而号称“天下第一高瀑”。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "采集时条目页返回 429，引文按条目源码（action=raw）逐字核对"
+   },
+   {
+    "text": "瀑布上游数百米处建有百丈漈水库，水面海拔约620米，现称天顶湖。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%99%BE%E4%B8%88%E6%BC%88",
+    "source_title": "维基百科：百丈漈",
+    "source_publisher": "维基百科",
+    "evidence_quote": "瀑布上游数百米处建有百丈漈水库，水面海拔约620米，现称天顶湖。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "采集时条目页返回 429，引文按条目源码（action=raw）逐字核对"
+   }
+  ],
+  "cultural_significance": "三级阶梯瀑布总落差365米，一漈207米号称“天下第一高瀑”",
+  "keywords_en": [
+   "Baizhangji waterfall",
+   "Wencheng",
+   "Tian Ding Lake",
+   "cascade"
+  ],
+  "imagery": [
+   "一漈水柱从207米崖口垂落",
+   "二漈岩廊水帘",
+   "天顶湖高山平湖"
+  ],
+  "best_season": "5—9月丰水期；雨后水量最大"
+ },
+ {
+  "id": "wz-sce-7050b2",
+  "name": "廊桥文化园景区",
+  "facts": [
+   "泰顺廊桥是浙江省温州市泰顺县廊桥的总称，以木拱廊桥为核心。",
+   "1989年，浙江省人民政府将泰顺县泗溪乡的泗溪木拱桥列入第三批浙江省文物保护单位。",
+   "2006年，溪东桥等十五座泰顺廊桥被列为第六批全国重点文物保护单位。",
+   "泰顺留存至今的古廊桥有30多座，集中分布于三魁镇、罗阳镇、泗溪镇、筱村镇。",
+   "2008年，泰顺木拱桥传统营造技艺列入中国国家级非物质文化遗产名录。",
+   "2009年，含泰顺廊桥在内的“闽浙木拱廊桥”列入中国世界文化遗产预备名单。"
+  ],
+  "fact_records": [
+   {
+    "text": "泰顺廊桥是浙江省温州市泰顺县廊桥的总称，以木拱廊桥为核心。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E9%A1%BA%E5%BB%8A%E6%A1%A5",
+    "source_title": "维基百科：泰顺廊桥",
+    "source_publisher": "维基百科",
+    "evidence_quote": "泰顺廊桥是中国浙江省温州市泰顺县廊桥的总称，以木拱廊桥为核心。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "1989年，浙江省人民政府将泰顺县泗溪乡的泗溪木拱桥列入第三批浙江省文物保护单位。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E9%A1%BA%E5%BB%8A%E6%A1%A5",
+    "source_title": "维基百科：泰顺廊桥",
+    "source_publisher": "维基百科",
+    "evidence_quote": "1989年，浙江省人民政府将泰顺县泗溪乡的泗溪木拱桥列入第三批浙江省文物保护单位。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2006年，溪东桥等十五座泰顺廊桥被列为第六批全国重点文物保护单位。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E9%A1%BA%E5%BB%8A%E6%A1%A5",
+    "source_title": "维基百科：泰顺廊桥",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2006年，溪东桥等十五座泰顺廊桥被列为第六批全国重点文物保护单位。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "泰顺留存至今的古廊桥有30多座，集中分布于三魁镇、罗阳镇、泗溪镇、筱村镇。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E9%A1%BA%E5%BB%8A%E6%A1%A5",
+    "source_title": "维基百科：泰顺廊桥",
+    "source_publisher": "维基百科",
+    "evidence_quote": "留存至今的古廊桥有30多座，集中分布于三魁镇、罗阳镇、泗溪镇、筱村镇。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2008年，泰顺木拱桥传统营造技艺列入中国国家级非物质文化遗产名录。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E9%A1%BA%E5%BB%8A%E6%A1%A5",
+    "source_title": "维基百科：泰顺廊桥",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2008年，泰顺木拱桥传统营造技艺列入中国国家级非物质文化遗产名录。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "2009年，含泰顺廊桥在内的“闽浙木拱廊桥”列入中国世界文化遗产预备名单。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E9%A1%BA%E5%BB%8A%E6%A1%A5",
+    "source_title": "维基百科：泰顺廊桥",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2009年，含泰顺廊桥在内的“闽浙木拱廊桥”列入中国世界文化遗产预备名单",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "以木拱廊桥为核心的廊桥文化聚落，泗溪溪东桥、北涧桥为代表",
+  "keywords_en": [
+   "Taishun covered bridge",
+   "wooden arch bridge",
+   "Sixi",
+   "Beijian Bridge"
+  ],
+  "imagery": [
+   "溪东桥木拱廊屋横跨溪面",
+   "北涧桥与古樟、碇步",
+   "雨中廊桥的深色木构"
+  ],
+  "best_season": "四季；春雾与秋收时最有氛围"
+ },
+ {
+  "id": "wz-sce-ff6ff4",
+  "name": "乌岩岭景区",
+  "facts": [
+   "乌岩岭位于浙江省温州市泰顺县西北部，与福建省福安市、文成县、景宁畲族自治县相邻。",
+   "保护区面积18861.5公顷，主要保护对象为黄腹角雉及其生态环境。",
+   "乌岩岭年平均气温15.2℃，年降水量2200毫米，物种丰富。",
+   "保护区内有脊椎动物27目342种，约占浙江省种类的53%，另有昆虫1041种、蝴蝶约110种。",
+   "乌岩岭是中国唯一的黄腹角雉保护区和主要繁殖地。",
+   "乌岩岭于1975年建立省级自然保护区。"
+  ],
+  "fact_records": [
+   {
+    "text": "乌岩岭位于浙江省温州市泰顺县西北部，与福建省福安市、文成县、景宁畲族自治县相邻。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B5%99%E6%B1%9F%E4%B9%8C%E5%B2%A9%E5%B2%AD%E5%9B%BD%E5%AE%B6%E7%BA%A7%E8%87%AA%E7%84%B6%E4%BF%9D%E6%8A%A4%E5%8C%BA",
+    "source_title": "维基百科：浙江乌岩岭国家级自然保护区",
+    "source_publisher": "维基百科",
+    "evidence_quote": "浙江乌岩岭国家级自然保护区位于中国浙江省温州市泰顺县西北部，浙南沿海山地，与福建省福安市、温州文成县、丽水景宁少数民族自治县相邻。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "采集时条目页返回 429，引文按条目源码（action=raw）逐字核对"
+   },
+   {
+    "text": "保护区面积18861.5公顷，主要保护对象为黄腹角雉及其生态环境。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B5%99%E6%B1%9F%E4%B9%8C%E5%B2%A9%E5%B2%AD%E5%9B%BD%E5%AE%B6%E7%BA%A7%E8%87%AA%E7%84%B6%E4%BF%9D%E6%8A%A4%E5%8C%BA",
+    "source_title": "维基百科：浙江乌岩岭国家级自然保护区",
+    "source_publisher": "维基百科",
+    "evidence_quote": "保护区面积18861.5公顷，主要保护对象为黄腹角雉及其生态环境。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "采集时条目页返回 429，引文按条目源码（action=raw）逐字核对"
+   },
+   {
+    "text": "乌岩岭年平均气温15.2℃，年降水量2200毫米，物种丰富。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B5%99%E6%B1%9F%E4%B9%8C%E5%B2%A9%E5%B2%AD%E5%9B%BD%E5%AE%B6%E7%BA%A7%E8%87%AA%E7%84%B6%E4%BF%9D%E6%8A%A4%E5%8C%BA",
+    "source_title": "维基百科：浙江乌岩岭国家级自然保护区",
+    "source_publisher": "维基百科",
+    "evidence_quote": "年平均气温15.2℃，年降水量2200毫米，非常适宜动植物的生长，故该区物种丰富。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "采集时条目页返回 429，引文按条目源码（action=raw）逐字核对"
+   },
+   {
+    "text": "保护区内有脊椎动物27目342种，约占浙江省种类的53%，另有昆虫1041种、蝴蝶约110种。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B5%99%E6%B1%9F%E4%B9%8C%E5%B2%A9%E5%B2%AD%E5%9B%BD%E5%AE%B6%E7%BA%A7%E8%87%AA%E7%84%B6%E4%BF%9D%E6%8A%A4%E5%8C%BA",
+    "source_title": "维基百科：浙江乌岩岭国家级自然保护区",
+    "source_publisher": "维基百科",
+    "evidence_quote": "乌岩岭国家级自然保护区内有脊椎动物约占浙江省种类的53%，共27目342种，另有昆虫15目1041种，蝴蝶类约110种。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "采集时条目页返回 429，引文按条目源码（action=raw）逐字核对"
+   },
+   {
+    "text": "乌岩岭是中国唯一的黄腹角雉保护区和主要繁殖地。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B5%99%E6%B1%9F%E4%B9%8C%E5%B2%A9%E5%B2%AD%E5%9B%BD%E5%AE%B6%E7%BA%A7%E8%87%AA%E7%84%B6%E4%BF%9D%E6%8A%A4%E5%8C%BA",
+    "source_title": "维基百科：浙江乌岩岭国家级自然保护区",
+    "source_publisher": "维基百科",
+    "evidence_quote": "乌岩岭是中国唯一的黄腹角雉保护区和主要繁殖地。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "采集时条目页返回 429，引文按条目源码（action=raw）逐字核对"
+   },
+   {
+    "text": "乌岩岭于1975年建立省级自然保护区。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B5%99%E6%B1%9F%E4%B9%8C%E5%B2%A9%E5%B2%AD%E5%9B%BD%E5%AE%B6%E7%BA%A7%E8%87%AA%E7%84%B6%E4%BF%9D%E6%8A%A4%E5%8C%BA",
+    "source_title": "维基百科：浙江乌岩岭国家级自然保护区",
+    "source_publisher": "维基百科",
+    "evidence_quote": "1975年建立省级自然保护区",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "采集时条目页返回 429，引文按条目源码（action=raw）逐字核对"
+   }
+  ],
+  "cultural_significance": "中国唯一的黄腹角雉保护区，浙南原生常绿阔叶林与“生物基因库”",
+  "keywords_en": [
+   "Wuyanling",
+   "Cabot's tragopan",
+   "nature reserve",
+   "Taishun"
+  ],
+  "imagery": [
+   "白云尖云海日出",
+   "黄腹角雉在林下觅食",
+   "溪谷中的原始阔叶林"
+  ],
+  "best_season": "4—5月观鸟；10—11月云海"
+ },
+ {
+  "id": "wz-sce-749a82",
+  "name": "泽雅景区",
+  "facts": [
+   "泽雅省级风景名胜区又称西雁荡省级森林公园，位于浙江省温州市瓯海区泽雅镇境内，现为国家4A级景区。",
+   "泽雅景区开发始于1989年，现有七瀑涧、金坑峡、高山角、泽雅湖（珠岩）、西山、五凤、崎云、纸山八大景区，景点230余处。",
+   "1990年3月19日，泽雅建成开放区内第一个景区——七瀑涧。",
+   "1991年5月3日，泽雅被评为浙江省省级西雁风景名胜区，后来成为国家4A级景区。",
+   "泽雅的旅游业转型起自1980年代末，当时屏纸陷入瓶颈，开始向旅游业转型。"
+  ],
+  "fact_records": [
+   {
+    "text": "泽雅省级风景名胜区又称西雁荡省级森林公园，位于浙江省温州市瓯海区泽雅镇境内，现为国家4A级景区。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B3%BD%E9%9B%85%E9%A3%8E%E6%99%AF%E5%90%8D%E8%83%9C%E5%8C%BA",
+    "source_title": "维基百科：泽雅风景名胜区",
+    "source_publisher": "维基百科",
+    "evidence_quote": "泽雅省级风景名胜区，又称西雁荡省级森林公园，位于浙江省温州市瓯海区泽雅镇境内，现为国家4A级景区。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "采集时条目页返回 429，引文按条目源码（action=raw）逐字核对"
+   },
+   {
+    "text": "泽雅景区开发始于1989年，现有七瀑涧、金坑峡、高山角、泽雅湖（珠岩）、西山、五凤、崎云、纸山八大景区，景点230余处。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B3%BD%E9%9B%85%E9%A3%8E%E6%99%AF%E5%90%8D%E8%83%9C%E5%8C%BA",
+    "source_title": "维基百科：泽雅风景名胜区",
+    "source_publisher": "维基百科",
+    "evidence_quote": "泽雅景区的开发始于1989年，现有七瀑涧、金坑峡、高山角、泽雅湖（珠岩）、西山、五凤、崎云、纸山八大景区，景点230余处。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "采集时条目页返回 429，引文按条目源码（action=raw）逐字核对"
+   },
+   {
+    "text": "1990年3月19日，泽雅建成开放区内第一个景区——七瀑涧。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B3%BD%E9%9B%85%E9%A3%8E%E6%99%AF%E5%90%8D%E8%83%9C%E5%8C%BA",
+    "source_title": "维基百科：泽雅风景名胜区",
+    "source_publisher": "维基百科",
+    "evidence_quote": "并于1990年3月19日建成开放区内第一个景区——七瀑涧。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "采集时条目页返回 429，引文按条目源码（action=raw）逐字核对"
+   },
+   {
+    "text": "1991年5月3日，泽雅被评为浙江省省级西雁风景名胜区，后来成为国家4A级景区。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B3%BD%E9%9B%85%E9%A3%8E%E6%99%AF%E5%90%8D%E8%83%9C%E5%8C%BA",
+    "source_title": "维基百科：泽雅风景名胜区",
+    "source_publisher": "维基百科",
+    "evidence_quote": "泽雅在1991年5月3日被评为浙江省省级西雁风景名胜区，后来成为国家4A级景区。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "采集时条目页返回 429，引文按条目源码（action=raw）逐字核对"
+   },
+   {
+    "text": "泽雅的旅游业转型起自1980年代末，当时屏纸陷入瓶颈，开始向旅游业转型。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B3%BD%E9%9B%85%E9%A3%8E%E6%99%AF%E5%90%8D%E8%83%9C%E5%8C%BA",
+    "source_title": "维基百科：泽雅风景名胜区",
+    "source_publisher": "维基百科",
+    "evidence_quote": "泽雅的旅游业转型起自1980年代末，当时泽雅的屏纸陷入瓶颈，开始向旅游业转型。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "采集时条目页返回 429，引文按条目源码（action=raw）逐字核对"
+   }
+  ],
+  "cultural_significance": "瓯海西部山水与千年纸山文化叠加的省级风景名胜区",
+  "keywords_en": [
+   "Zeya",
+   "Xiyan",
+   "Qipu waterfall",
+   "paper-making mountain"
+  ],
+  "imagery": [
+   "七瀑涧多级跌水",
+   "泽雅湖倒映竹海",
+   "纸山古法造纸的水碓"
+  ],
+  "best_season": "春夏看瀑，秋冬看红杉"
+ },
+ {
+  "id": "wz-sce-9907c0",
+  "name": "仙叠岩－半屏山（同心小镇）景区",
+  "facts": [
+   "半屏山又称东雁荡山，是位于浙江省温州市洞头区北岙街道东南约3公里的一处海岛。",
+   "半屏山岛屿南北约4公里，岛宽约200至1350米不等，总面积约2.3平方公里。",
+   "半屏山崖壁临海直立，连续岸段约1200米，高约120米。",
+   "岛内大沙龙沙滩位于韭菜岙，长约450米，沙质细，适合游泳与冲浪。",
+   "半屏山与洞头岛之间的内圆屿因轮廓近似猴头而有“猴子岩”之称。"
+  ],
+  "fact_records": [
+   {
+    "text": "半屏山又称东雁荡山，是位于浙江省温州市洞头区北岙街道东南约3公里的一处海岛。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%8D%8A%E5%B1%8F%E5%B1%B1_(%E6%B8%A9%E5%B7%9E)",
+    "source_title": "维基百科：半屏山（温州）",
+    "source_publisher": "维基百科",
+    "evidence_quote": "半屏山，又称东雁荡山，是位于浙江省温州市洞头区北岙街道东南约3公里的一处海岛。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "采集时条目页返回 429，引文按条目源码（action=raw）逐字核对"
+   },
+   {
+    "text": "半屏山岛屿南北约4公里，岛宽约200至1350米不等，总面积约2.3平方公里。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%8D%8A%E5%B1%8F%E5%B1%B1_(%E6%B8%A9%E5%B7%9E)",
+    "source_title": "维基百科：半屏山（温州）",
+    "source_publisher": "维基百科",
+    "evidence_quote": "岛屿南北约4公里，岛宽约200至1350米不等，总面积约2.3平方公里。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "采集时条目页返回 429，引文按条目源码（action=raw）逐字核对"
+   },
+   {
+    "text": "半屏山崖壁临海直立，连续岸段约1200米，高约120米。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%8D%8A%E5%B1%8F%E5%B1%B1_(%E6%B8%A9%E5%B7%9E)",
+    "source_title": "维基百科：半屏山（温州）",
+    "source_publisher": "维基百科",
+    "evidence_quote": "崖壁临海直立，连续岸段约1200米，高约120米。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "采集时条目页返回 429，引文按条目源码（action=raw）逐字核对"
+   },
+   {
+    "text": "岛内大沙龙沙滩位于韭菜岙，长约450米，沙质细，适合游泳与冲浪。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%8D%8A%E5%B1%8F%E5%B1%B1_(%E6%B8%A9%E5%B7%9E)",
+    "source_title": "维基百科：半屏山（温州）",
+    "source_publisher": "维基百科",
+    "evidence_quote": "大沙龙沙滩位于韭菜岙，长约450米，退潮时滩面较宽，沙质细，适合游泳与冲浪，亦可拾贝捡螺。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "采集时条目页返回 429，引文按条目源码（action=raw）逐字核对"
+   },
+   {
+    "text": "半屏山与洞头岛之间的内圆屿因轮廓近似猴头而有“猴子岩”之称。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%8D%8A%E5%B1%8F%E5%B1%B1_(%E6%B8%A9%E5%B7%9E)",
+    "source_title": "维基百科：半屏山（温州）",
+    "source_publisher": "维基百科",
+    "evidence_quote": "内圆屿位于洞头渔港东入口处，半屏山与洞头岛之间，因轮廓近似猴头而有“猴子岩”之称。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "采集时条目页返回 429，引文按条目源码（action=raw）逐字核对"
+   }
+  ],
+  "cultural_significance": "洞头列岛的海上石屏，120米高临海崖壁与沙滩相连",
+  "keywords_en": [
+   "Banping Island",
+   "Dongtou",
+   "sea cliff",
+   "Dasha Long beach"
+  ],
+  "imagery": [
+   "半屏山临海断崖与渔船",
+   "韭菜岙沙滩浪线",
+   "崖顶俯瞰洞头渔港"
+  ],
+  "best_season": "5—10月海滨季；避开台风天"
+ },
+ {
+  "id": "wz-nanji",
+  "name": "南麂列岛",
+  "facts": [
+   "南麂列岛是浙江省温州市平阳县外海的岛屿群，位于鳌江口外30海里的东海上，距温州市区50海里。",
+   "南麂列岛由52个面积在500平方米以上的岛屿组成，最大的南麂岛面积7.64平方公里，因形似麂而得名。",
+   "南麂列岛陆地总面积11.13平方千米，海域总面积201.6平方千米。",
+   "南麂岛最高点大山海拔229.1米，海岸线长31.12千米。",
+   "南麂列岛的稻挑山为中国大陆领海基点之一，也是温州市唯一的领海基点。"
+  ],
+  "fact_records": [
+   {
+    "text": "南麂列岛是浙江省温州市平阳县外海的岛屿群，位于鳌江口外30海里的东海上，距温州市区50海里。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E9%BA%82%E5%88%97%E5%B2%9B",
+    "source_title": "维基百科：南麂列岛",
+    "source_publisher": "维基百科",
+    "evidence_quote": "是中國浙江省温州市平阳县位于外海的岛屿群，位于鳌江口外30海里的东海上，距温州市区50海里",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "南麂列岛由52个面积在500平方米以上的岛屿组成，最大的南麂岛面积7.64平方公里，因形似麂而得名。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E9%BA%82%E5%88%97%E5%B2%9B",
+    "source_title": "维基百科：南麂列岛",
+    "source_publisher": "维基百科",
+    "evidence_quote": "南麂列岛由52个面积在500平方米以上的岛屿组成，其中最大的岛屿为南麂岛，面积7.64平方公里，因形似麂而得名。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "南麂列岛陆地总面积11.13平方千米，海域总面积201.6平方千米。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E9%BA%82%E5%88%97%E5%B2%9B",
+    "source_title": "维基百科：南麂列岛",
+    "source_publisher": "维基百科",
+    "evidence_quote": "陆地总面积11.13平方千米，海域总面积201.6平方千米。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "南麂岛最高点大山海拔229.1米，海岸线长31.12千米。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E9%BA%82%E5%88%97%E5%B2%9B",
+    "source_title": "维基百科：南麂列岛",
+    "source_publisher": "维基百科",
+    "evidence_quote": "最高点大山海拔229.1米，海岸线长31.12千米",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   },
+   {
+    "text": "南麂列岛的稻挑山为中国大陆领海基点之一，也是温州市唯一的领海基点。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E9%BA%82%E5%88%97%E5%B2%9B",
+    "source_title": "维基百科：南麂列岛",
+    "source_publisher": "维基百科",
+    "evidence_quote": "南麂列岛内的稻挑山，为中国大陸领海基点之一，也是温州市唯一的领海基点。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "东海国家级海洋自然保护区，贝藻类王国与领海基点所在",
+  "keywords_en": [
+   "Nanji Islands",
+   "marine reserve",
+   "Pingyang",
+   "shellfish"
+  ],
+  "imagery": [
+   "南麂岛大沙岙沙滩与礁石",
+   "日出时的东海渔场",
+   "岛上草甸与海蚀崖"
+  ],
+  "best_season": "6—9月海水最清；观鸟5月"
+ },
+ {
+  "id": "wz-guci",
+  "name": "温州鼓词",
+  "facts": [
+   "温州鼓词于2006年列入第一批国家级非物质文化遗产名录（项目编号Ⅴ-13，类别曲艺）。",
+   "该项目申报地区或单位为浙江省瑞安市，保护单位为瑞安市非物质文化遗产保护中心。",
+   "温州鼓词是流行于浙江温州及其毗邻地区的一个曲艺品种，俗称“唱词”。",
+   "它用温州方言表演，具有浓厚的地方色彩和独特的艺术风格，在清代中期已见流传。",
+   "其演出以一人“单档”为主（也有夫妻、兄妹、师徒等双档形式），演员自弹牛筋琴伴奏说唱。",
+   "温州鼓词艺术积累十分深厚，传统节目众多，其中包括神话题材的《南游》和《封神》，公案题材的《包公案》，讲史题材的《征东》和《征西》，世情题材的《十二红》和《八美图》，武侠题材的《七侠五义》和《七剑十三侠》等，新编节目有《海英》、《铁道游击队》、《小二黑结婚》、《秋香爱社》等。"
+  ],
+  "fact_records": [
+   {
+    "text": "温州鼓词于2006年列入第一批国家级非物质文化遗产名录（项目编号Ⅴ-13，类别曲艺）。",
+    "source_url": "https://www.ihchina.cn/project_details/13609.html",
+    "source_title": "中国非物质文化遗产网·温州鼓词",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目编号：Ⅴ-13公布时间：2006(第一批)类别：曲艺",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "该项目申报地区或单位为浙江省瑞安市，保护单位为瑞安市非物质文化遗产保护中心。",
+    "source_url": "https://www.ihchina.cn/project_details/13609.html",
+    "source_title": "中国非物质文化遗产网·温州鼓词",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "申报地区或单位：浙江省瑞安市保护单位：瑞安市非物质文化遗产保护中心",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "温州鼓词是流行于浙江温州及其毗邻地区的一个曲艺品种，俗称“唱词”。",
+    "source_url": "https://www.ihchina.cn/project_details/13609.html",
+    "source_title": "中国非物质文化遗产网·温州鼓词",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "温州鼓词是流行于浙江温州及其毗邻地区的一个曲艺品种，俗称“唱词”。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "它用温州方言表演，具有浓厚的地方色彩和独特的艺术风格，在清代中期已见流传。",
+    "source_url": "https://www.ihchina.cn/project_details/13609.html",
+    "source_title": "中国非物质文化遗产网·温州鼓词",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "它用温州方言表演，具有浓厚的地方色彩和独特的艺术风格，在清代中期已见流传。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "其演出以一人“单档”为主（也有夫妻、兄妹、师徒等双档形式），演员自弹牛筋琴伴奏说唱。",
+    "source_url": "https://www.ihchina.cn/project_details/13609.html",
+    "source_title": "中国非物质文化遗产网·温州鼓词",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "其演出以一人“单档”为主（也有夫妻、兄妹、师徒等双档形式），演员自弹牛筋琴伴奏说唱。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "温州鼓词艺术积累十分深厚，传统节目众多，其中包括神话题材的《南游》和《封神》，公案题材的《包公案》，讲史题材的《征东》和《征西》，世情题材的《十二红》和《八美图》，武侠题材的《七侠五义》和《七剑十三侠》等，新编节目有《海英》、《铁道游击队》、《小二黑结婚》、《秋香爱社》等。",
+    "source_url": "https://www.ihchina.cn/project_details/13609.html",
+    "source_title": "中国非物质文化遗产网·温州鼓词",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "温州鼓词艺术积累十分深厚，传统节目众多，其中包括神话题材的《南游》和《封神》，公案题材的《包公案》，讲史题材的《征东》和《征西》，世情题材的《十二红》和《八美图》，武侠题材的《七侠五义》和《七剑十三侠》等，新编节目有《海英》、《铁道游击队》、《小二黑结婚》、《秋香爱社》等。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "瑞安方言说唱的曲艺，牛筋琴伴奏，一人单档",
+  "keywords_en": [
+   "Wenzhou guci",
+   "quyi storytelling",
+   "niujinqin",
+   "Rui'an"
+  ],
+  "imagery": [
+   "盲艺人自弹牛筋琴说唱",
+   "祠堂里围坐的听众",
+   "牛筋琴与鼓板特写"
+  ],
+  "best_season": "全年；庙会与节庆"
+ },
+ {
+  "id": "wz-ouxiu",
+  "name": "瓯绣",
+  "facts": [
+   "瓯绣于2008年列入第二批国家级非物质文化遗产名录（项目编号Ⅶ-73，类别传统美术）。",
+   "该项目申报地区或单位为浙江省温州市，保护单位为温州市工艺美术研究院。",
+   "瓯绣是流行于浙江省温州一带的传统民间刺绣艺术，它历史悠久，最初起源于民间妇女的绣房习作。",
+   "明末清初，温州对外交通日渐发达，使瓯绣得以吸收姐妹艺术之长，在技艺上趋于成熟，自具一格。",
+   "清代道光末年，瓯绣在温州已十分流行，民间形成了“十一十二娘梳头，十二十三娘教绣”的传统和以绣花罗裙作为青年男女定情礼物的风俗。",
+   "瓯绣构图简练，色彩绚丽，针法严谨，运针灵活擅变，绣理分明，绣面光亮，呈现着与众不同的东瓯地域特色。"
+  ],
+  "fact_records": [
+   {
+    "text": "瓯绣于2008年列入第二批国家级非物质文化遗产名录（项目编号Ⅶ-73，类别传统美术）。",
+    "source_url": "https://www.ihchina.cn/project_details/14178.html",
+    "source_title": "中国非物质文化遗产网·瓯绣",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目编号：Ⅶ-73公布时间：2008(第二批)类别：传统美术",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "该项目申报地区或单位为浙江省温州市，保护单位为温州市工艺美术研究院。",
+    "source_url": "https://www.ihchina.cn/project_details/14178.html",
+    "source_title": "中国非物质文化遗产网·瓯绣",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "申报地区或单位：浙江省温州市保护单位：温州市工艺美术研究院",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "瓯绣是流行于浙江省温州一带的传统民间刺绣艺术，它历史悠久，最初起源于民间妇女的绣房习作。",
+    "source_url": "https://www.ihchina.cn/project_details/14178.html",
+    "source_title": "中国非物质文化遗产网·瓯绣",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "瓯绣是流行于浙江省温州一带的传统民间刺绣艺术，它历史悠久，最初起源于民间妇女的绣房习作。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "明末清初，温州对外交通日渐发达，使瓯绣得以吸收姐妹艺术之长，在技艺上趋于成熟，自具一格。",
+    "source_url": "https://www.ihchina.cn/project_details/14178.html",
+    "source_title": "中国非物质文化遗产网·瓯绣",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "明末清初，温州对外交通日渐发达，使瓯绣得以吸收姐妹艺术之长，在技艺上趋于成熟，自具一格。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "清代道光末年，瓯绣在温州已十分流行，民间形成了“十一十二娘梳头，十二十三娘教绣”的传统和以绣花罗裙作为青年男女定情礼物的风俗。",
+    "source_url": "https://www.ihchina.cn/project_details/14178.html",
+    "source_title": "中国非物质文化遗产网·瓯绣",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "清代道光末年，瓯绣在温州已十分流行，民间形成了“十一十二娘梳头，十二十三娘教绣”的传统和以绣花罗裙作为青年男女定情礼物的风俗。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "瓯绣构图简练，色彩绚丽，针法严谨，运针灵活擅变，绣理分明，绣面光亮，呈现着与众不同的东瓯地域特色。",
+    "source_url": "https://www.ihchina.cn/project_details/14178.html",
+    "source_title": "中国非物质文化遗产网·瓯绣",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "瓯绣构图简练，色彩绚丽，针法严谨，运针灵活擅变，绣理分明，绣面光亮，呈现着与众不同的东瓯地域特色。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "中国十大名绣之一，以画帘与人像绣见长",
+  "keywords_en": [
+   "Ou embroidery",
+   "Wenzhou",
+   "silk embroidery",
+   "painted scroll"
+  ],
+  "imagery": [
+   "绷架上的彩线花鸟绣片",
+   "绣娘运针的手部特写",
+   "瓯绣长卷人物"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "wz-huangyangmudiao",
+  "name": "乐清黄杨木雕",
+  "facts": [
+   "乐清黄杨木雕于2006年列入第一批国家级非物质文化遗产名录（项目编号Ⅶ-42，类别传统美术）。",
+   "该项目申报地区或单位为浙江省乐清市，保护单位为乐清市文化遗产保护中心。",
+   "乐清黄杨木雕是以黄杨木为材料的一种观赏性的圆雕艺术，主要流行于乐清市的翁洋镇南街村、象阳镇后横村、柳市镇、乐城镇一带，传播至温州、永嘉、杭州、上海等地。",
+   "1876年，温州辟为通商口岸，对外贸易活跃，许多乐清黄杨木雕为国内外商人所收藏，原来从事“龙档”雕刻和佛像雕刻的民间艺人纷纷转事黄杨木雕业。",
+   "1909年，温州人朱子常的黄杨木雕作品《济癫和尚》参加南洋劝业会获优秀奖，1915年其作品《捉迷藏》又在国际巴拿马赛会上获二等奖。",
+   "黄杨木是珍贵树材，质地坚韧，纹理细腻，生长周期慢，有“千年黄杨难成柏”之说。"
+  ],
+  "fact_records": [
+   {
+    "text": "乐清黄杨木雕于2006年列入第一批国家级非物质文化遗产名录（项目编号Ⅶ-42，类别传统美术）。",
+    "source_url": "https://www.ihchina.cn/project_details/14024.html",
+    "source_title": "中国非物质文化遗产网·乐清黄杨木雕",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目编号：Ⅶ-42公布时间：2006(第一批)类别：传统美术",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "该项目申报地区或单位为浙江省乐清市，保护单位为乐清市文化遗产保护中心。",
+    "source_url": "https://www.ihchina.cn/project_details/14024.html",
+    "source_title": "中国非物质文化遗产网·乐清黄杨木雕",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "申报地区或单位：浙江省乐清市保护单位：乐清市文化遗产保护中心",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "乐清黄杨木雕是以黄杨木为材料的一种观赏性的圆雕艺术，主要流行于乐清市的翁洋镇南街村、象阳镇后横村、柳市镇、乐城镇一带，传播至温州、永嘉、杭州、上海等地。",
+    "source_url": "https://www.ihchina.cn/project_details/14024.html",
+    "source_title": "中国非物质文化遗产网·乐清黄杨木雕",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "乐清黄杨木雕是以黄杨木为材料的一种观赏性的圆雕艺术，主要流行于乐清市的翁洋镇南街村、象阳镇后横村、柳市镇、乐城镇一带，传播至温州、永嘉、杭州、上海等地。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "1876年，温州辟为通商口岸，对外贸易活跃，许多乐清黄杨木雕为国内外商人所收藏，原来从事“龙档”雕刻和佛像雕刻的民间艺人纷纷转事黄杨木雕业。",
+    "source_url": "https://www.ihchina.cn/project_details/14024.html",
+    "source_title": "中国非物质文化遗产网·乐清黄杨木雕",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "1876年，温州辟为通商口岸，对外贸易活跃，许多乐清黄杨木雕为国内外商人所收藏，原来从事“龙档”雕刻和佛像雕刻的民间艺人纷纷转事黄杨木雕业。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "1909年，温州人朱子常的黄杨木雕作品《济癫和尚》参加南洋劝业会获优秀奖，1915年其作品《捉迷藏》又在国际巴拿马赛会上获二等奖。",
+    "source_url": "https://www.ihchina.cn/project_details/14024.html",
+    "source_title": "中国非物质文化遗产网·乐清黄杨木雕",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "1909年，温州人朱子常的黄杨木雕作品《济癫和尚》参加南洋劝业会获优秀奖，1915年其作品《捉迷藏》又在国际巴拿马赛会上获二等奖。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "黄杨木是珍贵树材，质地坚韧，纹理细腻，生长周期慢，有“千年黄杨难成柏”之说。",
+    "source_url": "https://www.ihchina.cn/project_details/14024.html",
+    "source_title": "中国非物质文化遗产网·乐清黄杨木雕",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "黄杨木是珍贵树材，质地坚韧，纹理细腻，生长周期慢，有“千年黄杨难成柏”之说。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "黄杨木圆雕人物，刀法圆润、题材民俗",
+  "keywords_en": [
+   "boxwood carving",
+   "Yueqing",
+   "round sculpture",
+   "Zhu Zichang"
+  ],
+  "imagery": [
+   "黄杨木《济癫和尚》",
+   "工匠凿坯的桌面",
+   "根雕与劈雕作品并列"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "wz-int-1f25ae",
+  "name": "海洋动物故事",
+  "facts": [
+   "海洋动物故事于2011年列入第三批国家级非物质文化遗产名录（项目编号Ⅰ-111，类别民间文学）。",
+   "该项目申报地区或单位为浙江省洞头县，保护单位为温州市洞头区民间文艺工作者协会。",
+   "海洋动物故事在洞头的形成和传播，至少有近二百年的历史。",
+   "洞头列岛的移民，分别来自福建南部和温州地区周边县，洞头是闽南文化和东瓯文化的交融地，洞头渔场是浙江省第二大渔场。",
+   "洞头海洋动物故事的代表性传承人是陈懿琛，他生于1904年。",
+   "洞头县流传的海洋动物故事，从20世纪80年代起开始得到关注，采集了二百多篇，发表后反响极大，被民间文学界专家学者赞扬“为我国民间故事开辟了新的领域”，“对于民间故事研究极为珍贵”。"
+  ],
+  "fact_records": [
+   {
+    "text": "海洋动物故事于2011年列入第三批国家级非物质文化遗产名录（项目编号Ⅰ-111，类别民间文学）。",
+    "source_url": "https://www.ihchina.cn/project_details/12355.html",
+    "source_title": "中国非物质文化遗产网·海洋动物故事",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目编号：Ⅰ-111公布时间：2011(第三批)类别：民间文学",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "该项目申报地区或单位为浙江省洞头县，保护单位为温州市洞头区民间文艺工作者协会。",
+    "source_url": "https://www.ihchina.cn/project_details/12355.html",
+    "source_title": "中国非物质文化遗产网·海洋动物故事",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "申报地区或单位：浙江省洞头县保护单位：温州市洞头区民间文艺工作者协会",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "海洋动物故事在洞头的形成和传播，至少有近二百年的历史。",
+    "source_url": "https://www.ihchina.cn/project_details/12355.html",
+    "source_title": "中国非物质文化遗产网·海洋动物故事",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "海洋动物故事在洞头的形成和传播，至少有近二百年的历史。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "洞头列岛的移民，分别来自福建南部和温州地区周边县，洞头是闽南文化和东瓯文化的交融地，洞头渔场是浙江省第二大渔场。",
+    "source_url": "https://www.ihchina.cn/project_details/12355.html",
+    "source_title": "中国非物质文化遗产网·海洋动物故事",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "洞头列岛的移民，分别来自福建南部和温州地区周边县，洞头是闽南文化和东瓯文化的交融地，洞头渔场是浙江省第二大渔场。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "洞头海洋动物故事的代表性传承人是陈懿琛，他生于1904年。",
+    "source_url": "https://www.ihchina.cn/project_details/12355.html",
+    "source_title": "中国非物质文化遗产网·海洋动物故事",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "洞头海洋动物故事的代表性传承人是陈懿琛，他生于1904年。",
+    "fact_type": "person",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "洞头县流传的海洋动物故事，从20世纪80年代起开始得到关注，采集了二百多篇，发表后反响极大，被民间文学界专家学者赞扬“为我国民间故事开辟了新的领域”，“对于民间故事研究极为珍贵”。",
+    "source_url": "https://www.ihchina.cn/project_details/12355.html",
+    "source_title": "中国非物质文化遗产网·海洋动物故事",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "洞头县流传的海洋动物故事，从20世纪80年代起开始得到关注，采集了二百多篇，发表后反响极大，被民间文学界专家学者赞扬“为我国民间故事开辟了新的领域”，“对于民间故事研究极为珍贵”。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "洞头渔场的海洋动物故事群，闽南与东瓯文化交融",
+  "keywords_en": [
+   "sea animal tales",
+   "Dongtou",
+   "folklore",
+   "fishermen"
+  ],
+  "imagery": [
+   "老渔民在船头讲故事",
+   "孩子围坐听故事",
+   "洞头渔港黄昏"
+  ],
+  "best_season": "休渔期与夏夜"
+ },
+ {
+  "id": "wz-int-46b5a7",
+  "name": "道教音乐（东岳观道教音乐）",
+  "facts": [
+   "道教音乐（东岳观道教音乐）于2011年列入第三批国家级非物质文化遗产名录（项目编号Ⅱ-139，类别传统音乐）。",
+   "该项目申报地区或单位为浙江省平阳县，保护单位为平阳县非物质文化遗产保护中心。",
+   "平阳东岳观道教音乐是全国唯一通用的道教全真派传统仪式音乐。",
+   "经查证，平阳东岳观“十方韵”于清末传自浙江省著名宫观黄岩委羽山大有宫，由该宫全真道龙门派第十九代宗师林圆丹、薛圆顺传入平阳，至今已传承七代，传承谱系十分清晰。",
+   "平阳东岳观现存“十方韵”曲目计67首，除去韵曲旋律相同者，实为33首。",
+   "在传承中为满足斋主的需求也吸收当地音乐，如佛教的【和尚板】、和剧的【洛梆子】、瓯剧的【二汉】等乐曲。"
+  ],
+  "fact_records": [
+   {
+    "text": "道教音乐（东岳观道教音乐）于2011年列入第三批国家级非物质文化遗产名录（项目编号Ⅱ-139，类别传统音乐）。",
+    "source_url": "https://www.ihchina.cn/project_details/12769.html",
+    "source_title": "中国非物质文化遗产网·道教音乐（东岳观道教音乐）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目编号：Ⅱ-139公布时间：2011(第三批)类别：传统音乐",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "该项目申报地区或单位为浙江省平阳县，保护单位为平阳县非物质文化遗产保护中心。",
+    "source_url": "https://www.ihchina.cn/project_details/12769.html",
+    "source_title": "中国非物质文化遗产网·道教音乐（东岳观道教音乐）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "申报地区或单位：浙江省平阳县保护单位：平阳县非物质文化遗产保护中心",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "平阳东岳观道教音乐是全国唯一通用的道教全真派传统仪式音乐。",
+    "source_url": "https://www.ihchina.cn/project_details/12769.html",
+    "source_title": "中国非物质文化遗产网·道教音乐（东岳观道教音乐）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "平阳东岳观道教音乐是全国唯一通用的道教全真派传统仪式音乐。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "经查证，平阳东岳观“十方韵”于清末传自浙江省著名宫观黄岩委羽山大有宫，由该宫全真道龙门派第十九代宗师林圆丹、薛圆顺传入平阳，至今已传承七代，传承谱系十分清晰。",
+    "source_url": "https://www.ihchina.cn/project_details/12769.html",
+    "source_title": "中国非物质文化遗产网·道教音乐（东岳观道教音乐）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "经查证，平阳东岳观“十方韵”于清末传自浙江省著名宫观黄岩委羽山大有宫，由该宫全真道龙门派第十九代宗师林圆丹、薛圆顺传入平阳，至今已传承七代，传承谱系十分清晰。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "平阳东岳观现存“十方韵”曲目计67首，除去韵曲旋律相同者，实为33首。",
+    "source_url": "https://www.ihchina.cn/project_details/12769.html",
+    "source_title": "中国非物质文化遗产网·道教音乐（东岳观道教音乐）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "平阳东岳观现存“十方韵”曲目计67首，除去韵曲旋律相同者，实为33首。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "在传承中为满足斋主的需求也吸收当地音乐，如佛教的【和尚板】、和剧的【洛梆子】、瓯剧的【二汉】等乐曲。",
+    "source_url": "https://www.ihchina.cn/project_details/12769.html",
+    "source_title": "中国非物质文化遗产网·道教音乐（东岳观道教音乐）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "在传承中为满足斋主的需求也吸收当地音乐，如佛教的【和尚板】、和剧的【洛梆子】、瓯剧的【二汉】等乐曲。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "全国唯一通用的道教全真派仪式音乐“十方韵”",
+  "keywords_en": [
+   "Daoist music",
+   "Dongyue Temple",
+   "Pingyang",
+   "shifangyun"
+  ],
+  "imagery": [
+   "东岳观殿内法器",
+   "道士诵经的侧影",
+   "工尺谱手抄本"
+  ],
+  "best_season": "农历初一十五与法会"
+ },
+ {
+  "id": "wz-int-2da8f5",
+  "name": "道教音乐（苍南正一派科仪音乐）",
+  "facts": [
+   "道教音乐（苍南正一派科仪音乐）于2014年列入第四批国家级非物质文化遗产名录（项目编号Ⅱ-139，类别传统音乐）。",
+   "该项目申报地区或单位为浙江省苍南县，保护单位为苍南县玉音乐团。",
+   "苍南正一派科仪音乐是道教法事使用的传统音乐，主要流传于浙江省南部闽语系分布区，重点流布于浙江省苍南县的马站镇、矾山镇、桥墩镇、灵溪镇、藻溪镇等山区，辐射至金乡镇、钱库镇等地及平阳县山区。",
+   "苍南境内道教起源于东吴，唐末道士马湘师徒迁居松山西壑修炼，道教音乐开始传入。",
+   "宋初林倪、林灵真开创道教水南派，使荪湖成了闻名遐迩的道乡，道教音乐随之兴盛并传承不绝。",
+   "苍南正一派科仪音乐以师徒传承方式传承，已传承至第十二代。"
+  ],
+  "fact_records": [
+   {
+    "text": "道教音乐（苍南正一派科仪音乐）于2014年列入第四批国家级非物质文化遗产名录（项目编号Ⅱ-139，类别传统音乐）。",
+    "source_url": "https://www.ihchina.cn/project_details/12773.html",
+    "source_title": "中国非物质文化遗产网·道教音乐（苍南正一派科仪音乐）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目编号：Ⅱ-139公布时间：2014(第四批)类别：传统音乐",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "该项目申报地区或单位为浙江省苍南县，保护单位为苍南县玉音乐团。",
+    "source_url": "https://www.ihchina.cn/project_details/12773.html",
+    "source_title": "中国非物质文化遗产网·道教音乐（苍南正一派科仪音乐）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "申报地区或单位：浙江省苍南县保护单位：苍南县玉音乐团",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "苍南正一派科仪音乐是道教法事使用的传统音乐，主要流传于浙江省南部闽语系分布区，重点流布于浙江省苍南县的马站镇、矾山镇、桥墩镇、灵溪镇、藻溪镇等山区，辐射至金乡镇、钱库镇等地及平阳县山区。",
+    "source_url": "https://www.ihchina.cn/project_details/12773.html",
+    "source_title": "中国非物质文化遗产网·道教音乐（苍南正一派科仪音乐）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "苍南正一派科仪音乐是道教法事使用的传统音乐，主要流传于浙江省南部闽语系分布区，重点流布于浙江省苍南县的马站镇、矾山镇、桥墩镇、灵溪镇、藻溪镇等山区，辐射至金乡镇、钱库镇等地及平阳县山区。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "苍南境内道教起源于东吴，唐末道士马湘师徒迁居松山西壑修炼，道教音乐开始传入。",
+    "source_url": "https://www.ihchina.cn/project_details/12773.html",
+    "source_title": "中国非物质文化遗产网·道教音乐（苍南正一派科仪音乐）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "苍南境内道教起源于东吴，唐末道士马湘师徒迁居松山西壑修炼，道教音乐开始传入。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "宋初林倪、林灵真开创道教水南派，使荪湖成了闻名遐迩的道乡，道教音乐随之兴盛并传承不绝。",
+    "source_url": "https://www.ihchina.cn/project_details/12773.html",
+    "source_title": "中国非物质文化遗产网·道教音乐（苍南正一派科仪音乐）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "宋初林倪、林灵真开创道教水南派，使荪湖成了闻名遐迩的道乡，道教音乐随之兴盛并传承不绝。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "苍南正一派科仪音乐以师徒传承方式传承，已传承至第十二代。",
+    "source_url": "https://www.ihchina.cn/project_details/12773.html",
+    "source_title": "中国非物质文化遗产网·道教音乐（苍南正一派科仪音乐）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "苍南正一派科仪音乐以师徒传承方式传承，已传承至第十二代。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "苍南正一派道场科仪音乐，融南戏与民间曲牌",
+  "keywords_en": [
+   "Cangnan",
+   "Daoist ritual music",
+   "Zhengyi sect",
+   "folk tune"
+  ],
+  "imagery": [
+   "道场灯火与法器",
+   "道士咏唱韵腔",
+   "曲谱与锣鼓"
+  ],
+  "best_season": "庙会与斋醮期间"
+ },
+ {
+  "id": "wz-int-f3da53",
+  "name": "龙舞（鳌江划大龙）",
+  "facts": [
+   "龙舞（鳌江划大龙）于2014年列入第四批国家级非物质文化遗产名录（项目编号Ⅲ-4，类别传统舞蹈）。",
+   "该项目申报地区或单位为浙江省平阳县，保护单位为平阳县鳌江大龙文化研究会。",
+   "鳌江划大龙，是浙江省平阳县民众在元宵节期间，为求风调雨顺、鱼虾满舱或庆贺丰年而创造并传承至今的海洋文化习俗。",
+   "据1925年版《平阳县志》记载，鳌江划大龙至少有百余年历史。",
+   "大龙巡游活动通常持续3日，分早晚两次，环绕民众世居的村庄、社区、街道行进，沿途百姓迎向大龙，或祭拜或上香或送红包或喜迎圣水，享受民俗文化带来的欢乐与祝福。",
+   "龙头直径5米，身长70余米，重约5000斤。"
+  ],
+  "fact_records": [
+   {
+    "text": "龙舞（鳌江划大龙）于2014年列入第四批国家级非物质文化遗产名录（项目编号Ⅲ-4，类别传统舞蹈）。",
+    "source_url": "https://www.ihchina.cn/project_details/12863.html",
+    "source_title": "中国非物质文化遗产网·龙舞（鳌江划大龙）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目编号：Ⅲ-4公布时间：2014(第四批)类别：传统舞蹈",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "该项目申报地区或单位为浙江省平阳县，保护单位为平阳县鳌江大龙文化研究会。",
+    "source_url": "https://www.ihchina.cn/project_details/12863.html",
+    "source_title": "中国非物质文化遗产网·龙舞（鳌江划大龙）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "申报地区或单位：浙江省平阳县保护单位：平阳县鳌江大龙文化研究会",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "鳌江划大龙，是浙江省平阳县民众在元宵节期间，为求风调雨顺、鱼虾满舱或庆贺丰年而创造并传承至今的海洋文化习俗。",
+    "source_url": "https://www.ihchina.cn/project_details/12863.html",
+    "source_title": "中国非物质文化遗产网·龙舞（鳌江划大龙）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "鳌江划大龙，是浙江省平阳县民众在元宵节期间，为求风调雨顺、鱼虾满舱或庆贺丰年而创造并传承至今的海洋文化习俗。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "据1925年版《平阳县志》记载，鳌江划大龙至少有百余年历史。",
+    "source_url": "https://www.ihchina.cn/project_details/12863.html",
+    "source_title": "中国非物质文化遗产网·龙舞（鳌江划大龙）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "据1925年版《平阳县志》记载，鳌江划大龙至少有百余年历史。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "大龙巡游活动通常持续3日，分早晚两次，环绕民众世居的村庄、社区、街道行进，沿途百姓迎向大龙，或祭拜或上香或送红包或喜迎圣水，享受民俗文化带来的欢乐与祝福。",
+    "source_url": "https://www.ihchina.cn/project_details/12863.html",
+    "source_title": "中国非物质文化遗产网·龙舞（鳌江划大龙）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "大龙巡游活动通常持续3日，分早晚两次，环绕民众世居的村庄、社区、街道行进，沿途百姓迎向大龙，或祭拜或上香或送红包或喜迎圣水，享受民俗文化带来的欢乐与祝福。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "龙头直径5米，身长70余米，重约5000斤。",
+    "source_url": "https://www.ihchina.cn/project_details/12863.html",
+    "source_title": "中国非物质文化遗产网·龙舞（鳌江划大龙）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "龙头直径5米，身长70余米，重约5000斤。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "鳌江元宵划大龙，龙身70余米、重约5000斤",
+  "keywords_en": [
+   "Aojiang dragon",
+   "Pingyang",
+   "Lantern Festival",
+   "dragon parade"
+  ],
+  "imagery": [
+   "夜色中70米长龙巡街",
+   "龙头灯笼与人群",
+   "江边捆龙化龙仪式"
+  ],
+  "best_season": "农历正月十五"
+ },
+ {
+  "id": "wz-int-b09484",
+  "name": "盾牌舞（藤牌舞）",
+  "facts": [
+   "盾牌舞（藤牌舞）于2011年列入第三批国家级非物质文化遗产名录（项目编号Ⅲ-10，类别传统舞蹈）。",
+   "该项目申报地区或单位为浙江省瑞安市，保护单位为瑞安市非物质文化遗产保护中心。",
+   "藤牌舞是流传于瑞安市的一种以藤牌为主要道具的模拟古代练兵的传统舞蹈。",
+   "明嘉靖三十一年至四十年（1552—1561）间，瑞安曾先后六次遭倭寇劫掠烧杀。",
+   "镇守闽浙的名将戚继光，创练浙兵，用藤牌作为抗倭杀敌的防御武器，并取得了最终的胜利。",
+   "1957年，藤牌舞赴北京参加“第二届全国民间音乐舞蹈会演”并获得优秀奖。"
+  ],
+  "fact_records": [
+   {
+    "text": "盾牌舞（藤牌舞）于2011年列入第三批国家级非物质文化遗产名录（项目编号Ⅲ-10，类别传统舞蹈）。",
+    "source_url": "https://www.ihchina.cn/project_details/12913.html",
+    "source_title": "中国非物质文化遗产网·盾牌舞（藤牌舞）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目编号：Ⅲ-10公布时间：2011(第三批)类别：传统舞蹈",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "该项目申报地区或单位为浙江省瑞安市，保护单位为瑞安市非物质文化遗产保护中心。",
+    "source_url": "https://www.ihchina.cn/project_details/12913.html",
+    "source_title": "中国非物质文化遗产网·盾牌舞（藤牌舞）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "申报地区或单位：浙江省瑞安市保护单位：瑞安市非物质文化遗产保护中心",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "藤牌舞是流传于瑞安市的一种以藤牌为主要道具的模拟古代练兵的传统舞蹈。",
+    "source_url": "https://www.ihchina.cn/project_details/12913.html",
+    "source_title": "中国非物质文化遗产网·盾牌舞（藤牌舞）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "藤牌舞是流传于瑞安市的一种以藤牌为主要道具的模拟古代练兵的传统舞蹈。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "明嘉靖三十一年至四十年（1552—1561）间，瑞安曾先后六次遭倭寇劫掠烧杀。",
+    "source_url": "https://www.ihchina.cn/project_details/12913.html",
+    "source_title": "中国非物质文化遗产网·盾牌舞（藤牌舞）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "明嘉靖三十一年至四十年（1552—1561）间，瑞安曾先后六次遭倭寇劫掠烧杀。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "镇守闽浙的名将戚继光，创练浙兵，用藤牌作为抗倭杀敌的防御武器，并取得了最终的胜利。",
+    "source_url": "https://www.ihchina.cn/project_details/12913.html",
+    "source_title": "中国非物质文化遗产网·盾牌舞（藤牌舞）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "镇守闽浙的名将戚继光，创练浙兵，用藤牌作为抗倭杀敌的防御武器，并取得了最终的胜利。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "1957年，藤牌舞赴北京参加“第二届全国民间音乐舞蹈会演”并获得优秀奖。",
+    "source_url": "https://www.ihchina.cn/project_details/12913.html",
+    "source_title": "中国非物质文化遗产网·盾牌舞（藤牌舞）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "1957年，藤牌舞赴北京参加“第二届全国民间音乐舞蹈会演”并获得优秀奖。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "瑞安藤牌阵舞，源自戚继光抗倭练兵",
+  "keywords_en": [
+   "rattan shield dance",
+   "Rui'an",
+   "Qi Jiguang",
+   "folk dance"
+  ],
+  "imagery": [
+   "藤牌与短刀对打",
+   "庙会队列摆阵",
+   "舞者滚翻腾挪"
+  ],
+  "best_season": "春节、清明庙会"
+ },
+ {
+  "id": "wz-int-0ad6c5",
+  "name": "木偶戏（泰顺药发木偶戏）",
+  "facts": [
+   "木偶戏（泰顺药发木偶戏）于2006年列入第一批国家级非物质文化遗产名录（项目编号Ⅳ-92，类别传统戏剧）。",
+   "该项目申报地区或单位为浙江省泰顺县，保护单位为泰顺县非物质文化遗产保护中心（泰顺县廊桥申遗和保护研究中心）。",
+   "“泰顺药发木偶”是将烟花与木偶相结合的木偶戏。",
+   "艺人将戏曲人物、神话人物等木偶造型混于烟花之中燃放，在烟花的带动下，焰光中木偶凌空飞舞、五彩纷呈、栩栩如生。",
+   "据调查考证，泰顺药发木偶在泰顺兴起迄今已有300多年历史。",
+   "中国木偶戏“源于汉、兴于唐”，主要有悬丝木偶、杖头木偶、水木偶、药发木偶、肉木偶五大类，其中水木偶和药发木偶一度被认为在国内早已失传。"
+  ],
+  "fact_records": [
+   {
+    "text": "木偶戏（泰顺药发木偶戏）于2006年列入第一批国家级非物质文化遗产名录（项目编号Ⅳ-92，类别传统戏剧）。",
+    "source_url": "https://www.ihchina.cn/project_details/13428.html",
+    "source_title": "中国非物质文化遗产网·木偶戏（泰顺药发木偶戏）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目编号：Ⅳ-92公布时间：2006(第一批)类别：传统戏剧",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "该项目申报地区或单位为浙江省泰顺县，保护单位为泰顺县非物质文化遗产保护中心（泰顺县廊桥申遗和保护研究中心）。",
+    "source_url": "https://www.ihchina.cn/project_details/13428.html",
+    "source_title": "中国非物质文化遗产网·木偶戏（泰顺药发木偶戏）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "申报地区或单位：浙江省泰顺县保护单位：泰顺县非物质文化遗产保护中心（泰顺县廊桥申遗和保护研究中心）",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "“泰顺药发木偶”是将烟花与木偶相结合的木偶戏。",
+    "source_url": "https://www.ihchina.cn/project_details/13428.html",
+    "source_title": "中国非物质文化遗产网·木偶戏（泰顺药发木偶戏）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "“泰顺药发木偶”是将烟花与木偶相结合的木偶戏。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "艺人将戏曲人物、神话人物等木偶造型混于烟花之中燃放，在烟花的带动下，焰光中木偶凌空飞舞、五彩纷呈、栩栩如生。",
+    "source_url": "https://www.ihchina.cn/project_details/13428.html",
+    "source_title": "中国非物质文化遗产网·木偶戏（泰顺药发木偶戏）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "艺人将戏曲人物、神话人物等木偶造型混于烟花之中燃放，在烟花的带动下，焰光中木偶凌空飞舞、五彩纷呈、栩栩如生。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "据调查考证，泰顺药发木偶在泰顺兴起迄今已有300多年历史。",
+    "source_url": "https://www.ihchina.cn/project_details/13428.html",
+    "source_title": "中国非物质文化遗产网·木偶戏（泰顺药发木偶戏）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "据调查考证，泰顺药发木偶在泰顺兴起迄今已有300多年历史。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "中国木偶戏“源于汉、兴于唐”，主要有悬丝木偶、杖头木偶、水木偶、药发木偶、肉木偶五大类，其中水木偶和药发木偶一度被认为在国内早已失传。",
+    "source_url": "https://www.ihchina.cn/project_details/13428.html",
+    "source_title": "中国非物质文化遗产网·木偶戏（泰顺药发木偶戏）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "中国木偶戏“源于汉、兴于唐”，主要有悬丝木偶、杖头木偶、水木偶、药发木偶、肉木偶五大类，其中水木偶和药发木偶一度被认为在国内早已失传。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "泰顺药发木偶，烟花带动木偶凌空飞舞",
+  "keywords_en": [
+   "Taishun",
+   "gunpowder puppetry",
+   "fireworks",
+   "puppet"
+  ],
+  "imagery": [
+   "夜空烟花中木偶旋转",
+   "竹架与药线特写",
+   "庙会前的木偶偶人"
+  ],
+  "best_season": "庙会与元宵"
+ },
+ {
+  "id": "wz-int-89f658",
+  "name": "木偶戏（平阳木偶戏）",
+  "facts": [
+   "木偶戏（平阳木偶戏）于2008年列入第二批国家级非物质文化遗产名录（项目编号Ⅳ-92，类别传统戏剧）。",
+   "该项目申报地区或单位为浙江省平阳县，保护单位为平阳木偶戏保护传承中心。",
+   "它在浙江省平阳县流传的历史十分悠久，形成时间不晚于宋代，至明清时达于鼎盛。",
+   "民国时期平阳木偶戏仍很盛行，至新中国成立初，全县尚有一百多班，其中以提线为主的有42班，以布袋为主的有75班，以杖头为主的有1班，从业人员达五百余人。",
+   "平阳木偶戏兼唱高、昆、徽、乱、时、滩六种声腔，唱念兼用官话、瓯语和闽语。",
+   "在长期的演出中，平阳木偶戏积累了繁多的剧目，仅传统剧目就有三百多种，题材涉及社会的方方面面，《水漫金山》、《时针飞转》等剧目多次获奖，并4次晋京、4次出国交流演出，驰名中外。"
+  ],
+  "fact_records": [
+   {
+    "text": "木偶戏（平阳木偶戏）于2008年列入第二批国家级非物质文化遗产名录（项目编号Ⅳ-92，类别传统戏剧）。",
+    "source_url": "https://www.ihchina.cn/project_details/13441.html",
+    "source_title": "中国非物质文化遗产网·木偶戏（平阳木偶戏）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目编号：Ⅳ-92公布时间：2008(第二批)类别：传统戏剧",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "该项目申报地区或单位为浙江省平阳县，保护单位为平阳木偶戏保护传承中心。",
+    "source_url": "https://www.ihchina.cn/project_details/13441.html",
+    "source_title": "中国非物质文化遗产网·木偶戏（平阳木偶戏）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "申报地区或单位：浙江省平阳县保护单位：平阳木偶戏保护传承中心",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "它在浙江省平阳县流传的历史十分悠久，形成时间不晚于宋代，至明清时达于鼎盛。",
+    "source_url": "https://www.ihchina.cn/project_details/13441.html",
+    "source_title": "中国非物质文化遗产网·木偶戏（平阳木偶戏）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "它在浙江省平阳县流传的历史十分悠久，形成时间不晚于宋代，至明清时达于鼎盛。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "民国时期平阳木偶戏仍很盛行，至新中国成立初，全县尚有一百多班，其中以提线为主的有42班，以布袋为主的有75班，以杖头为主的有1班，从业人员达五百余人。",
+    "source_url": "https://www.ihchina.cn/project_details/13441.html",
+    "source_title": "中国非物质文化遗产网·木偶戏（平阳木偶戏）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "民国时期平阳木偶戏仍很盛行，至新中国成立初，全县尚有一百多班，其中以提线为主的有42班，以布袋为主的有75班，以杖头为主的有1班，从业人员达五百余人。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "平阳木偶戏兼唱高、昆、徽、乱、时、滩六种声腔，唱念兼用官话、瓯语和闽语。",
+    "source_url": "https://www.ihchina.cn/project_details/13441.html",
+    "source_title": "中国非物质文化遗产网·木偶戏（平阳木偶戏）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "平阳木偶戏兼唱高、昆、徽、乱、时、滩六种声腔，唱念兼用官话、瓯语和闽语。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "在长期的演出中，平阳木偶戏积累了繁多的剧目，仅传统剧目就有三百多种，题材涉及社会的方方面面，《水漫金山》、《时针飞转》等剧目多次获奖，并4次晋京、4次出国交流演出，驰名中外。",
+    "source_url": "https://www.ihchina.cn/project_details/13441.html",
+    "source_title": "中国非物质文化遗产网·木偶戏（平阳木偶戏）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "在长期的演出中，平阳木偶戏积累了繁多的剧目，仅传统剧目就有三百多种，题材涉及社会的方方面面，《水漫金山》、《时针飞转》等剧目多次获奖，并4次晋京、4次出国交流演出，驰名中外。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "平阳木偶戏兼唱六种声腔，以提线为主",
+  "keywords_en": [
+   "Pingyang puppetry",
+   "marionette",
+   "six tunes",
+   "wooden puppet"
+  ],
+  "imagery": [
+   "提线木偶舞台亮相",
+   "艺人操纵提线的手",
+   "木偶头与戏装"
+  ],
+  "best_season": "全年；庙会节庆"
+ },
+ {
+  "id": "wz-int-6c7424",
+  "name": "木偶戏（单档布袋戏）",
+  "facts": [
+   "木偶戏（单档布袋戏）于2008年列入第二批国家级非物质文化遗产名录（项目编号Ⅳ-92，类别传统戏剧）。",
+   "该项目申报地区或单位为浙江省苍南县，保护单位为苍南县非物质文化遗产保护中心。",
+   "苍南单档布袋戏是一种独特的木偶戏表演形式，演出所用戏楼及全套行头一肩可担。",
+   "艺人脑、口、手、脚并用，双手执戏偶表演，时而还腾出右手演奏鼓、钹、板等乐器，双脚踩击大小锣，口中以不同的变音法模拟生、旦、净、丑、末等不同脚色的唱腔和道白，通过声音的抑扬顿挫和节奏的疾徐快慢逗、捧、说、唱，惟妙惟肖地表现小旦的哀怨、小生的斯文、老生的沧桑、小丑的滑稽，声情并茂，诙谐幽默。",
+   "单档布袋戏有传统剧目八十多种、三百余本，《黄恩佩义》、《擂台报》等是其中的代表作品。",
+   "单档布袋戏具有美、巧、精、便的特征，在木偶戏中较为独特，是戏曲史和民间艺术研究的重要对象。"
+  ],
+  "fact_records": [
+   {
+    "text": "木偶戏（单档布袋戏）于2008年列入第二批国家级非物质文化遗产名录（项目编号Ⅳ-92，类别传统戏剧）。",
+    "source_url": "https://www.ihchina.cn/project_details/13442.html",
+    "source_title": "中国非物质文化遗产网·木偶戏（单档布袋戏）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目编号：Ⅳ-92公布时间：2008(第二批)类别：传统戏剧",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "该项目申报地区或单位为浙江省苍南县，保护单位为苍南县非物质文化遗产保护中心。",
+    "source_url": "https://www.ihchina.cn/project_details/13442.html",
+    "source_title": "中国非物质文化遗产网·木偶戏（单档布袋戏）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "申报地区或单位：浙江省苍南县保护单位：苍南县非物质文化遗产保护中心",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "苍南单档布袋戏是一种独特的木偶戏表演形式，演出所用戏楼及全套行头一肩可担。",
+    "source_url": "https://www.ihchina.cn/project_details/13442.html",
+    "source_title": "中国非物质文化遗产网·木偶戏（单档布袋戏）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "苍南单档布袋戏是一种独特的木偶戏表演形式，演出所用戏楼及全套行头一肩可担。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "艺人脑、口、手、脚并用，双手执戏偶表演，时而还腾出右手演奏鼓、钹、板等乐器，双脚踩击大小锣，口中以不同的变音法模拟生、旦、净、丑、末等不同脚色的唱腔和道白，通过声音的抑扬顿挫和节奏的疾徐快慢逗、捧、说、唱，惟妙惟肖地表现小旦的哀怨、小生的斯文、老生的沧桑、小丑的滑稽，声情并茂，诙谐幽默。",
+    "source_url": "https://www.ihchina.cn/project_details/13442.html",
+    "source_title": "中国非物质文化遗产网·木偶戏（单档布袋戏）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "艺人脑、口、手、脚并用，双手执戏偶表演，时而还腾出右手演奏鼓、钹、板等乐器，双脚踩击大小锣，口中以不同的变音法模拟生、旦、净、丑、末等不同脚色的唱腔和道白，通过声音的抑扬顿挫和节奏的疾徐快慢逗、捧、说、唱，惟妙惟肖地表现小旦的哀怨、小生的斯文、老生的沧桑、小丑的滑稽，声情并茂，诙谐幽默。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "单档布袋戏有传统剧目八十多种、三百余本，《黄恩佩义》、《擂台报》等是其中的代表作品。",
+    "source_url": "https://www.ihchina.cn/project_details/13442.html",
+    "source_title": "中国非物质文化遗产网·木偶戏（单档布袋戏）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "单档布袋戏有传统剧目八十多种、三百余本，《黄恩佩义》、《擂台报》等是其中的代表作品。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "单档布袋戏具有美、巧、精、便的特征，在木偶戏中较为独特，是戏曲史和民间艺术研究的重要对象。",
+    "source_url": "https://www.ihchina.cn/project_details/13442.html",
+    "source_title": "中国非物质文化遗产网·木偶戏（单档布袋戏）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "单档布袋戏具有美、巧、精、便的特征，在木偶戏中较为独特，是戏曲史和民间艺术研究的重要对象。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "苍南单档布袋戏，一人一戏楼演数十偶",
+  "keywords_en": [
+   "single-operator puppet",
+   "Cangnan",
+   "glove puppet",
+   "portable stage"
+  ],
+  "imagery": [
+   "一肩可担的雕花戏楼",
+   "艺人手脚并用演奏",
+   "布袋木偶特写"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "wz-int-c3094d",
+  "name": "木偶戏（泰顺提线木偶戏）",
+  "facts": [
+   "木偶戏（泰顺提线木偶戏）于2011年列入第三批国家级非物质文化遗产名录（项目编号Ⅳ-92，类别传统戏剧）。",
+   "该项目申报地区或单位为浙江省泰顺县，保护单位为泰顺县非物质文化遗产保护中心（泰顺县廊桥申遗和保护研究中心）。",
+   "泰顺木偶戏始于南宋，保存至今的除提线木偶戏外，尚有药发木偶、布袋木偶戏。",
+   "提线木偶在长期流传过程中，不断吸收浙北及泉州两大木偶派系的艺术因素，在头像雕刻、人物造型、服饰装扮诸方面均独具一格。",
+   "新剧目有《欢天喜地》、《真假牛魔王》等。",
+   "目前，泰顺县正常演出的提线木偶班有72个，其中不少为木偶世家，木偶戏已成为山区老百姓不可或缺的文化娱乐需求。"
+  ],
+  "fact_records": [
+   {
+    "text": "木偶戏（泰顺提线木偶戏）于2011年列入第三批国家级非物质文化遗产名录（项目编号Ⅳ-92，类别传统戏剧）。",
+    "source_url": "https://www.ihchina.cn/project_details/13449.html",
+    "source_title": "中国非物质文化遗产网·木偶戏（泰顺提线木偶戏）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目编号：Ⅳ-92公布时间：2011(第三批)类别：传统戏剧",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "该项目申报地区或单位为浙江省泰顺县，保护单位为泰顺县非物质文化遗产保护中心（泰顺县廊桥申遗和保护研究中心）。",
+    "source_url": "https://www.ihchina.cn/project_details/13449.html",
+    "source_title": "中国非物质文化遗产网·木偶戏（泰顺提线木偶戏）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "申报地区或单位：浙江省泰顺县保护单位：泰顺县非物质文化遗产保护中心（泰顺县廊桥申遗和保护研究中心）",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "泰顺木偶戏始于南宋，保存至今的除提线木偶戏外，尚有药发木偶、布袋木偶戏。",
+    "source_url": "https://www.ihchina.cn/project_details/13449.html",
+    "source_title": "中国非物质文化遗产网·木偶戏（泰顺提线木偶戏）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "泰顺木偶戏始于南宋，保存至今的除提线木偶戏外，尚有药发木偶、布袋木偶戏。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "提线木偶在长期流传过程中，不断吸收浙北及泉州两大木偶派系的艺术因素，在头像雕刻、人物造型、服饰装扮诸方面均独具一格。",
+    "source_url": "https://www.ihchina.cn/project_details/13449.html",
+    "source_title": "中国非物质文化遗产网·木偶戏（泰顺提线木偶戏）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "提线木偶在长期流传过程中，不断吸收浙北及泉州两大木偶派系的艺术因素，在头像雕刻、人物造型、服饰装扮诸方面均独具一格。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "新剧目有《欢天喜地》、《真假牛魔王》等。",
+    "source_url": "https://www.ihchina.cn/project_details/13449.html",
+    "source_title": "中国非物质文化遗产网·木偶戏（泰顺提线木偶戏）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "新剧目有《欢天喜地》、《真假牛魔王》等。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "目前，泰顺县正常演出的提线木偶班有72个，其中不少为木偶世家，木偶戏已成为山区老百姓不可或缺的文化娱乐需求。",
+    "source_url": "https://www.ihchina.cn/project_details/13449.html",
+    "source_title": "中国非物质文化遗产网·木偶戏（泰顺提线木偶戏）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "目前，泰顺县正常演出的提线木偶班有72个，其中不少为木偶世家，木偶戏已成为山区老百姓不可或缺的文化娱乐需求。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "泰顺提线木偶，宋代传入、樟木雕偶头",
+  "keywords_en": [
+   "Taishun marionette",
+   "puppet head",
+   "string puppet",
+   "Min-Zhe"
+  ],
+  "imagery": [
+   "提线木偶武打身段",
+   "樟木木偶头雕刻",
+   "戏台帷幕后的艺人"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "wz-int-5e9da8",
+  "name": "瓯剧",
+  "facts": [
+   "瓯剧于2008年列入第二批国家级非物质文化遗产名录（项目编号Ⅳ-106，类别传统戏剧）。",
+   "该项目申报地区或单位为浙江省温州市，保护单位为温州市瓯剧艺术研究院。",
+   "瓯剧是温州地区最有影响的戏曲剧种，原名“温州乱弹”，它大约形成于清代初年，主要在浙江温州各县及丽水、台州部分地区流传，影响远及闽北及赣东北一带。",
+   "瓯剧是一个多声腔剧种，以乱弹腔为主，兼唱昆腔、高腔、徽调、滩簧及时调等。",
+   "其中正宗传统大戏84本，有“三昆、四高、四徽、四冷、五老”之说，指的是《连环记》、《渔家乐》、《雷峰塔》三本昆腔戏，《雷公报》、《循环报》、《报恩亭》、《紫阳观》四本高腔戏，《回龙阁》、《龙凤阁》、《双秋莲》、《天缘配》四本徽戏及四本不常演的冷戏和五本老戏。",
+   "瓯剧舞台艺术独具特色，其角色行当文武不挡，文戏细腻含蓄，有“蹉步”、“麻雀步”、“三跳步”等表演技巧；"
+  ],
+  "fact_records": [
+   {
+    "text": "瓯剧于2008年列入第二批国家级非物质文化遗产名录（项目编号Ⅳ-106，类别传统戏剧）。",
+    "source_url": "https://www.ihchina.cn/project_details/13487.html",
+    "source_title": "中国非物质文化遗产网·瓯剧",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目编号：Ⅳ-106公布时间：2008(第二批)类别：传统戏剧",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "该项目申报地区或单位为浙江省温州市，保护单位为温州市瓯剧艺术研究院。",
+    "source_url": "https://www.ihchina.cn/project_details/13487.html",
+    "source_title": "中国非物质文化遗产网·瓯剧",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "申报地区或单位：浙江省温州市保护单位：温州市瓯剧艺术研究院",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "瓯剧是温州地区最有影响的戏曲剧种，原名“温州乱弹”，它大约形成于清代初年，主要在浙江温州各县及丽水、台州部分地区流传，影响远及闽北及赣东北一带。",
+    "source_url": "https://www.ihchina.cn/project_details/13487.html",
+    "source_title": "中国非物质文化遗产网·瓯剧",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "瓯剧是温州地区最有影响的戏曲剧种，原名“温州乱弹”，它大约形成于清代初年，主要在浙江温州各县及丽水、台州部分地区流传，影响远及闽北及赣东北一带。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "瓯剧是一个多声腔剧种，以乱弹腔为主，兼唱昆腔、高腔、徽调、滩簧及时调等。",
+    "source_url": "https://www.ihchina.cn/project_details/13487.html",
+    "source_title": "中国非物质文化遗产网·瓯剧",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "瓯剧是一个多声腔剧种，以乱弹腔为主，兼唱昆腔、高腔、徽调、滩簧及时调等。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "其中正宗传统大戏84本，有“三昆、四高、四徽、四冷、五老”之说，指的是《连环记》、《渔家乐》、《雷峰塔》三本昆腔戏，《雷公报》、《循环报》、《报恩亭》、《紫阳观》四本高腔戏，《回龙阁》、《龙凤阁》、《双秋莲》、《天缘配》四本徽戏及四本不常演的冷戏和五本老戏。",
+    "source_url": "https://www.ihchina.cn/project_details/13487.html",
+    "source_title": "中国非物质文化遗产网·瓯剧",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "其中正宗传统大戏84本，有“三昆、四高、四徽、四冷、五老”之说，指的是《连环记》、《渔家乐》、《雷峰塔》三本昆腔戏，《雷公报》、《循环报》、《报恩亭》、《紫阳观》四本高腔戏，《回龙阁》、《龙凤阁》、《双秋莲》、《天缘配》四本徽戏及四本不常演的冷戏和五本老戏。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "瓯剧舞台艺术独具特色，其角色行当文武不挡，文戏细腻含蓄，有“蹉步”、“麻雀步”、“三跳步”等表演技巧；",
+    "source_url": "https://www.ihchina.cn/project_details/13487.html",
+    "source_title": "中国非物质文化遗产网·瓯剧",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "瓯剧舞台艺术独具特色，其角色行当文武不挡，文戏细腻含蓄，有“蹉步”、“麻雀步”、“三跳步”等表演技巧；",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "温州乱弹，多声腔剧种，武戏融小南拳",
+  "keywords_en": [
+   "Ouju opera",
+   "Wenzhou",
+   "multi-tune",
+   "Southern opera"
+  ],
+  "imagery": [
+   "瓯剧脸谱与靠旗",
+   "武戏小南拳开打",
+   "舞台锣鼓场面"
+  ],
+  "best_season": "全年；节庆演出"
+ },
+ {
+  "id": "wz-int-251d2a",
+  "name": "温州莲花",
+  "facts": [
+   "温州莲花于2008年列入第二批国家级非物质文化遗产名录（项目编号Ⅴ-84，类别曲艺）。",
+   "该项目申报地区或单位为浙江省温州市鹿城区，保护单位为温州市温馨瓯韵说唱团。",
+   "温州莲花形成于清末，至今已有百余年的历史，在浙南的温州市区、永嘉、瑞安、乐清、平阳、泰顺及台州的部分地区广泛流传。",
+   "它系由道情演化而来，清末民初已拥有大量听众，并涌现出徐邦忠、吴文高、徐顺杰、李钩金等一批著名艺人。",
+   "温州莲花的伴奏乐器最初只有一支道情筒和一副阴阳板（即竹板），20世纪初才出现伴琴莲花，又加入牛筋琴、三弦、琵琶等，使音乐更为优美动听。",
+   "一部传统中篇曲目可演唱3至4小时，传统长篇曲目则可演唱十小时左右，需分三至四场演出。"
+  ],
+  "fact_records": [
+   {
+    "text": "温州莲花于2008年列入第二批国家级非物质文化遗产名录（项目编号Ⅴ-84，类别曲艺）。",
+    "source_url": "https://www.ihchina.cn/project_details/13724.html",
+    "source_title": "中国非物质文化遗产网·温州莲花",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目编号：Ⅴ-84公布时间：2008(第二批)类别：曲艺",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "该项目申报地区或单位为浙江省温州市鹿城区，保护单位为温州市温馨瓯韵说唱团。",
+    "source_url": "https://www.ihchina.cn/project_details/13724.html",
+    "source_title": "中国非物质文化遗产网·温州莲花",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "申报地区或单位：浙江省温州市鹿城区保护单位：温州市温馨瓯韵说唱团",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "温州莲花形成于清末，至今已有百余年的历史，在浙南的温州市区、永嘉、瑞安、乐清、平阳、泰顺及台州的部分地区广泛流传。",
+    "source_url": "https://www.ihchina.cn/project_details/13724.html",
+    "source_title": "中国非物质文化遗产网·温州莲花",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "温州莲花形成于清末，至今已有百余年的历史，在浙南的温州市区、永嘉、瑞安、乐清、平阳、泰顺及台州的部分地区广泛流传。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "它系由道情演化而来，清末民初已拥有大量听众，并涌现出徐邦忠、吴文高、徐顺杰、李钩金等一批著名艺人。",
+    "source_url": "https://www.ihchina.cn/project_details/13724.html",
+    "source_title": "中国非物质文化遗产网·温州莲花",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "它系由道情演化而来，清末民初已拥有大量听众，并涌现出徐邦忠、吴文高、徐顺杰、李钩金等一批著名艺人。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "温州莲花的伴奏乐器最初只有一支道情筒和一副阴阳板（即竹板），20世纪初才出现伴琴莲花，又加入牛筋琴、三弦、琵琶等，使音乐更为优美动听。",
+    "source_url": "https://www.ihchina.cn/project_details/13724.html",
+    "source_title": "中国非物质文化遗产网·温州莲花",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "温州莲花的伴奏乐器最初只有一支道情筒和一副阴阳板（即竹板），20世纪初才出现伴琴莲花，又加入牛筋琴、三弦、琵琶等，使音乐更为优美动听。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "一部传统中篇曲目可演唱3至4小时，传统长篇曲目则可演唱十小时左右，需分三至四场演出。",
+    "source_url": "https://www.ihchina.cn/project_details/13724.html",
+    "source_title": "中国非物质文化遗产网·温州莲花",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "一部传统中篇曲目可演唱3至4小时，传统长篇曲目则可演唱十小时左右，需分三至四场演出。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "温州莲花，由道情演化、七字句坐唱",
+  "keywords_en": [
+   "Wenzhou lianhua",
+   "quyi",
+   "Daoqing",
+   "Wenzhou dialect"
+  ],
+  "imagery": [
+   "艺人击阴阳板演唱",
+   "道情筒与牛筋琴",
+   "听众围坐的堂屋"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "wz-int-ecc85d",
+  "name": "剪纸（乐清细纹刻纸）",
+  "facts": [
+   "剪纸（乐清细纹刻纸）于2006年列入第一批国家级非物质文化遗产名录（项目编号Ⅶ-16，类别传统美术）。",
+   "该项目申报地区或单位为浙江省乐清市，保护单位为乐清市文化遗产保护中心。",
+   "乐清剪纸源于乐清民间剪纸“龙船花”，至今已有七百多年的历史。",
+   "据《乐清县志》记载，元代大德年间，“社里笙歌达旦，通衢剪彩为众共赏，与民同乐”。",
+   "乐清细纹刻纸刀法精妙入微，挺拔有力，图案细如发丝，工而不腻，纤而不繁，表现力十分丰富。",
+   "它最突出的一个特点是细，在早期“龙船花”的刻纸中，最细的能在一寸见方的纸上刻出52根线条，一幅碗口大的细纹刻纸要十多天才能刻成，十分费工。"
+  ],
+  "fact_records": [
+   {
+    "text": "剪纸（乐清细纹刻纸）于2006年列入第一批国家级非物质文化遗产名录（项目编号Ⅶ-16，类别传统美术）。",
+    "source_url": "https://www.ihchina.cn/project_details/13929.html",
+    "source_title": "中国非物质文化遗产网·剪纸（乐清细纹刻纸）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目编号：Ⅶ-16公布时间：2006(第一批)类别：传统美术",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "该项目申报地区或单位为浙江省乐清市，保护单位为乐清市文化遗产保护中心。",
+    "source_url": "https://www.ihchina.cn/project_details/13929.html",
+    "source_title": "中国非物质文化遗产网·剪纸（乐清细纹刻纸）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "申报地区或单位：浙江省乐清市保护单位：乐清市文化遗产保护中心",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "乐清剪纸源于乐清民间剪纸“龙船花”，至今已有七百多年的历史。",
+    "source_url": "https://www.ihchina.cn/project_details/13929.html",
+    "source_title": "中国非物质文化遗产网·剪纸（乐清细纹刻纸）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "乐清剪纸源于乐清民间剪纸“龙船花”，至今已有七百多年的历史。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "据《乐清县志》记载，元代大德年间，“社里笙歌达旦，通衢剪彩为众共赏，与民同乐”。",
+    "source_url": "https://www.ihchina.cn/project_details/13929.html",
+    "source_title": "中国非物质文化遗产网·剪纸（乐清细纹刻纸）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "据《乐清县志》记载，元代大德年间，“社里笙歌达旦，通衢剪彩为众共赏，与民同乐”。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "乐清细纹刻纸刀法精妙入微，挺拔有力，图案细如发丝，工而不腻，纤而不繁，表现力十分丰富。",
+    "source_url": "https://www.ihchina.cn/project_details/13929.html",
+    "source_title": "中国非物质文化遗产网·剪纸（乐清细纹刻纸）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "乐清细纹刻纸刀法精妙入微，挺拔有力，图案细如发丝，工而不腻，纤而不繁，表现力十分丰富。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "它最突出的一个特点是细，在早期“龙船花”的刻纸中，最细的能在一寸见方的纸上刻出52根线条，一幅碗口大的细纹刻纸要十多天才能刻成，十分费工。",
+    "source_url": "https://www.ihchina.cn/project_details/13929.html",
+    "source_title": "中国非物质文化遗产网·剪纸（乐清细纹刻纸）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "它最突出的一个特点是细，在早期“龙船花”的刻纸中，最细的能在一寸见方的纸上刻出52根线条，一幅碗口大的细纹刻纸要十多天才能刻成，十分费工。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "乐清细纹刻纸，一寸见方可刻52根线条",
+  "keywords_en": [
+   "fine-line paper cutting",
+   "Yueqing",
+   "dragon boat lantern",
+   "Lin Bangdong"
+  ],
+  "imagery": [
+   "一寸纸上密如发丝的刻线",
+   "刻刀与蜡盘",
+   "龙船花灯彩"
+  ],
+  "best_season": "正月十五龙船灯"
+ },
+ {
+  "id": "wz-int-8fa0a1",
+  "name": "木偶头雕刻（泰顺木偶头雕刻）",
+  "facts": [
+   "木偶头雕刻（泰顺木偶头雕刻）于2014年列入第四批国家级非物质文化遗产名录（项目编号Ⅶ-44，类别传统美术）。",
+   "该项目申报地区或单位为浙江省泰顺县，保护单位为泰顺县方圆木偶工艺有限公司。",
+   "南宋末年，提线木偶戏自杭州传入泰顺，先是有木偶戏提线艺人兼雕刻木偶头，明清时期出现木偶头专业雕刻艺人。",
+   "泰顺木偶头雕刻将雕刻手法和彩绘技艺相结合，先用樟木或其他质地较细腻的杂木雕刻成型，后施以粉彩工艺。",
+   "雕刻口诀是：劈四方，定中心，找三角，修圆形。",
+   "为了增强表现力，泰顺木偶头从传统的15种造型增加到180多种，脸谱近300种，特别是脸部的活动技巧从几种增加到15种。"
+  ],
+  "fact_records": [
+   {
+    "text": "木偶头雕刻（泰顺木偶头雕刻）于2014年列入第四批国家级非物质文化遗产名录（项目编号Ⅶ-44，类别传统美术）。",
+    "source_url": "https://www.ihchina.cn/project_details/14029.html",
+    "source_title": "中国非物质文化遗产网·木偶头雕刻（泰顺木偶头雕刻）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目编号：Ⅶ-44公布时间：2014(第四批)类别：传统美术",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "该项目申报地区或单位为浙江省泰顺县，保护单位为泰顺县方圆木偶工艺有限公司。",
+    "source_url": "https://www.ihchina.cn/project_details/14029.html",
+    "source_title": "中国非物质文化遗产网·木偶头雕刻（泰顺木偶头雕刻）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "申报地区或单位：浙江省泰顺县保护单位：泰顺县方圆木偶工艺有限公司",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "南宋末年，提线木偶戏自杭州传入泰顺，先是有木偶戏提线艺人兼雕刻木偶头，明清时期出现木偶头专业雕刻艺人。",
+    "source_url": "https://www.ihchina.cn/project_details/14029.html",
+    "source_title": "中国非物质文化遗产网·木偶头雕刻（泰顺木偶头雕刻）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "南宋末年，提线木偶戏自杭州传入泰顺，先是有木偶戏提线艺人兼雕刻木偶头，明清时期出现木偶头专业雕刻艺人。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "泰顺木偶头雕刻将雕刻手法和彩绘技艺相结合，先用樟木或其他质地较细腻的杂木雕刻成型，后施以粉彩工艺。",
+    "source_url": "https://www.ihchina.cn/project_details/14029.html",
+    "source_title": "中国非物质文化遗产网·木偶头雕刻（泰顺木偶头雕刻）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "泰顺木偶头雕刻将雕刻手法和彩绘技艺相结合，先用樟木或其他质地较细腻的杂木雕刻成型，后施以粉彩工艺。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "雕刻口诀是：劈四方，定中心，找三角，修圆形。",
+    "source_url": "https://www.ihchina.cn/project_details/14029.html",
+    "source_title": "中国非物质文化遗产网·木偶头雕刻（泰顺木偶头雕刻）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "雕刻口诀是：劈四方，定中心，找三角，修圆形。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "为了增强表现力，泰顺木偶头从传统的15种造型增加到180多种，脸谱近300种，特别是脸部的活动技巧从几种增加到15种。",
+    "source_url": "https://www.ihchina.cn/project_details/14029.html",
+    "source_title": "中国非物质文化遗产网·木偶头雕刻（泰顺木偶头雕刻）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "为了增强表现力，泰顺木偶头从传统的15种造型增加到180多种，脸谱近300种，特别是脸部的活动技巧从几种增加到15种。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "泰顺木偶头雕刻，粉彩开相文静秀美",
+  "keywords_en": [
+   "puppet head carving",
+   "Taishun",
+   "camphor wood",
+   "facial painting"
+  ],
+  "imagery": [
+   "樟木偶头粗坯",
+   "粉彩开相细笔",
+   "180多种偶头陈列"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "wz-int-427b8b",
+  "name": "灯彩（乐清首饰龙）",
+  "facts": [
+   "灯彩（乐清首饰龙）于2014年列入第四批国家级非物质文化遗产名录（项目编号Ⅶ-50，类别传统美术）。",
+   "该项目申报地区或单位为浙江省乐清市，保护单位为乐清市文化遗产保护中心。",
+   "乐清首饰龙制作技艺已有400多年历史。",
+   "明代姜淮《歧海琐谈》记载，当时乐清就盛传“村落糊楮，像龙首尾，裁版为身，机转辘轳，篝灯于上，从以金鼓，沿门索赏，谓之龙船灯”。",
+   "首饰龙一般长5米，高3米，宽2米，龙身分四层，四周贴饰精美绝伦的乐清细纹刻纸“龙船花”。",
+   "龙身上有80多个楼阁亭台，浓缩了《封神榜》《西游记》等80多出戏，有近300个形态各异、各行各业的古今人物。"
+  ],
+  "fact_records": [
+   {
+    "text": "灯彩（乐清首饰龙）于2014年列入第四批国家级非物质文化遗产名录（项目编号Ⅶ-50，类别传统美术）。",
+    "source_url": "https://www.ihchina.cn/project_details/14072.html",
+    "source_title": "中国非物质文化遗产网·灯彩（乐清首饰龙）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目编号：Ⅶ-50公布时间：2014(第四批)类别：传统美术",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "该项目申报地区或单位为浙江省乐清市，保护单位为乐清市文化遗产保护中心。",
+    "source_url": "https://www.ihchina.cn/project_details/14072.html",
+    "source_title": "中国非物质文化遗产网·灯彩（乐清首饰龙）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "申报地区或单位：浙江省乐清市保护单位：乐清市文化遗产保护中心",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "乐清首饰龙制作技艺已有400多年历史。",
+    "source_url": "https://www.ihchina.cn/project_details/14072.html",
+    "source_title": "中国非物质文化遗产网·灯彩（乐清首饰龙）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "乐清首饰龙制作技艺已有400多年历史。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "明代姜淮《歧海琐谈》记载，当时乐清就盛传“村落糊楮，像龙首尾，裁版为身，机转辘轳，篝灯于上，从以金鼓，沿门索赏，谓之龙船灯”。",
+    "source_url": "https://www.ihchina.cn/project_details/14072.html",
+    "source_title": "中国非物质文化遗产网·灯彩（乐清首饰龙）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "明代姜淮《歧海琐谈》记载，当时乐清就盛传“村落糊楮，像龙首尾，裁版为身，机转辘轳，篝灯于上，从以金鼓，沿门索赏，谓之龙船灯”。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "首饰龙一般长5米，高3米，宽2米，龙身分四层，四周贴饰精美绝伦的乐清细纹刻纸“龙船花”。",
+    "source_url": "https://www.ihchina.cn/project_details/14072.html",
+    "source_title": "中国非物质文化遗产网·灯彩（乐清首饰龙）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "首饰龙一般长5米，高3米，宽2米，龙身分四层，四周贴饰精美绝伦的乐清细纹刻纸“龙船花”。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "龙身上有80多个楼阁亭台，浓缩了《封神榜》《西游记》等80多出戏，有近300个形态各异、各行各业的古今人物。",
+    "source_url": "https://www.ihchina.cn/project_details/14072.html",
+    "source_title": "中国非物质文化遗产网·灯彩（乐清首饰龙）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "龙身上有80多个楼阁亭台，浓缩了《封神榜》《西游记》等80多出戏，有近300个形态各异、各行各业的古今人物。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "乐清首饰龙，五米龙身藏80多出戏文机关",
+  "keywords_en": [
+   "Yueqing jewelry dragon",
+   "lantern",
+   "gear mechanism",
+   "Lantern Festival"
+  ],
+  "imagery": [
+   "五米长首饰龙通体灯彩",
+   "齿轮带动的人物楼阁",
+   "龙身细纹刻纸贴饰"
+  ],
+  "best_season": "元宵前后"
+ },
+ {
+  "id": "wz-int-71c69f",
+  "name": "龙档（乐清龙档）",
+  "facts": [
+   "龙档（乐清龙档）于2008年列入第二批国家级非物质文化遗产名录（项目编号Ⅶ-67，类别传统美术）。",
+   "该项目申报地区或单位为浙江省乐清市，保护单位为乐清市黄家龙档木雕艺术研究所。",
+   "据传从明代开始，乐清人每年元宵节以龙档为道具举行群众性的游行表演活动，至今已有五百多年的历史。",
+   "乐清龙档以樟树和榆树为原料，采用圆雕、镂雕、浮雕、透雕等多种技法制作完成。",
+   "它一般由活动的档身、档板连接而成，全长十多米至五十多米不等。",
+   "它体现着乐清当地的生活风俗和民众的传统理念，成为古代瓯越文化的重要组成部分。"
+  ],
+  "fact_records": [
+   {
+    "text": "龙档（乐清龙档）于2008年列入第二批国家级非物质文化遗产名录（项目编号Ⅶ-67，类别传统美术）。",
+    "source_url": "https://www.ihchina.cn/project_details/14168.html",
+    "source_title": "中国非物质文化遗产网·龙档（乐清龙档）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目编号：Ⅶ-67公布时间：2008(第二批)类别：传统美术",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "该项目申报地区或单位为浙江省乐清市，保护单位为乐清市黄家龙档木雕艺术研究所。",
+    "source_url": "https://www.ihchina.cn/project_details/14168.html",
+    "source_title": "中国非物质文化遗产网·龙档（乐清龙档）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "申报地区或单位：浙江省乐清市保护单位：乐清市黄家龙档木雕艺术研究所",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "据传从明代开始，乐清人每年元宵节以龙档为道具举行群众性的游行表演活动，至今已有五百多年的历史。",
+    "source_url": "https://www.ihchina.cn/project_details/14168.html",
+    "source_title": "中国非物质文化遗产网·龙档（乐清龙档）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "据传从明代开始，乐清人每年元宵节以龙档为道具举行群众性的游行表演活动，至今已有五百多年的历史。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "乐清龙档以樟树和榆树为原料，采用圆雕、镂雕、浮雕、透雕等多种技法制作完成。",
+    "source_url": "https://www.ihchina.cn/project_details/14168.html",
+    "source_title": "中国非物质文化遗产网·龙档（乐清龙档）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "乐清龙档以樟树和榆树为原料，采用圆雕、镂雕、浮雕、透雕等多种技法制作完成。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "它一般由活动的档身、档板连接而成，全长十多米至五十多米不等。",
+    "source_url": "https://www.ihchina.cn/project_details/14168.html",
+    "source_title": "中国非物质文化遗产网·龙档（乐清龙档）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "它一般由活动的档身、档板连接而成，全长十多米至五十多米不等。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "它体现着乐清当地的生活风俗和民众的传统理念，成为古代瓯越文化的重要组成部分。",
+    "source_url": "https://www.ihchina.cn/project_details/14168.html",
+    "source_title": "中国非物质文化遗产网·龙档（乐清龙档）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "它体现着乐清当地的生活风俗和民众的传统理念，成为古代瓯越文化的重要组成部分。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "乐清龙档，樟木圆雕档板连成数十米龙身",
+  "keywords_en": [
+   "Yueqing dragon bench",
+   "wood carving",
+   "Lantern Festival",
+   "dragon parade"
+  ],
+  "imagery": [
+   "金漆龙档夜游",
+   "档板戏文雕刻特写",
+   "锣鼓队随行"
+  ],
+  "best_season": "元宵"
+ },
+ {
+  "id": "wz-int-6af6a4",
+  "name": "瓯塑",
+  "facts": [
+   "瓯塑于2008年列入第二批国家级非物质文化遗产名录（项目编号Ⅶ-85，类别传统美术）。",
+   "该项目申报地区或单位为浙江省温州市，保护单位为浙江云艺装饰有限公司。",
+   "瓯塑是流传于浙江省温州地区的一种传统塑作艺术，由我国传统漆艺中的堆漆工艺发展而来，因起源于浙南瓯江流域而得名。",
+   "两宋时期，温州曾是传统漆艺的重镇，以漆灰堆出花纹的堆漆工艺在这一带颇为流行，民间俗称为“堆起门”，广泛应用于庙宇、民居、家具及嫁妆等的装饰。",
+   "明清以后，堆漆在温州得到较大发展，形成了“隐起措金”、“隐起措漆”、“隐起措油”三个瓯塑工艺品种，具体说就是在堆漆的基础上贴金、髹色漆、髹色油。",
+   "色彩丰富、表现力和附着力强的优点使它成为一种应用广泛的装饰手段，深受当地民众青睐。"
+  ],
+  "fact_records": [
+   {
+    "text": "瓯塑于2008年列入第二批国家级非物质文化遗产名录（项目编号Ⅶ-85，类别传统美术）。",
+    "source_url": "https://www.ihchina.cn/project_details/14202.html",
+    "source_title": "中国非物质文化遗产网·瓯塑",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目编号：Ⅶ-85公布时间：2008(第二批)类别：传统美术",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "该项目申报地区或单位为浙江省温州市，保护单位为浙江云艺装饰有限公司。",
+    "source_url": "https://www.ihchina.cn/project_details/14202.html",
+    "source_title": "中国非物质文化遗产网·瓯塑",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "申报地区或单位：浙江省温州市保护单位：浙江云艺装饰有限公司",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "瓯塑是流传于浙江省温州地区的一种传统塑作艺术，由我国传统漆艺中的堆漆工艺发展而来，因起源于浙南瓯江流域而得名。",
+    "source_url": "https://www.ihchina.cn/project_details/14202.html",
+    "source_title": "中国非物质文化遗产网·瓯塑",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "瓯塑是流传于浙江省温州地区的一种传统塑作艺术，由我国传统漆艺中的堆漆工艺发展而来，因起源于浙南瓯江流域而得名。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "两宋时期，温州曾是传统漆艺的重镇，以漆灰堆出花纹的堆漆工艺在这一带颇为流行，民间俗称为“堆起门”，广泛应用于庙宇、民居、家具及嫁妆等的装饰。",
+    "source_url": "https://www.ihchina.cn/project_details/14202.html",
+    "source_title": "中国非物质文化遗产网·瓯塑",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "两宋时期，温州曾是传统漆艺的重镇，以漆灰堆出花纹的堆漆工艺在这一带颇为流行，民间俗称为“堆起门”，广泛应用于庙宇、民居、家具及嫁妆等的装饰。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "明清以后，堆漆在温州得到较大发展，形成了“隐起措金”、“隐起措漆”、“隐起措油”三个瓯塑工艺品种，具体说就是在堆漆的基础上贴金、髹色漆、髹色油。",
+    "source_url": "https://www.ihchina.cn/project_details/14202.html",
+    "source_title": "中国非物质文化遗产网·瓯塑",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "明清以后，堆漆在温州得到较大发展，形成了“隐起措金”、“隐起措漆”、“隐起措油”三个瓯塑工艺品种，具体说就是在堆漆的基础上贴金、髹色漆、髹色油。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "色彩丰富、表现力和附着力强的优点使它成为一种应用广泛的装饰手段，深受当地民众青睐。",
+    "source_url": "https://www.ihchina.cn/project_details/14202.html",
+    "source_title": "中国非物质文化遗产网·瓯塑",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "色彩丰富、表现力和附着力强的优点使它成为一种应用广泛的装饰手段，深受当地民众青睐。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "温州瓯塑，漆灰堆塑的“立体油画”",
+  "keywords_en": [
+   "Ousu",
+   "raised lacquer",
+   "Wenzhou",
+   "relief sculpture"
+  ],
+  "imagery": [
+   "堆塑山水挂屏",
+   "桐油泥料与塑刀",
+   "贴金装饰的屏风"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "wz-int-b82cc6",
+  "name": "发绣（温州发绣）",
+  "facts": [
+   "发绣（温州发绣）于2021年列入第五批国家级非物质文化遗产名录（项目编号Ⅶ-127，类别传统美术）。",
+   "该项目申报地区或单位为浙江省温州市鹿城区，保护单位为温州市发绣研究所。",
+   "其起源可追溯到元代，明清时期在民间传承。",
+   "发绣是以人的天然发丝为材料，以针为工具，在绷平整的布帛上勾勒粉本，继而用手工施针度线塑造形象的传统手工艺。",
+   "其工艺流程有构思构图、选头发和绷底料、上底稿、绣制塑造形象、下绷装裱和装框。",
+   "有别于传统丝线绣的密针排线封底密绣，温州发绣丝理绣迹清晰，以“应物施针，法随心意”为创作理念，作品素色淡雅，精致细腻，质感独特，且能经久保存。"
+  ],
+  "fact_records": [
+   {
+    "text": "发绣（温州发绣）于2021年列入第五批国家级非物质文化遗产名录（项目编号Ⅶ-127，类别传统美术）。",
+    "source_url": "https://www.ihchina.cn/project_details/23542.html",
+    "source_title": "中国非物质文化遗产网·发绣（温州发绣）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目编号：Ⅶ-127公布时间：2021(第五批)类别：传统美术",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "该项目申报地区或单位为浙江省温州市鹿城区，保护单位为温州市发绣研究所。",
+    "source_url": "https://www.ihchina.cn/project_details/23542.html",
+    "source_title": "中国非物质文化遗产网·发绣（温州发绣）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "申报地区或单位：浙江省温州市鹿城区保护单位：温州市发绣研究所",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "其起源可追溯到元代，明清时期在民间传承。",
+    "source_url": "https://www.ihchina.cn/project_details/23542.html",
+    "source_title": "中国非物质文化遗产网·发绣（温州发绣）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "其起源可追溯到元代，明清时期在民间传承。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "发绣是以人的天然发丝为材料，以针为工具，在绷平整的布帛上勾勒粉本，继而用手工施针度线塑造形象的传统手工艺。",
+    "source_url": "https://www.ihchina.cn/project_details/23542.html",
+    "source_title": "中国非物质文化遗产网·发绣（温州发绣）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "发绣是以人的天然发丝为材料，以针为工具，在绷平整的布帛上勾勒粉本，继而用手工施针度线塑造形象的传统手工艺。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "其工艺流程有构思构图、选头发和绷底料、上底稿、绣制塑造形象、下绷装裱和装框。",
+    "source_url": "https://www.ihchina.cn/project_details/23542.html",
+    "source_title": "中国非物质文化遗产网·发绣（温州发绣）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "其工艺流程有构思构图、选头发和绷底料、上底稿、绣制塑造形象、下绷装裱和装框。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "有别于传统丝线绣的密针排线封底密绣，温州发绣丝理绣迹清晰，以“应物施针，法随心意”为创作理念，作品素色淡雅，精致细腻，质感独特，且能经久保存。",
+    "source_url": "https://www.ihchina.cn/project_details/23542.html",
+    "source_title": "中国非物质文化遗产网·发绣（温州发绣）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "有别于传统丝线绣的密针排线封底密绣，温州发绣丝理绣迹清晰，以“应物施针，法随心意”为创作理念，作品素色淡雅，精致细腻，质感独特，且能经久保存。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "温州发绣，以人发为线绣制肖像与佛像",
+  "keywords_en": [
+   "hair embroidery",
+   "Wenzhou",
+   "portrait",
+   "Guanyin"
+  ],
+  "imagery": [
+   "发丝绣制的观音像",
+   "绣绷上的发线",
+   "《江心孤屿》发绣"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "wz-int-551afc",
+  "name": "竹纸制作技艺（泽雅屏纸制作技艺）",
+  "facts": [
+   "竹纸制作技艺（泽雅屏纸制作技艺）于2014年列入第四批国家级非物质文化遗产名录（项目编号Ⅷ-71，类别传统技艺）。",
+   "该项目申报地区或单位为浙江省温州市瓯海区，保护单位为温州市瓯海区文化馆。",
+   "泽雅造纸从古至今历经千年，造纸工艺不断发展。",
+   "泽雅屏纸以温州水竹等丛生竹为原料，经过砍竹、做料、腌刷、爊刷（煮料）、洗刷、捣刷、踏刷、淋刷、烹槽、捞纸、压纸、分纸、晒纸、理纸、拆纸、捆纸、印记17道工序制作而成，其中一些流程和工序与《天工开物》中所记载的相吻合，手工操作贯穿屏纸生产全过程。",
+   "泽雅屏纸制作技艺比较完整地保存、传承了中国“四大发明”之一的造纸术。",
+   "《万历温州府志》载，北宋时温州蠲纸年贡500张。"
+  ],
+  "fact_records": [
+   {
+    "text": "竹纸制作技艺（泽雅屏纸制作技艺）于2014年列入第四批国家级非物质文化遗产名录（项目编号Ⅷ-71，类别传统技艺）。",
+    "source_url": "https://www.ihchina.cn/project_details/14392.html",
+    "source_title": "中国非物质文化遗产网·竹纸制作技艺（泽雅屏纸制作技艺）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目编号：Ⅷ-71公布时间：2014(第四批)类别：传统技艺",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "该项目申报地区或单位为浙江省温州市瓯海区，保护单位为温州市瓯海区文化馆。",
+    "source_url": "https://www.ihchina.cn/project_details/14392.html",
+    "source_title": "中国非物质文化遗产网·竹纸制作技艺（泽雅屏纸制作技艺）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "申报地区或单位：浙江省温州市瓯海区保护单位：温州市瓯海区文化馆",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "泽雅造纸从古至今历经千年，造纸工艺不断发展。",
+    "source_url": "https://www.ihchina.cn/project_details/14392.html",
+    "source_title": "中国非物质文化遗产网·竹纸制作技艺（泽雅屏纸制作技艺）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "泽雅造纸从古至今历经千年，造纸工艺不断发展。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "泽雅屏纸以温州水竹等丛生竹为原料，经过砍竹、做料、腌刷、爊刷（煮料）、洗刷、捣刷、踏刷、淋刷、烹槽、捞纸、压纸、分纸、晒纸、理纸、拆纸、捆纸、印记17道工序制作而成，其中一些流程和工序与《天工开物》中所记载的相吻合，手工操作贯穿屏纸生产全过程。",
+    "source_url": "https://www.ihchina.cn/project_details/14392.html",
+    "source_title": "中国非物质文化遗产网·竹纸制作技艺（泽雅屏纸制作技艺）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "泽雅屏纸以温州水竹等丛生竹为原料，经过砍竹、做料、腌刷、爊刷（煮料）、洗刷、捣刷、踏刷、淋刷、烹槽、捞纸、压纸、分纸、晒纸、理纸、拆纸、捆纸、印记17道工序制作而成，其中一些流程和工序与《天工开物》中所记载的相吻合，手工操作贯穿屏纸生产全过程。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "泽雅屏纸制作技艺比较完整地保存、传承了中国“四大发明”之一的造纸术。",
+    "source_url": "https://www.ihchina.cn/project_details/14392.html",
+    "source_title": "中国非物质文化遗产网·竹纸制作技艺（泽雅屏纸制作技艺）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "泽雅屏纸制作技艺比较完整地保存、传承了中国“四大发明”之一的造纸术。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "《万历温州府志》载，北宋时温州蠲纸年贡500张。",
+    "source_url": "https://www.ihchina.cn/project_details/14392.html",
+    "source_title": "中国非物质文化遗产网·竹纸制作技艺（泽雅屏纸制作技艺）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "《万历温州府志》载，北宋时温州蠲纸年贡500张。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "泽雅屏纸，17道古法工序延续千年造纸",
+  "keywords_en": [
+   "Zeya paper",
+   "bamboo paper",
+   "papermaking",
+   "Tiangong Kaiwu"
+  ],
+  "imagery": [
+   "水碓捣刷竹料",
+   "捞纸槽与竹帘",
+   "山坡晒纸"
+  ],
+  "best_season": "秋冬晒纸季"
+ },
+ {
+  "id": "wz-int-945308",
+  "name": "木活字印刷技术",
+  "facts": [
+   "木活字印刷技术于2008年列入第二批国家级非物质文化遗产名录（项目编号Ⅷ-135，类别传统技艺）。",
+   "该项目申报地区或单位为浙江省瑞安市，保护单位为瑞安市活字印刷协会。",
+   "东源村位于浙江省瑞安市西南部，据当地《太原郡王氏宗谱》记载，元代初年，隐居在福建省安溪县的王法懋开始把木活字印刷技术引入族(宗)谱编修事业，“梓辑”(运用木活字印刷编修宗谱的工艺)之艺由此问世，历代相承不绝。",
+   "清代乾隆元年(1736)，王法懋五世孙王应忠率其子孙由平阳迁入东源，“梓辑”之艺就在东源扎根，一直传承至今。",
+   "东源木活字印刷技术已有八百多年的历史，是已知的我国唯一保留至今且仍在使用的木活字印刷技艺，堪称世界印刷术的“活化石”。",
+   "东源木活字印刷技术的生产流程包括刻字、检字、排版、校对、印刷、打圈、划支、填字、分谱、草订、切谱、线装等二十道工序，完整再现了古代活字印刷的作业场景，是木活字印刷术源于我国的最好实物证明。"
+  ],
+  "fact_records": [
+   {
+    "text": "木活字印刷技术于2008年列入第二批国家级非物质文化遗产名录（项目编号Ⅷ-135，类别传统技艺）。",
+    "source_url": "https://www.ihchina.cn/project_details/14566.html",
+    "source_title": "中国非物质文化遗产网·木活字印刷技术",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目编号：Ⅷ-135公布时间：2008(第二批)类别：传统技艺",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "该项目申报地区或单位为浙江省瑞安市，保护单位为瑞安市活字印刷协会。",
+    "source_url": "https://www.ihchina.cn/project_details/14566.html",
+    "source_title": "中国非物质文化遗产网·木活字印刷技术",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "申报地区或单位：浙江省瑞安市保护单位：瑞安市活字印刷协会",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "东源村位于浙江省瑞安市西南部，据当地《太原郡王氏宗谱》记载，元代初年，隐居在福建省安溪县的王法懋开始把木活字印刷技术引入族(宗)谱编修事业，“梓辑”(运用木活字印刷编修宗谱的工艺)之艺由此问世，历代相承不绝。",
+    "source_url": "https://www.ihchina.cn/project_details/14566.html",
+    "source_title": "中国非物质文化遗产网·木活字印刷技术",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "东源村位于浙江省瑞安市西南部，据当地《太原郡王氏宗谱》记载，元代初年，隐居在福建省安溪县的王法懋开始把木活字印刷技术引入族(宗)谱编修事业，“梓辑”(运用木活字印刷编修宗谱的工艺)之艺由此问世，历代相承不绝。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "清代乾隆元年(1736)，王法懋五世孙王应忠率其子孙由平阳迁入东源，“梓辑”之艺就在东源扎根，一直传承至今。",
+    "source_url": "https://www.ihchina.cn/project_details/14566.html",
+    "source_title": "中国非物质文化遗产网·木活字印刷技术",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "清代乾隆元年(1736)，王法懋五世孙王应忠率其子孙由平阳迁入东源，“梓辑”之艺就在东源扎根，一直传承至今。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "东源木活字印刷技术已有八百多年的历史，是已知的我国唯一保留至今且仍在使用的木活字印刷技艺，堪称世界印刷术的“活化石”。",
+    "source_url": "https://www.ihchina.cn/project_details/14566.html",
+    "source_title": "中国非物质文化遗产网·木活字印刷技术",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "东源木活字印刷技术已有八百多年的历史，是已知的我国唯一保留至今且仍在使用的木活字印刷技艺，堪称世界印刷术的“活化石”。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "东源木活字印刷技术的生产流程包括刻字、检字、排版、校对、印刷、打圈、划支、填字、分谱、草订、切谱、线装等二十道工序，完整再现了古代活字印刷的作业场景，是木活字印刷术源于我国的最好实物证明。",
+    "source_url": "https://www.ihchina.cn/project_details/14566.html",
+    "source_title": "中国非物质文化遗产网·木活字印刷技术",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "东源木活字印刷技术的生产流程包括刻字、检字、排版、校对、印刷、打圈、划支、填字、分谱、草订、切谱、线装等二十道工序，完整再现了古代活字印刷的作业场景，是木活字印刷术源于我国的最好实物证明。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "瑞安东源木活字，仍在使用的活字印刷技艺",
+  "keywords_en": [
+   "wooden movable type",
+   "Rui'an",
+   "Dongyuan",
+   "genealogy printing"
+  ],
+  "imagery": [
+   "木活字字盘",
+   "刷墨印刷宗谱",
+   "检字排版的手"
+  ],
+  "best_season": "全年"
+ },
+ {
+  "id": "wz-int-650bb8",
+  "name": "蓝夹缬技艺",
+  "facts": [
+   "蓝夹缬技艺于2011年列入第三批国家级非物质文化遗产名录（项目编号Ⅷ-192，类别传统技艺）。",
+   "该项目申报地区或单位为浙江省温州市，保护单位为温州市非物质文化遗产保护中心。",
+   "蓝夹缬为我国传统印染“四缬”技艺之一，是我国雕版印染、印刷的源头。",
+   "夹缬起于秦汉，盛于唐宋，唐明皇曾将其作为国礼馈赠给各国遣唐使。",
+   "至元、明，夹缬向单蓝色转化，最后仅在浙南地区保存下来，以温州为中心，向台州、丽水等部分接壤地区辐射。",
+   "以晚清至民国时流传的昆剧、乱弹、京剧等戏文情节为主要纹样，辅以花鸟虫兽等大吉祥纹样，成为中国传统染织品中以戏曲人物为主要纹样的现存唯一孤例。"
+  ],
+  "fact_records": [
+   {
+    "text": "蓝夹缬技艺于2011年列入第三批国家级非物质文化遗产名录（项目编号Ⅷ-192，类别传统技艺）。",
+    "source_url": "https://www.ihchina.cn/project_details/14708.html",
+    "source_title": "中国非物质文化遗产网·蓝夹缬技艺",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目编号：Ⅷ-192公布时间：2011(第三批)类别：传统技艺",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "该项目申报地区或单位为浙江省温州市，保护单位为温州市非物质文化遗产保护中心。",
+    "source_url": "https://www.ihchina.cn/project_details/14708.html",
+    "source_title": "中国非物质文化遗产网·蓝夹缬技艺",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "申报地区或单位：浙江省温州市保护单位：温州市非物质文化遗产保护中心",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "蓝夹缬为我国传统印染“四缬”技艺之一，是我国雕版印染、印刷的源头。",
+    "source_url": "https://www.ihchina.cn/project_details/14708.html",
+    "source_title": "中国非物质文化遗产网·蓝夹缬技艺",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "蓝夹缬为我国传统印染“四缬”技艺之一，是我国雕版印染、印刷的源头。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "夹缬起于秦汉，盛于唐宋，唐明皇曾将其作为国礼馈赠给各国遣唐使。",
+    "source_url": "https://www.ihchina.cn/project_details/14708.html",
+    "source_title": "中国非物质文化遗产网·蓝夹缬技艺",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "夹缬起于秦汉，盛于唐宋，唐明皇曾将其作为国礼馈赠给各国遣唐使。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "至元、明，夹缬向单蓝色转化，最后仅在浙南地区保存下来，以温州为中心，向台州、丽水等部分接壤地区辐射。",
+    "source_url": "https://www.ihchina.cn/project_details/14708.html",
+    "source_title": "中国非物质文化遗产网·蓝夹缬技艺",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "至元、明，夹缬向单蓝色转化，最后仅在浙南地区保存下来，以温州为中心，向台州、丽水等部分接壤地区辐射。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "以晚清至民国时流传的昆剧、乱弹、京剧等戏文情节为主要纹样，辅以花鸟虫兽等大吉祥纹样，成为中国传统染织品中以戏曲人物为主要纹样的现存唯一孤例。",
+    "source_url": "https://www.ihchina.cn/project_details/14708.html",
+    "source_title": "中国非物质文化遗产网·蓝夹缬技艺",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "以晚清至民国时流传的昆剧、乱弹、京剧等戏文情节为主要纹样，辅以花鸟虫兽等大吉祥纹样，成为中国传统染织品中以戏曲人物为主要纹样的现存唯一孤例。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "蓝夹缬，以戏文纹样雕版夹染的蓝布",
+  "keywords_en": [
+   "blue clamp resist dye",
+   "Wenzhou",
+   "indigo",
+   "opera pattern"
+  ],
+  "imagery": [
+   "雕版夹布入染缸",
+   "蓝白戏文纹样被面",
+   "晾晒的蓝夹缬"
+  ],
+  "best_season": "全年；婚嫁季"
+ },
+ {
+  "id": "wz-int-479d3e",
+  "name": "妈祖祭典（洞头妈祖祭典）",
+  "facts": [
+   "妈祖祭典（洞头妈祖祭典）于2011年列入第三批国家级非物质文化遗产名录（项目编号Ⅹ-36，类别民俗）。",
+   "该项目申报地区或单位为浙江省洞头县，保护单位为温州市洞头区妈祖文化交流协会。",
+   "明末清初，福建莆田渔民来洞头打鱼，带来“妈祖”信俗。",
+   "东沙“妈祖宫”就建于清乾隆年间，是浙江省尚存规模最大、构建最完整的妈祖庙，有近300年历史，是浙江妈祖庙中唯一的省级文物保护单位。",
+   "目前，全县六个乡镇建有“妈祖宫”11座，妈祖与陈十四娘娘共奉的庙也有11座，平均每4.5平方公里有一座妈祖庙。",
+   "每年农历三月廿三日与九月初九，各妈祖庙都要举行隆重的祭祀仪式，主要有祭拜、“做供”、妈祖巡游以及“迎火鼎”、做戏等民俗文化活动，参与信众遍及全县93个渔村，为洞头渔区信俗活动中的最大盛典。"
+  ],
+  "fact_records": [
+   {
+    "text": "妈祖祭典（洞头妈祖祭典）于2011年列入第三批国家级非物质文化遗产名录（项目编号Ⅹ-36，类别民俗）。",
+    "source_url": "https://www.ihchina.cn/project_details/14987.html",
+    "source_title": "中国非物质文化遗产网·妈祖祭典（洞头妈祖祭典）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目编号：Ⅹ-36公布时间：2011(第三批)类别：民俗",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "该项目申报地区或单位为浙江省洞头县，保护单位为温州市洞头区妈祖文化交流协会。",
+    "source_url": "https://www.ihchina.cn/project_details/14987.html",
+    "source_title": "中国非物质文化遗产网·妈祖祭典（洞头妈祖祭典）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "申报地区或单位：浙江省洞头县保护单位：温州市洞头区妈祖文化交流协会",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "明末清初，福建莆田渔民来洞头打鱼，带来“妈祖”信俗。",
+    "source_url": "https://www.ihchina.cn/project_details/14987.html",
+    "source_title": "中国非物质文化遗产网·妈祖祭典（洞头妈祖祭典）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "明末清初，福建莆田渔民来洞头打鱼，带来“妈祖”信俗。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "东沙“妈祖宫”就建于清乾隆年间，是浙江省尚存规模最大、构建最完整的妈祖庙，有近300年历史，是浙江妈祖庙中唯一的省级文物保护单位。",
+    "source_url": "https://www.ihchina.cn/project_details/14987.html",
+    "source_title": "中国非物质文化遗产网·妈祖祭典（洞头妈祖祭典）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "东沙“妈祖宫”就建于清乾隆年间，是浙江省尚存规模最大、构建最完整的妈祖庙，有近300年历史，是浙江妈祖庙中唯一的省级文物保护单位。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "目前，全县六个乡镇建有“妈祖宫”11座，妈祖与陈十四娘娘共奉的庙也有11座，平均每4.5平方公里有一座妈祖庙。",
+    "source_url": "https://www.ihchina.cn/project_details/14987.html",
+    "source_title": "中国非物质文化遗产网·妈祖祭典（洞头妈祖祭典）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "目前，全县六个乡镇建有“妈祖宫”11座，妈祖与陈十四娘娘共奉的庙也有11座，平均每4.5平方公里有一座妈祖庙。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "每年农历三月廿三日与九月初九，各妈祖庙都要举行隆重的祭祀仪式，主要有祭拜、“做供”、妈祖巡游以及“迎火鼎”、做戏等民俗文化活动，参与信众遍及全县93个渔村，为洞头渔区信俗活动中的最大盛典。",
+    "source_url": "https://www.ihchina.cn/project_details/14987.html",
+    "source_title": "中国非物质文化遗产网·妈祖祭典（洞头妈祖祭典）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "每年农历三月廿三日与九月初九，各妈祖庙都要举行隆重的祭祀仪式，主要有祭拜、“做供”、妈祖巡游以及“迎火鼎”、做戏等民俗文化活动，参与信众遍及全县93个渔村，为洞头渔区信俗活动中的最大盛典。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "洞头妈祖祭典，103个岛屿渔区的海上信俗",
+  "keywords_en": [
+   "Mazu festival",
+   "Dongtou",
+   "fishing community",
+   "Tianhou temple"
+  ],
+  "imagery": [
+   "东沙妈祖宫香火",
+   "妈祖巡游船队",
+   "渔村供桌与红烛"
+  ],
+  "best_season": "农历三月廿三、九月初九"
+ },
+ {
+  "id": "wz-int-b58ed7",
+  "name": "民间信俗（汤和信俗）",
+  "facts": [
+   "民间信俗（汤和信俗）于2008年列入第二批国家级非物质文化遗产名录（项目编号Ⅹ-85，类别民俗）。",
+   "该项目申报地区或单位为浙江省温州市龙湾区，保护单位为温州市龙湾区海滨街道宁村村民委员会。",
+   "汤和信俗是流传于浙江南部温州地区的一种民俗文化，也是我国古老的中元节习俗中最具典型性的个案。",
+   "大将汤和奉太祖朱元璋之命沿海岸线修筑卫所59处，温州宁村所即为其中之一。",
+   "整个活动持续五天，仪式所到之处，人们夹道摆祭迎候，久之逐渐形成颇具规模的汤和节，至今已有四百多年的历史。",
+   "汤和信俗在东南沿海一带影响深远，具有广泛的民间性和自发性。"
+  ],
+  "fact_records": [
+   {
+    "text": "民间信俗（汤和信俗）于2008年列入第二批国家级非物质文化遗产名录（项目编号Ⅹ-85，类别民俗）。",
+    "source_url": "https://www.ihchina.cn/project_details/15146.html",
+    "source_title": "中国非物质文化遗产网·民间信俗（汤和信俗）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目编号：Ⅹ-85公布时间：2008(第二批)类别：民俗",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "该项目申报地区或单位为浙江省温州市龙湾区，保护单位为温州市龙湾区海滨街道宁村村民委员会。",
+    "source_url": "https://www.ihchina.cn/project_details/15146.html",
+    "source_title": "中国非物质文化遗产网·民间信俗（汤和信俗）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "申报地区或单位：浙江省温州市龙湾区保护单位：温州市龙湾区海滨街道宁村村民委员会",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "汤和信俗是流传于浙江南部温州地区的一种民俗文化，也是我国古老的中元节习俗中最具典型性的个案。",
+    "source_url": "https://www.ihchina.cn/project_details/15146.html",
+    "source_title": "中国非物质文化遗产网·民间信俗（汤和信俗）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "汤和信俗是流传于浙江南部温州地区的一种民俗文化，也是我国古老的中元节习俗中最具典型性的个案。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "大将汤和奉太祖朱元璋之命沿海岸线修筑卫所59处，温州宁村所即为其中之一。",
+    "source_url": "https://www.ihchina.cn/project_details/15146.html",
+    "source_title": "中国非物质文化遗产网·民间信俗（汤和信俗）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "大将汤和奉太祖朱元璋之命沿海岸线修筑卫所59处，温州宁村所即为其中之一。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "整个活动持续五天，仪式所到之处，人们夹道摆祭迎候，久之逐渐形成颇具规模的汤和节，至今已有四百多年的历史。",
+    "source_url": "https://www.ihchina.cn/project_details/15146.html",
+    "source_title": "中国非物质文化遗产网·民间信俗（汤和信俗）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "整个活动持续五天，仪式所到之处，人们夹道摆祭迎候，久之逐渐形成颇具规模的汤和节，至今已有四百多年的历史。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "汤和信俗在东南沿海一带影响深远，具有广泛的民间性和自发性。",
+    "source_url": "https://www.ihchina.cn/project_details/15146.html",
+    "source_title": "中国非物质文化遗产网·民间信俗（汤和信俗）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "汤和信俗在东南沿海一带影响深远，具有广泛的民间性和自发性。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "龙湾宁村汤和信俗，中元节巡游祭抗倭将士",
+  "keywords_en": [
+   "Tang He festival",
+   "Longwan",
+   "Zhongyuan",
+   "anti-pirate"
+  ],
+  "imagery": [
+   "汤和神像出巡",
+   "宁村庙前祭桌",
+   "中元夜灯笼队列"
+  ],
+  "best_season": "农历七月十五"
+ },
+ {
+  "id": "wz-int-c0e02a",
+  "name": "祭祖习俗（太公祭）",
+  "facts": [
+   "祭祖习俗（太公祭）于2011年列入第三批国家级非物质文化遗产名录（项目编号Ⅹ-90，类别民俗）。",
+   "该项目申报地区或单位为浙江省文成县，保护单位为文成县非物质文化遗产保护中心。",
+   "太公祭是存续在浙江文成县南田镇以明朝开国元勋刘伯温为对象的家族及地方先贤祭祀礼仪习俗。",
+   "文成县是刘伯温故里，文成县以刘基谥号得名。",
+   "先贤公祭日在刘基诞辰的农历六月十五日。",
+   "主要内容有：1.除夕祭主行“起马祭”后，将容亭（刘伯温牌位）送入刘基庙。"
+  ],
+  "fact_records": [
+   {
+    "text": "祭祖习俗（太公祭）于2011年列入第三批国家级非物质文化遗产名录（项目编号Ⅹ-90，类别民俗）。",
+    "source_url": "https://www.ihchina.cn/project_details/15220.html",
+    "source_title": "中国非物质文化遗产网·祭祖习俗（太公祭）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目编号：Ⅹ-90公布时间：2011(第三批)类别：民俗",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "该项目申报地区或单位为浙江省文成县，保护单位为文成县非物质文化遗产保护中心。",
+    "source_url": "https://www.ihchina.cn/project_details/15220.html",
+    "source_title": "中国非物质文化遗产网·祭祖习俗（太公祭）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "申报地区或单位：浙江省文成县保护单位：文成县非物质文化遗产保护中心",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "太公祭是存续在浙江文成县南田镇以明朝开国元勋刘伯温为对象的家族及地方先贤祭祀礼仪习俗。",
+    "source_url": "https://www.ihchina.cn/project_details/15220.html",
+    "source_title": "中国非物质文化遗产网·祭祖习俗（太公祭）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "太公祭是存续在浙江文成县南田镇以明朝开国元勋刘伯温为对象的家族及地方先贤祭祀礼仪习俗。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "文成县是刘伯温故里，文成县以刘基谥号得名。",
+    "source_url": "https://www.ihchina.cn/project_details/15220.html",
+    "source_title": "中国非物质文化遗产网·祭祖习俗（太公祭）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "文成县是刘伯温故里，文成县以刘基谥号得名。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "先贤公祭日在刘基诞辰的农历六月十五日。",
+    "source_url": "https://www.ihchina.cn/project_details/15220.html",
+    "source_title": "中国非物质文化遗产网·祭祖习俗（太公祭）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "先贤公祭日在刘基诞辰的农历六月十五日。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "主要内容有：1.除夕祭主行“起马祭”后，将容亭（刘伯温牌位）送入刘基庙。",
+    "source_url": "https://www.ihchina.cn/project_details/15220.html",
+    "source_title": "中国非物质文化遗产网·祭祖习俗（太公祭）",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "主要内容有：1.除夕祭主行“起马祭”后，将容亭（刘伯温牌位）送入刘基庙。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "文成南田太公祭，春秋二祭刘伯温",
+  "keywords_en": [
+   "Taigong sacrifice",
+   "Wencheng",
+   "Liu Ji",
+   "ancestral rite"
+  ],
+  "imagery": [
+   "诚意伯庙正殿祭礼",
+   "刘氏宗亲列队",
+   "六月十五巡城"
+  ],
+  "best_season": "农历正月初一、六月十五"
+ },
+ {
+  "id": "wz-leg-9948d1",
+  "name": "刘伯温传说",
+  "facts": [
+   "刘伯温传说于2008年列入第二批国家级非物质文化遗产名录（项目编号Ⅰ-38，类别民间文学）。",
+   "该项目申报地区或单位为浙江省文成县，保护单位为文成县非物质文化遗产保护中心。",
+   "刘基（1311—1373），字伯温，溢号文成。",
+   "刘伯温传说源远流长，在其家乡浙南青田、文成一带家喻户晓、妇孺皆知。",
+   "传说或表现刘伯温的胸怀大略、足智多谋，或表现他的仁心仁术、关爱百姓，或表现他的为官清廉、执法如山，反映了劳动人民对正义、友情和美好生活的向往，对善良智慧的赞誉和对邪恶的憎恨。",
+   "随着文化交流，刘伯温传说甚至流传到韩国、日本等国，充分体现了中国传统文化的深厚底蕴和深远影响。"
+  ],
+  "fact_records": [
+   {
+    "text": "刘伯温传说于2008年列入第二批国家级非物质文化遗产名录（项目编号Ⅰ-38，类别民间文学）。",
+    "source_url": "https://www.ihchina.cn/project_details/12257.html",
+    "source_title": "中国非物质文化遗产网·刘伯温传说",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "项目编号：Ⅰ-38公布时间：2008(第二批)类别：民间文学",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "该项目申报地区或单位为浙江省文成县，保护单位为文成县非物质文化遗产保护中心。",
+    "source_url": "https://www.ihchina.cn/project_details/12257.html",
+    "source_title": "中国非物质文化遗产网·刘伯温传说",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "申报地区或单位：浙江省文成县保护单位：文成县非物质文化遗产保护中心",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "刘基（1311—1373），字伯温，溢号文成。",
+    "source_url": "https://www.ihchina.cn/project_details/12257.html",
+    "source_title": "中国非物质文化遗产网·刘伯温传说",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "刘基（1311—1373），字伯温，溢号文成。",
+    "fact_type": "person",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "刘伯温传说源远流长，在其家乡浙南青田、文成一带家喻户晓、妇孺皆知。",
+    "source_url": "https://www.ihchina.cn/project_details/12257.html",
+    "source_title": "中国非物质文化遗产网·刘伯温传说",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "刘伯温传说源远流长，在其家乡浙南青田、文成一带家喻户晓、妇孺皆知。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "传说或表现刘伯温的胸怀大略、足智多谋，或表现他的仁心仁术、关爱百姓，或表现他的为官清廉、执法如山，反映了劳动人民对正义、友情和美好生活的向往，对善良智慧的赞誉和对邪恶的憎恨。",
+    "source_url": "https://www.ihchina.cn/project_details/12257.html",
+    "source_title": "中国非物质文化遗产网·刘伯温传说",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "传说或表现刘伯温的胸怀大略、足智多谋，或表现他的仁心仁术、关爱百姓，或表现他的为官清廉、执法如山，反映了劳动人民对正义、友情和美好生活的向往，对善良智慧的赞誉和对邪恶的憎恨。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   },
+   {
+    "text": "随着文化交流，刘伯温传说甚至流传到韩国、日本等国，充分体现了中国传统文化的深厚底蕴和深远影响。",
+    "source_url": "https://www.ihchina.cn/project_details/12257.html",
+    "source_title": "中国非物质文化遗产网·刘伯温传说",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "随着文化交流，刘伯温传说甚至流传到韩国、日本等国，充分体现了中国传统文化的深厚底蕴和深远影响。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": ""
+   }
+  ],
+  "cultural_significance": "文成一带流传的刘伯温传说群，远播日韩",
+  "keywords_en": [
+   "Liu Bowen legend",
+   "Wencheng",
+   "folktale",
+   "Ming dynasty"
+  ],
+  "imagery": [
+   "老人讲刘伯温故事",
+   "南田刘基庙前",
+   "传说手抄本"
+  ],
+  "best_season": "全年"
+ }
+]

@@ -1,0 +1,1222 @@
+[
+ {
+  "entity": "乌镇",
+  "city": "嘉兴",
+  "entity_id": "jx-wuzhen",
+  "file": "runtime/image_db/files/嘉兴/d642e8b845/img1.jpg",
+  "width": 1920,
+  "height": 760,
+  "title": "Aerial panorama of Wuzhen 乌镇 Water Town. December 2023.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_panorama_of_Wuzhen_%E4%B9%8C%E9%95%87_Water_Town._December_2023.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Wanderingchina",
+  "description": "乌镇水乡航拍全景",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "乌镇",
+  "city": "嘉兴",
+  "entity_id": "jx-wuzhen",
+  "file": "runtime/image_db/files/嘉兴/d642e8b845/img2.jpg",
+  "width": 1920,
+  "height": 1440,
+  "title": "Wuzhen by night 2.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wuzhen_by_night_2.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "artist": "Nico le terrible",
+  "description": "乌镇夜景",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "乌镇",
+  "city": "嘉兴",
+  "entity_id": "jx-wuzhen",
+  "file": "runtime/image_db/files/嘉兴/d642e8b845/img3.jpg",
+  "width": 1920,
+  "height": 1080,
+  "title": "One of the waterways in Wuzhen Ancient Town.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:One_of_the_waterways_in_Wuzhen_Ancient_Town.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Wanderingchina",
+  "description": "乌镇古镇河道",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "南湖",
+  "city": "嘉兴",
+  "entity_id": "jx-nanhu",
+  "file": "runtime/image_db/files/嘉兴/fd2d804ea5/img1.jpg",
+  "width": 1920,
+  "height": 1282,
+  "title": "嘉兴南湖, 2021-10-30 03.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E5%85%B4%E5%8D%97%E6%B9%96,_2021-10-30_03.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Siyuwj",
+  "description": "嘉兴南湖湖面",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "南湖",
+  "city": "嘉兴",
+  "entity_id": "jx-nanhu",
+  "file": "runtime/image_db/files/嘉兴/fd2d804ea5/img2.jpg",
+  "width": 1920,
+  "height": 1282,
+  "title": "嘉兴南湖红船, 2021-10-30 01.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E5%85%B4%E5%8D%97%E6%B9%96%E7%BA%A2%E8%88%B9,_2021-10-30_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Siyuwj",
+  "description": "南湖红船",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "南湖",
+  "city": "嘉兴",
+  "entity_id": "jx-nanhu",
+  "file": "runtime/image_db/files/嘉兴/fd2d804ea5/img3.jpg",
+  "width": 1920,
+  "height": 1154,
+  "title": "嘉兴南湖红船2021 (3).jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E5%85%B4%E5%8D%97%E6%B9%96%E7%BA%A2%E8%88%B92021_(3).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "ScareCriterion12",
+  "description": "南湖红船与湖心岛",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "西塘",
+  "city": "嘉兴",
+  "entity_id": "jx-xitang",
+  "file": "runtime/image_db/files/嘉兴/f8fc9b24ef/img1.jpg",
+  "width": 1920,
+  "height": 1280,
+  "title": "1 xitang zhejiang 2023.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:1_xitang_zhejiang_2023.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Chensiyuan",
+  "description": "西塘古镇水巷",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "西塘",
+  "city": "嘉兴",
+  "entity_id": "jx-xitang",
+  "file": "runtime/image_db/files/嘉兴/f8fc9b24ef/img2.jpg",
+  "width": 1920,
+  "height": 1440,
+  "title": "Xitang Ancient Town canal at night, October 2026.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Xitang_Ancient_Town_canal_at_night,_October_2026.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Austin8080",
+  "description": "西塘古镇运河夜景与廊棚",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "西塘",
+  "city": "嘉兴",
+  "entity_id": "jx-xitang",
+  "file": "runtime/image_db/files/嘉兴/f8fc9b24ef/img3.jpg",
+  "width": 1920,
+  "height": 1272,
+  "title": "西塘 - panoramio (6).jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E5%A1%98_-_panoramio_(6).jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "guan",
+  "description": "西塘水乡街景",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "濮院古镇",
+  "city": "嘉兴",
+  "entity_id": "jx-sce-62da37",
+  "file": "runtime/image_db/files/嘉兴/62da373b41/img1.jpg",
+  "width": 1920,
+  "height": 1276,
+  "title": "Dade Bridge 05 2015-05.JPG",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Dade_Bridge_05_2015-05.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "猫猫的日记本",
+  "description": "濮院古桥群之大德桥",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "濮院古镇",
+  "city": "嘉兴",
+  "entity_id": "jx-sce-62da37",
+  "file": "runtime/image_db/files/嘉兴/62da373b41/img2.jpg",
+  "width": 1920,
+  "height": 1440,
+  "title": "Puyuanbridge.png",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Puyuanbridge.png",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Praseodymium-141",
+  "description": "桐乡濮院镇古桥",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "海宁盐官观潮景区",
+  "city": "嘉兴",
+  "entity_id": "jx-sce-f27809",
+  "file": "runtime/image_db/files/嘉兴/f27809dfd5/img1.jpg",
+  "width": 1920,
+  "height": 1282,
+  "title": "Yanguan Seawall, 2025-03-01 01.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Yanguan_Seawall,_2025-03-01_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Siyuwj",
+  "description": "盐官海塘与观潮胜地公园",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "海宁盐官观潮景区",
+  "city": "嘉兴",
+  "entity_id": "jx-sce-f27809",
+  "file": "runtime/image_db/files/嘉兴/f27809dfd5/img2.jpg",
+  "width": 1920,
+  "height": 1278,
+  "title": "盐官一线潮6.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E7%9B%90%E5%AE%98%E4%B8%80%E7%BA%BF%E6%BD%AE6.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "三猎",
+  "description": "盐官一线潮",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "海宁盐官观潮景区",
+  "city": "嘉兴",
+  "entity_id": "jx-sce-f27809",
+  "file": "runtime/image_db/files/嘉兴/f27809dfd5/img3.jpg",
+  "width": 1920,
+  "height": 1278,
+  "title": "盐官古镇1.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E7%9B%90%E5%AE%98%E5%8F%A4%E9%95%871.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "三猎",
+  "description": "盐官古镇",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "绮园景区",
+  "city": "嘉兴",
+  "entity_id": "jx-sce-2bca9a",
+  "file": "runtime/image_db/files/嘉兴/2bca9a6b36/img1.jpg",
+  "width": 1920,
+  "height": 450,
+  "title": "Full View of Qi Garden 01 2015-03.JPG",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Full_View_of_Qi_Garden_01_2015-03.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "猫猫的日记本",
+  "description": "海盐绮园全景",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "绮园景区",
+  "city": "嘉兴",
+  "entity_id": "jx-sce-2bca9a",
+  "file": "runtime/image_db/files/嘉兴/2bca9a6b36/img2.jpg",
+  "width": 1920,
+  "height": 1282,
+  "title": "Qi Garden, Haiyan, 2021-06-12 03.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Qi_Garden,_Haiyan,_2021-06-12_03.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Siyuwj",
+  "description": "绮园园林景观",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "绮园景区",
+  "city": "嘉兴",
+  "entity_id": "jx-sce-2bca9a",
+  "file": "runtime/image_db/files/嘉兴/2bca9a6b36/img3.jpg",
+  "width": 1920,
+  "height": 1282,
+  "title": "Qi Garden, Haiyan, 2021-06-12 05.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Qi_Garden,_Haiyan,_2021-06-12_05.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Siyuwj",
+  "description": "绮园水景与假山",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "硖石灯彩",
+  "city": "嘉兴",
+  "entity_id": "jx-xiashi-dengcai",
+  "file": "runtime/image_db/files/嘉兴/fd9cecc6b4/img1.jpg",
+  "width": 1920,
+  "height": 1276,
+  "title": "Dragon Boat of Xiashi Lantern 2014-08.JPG",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Dragon_Boat_of_Xiashi_Lantern_2014-08.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "猫猫的日记本",
+  "description": "硖石灯彩龙舟灯",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "硖石灯彩",
+  "city": "嘉兴",
+  "entity_id": "jx-xiashi-dengcai",
+  "file": "runtime/image_db/files/嘉兴/fd9cecc6b4/img2.jpg",
+  "width": 1920,
+  "height": 2889,
+  "title": "Wenhui Pavilion of Xiashi Lantern 02 2014-08.JPG",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wenhui_Pavilion_of_Xiashi_Lantern_02_2014-08.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "猫猫的日记本",
+  "description": "硖石灯彩文辉阁灯",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "硖石灯彩",
+  "city": "嘉兴",
+  "entity_id": "jx-xiashi-dengcai",
+  "file": "runtime/image_db/files/嘉兴/fd9cecc6b4/img3.jpg",
+  "width": 1920,
+  "height": 2889,
+  "title": "Wall lamp of Xiashi Lantern 02 2014-08.JPG",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wall_lamp_of_Xiashi_Lantern_02_2014-08.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "猫猫的日记本",
+  "description": "硖石灯彩壁灯",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "海宁皮影戏",
+  "city": "嘉兴",
+  "entity_id": "jx-haining-piying",
+  "file": "runtime/image_db/files/嘉兴/61d99a1ba9/img1.jpg",
+  "width": 1920,
+  "height": 1276,
+  "title": "Characters of Haining Shadow play 04 2014-08.JPG",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Characters_of_Haining_Shadow_play_04_2014-08.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "猫猫的日记本",
+  "description": "海宁皮影影偶造型——龙",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "海宁皮影戏",
+  "city": "嘉兴",
+  "entity_id": "jx-haining-piying",
+  "file": "runtime/image_db/files/嘉兴/61d99a1ba9/img2.jpg",
+  "width": 1920,
+  "height": 1276,
+  "title": "Characters of Haining Shadow play 06 2014-08.JPG",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Characters_of_Haining_Shadow_play_06_2014-08.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "猫猫的日记本",
+  "description": "海宁皮影影偶造型——哪吒",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "海宁皮影戏",
+  "city": "嘉兴",
+  "entity_id": "jx-haining-piying",
+  "file": "runtime/image_db/files/嘉兴/61d99a1ba9/img3.jpg",
+  "width": 1920,
+  "height": 1276,
+  "title": "Characters of Haining Shadow play 05 2014-08.JPG",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Characters_of_Haining_Shadow_play_05_2014-08.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "猫猫的日记本",
+  "description": "海宁皮影影偶造型——二郎神",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "海盐滚灯",
+  "city": "嘉兴",
+  "entity_id": "jx-int-8e86a2",
+  "file": "runtime/image_db/files/嘉兴/8e86a2378e/img1.jpg",
+  "width": 1920,
+  "height": 1896,
+  "title": "Rolling Lantern In China.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Rolling_Lantern_In_China.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "ApocalypticExtinction",
+  "description": "滚灯表演用灯",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "海盐滚灯",
+  "city": "嘉兴",
+  "entity_id": "jx-int-8e86a2",
+  "file": "runtime/image_db/files/嘉兴/8e86a2378e/img2.jpg",
+  "width": 1129,
+  "height": 1079,
+  "title": "Rolling Lantern.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Rolling_Lantern.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "ApocalypticExtinction",
+  "description": "滚灯道具",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "海盐滚灯",
+  "city": "嘉兴",
+  "entity_id": "jx-int-8e86a2",
+  "file": "runtime/image_db/files/嘉兴/8e86a2378e/img3.jpg",
+  "width": 1769,
+  "height": 2015,
+  "title": "Rolling Lantern (滚灯).jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Rolling_Lantern_(%E6%BB%9A%E7%81%AF).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "ApocalypticExtinction",
+  "description": "滚灯道具细部",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "桐乡蓝印花布印染技艺",
+  "city": "嘉兴",
+  "entity_id": "jx-int-02fa53",
+  "file": "runtime/image_db/files/嘉兴/02fa538e9a/img1.jpg",
+  "width": 1920,
+  "height": 1440,
+  "title": "乌镇蓝印花布.JPG",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E4%B9%8C%E9%95%87%E8%93%9D%E5%8D%B0%E8%8A%B1%E5%B8%83.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Gisling",
+  "description": "乌镇晾晒的蓝印花布",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "桐乡蓝印花布印染技艺",
+  "city": "嘉兴",
+  "entity_id": "jx-int-02fa53",
+  "file": "runtime/image_db/files/嘉兴/02fa538e9a/img2.jpg",
+  "width": 1920,
+  "height": 1020,
+  "title": "嘉兴花卉蝶鸟蓝印花布 1.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E5%85%B4%E8%8A%B1%E5%8D%89%E8%9D%B6%E9%B8%9F%E8%93%9D%E5%8D%B0%E8%8A%B1%E5%B8%83_1.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "",
+  "description": "嘉兴花卉蝶鸟纹蓝印花布",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "桐乡蓝印花布印染技艺",
+  "city": "嘉兴",
+  "entity_id": "jx-int-02fa53",
+  "file": "runtime/image_db/files/嘉兴/02fa538e9a/img3.jpg",
+  "width": 1920,
+  "height": 1815,
+  "title": "蓝印花布花鸟纹布料.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E8%93%9D%E5%8D%B0%E8%8A%B1%E5%B8%83%E8%8A%B1%E9%B8%9F%E7%BA%B9%E5%B8%83%E6%96%99.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "三猎",
+  "description": "蓝印花布花鸟纹布料（浙江博物馆藏）",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "五芳斋粽子制作技艺",
+  "city": "嘉兴",
+  "entity_id": "jx-int-e9cc9b",
+  "file": "runtime/image_db/files/嘉兴/e9cc9b9f92/img1.jpg",
+  "width": 1920,
+  "height": 1280,
+  "title": "Wufangzhai at Tongxiang Railway Station (20180101082818).jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Wufangzhai_at_Tongxiang_Railway_Station_(20180101082818).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "N509FZ",
+  "description": "桐乡站内的五芳斋门店",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "五芳斋粽子制作技艺",
+  "city": "嘉兴",
+  "entity_id": "jx-int-e9cc9b",
+  "file": "runtime/image_db/files/嘉兴/e9cc9b9f92/img2.jpg",
+  "width": 1200,
+  "height": 1600,
+  "title": "Jiaxing wufangzhai.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jiaxing_wufangzhai.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "Alancrh",
+  "description": "嘉兴建国南路五芳斋总店",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "五芳斋粽子制作技艺",
+  "city": "嘉兴",
+  "entity_id": "jx-int-e9cc9b",
+  "file": "runtime/image_db/files/嘉兴/e9cc9b9f92/img3.jpg",
+  "width": 1920,
+  "height": 1440,
+  "title": "Collections in Jiaxing Zongzi Culture Museum 01 2013-11.JPG",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Collections_in_Jiaxing_Zongzi_Culture_Museum_01_2013-11.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "猫猫的日记本",
+  "description": "嘉兴粽子文化博物馆藏粽子模型",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "高杆船技",
+  "city": "嘉兴",
+  "entity_id": "jx-int-3418d2",
+  "file": "runtime/image_db/files/嘉兴/3418d2df19/img1.jpg",
+  "width": 1920,
+  "height": 1280,
+  "title": "高杆船技 20240404 b.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E6%9D%86%E8%88%B9%E6%8A%80_20240404_b.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Uuongkinghe",
+  "description": "高杆船技表演",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "高杆船技",
+  "city": "嘉兴",
+  "entity_id": "jx-int-3418d2",
+  "file": "runtime/image_db/files/嘉兴/3418d2df19/img2.jpg",
+  "width": 1920,
+  "height": 1280,
+  "title": "高杆船技 20240405 a.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E6%9D%86%E8%88%B9%E6%8A%80_20240405_a.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Uuongkinghe",
+  "description": "高杆船技表演",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "高杆船技",
+  "city": "嘉兴",
+  "entity_id": "jx-int-3418d2",
+  "file": "runtime/image_db/files/嘉兴/3418d2df19/img3.jpg",
+  "width": 1920,
+  "height": 1280,
+  "title": "屠松根 20240404 a.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E5%B1%A0%E6%9D%BE%E6%A0%B9_20240404_a.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Uuongkinghe",
+  "description": "高杆船技传承人屠松根表演",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "民间信俗（潮神祭祀）",
+  "city": "嘉兴",
+  "entity_id": "jx-int-f49378",
+  "file": "runtime/image_db/files/嘉兴/f493782752/img1.jpg",
+  "width": 1920,
+  "height": 1440,
+  "title": "海宁盐官海神庙.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B5%B7%E5%AE%81%E7%9B%90%E5%AE%98%E6%B5%B7%E7%A5%9E%E5%BA%99.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "EditQ",
+  "description": "海宁盐官海神庙",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "民间信俗（潮神祭祀）",
+  "city": "嘉兴",
+  "entity_id": "jx-int-f49378",
+  "file": "runtime/image_db/files/嘉兴/f493782752/img2.jpg",
+  "width": 1600,
+  "height": 1200,
+  "title": "Temple of Seagod in Yanguan 2012.JPG",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Temple_of_Seagod_in_Yanguan_2012.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "LukeLOU",
+  "description": "盐官海神庙",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "蚕桑习俗（含山轧蚕花）",
+  "city": "嘉兴",
+  "entity_id": "jx-int-4925cc",
+  "file": "runtime/image_db/files/嘉兴/4925cc079e/img1.jpg",
+  "width": 1920,
+  "height": 1280,
+  "title": "蚕花会水上巡游 20240404.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E8%9A%95%E8%8A%B1%E4%BC%9A%E6%B0%B4%E4%B8%8A%E5%B7%A1%E6%B8%B8_20240404.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Uuongkinghe",
+  "description": "蚕花会水上巡游",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "蚕桑习俗（含山轧蚕花）",
+  "city": "嘉兴",
+  "entity_id": "jx-int-4925cc",
+  "file": "runtime/image_db/files/嘉兴/4925cc079e/img2.jpg",
+  "width": 1920,
+  "height": 2560,
+  "title": "迎蚕花 20240404.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E8%BF%8E%E8%9A%95%E8%8A%B1_20240404.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Uuongkinghe",
+  "description": "迎蚕花队伍",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "蚕桑习俗（含山轧蚕花）",
+  "city": "嘉兴",
+  "entity_id": "jx-int-4925cc",
+  "file": "runtime/image_db/files/嘉兴/4925cc079e/img3.jpg",
+  "width": 1920,
+  "height": 2882,
+  "title": "蚕花娘娘 20240404.jpg",
+  "source": "wikimedia-commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E8%9A%95%E8%8A%B1%E5%A8%98%E5%A8%98_20240404.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Uuongkinghe",
+  "description": "蚕花娘娘",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "濮院古镇",
+  "city": "嘉兴",
+  "entity_id": "jx-sce-62da37",
+  "file": "runtime/image_db/files/嘉兴/62da373b41/img3.jpg",
+  "width": 800,
+  "height": 534,
+  "title": "“小梧桐”惊艳亮相濮院时尚古镇",
+  "source": "桐乡市人民政府",
+  "source_url": "http://www.tx.gov.cn/col/col1631358/art/2025/art_07947f42f0ad4a38a37ee0ca277c419d.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "濮院时尚古镇街景",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "南北湖风景区",
+  "city": "嘉兴",
+  "entity_id": "jx-sce-6d92f7",
+  "file": "runtime/image_db/files/嘉兴/6d92f70fc5/img1.jpg",
+  "width": 500,
+  "height": 333,
+  "title": "2016南北湖旅游产品发布会昨举行",
+  "source": "海盐县人民政府",
+  "source_url": "http://www.haiyan.gov.cn/art/2016/8/26/art_1229499147_59104527.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "南北湖景区风光",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "南北湖风景区",
+  "city": "嘉兴",
+  "entity_id": "jx-sce-6d92f7",
+  "file": "runtime/image_db/files/嘉兴/6d92f70fc5/img2.jpg",
+  "width": 500,
+  "height": 316,
+  "title": "2013中国•海盐南北湖文化旅游节暨浙江省首届大学生旅游节落下帷幕",
+  "source": "海盐县人民政府",
+  "source_url": "http://www.haiyan.gov.cn/art/2013/11/18/art_1229499146_59077160.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "南北湖文化旅游节现场",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "南北湖风景区",
+  "city": "嘉兴",
+  "entity_id": "jx-sce-6d92f7",
+  "file": "runtime/image_db/files/嘉兴/6d92f70fc5/img3.jpg",
+  "width": 500,
+  "height": 358,
+  "title": "2013中国•海盐南北湖文化旅游节暨浙江省首届大学生旅游节落下帷幕",
+  "source": "海盐县人民政府",
+  "source_url": "http://www.haiyan.gov.cn/art/2013/11/18/art_1229499146_59077160.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "南北湖文化旅游节活动现场",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "东湖景区",
+  "city": "嘉兴",
+  "entity_id": "jx-sce-b0ccb7",
+  "file": "runtime/image_db/files/嘉兴/b0ccb7a172/img1.jpg",
+  "width": 998,
+  "height": 609,
+  "title": "东湖冬景",
+  "source": "平湖市人民政府",
+  "source_url": "http://www.pinghu.gov.cn/art/2021/11/21/art_1229438679_1696.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "平湖东湖冬景",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "东湖景区",
+  "city": "嘉兴",
+  "entity_id": "jx-sce-b0ccb7",
+  "file": "runtime/image_db/files/嘉兴/b0ccb7a172/img2.jpg",
+  "width": 800,
+  "height": 533,
+  "title": "东湖美景",
+  "source": "平湖市人民政府",
+  "source_url": "http://www.pinghu.gov.cn/art/2021/11/21/art_1229438679_1693.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "平湖东湖湖面与岸线",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "歌斐颂巧克力小镇",
+  "city": "嘉兴",
+  "entity_id": "jx-sce-cfd801",
+  "file": "runtime/image_db/files/嘉兴/cfd80197f9/img1.jpg",
+  "width": 500,
+  "height": 333,
+  "title": "歌斐颂巧克力小镇",
+  "source": "嘉善县人民政府",
+  "source_url": "http://www.jiashan.gov.cn/art/2020/9/28/art_1229245372_1321.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "歌斐颂巧克力小镇建筑外观",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "嘉善田歌",
+  "city": "嘉兴",
+  "entity_id": "jx-jiashan-tiange",
+  "file": "runtime/image_db/files/嘉兴/6ed9991cf6/img1.jpg",
+  "width": 433,
+  "height": 286,
+  "title": "嘉善田歌",
+  "source": "嘉兴市人民政府",
+  "source_url": "http://www.jiaxing.gov.cn/art/2015/6/30/art_1536221_22023158.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "嘉善田歌演唱场景",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "网船会",
+  "city": "嘉兴",
+  "entity_id": "jx-wangchuanhui",
+  "file": "runtime/image_db/files/嘉兴/646f440371/img1.jpg",
+  "width": 708,
+  "height": 472,
+  "title": "近百个社团参会，将度假区春季旅游推向高潮2026江南网船会在秀洲王江泾镇启幕",
+  "source": "嘉兴市秀洲区人民政府",
+  "source_url": "http://www.xiuzhou.gov.cn/col/col1684822/art/2026/art_53371126beb2542ab30cd88804fb30db.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "江南网船会水上船队",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "网船会",
+  "city": "嘉兴",
+  "entity_id": "jx-wangchuanhui",
+  "file": "runtime/image_db/files/嘉兴/646f440371/img2.jpg",
+  "width": 324,
+  "height": 280,
+  "title": "网船会",
+  "source": "嘉兴市人民政府",
+  "source_url": "http://www.jiaxing.gov.cn/art/2015/8/31/art_1536221_22023166.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "网船会船只汇集莲泗荡",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "嘉兴灶头画",
+  "city": "嘉兴",
+  "entity_id": "jx-int-e4e36b",
+  "file": "runtime/image_db/files/嘉兴/e4e36b0620/img1.jpg",
+  "width": 616,
+  "height": 424,
+  "title": "嘉兴灶画艺术",
+  "source": "嘉兴市人民政府",
+  "source_url": "http://www.jiaxing.gov.cn/art/2015/9/18/art_1536221_22023168.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "嘉兴灶头画绘制在柴灶上",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "嘉兴灶头画",
+  "city": "嘉兴",
+  "entity_id": "jx-int-e4e36b",
+  "file": "runtime/image_db/files/嘉兴/e4e36b0620/img2.jpg",
+  "width": 402,
+  "height": 301,
+  "title": "海盐举办国遗项目嘉兴灶头画传承系列活动",
+  "source": "海盐县人民政府",
+  "source_url": "http://www.haiyan.gov.cn/art/2020/7/13/art_1229499147_59096158.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "灶头画传承活动现场",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "平湖钹子书",
+  "city": "嘉兴",
+  "entity_id": "jx-int-7fcf66",
+  "file": "runtime/image_db/files/嘉兴/7fcf660ca2/img1.jpg",
+  "width": 614,
+  "height": 245,
+  "title": "平湖钹子书",
+  "source": "嘉兴市人民政府",
+  "source_url": "http://www.jiaxing.gov.cn/art/2015/8/27/art_1536221_22023164.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "平湖钹子书说唱表演",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "嘉兴端午习俗",
+  "city": "嘉兴",
+  "entity_id": "jx-int-e00c08",
+  "file": "runtime/image_db/files/嘉兴/e00c08ac98/img1.jpg",
+  "width": 1199,
+  "height": 674,
+  "title": "2024嘉兴端午民俗文化节“五芳斋杯”龙舟竞渡、踏白船表演赛点燃夏日激情",
+  "source": "嘉兴市体育局",
+  "source_url": "http://tyj.jiaxing.gov.cn/art/2024/6/3/art_1591241_58910236.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "嘉兴端午龙舟竞渡",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "嘉兴端午习俗",
+  "city": "嘉兴",
+  "entity_id": "jx-int-e00c08",
+  "file": "runtime/image_db/files/嘉兴/e00c08ac98/img2.jpg",
+  "width": 1199,
+  "height": 800,
+  "title": "2024嘉兴端午民俗文化节“五芳斋杯”龙舟竞渡、踏白船表演赛点燃夏日激情",
+  "source": "嘉兴市体育局",
+  "source_url": "http://tyj.jiaxing.gov.cn/art/2024/6/3/art_1591241_58910236.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "嘉兴端午踏白船表演",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "嘉兴端午习俗",
+  "city": "嘉兴",
+  "entity_id": "jx-int-e00c08",
+  "file": "runtime/image_db/files/嘉兴/e00c08ac98/img3.jpg",
+  "width": 1199,
+  "height": 799,
+  "title": "2024嘉兴端午民俗文化节“五芳斋杯”龙舟竞渡、踏白船表演赛点燃夏日激情",
+  "source": "嘉兴市体育局",
+  "source_url": "http://tyj.jiaxing.gov.cn/art/2024/6/3/art_1591241_58910236.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "嘉兴端午龙舟赛现场",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "琵琶艺术（平湖派）",
+  "city": "嘉兴",
+  "entity_id": "jx-int-95b99f",
+  "file": "runtime/image_db/files/嘉兴/95b99f3e75/img1.jpg",
+  "width": 190,
+  "height": 282,
+  "title": "平湖派琵琶艺术",
+  "source": "嘉兴市人民政府",
+  "source_url": "http://www.jiaxing.gov.cn/art/2015/7/23/art_1536221_22023160.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "平湖派琵琶演奏",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "嘉兴掼牛",
+  "city": "嘉兴",
+  "entity_id": "jx-int-4af588",
+  "file": "runtime/image_db/files/嘉兴/4af5887899/img1.jpg",
+  "width": 614,
+  "height": 282,
+  "title": "掼牛",
+  "source": "嘉兴市人民政府",
+  "source_url": "http://www.jiaxing.gov.cn/art/2014/1/13/art_1536221_22023148.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "嘉兴掼牛表演，掼牛士与牛",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "嘉兴云澜湾温泉景区",
+  "city": "嘉兴",
+  "entity_id": "jx-sce-e447e4",
+  "file": "runtime/image_db/files/嘉兴/e447e436c0/img1.jpg",
+  "width": 1920,
+  "height": 450,
+  "title": "温泉-浙江云澜湾",
+  "source": "云澜湾官网",
+  "source_url": "https://www.yunlanwan.com/doc/release?resourceId=10003&resourceType=2",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "云澜湾温泉区全景",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "嘉兴云澜湾温泉景区",
+  "city": "嘉兴",
+  "entity_id": "jx-sce-e447e4",
+  "file": "runtime/image_db/files/嘉兴/e447e436c0/img2.jpg",
+  "width": 600,
+  "height": 400,
+  "title": "温泉-浙江云澜湾",
+  "source": "云澜湾官网",
+  "source_url": "https://www.yunlanwan.com/doc/release?resourceId=10003&resourceType=2",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "云澜湾温泉汤池",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "嘉兴云澜湾温泉景区",
+  "city": "嘉兴",
+  "entity_id": "jx-sce-e447e4",
+  "file": "runtime/image_db/files/嘉兴/e447e436c0/img3.jpg",
+  "width": 600,
+  "height": 450,
+  "title": "温泉-浙江云澜湾",
+  "source": "云澜湾官网",
+  "source_url": "https://www.yunlanwan.com/doc/release?resourceId=10003&resourceType=2",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "云澜湾温泉园林汤池",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ }
+]

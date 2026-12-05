@@ -1,0 +1,632 @@
+[
+  {
+    "name": "宁波汤圆",
+    "city": "宁波",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/zh-cn/%E6%B1%A4%E5%9C%86",
+    "source_title": "维基百科：汤圆",
+    "row_quote": "江南地区的汤团以宁波汤团尤为出名。宁波汤团采用吊浆技法，即将糯米磨成水磨粉，随后配以用芝麻、猪油和白砂糖合成的黑洋沙馅，以其色白发光，糯而不粘而著名"
+  },
+  {
+    "name": "慈城年糕",
+    "city": "宁波",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "http://zj.people.com.cn/n2/2023/0120/c186327-40275197.html",
+    "source_title": "宁波慈城年糕：穿越古今的江南年味",
+    "row_quote": "慈城年糕的水稻种植地源之河姆渡一带，是中国乃至世界的稻作文化发祥地。"
+  },
+  {
+    "name": "宁波咸齑",
+    "city": "宁波",
+    "type": "cuisine",
+    "level": "浙江省级非遗（邱隘咸齑腌制技艺）",
+    "source_url": "https://www.ihningbo.cn/directory/show/112",
+    "source_title": "蔬菜腌制技艺（邱隘咸齑腌制技艺）_宁波市非物质文化遗产网",
+    "row_quote": "咸齑，即咸菜，宁波人专指用雪里蕻（雪菜）腌制的咸菜。"
+  },
+  {
+    "name": "红膏呛蟹",
+    "city": "宁波",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/zh-cn/%E5%AE%81%E6%B3%A2%E5%B8%82",
+    "source_title": "维基百科：宁波市",
+    "row_quote": "“咸”指宁波菜多腌制食品，其代表为红膏咸呛蟹、腌雪里蕻（咸齑）等。"
+  },
+  {
+    "name": "宁波三臭",
+    "city": "宁波",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/zh-cn/%E5%AE%81%E6%B3%A2%E5%B8%82",
+    "source_title": "维基百科：宁波市",
+    "row_quote": "“臭”指宁波人对部分食物通过发酵食用，食物散发出一定臭味的特点，代表为“宁波三臭”（臭冬瓜、臭苋菜梗、臭菜心）"
+  },
+  {
+    "name": "雪菜大黄鱼",
+    "city": "宁波",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "https://www.ihningbo.cn/directory/show/105",
+    "source_title": "状元楼宁波菜烹饪技艺_宁波市非物质文化遗产网",
+    "row_quote": "雪菜大汤黄鱼传统的配菜方法，是将鲜黄鱼与咸齑配在一起烹制。"
+  },
+  {
+    "name": "苔菜拖黄鱼",
+    "city": "宁波",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/zh-cn/%E5%AE%81%E6%B3%A2%E5%B8%82",
+    "source_title": "维基百科：宁波市",
+    "row_quote": "宁波菜的代表菜品为冰糖甲鱼、锅烧河鳗、腐皮包黄鱼、苔菜小方烤、火臆金鸡、荷叶粉蒸肉、彩熘全黄鱼、网油包鹅肝、黄鱼鱼肚、苔菜拖黄鱼，合称宁波十大名菜。"
+  },
+  {
+    "name": "冰糖甲鱼",
+    "city": "宁波",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "https://www.ihningbo.cn/directory/show/105",
+    "source_title": "状元楼宁波菜烹饪技艺_宁波市非物质文化遗产网",
+    "row_quote": "相传清代乾隆年间（1736—1795年），有两个举人进京应试，聚于三江酒楼，店家以“冰糖甲鱼”奉客，并谓菜名“独占鳌头”。"
+  },
+  {
+    "name": "奉化芋艿头",
+    "city": "宁波",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "http://www.fh.gov.cn/art/2024/10/28/art_1229037563_59152821.html",
+    "source_title": "奉化芋艿头，“粉糯”登场！",
+    "row_quote": "这种芋艿头顶端微微发红，个大皮薄，吃起来粉糯细腻、入口即化，还带有一种浓浓的香气。"
+  },
+  {
+    "name": "奉化水蜜桃",
+    "city": "宁波",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/zh-cn/%E5%A5%89%E5%8C%96%E6%B0%B4%E8%9C%9C%E6%A1%83",
+    "source_title": "维基百科：奉化水蜜桃",
+    "row_quote": "奉化水蜜桃是中华人民共和国浙江省宁波市奉化区所产的一种水蜜桃，有玉露桃、黄露桃、夏白桃、小白桃等品种，以柔软多汁、鲜甜芳香等特点而闻名"
+  },
+  {
+    "name": "余姚杨梅",
+    "city": "宁波",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "http://www.yy.gov.cn/art/2020/5/15/art_1229133649_59078856.html",
+    "source_title": "余姚杨梅",
+    "row_quote": "余姚杨梅栽培面积最大、历史最长，其种植历史至少已有两千年，而且据境内河姆渡遗址的考古发现，七千年前就有野杨梅存在。"
+  },
+  {
+    "name": "宁波菜",
+    "city": "宁波",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "https://www.ihningbo.cn/directory/show/105",
+    "source_title": "状元楼宁波菜烹饪技艺_宁波市非物质文化遗产网",
+    "row_quote": "宁波简称“甬”，就菜系菜帮，宁波菜称“甬帮菜”，是浙菜中最具特色的一个地方菜。"
+  },
+  {
+    "name": "中国开渔节",
+    "city": "宁波",
+    "type": "festival",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/zh-cn/%E4%B8%AD%E5%9B%BD%E5%BC%80%E6%B8%94%E8%8A%82",
+    "source_title": "维基百科：中国开渔节",
+    "row_quote": "中国开渔节是浙江省象山县每年9月举办的渔业节庆活动，用于庆祝伏季休渔结束和近海捕捞的开始，同时呼吁保护海洋、合理开发利用海洋。"
+  },
+  {
+    "name": "渔民开洋节、谢洋节",
+    "city": "宁波",
+    "type": "festival",
+    "level": "国家级非遗（第二批·民俗）",
+    "source_url": "https://www.ihningbo.cn/directory/show/24",
+    "source_title": "渔民开洋节、谢洋节_宁波市非物质文化遗产网",
+    "row_quote": "“象山祭海”分为开洋、谢洋节两个不可分割的组成部分：“开洋节”是渔船出海时，渔民祈求平安、丰收的民俗活动。"
+  },
+  {
+    "name": "石浦-富岗如意信俗",
+    "city": "宁波",
+    "type": "festival",
+    "level": "国家级非遗（第二批·民俗）",
+    "source_url": "https://www.ihningbo.cn/directory/show/25",
+    "source_title": "石浦-富岗如意信俗_宁波市非物质文化遗产网",
+    "row_quote": "浙江省象山县石浦镇渔山渔村、台湾省台东县富岗新村共同信奉着鲜为人知的海上平安孝神——如意娘娘。"
+  },
+  {
+    "name": "前童元宵行会",
+    "city": "宁波",
+    "type": "festival",
+    "level": "国家级非遗（第四批·民俗）",
+    "source_url": "https://www.ihningbo.cn/directory/show/21",
+    "source_title": "前童元宵行会_宁波市非物质文化遗产网",
+    "row_quote": "前童元宵行会，是宁海前童塔山童氏族人每年元宵节期间举办的迎神祭祖、欢庆佳节的传统民俗活动，是一场延续五百年的盛会，鼓亭抬阁秋千巡游是活动的主要表现形式。"
+  },
+  {
+    "name": "咸祥八月半渔棉会",
+    "city": "宁波",
+    "type": "festival",
+    "level": "浙江省级非遗（第五批·民俗）",
+    "source_url": "https://www.ihningbo.cn/directory/show/113",
+    "source_title": "咸祥八月半渔棉会_宁波市非物质文化遗产网",
+    "row_quote": "咸祥八月半渔棉会是宁波最盛大的集会，据民国朱骧的《四明朱氏内外编》记载，至今有近400年历史。"
+  },
+  {
+    "name": "石浦十四夜",
+    "city": "宁波",
+    "type": "festival",
+    "level": "浙江省级非遗（第五批·民俗）",
+    "source_url": "https://www.ihningbo.cn/directory/show/93",
+    "source_title": "石浦十四夜_宁波市非物质文化遗产网",
+    "row_quote": "石浦镇素有“浙洋中路重镇”之称，其渔区风情习俗非常独特，如这里的农历元宵节在十四日过，而不是在十五日过，不吃元宵（汤圆），而是吃“糊粒”。"
+  },
+  {
+    "name": "石浦三月三",
+    "city": "宁波",
+    "type": "festival",
+    "level": "浙江省级非遗（第三批·民俗）",
+    "source_url": "https://www.ihningbo.cn/directory/show/87",
+    "source_title": "石浦三月三_宁波市非物质文化遗产网",
+    "row_quote": "“三月三·踏沙滩”是象山石浦久负盛名的一个传统民俗活动。当地民间流传着这样一句民谣：“三月三，踏沙滩，辣螺爬高滩”。"
+  },
+  {
+    "name": "鄞江它山贤德庙会",
+    "city": "宁波",
+    "type": "festival",
+    "level": "浙江省级非遗（第四批·民俗）",
+    "source_url": "https://www.ihningbo.cn/directory/show/65",
+    "source_title": "鄞江它山贤德庙会_宁波市非物质文化遗产网",
+    "row_quote": "它山贤德庙会是为纪念建造我国四大古水利建筑工程之一，它山堰的功臣——唐太和年间鄮县令王元暐的丰功伟绩和为造堰殉身的壮士，以及历代为修堰兴水利名宦、乡贤而设立的民俗祭祀活动。"
+  },
+  {
+    "name": "布袋和尚传说",
+    "city": "宁波",
+    "type": "legend",
+    "level": "国家级非遗（第三批·民间文学）",
+    "source_url": "https://www.ihningbo.cn/directory/show/16",
+    "source_title": "布袋和尚传说_宁波市非物质文化遗产网",
+    "row_quote": "布袋和尚，唐末五代著名僧人，是一位真实的历史人物。他生长于奉化长汀村，出家圆寂于奉化岳林寺，当过奉化裘村岳林庄庄主，曾在雪窦寺讲经弘法，肉身葬于奉化市区封山之腹。"
+  },
+  {
+    "name": "徐福东渡传说",
+    "city": "宁波",
+    "type": "legend",
+    "level": "国家级非遗（第二批·民间文学）",
+    "source_url": "https://www.ihningbo.cn/directory/show/11",
+    "source_title": "徐福东渡传说_宁波市非物质文化遗产网",
+    "row_quote": "徐福东渡传说主要流传于浙江省慈溪市三北镇徐福村一带，达蓬山就是传说中的徐福东渡的成功起航地。"
+  },
+  {
+    "name": "赵五娘传说",
+    "city": "宁波",
+    "type": "legend",
+    "level": "浙江省级非遗（第三批·民间文学）",
+    "source_url": "https://www.ihningbo.cn/directory/show/86",
+    "source_title": "赵五娘传说_宁波市非物质文化遗产网",
+    "row_quote": "赵五娘贤淑、孝顺、忠贞、勤劳的品性是中华民族优秀的传统美德，赢得后人普遍尊敬并广为传播。象山沿海一带民众则是重要的传说群。"
+  },
+  {
+    "name": "虞舜传说",
+    "city": "宁波",
+    "type": "legend",
+    "level": "浙江省级非遗（第三批·民间文学）",
+    "source_url": "https://www.ihningbo.cn/directory/show/116",
+    "source_title": "虞舜传说_宁波市非物质文化遗产网",
+    "row_quote": "有关舜的故事很多，在余姚一带广为流传。最完整的有《姚舜的传说》、《舜帝出世》、《舜帝移山》、《舜井的传说》"
+  },
+  {
+    "name": "镇海口海防历史故事",
+    "city": "宁波",
+    "type": "legend",
+    "level": "浙江省级非遗（第五批·民间文学）",
+    "source_url": "https://www.ihningbo.cn/directory/show/127",
+    "source_title": "镇海口海防历史故事_宁波市非物质文化遗产网",
+    "row_quote": "镇海口的海防历史源远流长，从目前搜集情况来看，镇海口海防历史故事的产生、流传和演变，最早可以追溯到明代中叶的抗倭斗争，接着有清代的抗英、抗法，以及民国时期的抗日战争等等内容。"
+  },
+  {
+    "name": "上林湖传说",
+    "city": "宁波",
+    "type": "legend",
+    "level": "浙江省级非遗（第四批·民间文学）",
+    "source_url": "https://www.ihningbo.cn/directory/show/44",
+    "source_title": "上林湖传说_宁波市非物质文化遗产网",
+    "row_quote": "上林湖的传说起源于东汉，当时四周有100多处越窑，许多故事已经失传，经故事大王杜松根、藤占能等搜集整理，现有一部份流传于世。"
+  },
+  {
+    "name": "王阳明",
+    "city": "宁波",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/zh-cn/%E7%8E%8B%E9%98%B3%E6%98%8E",
+    "source_title": "维基百科：王阳明",
+    "row_quote": "王守仁（1472年10月31日—1529年1月9日），幼名云，字伯安，号阳明子，浙江绍兴府余姚县（今浙江省余姚市）人"
+  },
+  {
+    "name": "黄宗羲",
+    "city": "宁波",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/zh-cn/%E9%BB%84%E5%AE%97%E7%BE%B2",
+    "source_title": "维基百科：黄宗羲",
+    "row_quote": "黄宗羲（1610年9月24日—1695年8月12日），字太冲，号梨洲，世称南雷先生或梨洲先生，浙江绍兴府余姚县（今浙江省余姚市）人。"
+  },
+  {
+    "name": "范钦",
+    "city": "宁波",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/zh-cn/%E8%8C%83%E9%92%A6",
+    "source_title": "维基百科：范钦",
+    "row_quote": "范钦（1506年10月5日—1585年10月20日），字尧卿，一字安卿，号东明，浙江鄞县莫家漕（今宁波市）人"
+  },
+  {
+    "name": "王应麟",
+    "city": "宁波",
+    "type": "person",
+    "level": "",
+    "source_url": "https://www.ihningbo.cn/directory/show/97",
+    "source_title": "三字经_宁波市非物质文化遗产网",
+    "row_quote": "王应麟（1223年—1296年），字伯厚，号深宁居士，南宋著名学者，先世河南开封，后迁居鄞县。"
+  },
+  {
+    "name": "方孝孺",
+    "city": "宁波",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/zh-cn/%E6%96%B9%E5%AD%9D%E5%AD%BA",
+    "source_title": "维基百科：方孝孺",
+    "row_quote": "方孝孺（1357年3月16日—1402年7月25日），字希直，又字希古，号逊志，南明弘光帝追谥文正，浙江台州宁海（今属宁波市）人。"
+  },
+  {
+    "name": "邵逸夫",
+    "city": "宁波",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/zh-cn/%E9%82%B5%E9%80%B8%E5%A4%AB",
+    "source_title": "维基百科：邵逸夫",
+    "row_quote": "邵逸夫是北宋哲学家邵雍第三十三世孙，1907年11月19日（清德宗光绪三十四年十月十四日）出生于大清浙江省宁波府镇海县庄市朱家桥老邵村（今浙江省宁波市镇海区庄市街道朱家桥邵家村）一个富商家庭。"
+  },
+  {
+    "name": "屠呦呦",
+    "city": "宁波",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/zh-cn/%E5%B1%A0%E5%91%A6%E5%91%A6",
+    "source_title": "维基百科：屠呦呦",
+    "row_quote": "屠呦呦（1930年12月30日—），中国药物化学家，浙江宁波人，中国共产党党员，中国中医科学院终身研究员兼首席研究员，中国中医科学院中药研究所青蒿素研究中心主任，博士研究生导师，抗疟药青蒿素和双氢青蒿素的发现者"
+  },
+  {
+    "name": "包玉刚",
+    "city": "宁波",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/zh-cn/%E5%8C%85%E7%8E%89%E5%88%9A",
+    "source_title": "维基百科：包玉刚",
+    "row_quote": "包玉刚爵士，CBE，JP（英语：Sir Yue-kong Pao，1918年11月16日—1991年9月23日），浙江宁波人。"
+  },
+  {
+    "name": "蒋介石",
+    "city": "宁波",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/zh-cn/%E8%92%8B%E4%BB%8B%E7%9F%B3",
+    "source_title": "维基百科：蒋介石",
+    "row_quote": "1887年10月31日（光绪十三年农历九月十五日），蒋生于浙江奉化溪口镇武岭玉泰盐铺楼上"
+  },
+  {
+    "name": "四明南词",
+    "city": "宁波",
+    "type": "intangible",
+    "level": "国家级非遗（第二批·曲艺）",
+    "source_url": "https://www.ihchina.cn/project_details/13682.html",
+    "source_title": "四明南词 - 中国非物质文化遗产网·中国非物质文化遗产数字博物馆 - 中国非物质文化遗产网非遗",
+    "row_quote": "四明南词俗称“四明文书”、“宁波文书”，主要流传于宁波、上海等地。它产生于明末清初，至今已有三百多年的历史。"
+  },
+  {
+    "name": "宁波朱金漆木雕",
+    "city": "宁波",
+    "type": "intangible",
+    "level": "国家级非遗（第一批·传统美术）",
+    "source_url": "https://www.ihchina.cn/project_details/14023.html",
+    "source_title": "宁波朱金漆木雕 - 中国非物质文化遗产网·中国非物质文化遗产数字博物馆 - 中国非物质文化遗产网非遗",
+    "row_quote": "宁波朱金漆木雕简称“朱金木雕”，主要技艺是在木雕上贴金漆朱，它以浙江省宁波市为中心，延及慈溪、余姚、奉化、象山、宁海、镇海、鄞州等地。"
+  },
+  {
+    "name": "骨木镶嵌",
+    "city": "宁波",
+    "type": "intangible",
+    "level": "国家级非遗（第二批·传统美术）",
+    "source_url": "https://www.ihchina.cn/project_details/14210.html",
+    "source_title": "镶嵌（骨木镶嵌） - 中国非物质文化遗产网·中国非物质文化遗产数字博物馆 - 中国非物质文化遗产网非遗",
+    "row_quote": "骨木镶嵌是流行于浙江省宁波地区的一种传统装饰艺术，它历史悠久，在长期的发展过程中先后经历了木嵌、骨木和嵌等阶段，最终形成稳定的工艺传统和风格面貌。"
+  },
+  {
+    "name": "宁波泥金彩漆",
+    "city": "宁波",
+    "type": "intangible",
+    "level": "国家级非遗（第三批·传统美术）",
+    "source_url": "https://www.ihchina.cn/project_details/14243.html",
+    "source_title": "宁波泥金彩漆 - 中国非物质文化遗产网·中国非物质文化遗产数字博物馆 - 中国非物质文化遗产网非遗",
+    "row_quote": "泥金彩漆是一种以泥金工艺和彩漆工艺相结合为主要特征的髹漆工艺，是宁波传统的“三金”工艺之一。现主要分布于宁波市宁海县及其周边地区。"
+  },
+  {
+    "name": "溪口镇",
+    "city": "宁波",
+    "type": "scenic",
+    "level": "国家5A级旅游景区（溪口-滕头）",
+    "source_url": "https://zh.wikipedia.org/zh-cn/%E6%BA%AA%E5%8F%A3%E9%95%87_(%E5%AE%81%E6%B3%A2%E5%B8%82)",
+    "source_title": "维基百科：溪口镇 (宁波市)",
+    "row_quote": "溪口镇是千年古镇，是中国有名的名胜旅游区。拥有国家重点文物保护单位蒋氏故居。著名景点有雪窦山、千丈岩、蒋家祠堂等。"
+  },
+  {
+    "name": "象山影视城",
+    "city": "宁波",
+    "type": "scenic",
+    "level": "国家4A级旅游景区",
+    "source_url": "https://zh.wikipedia.org/zh-cn/%E8%B1%A1%E5%B1%B1%E5%BD%B1%E8%A7%86%E5%9F%8E",
+    "source_title": "维基百科：象山影视城",
+    "row_quote": "象山影视城是位于浙江省宁波市象山县新桥镇的一处影视基地，位于大塘港生态旅游区境内，于2005年1月10日启用"
+  },
+  {
+    "name": "石浦镇",
+    "city": "宁波",
+    "type": "scenic",
+    "level": "中国历史文化名镇",
+    "source_url": "https://zh.wikipedia.org/zh-cn/%E7%9F%B3%E6%B5%A6%E9%95%87",
+    "source_title": "维基百科：石浦镇",
+    "row_quote": "石浦镇是浙江省象山县内一重镇，为该县南部的经济中心，全县最大的港口和对外贸易中心。中国历史文化名镇。石浦渔港是国家级中心渔港，全国二类对外开放口岸。"
+  },
+  {
+    "name": "前童镇",
+    "city": "宁波",
+    "type": "scenic",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/zh-cn/%E5%89%8D%E7%AB%A5%E9%95%87",
+    "source_title": "维基百科：前童镇",
+    "row_quote": "前童古镇始建于南宋绍定六年（公元1233年）。是年，童氏始迁祖童潢自黄岩上岙而来，因迷恋此地风景而结庐定居。"
+  },
+  {
+    "name": "保国寺",
+    "city": "宁波",
+    "type": "scenic",
+    "level": "全国重点文物保护单位（第一批）",
+    "source_url": "https://zh.wikipedia.org/zh-cn/%E4%BF%9D%E5%9B%BD%E5%AF%BA",
+    "source_title": "维基百科：保国寺",
+    "row_quote": "保国寺是中国浙江省宁波市的一座古代佛寺。寺院位于江北区洪塘街道鞍山村境内的灵山南麓，始建于东汉，初名灵山寺，唐广明五年（880年）更名为保国寺，北宋时重建，清康熙年间又进行大修。"
+  },
+  {
+    "name": "河姆渡遗址",
+    "city": "宁波",
+    "type": "scenic",
+    "level": "全国重点文物保护单位（第二批）",
+    "source_url": "https://zh.wikipedia.org/zh-cn/%E6%B2%B3%E5%A7%86%E6%B8%A1%E9%81%97%E5%9D%80",
+    "source_title": "维基百科：河姆渡遗址",
+    "row_quote": "河姆渡遗址是浙江省余姚市一处公元前5000年至公元前3000年间的新石器时代文化遗址，位于余姚市河姆渡镇芦山寺村的姚江北岸"
+  },
+  {
+    "name": "东沙古镇",
+    "city": "舟山",
+    "type": "scenic",
+    "level": "浙江省级历史文化保护区",
+    "source_url": "https://www.daishan.gov.cn/art/2017/11/14/art_1326441_13008636.html",
+    "source_title": "东沙古镇景区",
+    "row_quote": "东沙古镇是浙江省级历史文化保护区和中国唯一的海岛古渔镇,1933年上海《申报》曾登过一则消息说:“东沙角一隅，居民三千，大小店铺四百余号，其商业密度实为罕见。”"
+  },
+  {
+    "name": "鹿栏晴沙",
+    "city": "舟山",
+    "type": "scenic",
+    "level": "",
+    "source_url": "https://www.daishan.gov.cn/art/2017/11/14/art_1326441_13008669.html",
+    "source_title": "鹿栏晴沙",
+    "row_quote": "主体是一条长3.6公里的沙滩，号称“华东第一滩”，滩平波缓，沙质硬实，可以跑车，是一个天然的海滨浴场和海空休闲运动基地，也是观赏海上日出的最佳地点。"
+  },
+  {
+    "name": "衢山岛",
+    "city": "舟山",
+    "type": "scenic",
+    "level": "",
+    "source_url": "https://www.daishan.gov.cn/art/2017/11/14/art_1326441_13004658.html",
+    "source_title": "衢山岛",
+    "row_quote": "位于岱山与嵊泗之间的衢山，也是一处“养在深闺人不识”的“海上仙山”。衢山是岱山第二大岛，是舟山除洋山外离上海最近的经济大岛，仅12海里。"
+  },
+  {
+    "name": "嵊泗列岛",
+    "city": "舟山",
+    "type": "scenic",
+    "level": "国家级风景名胜区",
+    "source_url": "https://zh.wikipedia.org/zh-cn/%E5%B5%8A%E6%B3%97%E5%88%97%E5%B2%9B",
+    "source_title": "维基百科：嵊泗列岛",
+    "row_quote": "嵊泗列岛，一称嵊泗群岛，位于浙江东北部海中，舟山群岛北部的岛群，属浙江省舟山市嵊泗县。包括嵊山、泗礁山、黄龙山、花鸟山等196个岛屿，其中泗礁山面积最大。"
+  },
+  {
+    "name": "花鸟岛",
+    "city": "舟山",
+    "type": "scenic",
+    "level": "国家4A级旅游景区",
+    "source_url": "http://zswglt.zhoushan.gov.cn/art/2022/8/18/art_1676425_58922994.html",
+    "source_title": "嵊泗花鸟岛景区",
+    "row_quote": "花鸟岛景区为国家4A级景区。位于浙江省舟山市嵊泗列岛的北面，关于花鸟岛名字的由来，流传的版本很多，普遍的说法是，这个海岛形如展翅欲飞的海鸥，花木漫山遍野，岛上繁花似锦，因此得名。"
+  },
+  {
+    "name": "倭井潭硬糕",
+    "city": "舟山",
+    "type": "cuisine",
+    "level": "舟山市级非遗（倭井潭硬糕制作工艺）",
+    "source_url": "https://www.daishan.gov.cn/art/2017/8/9/art_1326436_9346400.html",
+    "source_title": "岱山长涂倭井潭硬糕",
+    "row_quote": "长涂倭井潭硬糕始于清光绪年间，距今已有百余年历史，是畅销江、浙、闽、沪沿海一带的传统名糕，是舟山著名的土特产品。"
+  },
+  {
+    "name": "东沙香干",
+    "city": "舟山",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "https://www.daishan.gov.cn/art/2017/11/14/art_1326436_12998954.html",
+    "source_title": "东沙香干",
+    "row_quote": "东沙香干是浙江省岱山县著名的汉族传统豆制名品，始创于清末民国初期，至今已有近百年历史。"
+  },
+  {
+    "name": "蓬莱仙芝",
+    "city": "舟山",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "https://www.daishan.gov.cn/art/2017/8/9/art_1326436_9346397.html",
+    "source_title": "岱山蓬莱仙芝",
+    "row_quote": "蓬莱仙芝茶芽尖金黄，色泽翠绿，外形精细，锋苗挺拔露毫。"
+  },
+  {
+    "name": "大黄鱼鲞",
+    "city": "舟山",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "https://www.daishan.gov.cn/art/2018/7/17/art_1326439_19509885.html",
+    "source_title": "省级非遗名录——“海洋鱼类传统加工技艺”",
+    "row_quote": "干品，分鲞、干、烤、海味干品四大类，制品有大黄鱼鲞、无头鲞、螟蜅鲞、风鳗、小黄鱼干、糟白咸鳓鱼干、鱼烤、鱼胶等52种。"
+  },
+  {
+    "name": "嵊泗贻贝",
+    "city": "舟山",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "http://www.xinhuanet.com/photo/2021-05/31/c_1127510349_2.htm",
+    "source_title": "浙江舟山：“贻贝之乡”耕海忙-新华网",
+    "row_quote": "枸杞岛是浙江省嵊泗列岛最东边的海岛之一，是中国贻贝的主产区，眼下正是贻贝养殖培育的关键季节，当地渔民起早贪黑、辛勤劳作，企盼丰收。"
+  },
+  {
+    "name": "普陀佛茶",
+    "city": "舟山",
+    "type": "cuisine",
+    "level": "国家地理标志证明商标",
+    "source_url": "https://zh.wikipedia.org/zh-cn/%E6%99%AE%E9%99%80%E4%BD%9B%E8%8C%B6",
+    "source_title": "维基百科：普陀佛茶",
+    "row_quote": "普陀佛茶是产于中华人民共和国浙江省舟山市普陀山等地的茶叶。该茶叶在清朝光绪年间被列为贡品。1915年，普陀佛茶在巴拿马国际食品博览会上获得二等奖。"
+  },
+  {
+    "name": "岱衢族大黄鱼",
+    "city": "舟山",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "https://www.daishan.gov.cn/art/2017/8/9/art_1326436_9346396.html",
+    "source_title": "岱衢族大黄鱼",
+    "row_quote": "岱衢族大黄鱼呈金黄或虎黄色，有光泽，鳃丝清晰呈鲜红或紫红色，眼球饱满，肌肉结实，富有弹性，是黄鱼族中的极品。"
+  },
+  {
+    "name": "岱山祭海",
+    "city": "舟山",
+    "type": "festival",
+    "level": "国家级非遗（渔民开洋、谢洋节）",
+    "source_url": "https://dsnews.zjol.com.cn/dsnews/system/2013/05/23/016467421.shtml",
+    "source_title": "岱山祭海——感恩海洋 人海和谐--岱山新闻网",
+    "row_quote": "每年6月18日，岱山县都会在素有“华东第一滩”美誉的鹿栏晴沙海坛举行祭海谢洋大典，向世人传递“感恩海洋、人海和谐”的人文理念。"
+  },
+  {
+    "name": "中国舟山国际沙雕节",
+    "city": "舟山",
+    "type": "festival",
+    "level": "",
+    "source_url": "http://ptnews.zjol.com.cn/putuo/system/2024/07/15/034681009.shtml",
+    "source_title": "第25届舟山国际沙雕节开园 邀您到南沙赴一场“山海之约”-普陀新闻网",
+    "row_quote": "7月13日晚，第25届舟山国际沙雕节开园仪式在朱家尖南沙景区举行。"
+  },
+  {
+    "name": "普陀山南海观音文化节",
+    "city": "舟山",
+    "type": "festival",
+    "level": "",
+    "source_url": "https://www.zhoushan.gov.cn/art/2024/11/1/art_1229811504_59285244.html",
+    "source_title": "第二十届普陀山南海观音文化节开幕",
+    "row_quote": "10月31日，第二十届普陀山南海观音文化节在普陀山普济寺开幕。"
+  },
+  {
+    "name": "嵊泗贻贝文化节",
+    "city": "舟山",
+    "type": "festival",
+    "level": "",
+    "source_url": "http://ssnews.zjol.com.cn/ssnews/system/2023/08/21/034316538.shtml",
+    "source_title": "乘风破浪的贻贝 “小岛你好”海岛共富行动暨第六届嵊泗枸杞贻贝文化节开幕-嵊泗新闻网",
+    "row_quote": "8月19日下午，乘风破浪的贻贝“小岛你好”海岛共富行动暨第六届嵊泗枸杞贻贝文化节在枸杞乡军民文化广场开幕。"
+  },
+  {
+    "name": "不肯去观音传说",
+    "city": "舟山",
+    "type": "legend",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/zh-cn/%E6%99%AE%E9%99%80%E5%B1%B1",
+    "source_title": "维基百科：普陀山",
+    "row_quote": "此后，慧锷感叹“观音菩萨不肯离去此地”，便在普陀山建起不肯去观音院，此山也被视作观音菩萨的道场而开始流行。"
+  },
+  {
+    "name": "徐福东渡传说（岱山）",
+    "city": "舟山",
+    "type": "legend",
+    "level": "浙江省级非遗（岱山）",
+    "source_url": "https://www.daishan.gov.cn/art/2018/7/17/art_1326439_19510131.html",
+    "source_title": "省级非遗名录——“徐福东渡传说”",
+    "row_quote": "因岱山自唐开元年始一千多年来，一直被列朝命名为“蓬莱乡”，素有“蓬莱仙岛”的美誉，相传当年徐福的大军于宁波的慈溪达蓬山港埠启航，抵达岱山寻找长生不死仙药，后又东渡日本隐居。"
+  },
+  {
+    "name": "郑国鸿",
+    "city": "舟山",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/zh-cn/%E9%83%91%E5%9B%BD%E9%B8%BF",
+    "source_title": "维基百科：郑国鸿",
+    "row_quote": "道光二十年（1840年）春升任浙江处州镇总兵。同年7月英国攻击舟山，第一次鸦片战争爆发。次年二月，郑国鸿奉命与安徽寿春总兵王锡朋，协助定海总兵葛云飞一道接收定海，抵抗英军。十月，定海失陷后，三总兵相继殉国。"
+  },
+  {
+    "name": "葛云飞",
+    "city": "舟山",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/zh-cn/%E8%91%9B%E4%BA%91%E9%A3%9E",
+    "source_title": "维基百科：葛云飞",
+    "row_quote": "在浙江任职多年，官至定海镇总兵。第一次鸦片战争期间在定海与英军作战时殉国。"
+  },
+  {
+    "name": "金维映",
+    "city": "舟山",
+    "type": "person",
+    "level": "",
+    "source_url": "http://dsnews.zjol.com.cn/dsnews/system/2012/03/26/014868584.shtml",
+    "source_title": "金维映--岱山新闻网",
+    "row_quote": "金维映，原名金爱卿(又名金志成)，昵称阿金，1904年出生于岱山县高亭镇，1926年10月加入中国共产党，是岱山最早的共产党员，也是舟山群岛最早的党组织---中共定海独立支部的领导成员之一。"
+  },
+  {
+    "name": "舟山渔民画",
+    "city": "舟山",
+    "type": "intangible",
+    "level": "舟山市级非遗",
+    "source_url": "https://dsnews.zjol.com.cn/dsnews/system/2013/08/23/016837139.shtml",
+    "source_title": "市级非遗名录——“舟山渔民画”--岱山新闻网",
+    "row_quote": "岱山渔民画是一种海腥味浓烈的民间绘画，起步于上世纪80年代初，经过岱山县民间美术工作者和渔民画画家的共同努力，逐步走向成熟，并成为一个新型的民间艺术品牌，在中国现代民间绘画艺术中独树一帜。"
+  },
+  {
+    "name": "嵊泗渔歌",
+    "city": "舟山",
+    "type": "intangible",
+    "level": "国家级非遗（第五批·传统音乐）",
+    "source_url": "https://www.ihchina.cn/project_details/23650.html",
+    "source_title": "渔歌（嵊泗渔歌） - 中国非物质文化遗产网·中国非物质文化遗产数字博物馆 - 渔歌（嵊泗渔歌）",
+    "row_quote": "嵊泗渔歌，是以浙江省舟山市嵊泗县为核心区，流传于舟山群岛一带的各种渔业歌谣的总称，是渔民在渔业生产、生活过程中创造、积累并世代相传的民间音乐。"
+  },
+  {
+    "name": "传统木船制造技艺",
+    "city": "舟山",
+    "type": "intangible",
+    "level": "国家级非遗（第二批·传统技艺）",
+    "source_url": "https://www.ihchina.cn/project_details/14573.html",
+    "source_title": "传统木船制造技艺 - 中国非物质文化遗产网·中国非物质文化遗产数字博物馆 - 中国非物质文化遗产网非遗",
+    "row_quote": "舟山市普陀区面临东海，渔业生产发达。千百年来，普陀岛上产生了无数修造船舶的能工巧匠"
+  },
+  {
+    "name": "翁洲走书",
+    "city": "舟山",
+    "type": "intangible",
+    "level": "舟山市级非遗",
+    "source_url": "http://ptnews.zjol.com.cn/putuo/system/2026/04/23/035197000.shtml",
+    "source_title": "翁洲走书的“新唱法”——海岛曲艺的传承与创新-普陀新闻网",
+    "row_quote": "在舟山，一种流传百年的传统说唱艺术——翁洲走书，正悄然焕发新的生机。作为浙江三大走书之一，它曾有过辉煌历史，也经历过沉寂。"
+  }
+]

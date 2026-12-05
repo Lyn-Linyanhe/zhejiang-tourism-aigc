@@ -1,0 +1,2361 @@
+[
+ {
+  "id": "jx-wuzhen",
+  "name": "乌镇",
+  "facts": [
+   "乌镇镇域面积71.19平方公里，建城区面积2.5平方千米，总人口6万，镇区常住人口1.2万。",
+   "乌镇景区为国家5A级景区，是全国20个黄金周预报景点之一，现由中青旅运营。",
+   "乌镇原以市河（车溪）为界分为乌青二镇，河西乌镇属湖州府乌程县，河东青镇属嘉兴府桐乡县。",
+   "乌镇历史上出过64名进士、161名举人，茅盾、沈泽民、严独鹤、木心等均为乌镇人。",
+   "2014年11月19日至21日，首届世界互联网大会在乌镇举办，乌镇成为世界互联网大会永久会址。"
+  ],
+  "fact_records": [
+   {
+    "text": "乌镇镇域面积71.19平方公里，建城区面积2.5平方千米，总人口6万，镇区常住人口1.2万。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E9%95%87%E9%95%87",
+    "source_title": "维基百科：乌镇镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "镇域面积71.19平方公里，建城区面积2.5平方千米，总人口6万，镇区常住人口1.2万。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "维基百科条目数据"
+   },
+   {
+    "text": "乌镇景区为国家5A级景区，是全国20个黄金周预报景点之一，现由中青旅运营。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E9%95%87%E9%95%87",
+    "source_title": "维基百科：乌镇镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "乌镇景区已被评为中国国家5A级景区，是全国20个黄金周预报景点之一，现由中青旅运营。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "维基百科条目数据"
+   },
+   {
+    "text": "乌镇原以市河（车溪）为界分为乌青二镇，河西乌镇属湖州府乌程县，河东青镇属嘉兴府桐乡县。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E9%95%87%E9%95%87",
+    "source_title": "维基百科：乌镇镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "乌镇原以市河（车溪）为界，分为乌青二镇，河西为乌镇，属湖州府乌程县；河东为青镇，属嘉兴府桐乡县。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "维基百科条目数据"
+   },
+   {
+    "text": "乌镇历史上出过64名进士、161名举人，茅盾、沈泽民、严独鹤、木心等均为乌镇人。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E9%95%87%E9%95%87",
+    "source_title": "维基百科：乌镇镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "在历史上小镇曾出过64名进士、161名举人。茅盾、沈泽民、严独鹤、木心等都为乌镇人。",
+    "fact_type": "person",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "维基百科条目数据"
+   },
+   {
+    "text": "2014年11月19日至21日，首届世界互联网大会在乌镇举办，乌镇成为世界互联网大会永久会址。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E9%95%87%E9%95%87",
+    "source_title": "维基百科：乌镇镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2014年11月19日到21日，首届“世界互聯網大會”在乌镇举办，该地也成为世界互联网大会的永久会址。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "维基百科条目数据"
+   }
+  ],
+  "cultural_significance": "江南水乡古镇与世界互联网大会永久会址，兼具明清建筑与文学名人故里。",
+  "keywords_en": [
+   "Wuzhen",
+   "Wuzhen water town",
+   "World Internet Conference",
+   "Jiangnan canal town"
+  ],
+  "imagery": [
+   "西栅夜河的灯笼倒影",
+   "乌篷船穿过石拱桥",
+   "蓝印花布晾在廊下"
+  ],
+  "best_season": "四季皆宜，春秋最佳"
+ },
+ {
+  "id": "jx-nanhu",
+  "name": "南湖",
+  "facts": [
+   "南湖旧称鸳鸯湖，水域面积约41.6万平方米，水深2到5米，与南京玄武湖、杭州西湖并称江南三大名湖。",
+   "湖中湖心岛上建有烟雨楼，是赏湖观景之处。",
+   "1921年8月2日，中共一大在南湖一艘丝网船上完成议程并宣布中国共产党成立。",
+   "烟雨楼始建于五代，吴越国节度使钱元璙筑台登眺，取杜牧“南朝四百八十寺，多少楼台烟雨中”诗意命名。",
+   "明嘉靖二十七年（1548），嘉兴知府赵瀛取城濠淤土填湖，仿西烟雨楼旧制重建于湖心。"
+  ],
+  "fact_records": [
+   {
+    "text": "南湖旧称鸳鸯湖，水域面积约41.6万平方米，水深2到5米，与南京玄武湖、杭州西湖并称江南三大名湖。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E6%B9%96_(%E5%98%89%E5%85%B4)",
+    "source_title": "维基百科：南湖 (嘉兴)",
+    "source_publisher": "维基百科",
+    "evidence_quote": "南湖旧称鸳鸯湖，简称鸳湖，又称马场湖、滮湖，位于浙江省嘉兴市城南，水域面积约41.6万平方米，水深约2到5米，与南京玄武湖、杭州西湖并称江南三大名湖。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "维基百科条目数据"
+   },
+   {
+    "text": "湖中湖心岛上建有烟雨楼，是赏湖观景之处。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E6%B9%96_(%E5%98%89%E5%85%B4)",
+    "source_title": "维基百科：南湖 (嘉兴)",
+    "source_publisher": "维基百科",
+    "evidence_quote": "湖中有一湖心小岛，岛上有一烟雨楼，是赏湖观景的绝佳去处。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "维基百科条目数据"
+   },
+   {
+    "text": "1921年8月2日，中共一大在南湖一艘丝网船上完成议程并宣布中国共产党成立。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E6%B9%96_(%E5%98%89%E5%85%B4)",
+    "source_title": "维基百科：南湖 (嘉兴)",
+    "source_publisher": "维基百科",
+    "evidence_quote": "1921年8月2日，中国共产党第一次全国代表大会在南湖的一艘丝网船上完成了大会的议程，并宣布中国共产党成立。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "维基百科条目数据"
+   },
+   {
+    "text": "烟雨楼始建于五代，吴越国节度使钱元璙筑台登眺，取杜牧“南朝四百八十寺，多少楼台烟雨中”诗意命名。",
+    "source_url": "http://www.jiaxing.gov.cn/art/2022/7/29/art_1536216_22023129.html",
+    "source_title": "嘉兴南湖中共“一大”会址",
+    "source_publisher": "嘉兴市文化广电旅游局",
+    "evidence_quote": "烟雨楼始建于五代。吴越国节度使景陵王钱元璙筑台为登眺之所，取唐代杜牧“南朝四百八十寺，多少楼台烟雨中”诗意名楼。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "嘉兴市文旅局页面"
+   },
+   {
+    "text": "明嘉靖二十七年（1548），嘉兴知府赵瀛取城濠淤土填湖，仿西烟雨楼旧制重建于湖心。",
+    "source_url": "http://www.jiaxing.gov.cn/art/2022/7/29/art_1536216_22023129.html",
+    "source_title": "嘉兴南湖中共“一大”会址",
+    "source_publisher": "嘉兴市文化广电旅游局",
+    "evidence_quote": "明嘉靖二十七年（1548），嘉兴知府赵瀛征民夫修浚城濠，出其淤土移填湖中，仿西烟雨楼旧制，重建于湖心。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "嘉兴市文旅局页面"
+   }
+  ],
+  "cultural_significance": "中共一大闭幕地、红船精神发源地，江南三大名湖之一。",
+  "keywords_en": [
+   "Nanhu Lake",
+   "Red Boat",
+   "CPC founding site",
+   "Jiaxing"
+  ],
+  "imagery": [
+   "烟雨楼倒映湖心岛",
+   "红船停泊水面",
+   "雨雾中的湖面"
+  ],
+  "best_season": "四季皆宜，清明前后最佳"
+ },
+ {
+  "id": "jx-xitang",
+  "name": "西塘",
+  "facts": [
+   "西塘古称胥塘、斜塘，又名平川，位于嘉善县城北10公里，面积约1平方公里。",
+   "西塘地处春秋吴越相交之地，素有“吴根越角”和“越角人家”之称。",
+   "古镇临河廊棚沿河而建、连为一体，总长近千米；镇中9条水道纵横，27座石桥架于其上。",
+   "西塘2001年列入世界文化遗产预备清单，2003年列入第一批中国历史文化名镇，2017年西塘古镇景区评为国家5A级旅游景区。",
+   "电影《碟中谍3》曾在西塘取景。",
+   "2013年11月，方文山在西塘发起汉服文化周。"
+  ],
+  "fact_records": [
+   {
+    "text": "西塘古称胥塘、斜塘，又名平川，位于嘉善县城北10公里，面积约1平方公里。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%A1%98%E9%95%87_(%E5%98%89%E5%96%84%E5%8E%BF)",
+    "source_title": "维基百科：西塘镇 (嘉善县)",
+    "source_publisher": "维基百科",
+    "evidence_quote": "西塘，古称胥塘、斜塘，又名平川，位于浙江省嘉善县，在嘉善县城北10公里处，是一座已有千年历史文化的古镇。面积约1平方公里",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "维基百科条目数据"
+   },
+   {
+    "text": "西塘地处春秋吴越相交之地，素有“吴根越角”和“越角人家”之称。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%A1%98%E9%95%87_(%E5%98%89%E5%96%84%E5%8E%BF)",
+    "source_title": "维基百科：西塘镇 (嘉善县)",
+    "source_publisher": "维基百科",
+    "evidence_quote": "春秋战国时期是吴越两国的相交之地，故有“吴根越角”和“越角人家”之称。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "维基百科条目数据"
+   },
+   {
+    "text": "古镇临河廊棚沿河而建、连为一体，总长近千米；镇中9条水道纵横，27座石桥架于其上。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%A1%98%E9%95%87_(%E5%98%89%E5%96%84%E5%8E%BF)",
+    "source_title": "维基百科：西塘镇 (嘉善县)",
+    "source_publisher": "维基百科",
+    "evidence_quote": "古镇中临河的街道都有廊棚，廊棚沿河而建，连为一体，绵延不断，总长近千米，类似北京颐和园的长廊。9条水道在镇中纵横交织，27座石桥架于其上。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "维基百科条目数据"
+   },
+   {
+    "text": "西塘2001年列入世界文化遗产预备清单，2003年列入第一批中国历史文化名镇，2017年西塘古镇景区评为国家5A级旅游景区。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%A1%98%E9%95%87_(%E5%98%89%E5%96%84%E5%8E%BF)",
+    "source_title": "维基百科：西塘镇 (嘉善县)",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2001年西塘被联合国列入世界文化遗产预备清单。2003年10月8日被列入中华人民共和国建设部和国家文物局共同评定的第一批中国历史文化名镇。。2017年，西塘古镇景区被评为国家5A级旅游景区。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "维基百科条目数据"
+   },
+   {
+    "text": "电影《碟中谍3》曾在西塘取景。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%A1%98%E9%95%87_(%E5%98%89%E5%96%84%E5%8E%BF)",
+    "source_title": "维基百科：西塘镇 (嘉善县)",
+    "source_publisher": "维基百科",
+    "evidence_quote": "电影《谍中谍3》曾在此处取景。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "维基百科条目数据"
+   },
+   {
+    "text": "2013年11月，方文山在西塘发起汉服文化周。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%A1%98%E9%95%87_(%E5%98%89%E5%96%84%E5%8E%BF)",
+    "source_title": "维基百科：西塘镇 (嘉善县)",
+    "source_publisher": "维基百科",
+    "evidence_quote": "2013年11月，台灣詞人方文山在此發起漢服文化周",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "维基百科条目数据"
+   }
+  ],
+  "cultural_significance": "活着的千年水乡古镇，以廊棚、石桥与汉服文化周闻名。",
+  "keywords_en": [
+   "Xitang",
+   "Xitang water town",
+   "covered corridor",
+   "Hanfu culture week"
+  ],
+  "imagery": [
+   "烟雨长廊沿河延伸",
+   "夜灯映在河面",
+   "石皮弄窄巷"
+  ],
+  "best_season": "四季皆宜，春秋最佳"
+ },
+ {
+  "id": "jx-sce-62da37",
+  "name": "濮院古镇",
+  "facts": [
+   "濮院时尚古镇位于桐乡市濮院镇，是京杭大运河出嘉兴市区后流经的第一个古镇，2023年3月1日正式营业，核心景区用地1277亩。",
+   "濮院镇建镇于南宋，有近千年历史，以“日出万匹绸”被誉为“嘉禾一巨镇”，是明清时期江南五大名镇之一。",
+   "濮院历史上是“天下第一绸”故里，2023年被浙江省文化和旅游厅认定为省5A级景区镇。",
+   "濮院古称槜李、梅泾，南宋濮凤随宋高宗南渡后卜居于此，六世孙濮斗南获赐第“濮院”，遂得名。",
+   "濮院镇总面积64.71平方公里，总人口20万人，其中常住人口4.6万人。"
+  ],
+  "fact_records": [
+   {
+    "text": "濮院时尚古镇位于桐乡市濮院镇，是京杭大运河出嘉兴市区后流经的第一个古镇，2023年3月1日正式营业，核心景区用地1277亩。",
+    "source_url": "http://www.tx.gov.cn/art/2025/3/5/art_1229794620_59199479.html",
+    "source_title": "濮院古镇",
+    "source_publisher": "桐乡市人民政府",
+    "evidence_quote": "濮院时尚古镇（Puyuan Fashion Resort）位于浙江省桐乡市濮院镇，是京杭大运河出嘉兴市区后流经的第一个古镇，于2023年3月1日正式对外营业。核心景区用地1277亩。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "桐乡市政府页面"
+   },
+   {
+    "text": "濮院镇建镇于南宋，有近千年历史，以“日出万匹绸”被誉为“嘉禾一巨镇”，是明清时期江南五大名镇之一。",
+    "source_url": "http://www.tx.gov.cn/art/2025/3/5/art_1229794620_59199479.html",
+    "source_title": "濮院古镇",
+    "source_publisher": "桐乡市人民政府",
+    "evidence_quote": "濮院镇有近千年悠久历史，以“日出万匹绸”被誉为“嘉禾一巨镇”，建镇于南宋，宋元濮氏定居时已具雏形，明清时又加以扩展，是明清时期江南五大名镇之一",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "桐乡市政府页面"
+   },
+   {
+    "text": "濮院历史上是“天下第一绸”故里，2023年被浙江省文化和旅游厅认定为省5A级景区镇。",
+    "source_url": "http://www.tx.gov.cn/art/2025/3/5/art_1229794620_59199479.html",
+    "source_title": "濮院古镇",
+    "source_publisher": "桐乡市人民政府",
+    "evidence_quote": "历史上经济繁盛，是“天下第一绸”故里。2023年，嘉兴市桐乡市濮院镇被浙江省文化和旅游厅认定为省5A级景区镇。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "桐乡市政府页面"
+   },
+   {
+    "text": "濮院古称槜李、梅泾，南宋濮凤随宋高宗南渡后卜居于此，六世孙濮斗南获赐第“濮院”，遂得名。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%BF%AE%E9%99%A2%E9%95%87",
+    "source_title": "维基百科：濮院镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "此地古称槜李、梅泾，南宋时著作郎濮凤随宋高宗南渡后卜居于此，其六世孙濮斗南拥立宋理宗有功，擢吏部侍郎，赐第曰“濮院”，遂以此名。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "维基百科条目数据"
+   },
+   {
+    "text": "濮院镇总面积64.71平方公里，总人口20万人，其中常住人口4.6万人。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%BF%AE%E9%99%A2%E9%95%87",
+    "source_title": "维基百科：濮院镇",
+    "source_publisher": "维基百科",
+    "evidence_quote": "全镇总面积64.71平方公里，总人口20万人，其中常住人口4.6万人。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "维基百科条目数据"
+   }
+  ],
+  "cultural_significance": "京杭大运河畔的时尚古镇，依托濮绸与毛衫产业复兴。",
+  "keywords_en": [
+   "Puyuan",
+   "Puyuan Fashion Resort",
+   "Grand Canal",
+   "silk town"
+  ],
+  "imagery": [
+   "运河边的白墙黛瓦",
+   "时尚秀场灯光",
+   "古桥与摇橹船"
+  ],
+  "best_season": "春秋两季"
+ },
+ {
+  "id": "jx-sce-6d92f7",
+  "name": "南北湖风景区",
+  "facts": [
+   "南北湖风景区位于海盐县南部、杭州湾北岸，总面积45平方公里，其中水域面积1800亩。",
+   "景区三面环山、一面临海，集山、海、湖于一体，洞、园、池自成格局。",
+   "区内有谈仙石城、金九避难处、云岫庵、钱江潮源、日月并升、新四军北撤指挥部遗址等30多处景观。",
+   "南北湖是国家4A级旅游区、浙江省首批省级风景名胜区。",
+   "景区适宜游览期超过300天。"
+  ],
+  "fact_records": [
+   {
+    "text": "南北湖风景区位于海盐县南部、杭州湾北岸，总面积45平方公里，其中水域面积1800亩。",
+    "source_url": "http://www.haiyan.gov.cn/col/col1229892898/art/2009/art_6535b496052449f9820c588ec03e0f39.html",
+    "source_title": "南北湖风景区情况简介",
+    "source_publisher": "海盐县人民政府",
+    "evidence_quote": "南北湖风景区位于海盐县的南部，杭州湾的北岸，处于沪杭苏的中心地带，总面积45平方公里，其中水域面积1800亩。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "海盐县政府页面"
+   },
+   {
+    "text": "景区三面环山、一面临海，集山、海、湖于一体，洞、园、池自成格局。",
+    "source_url": "http://www.haiyan.gov.cn/col/col1229892898/art/2009/art_6535b496052449f9820c588ec03e0f39.html",
+    "source_title": "南北湖风景区情况简介",
+    "source_publisher": "海盐县人民政府",
+    "evidence_quote": "景区三面环山，一面临海，集山、海、湖于一体（列入上海大世界基尼斯之最），洞、园、池自成格局",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "海盐县政府页面"
+   },
+   {
+    "text": "区内有谈仙石城、金九避难处、云岫庵、钱江潮源、日月并升、新四军北撤指挥部遗址等30多处景观。",
+    "source_url": "http://www.haiyan.gov.cn/col/col1229892898/art/2009/art_6535b496052449f9820c588ec03e0f39.html",
+    "source_title": "南北湖风景区情况简介",
+    "source_publisher": "海盐县人民政府",
+    "evidence_quote": "区内拥有我国最小的石城“谈仙石城”，见证中韩友谊历史的“金九避难处”，享有夜普陀之称的千年古刹“云岫庵”（列入省文保单位），天下奇观海宁潮的发源地“钱江潮源”，具有天文研究意义的奇观“日月并升”，新四军北撤指挥部遗址、陈从周艺术馆等30多处景观。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "海盐县政府页面"
+   },
+   {
+    "text": "南北湖是国家4A级旅游区、浙江省首批省级风景名胜区。",
+    "source_url": "http://www.haiyan.gov.cn/col/col1229892898/art/2009/art_6535b496052449f9820c588ec03e0f39.html",
+    "source_title": "南北湖风景区情况简介",
+    "source_publisher": "海盐县人民政府",
+    "evidence_quote": "是国家4A级旅游区、浙江省首批省级风景名胜区",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "海盐县政府页面"
+   },
+   {
+    "text": "景区适宜游览期超过300天。",
+    "source_url": "http://www.haiyan.gov.cn/col/col1229892898/art/2009/art_6535b496052449f9820c588ec03e0f39.html",
+    "source_title": "南北湖风景区情况简介",
+    "source_publisher": "海盐县人民政府",
+    "evidence_quote": "适宜游览期超过300天",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "海盐县政府页面"
+   }
+  ],
+  "cultural_significance": "集山、海、湖于一体的浙北风景名胜区，钱江潮源所在地。",
+  "keywords_en": [
+   "Nanbei Lake",
+   "Haiyan",
+   "mountain sea lake",
+   "Qiantang tide"
+  ],
+  "imagery": [
+   "湖面倒映群山",
+   "海塘与湖堤相接",
+   "云岫庵隐于山林"
+  ],
+  "best_season": "春秋两季"
+ },
+ {
+  "id": "jx-sce-f27809",
+  "name": "海宁盐官观潮景区",
+  "facts": [
+   "盐官观潮景区为国家4A级景区，位于盐官镇，是省级旅游度假区盐官旅游度假区的核心区域。",
+   "盐官是世界著名观潮胜地，素有世界“潮乡”之称；全年有150多个观潮佳日。",
+   "景区有国家级文保单位5个6处：鱼鳞石塘和海神庙、王国维故居、陈阁老宅、安国寺经幢、钱塘江海塘海宁段。",
+   "景区另有金庸书院、孔庙学宫等人文景点。",
+   "盐官镇位于钱塘江北岸，以“一线潮”出名，为第五批中国历史文化名镇，历史上长期为海宁县治。"
+  ],
+  "fact_records": [
+   {
+    "text": "盐官观潮景区为国家4A级景区，位于盐官镇，是省级旅游度假区盐官旅游度假区的核心区域。",
+    "source_url": "http://www.haining.gov.cn/art/2024/1/8/art_1229519873_59041111.html",
+    "source_title": "最新！海宁盐官观潮景区上榜嘉兴十大疗休养基地",
+    "source_publisher": "海宁市人民政府",
+    "evidence_quote": "盐官观潮景区为国家4A级景区，位于历史名镇盐官镇，是省级旅游度假区盐官旅游度假区的核心区域。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "海宁市政府页面"
+   },
+   {
+    "text": "盐官是世界著名观潮胜地，素有世界“潮乡”之称；全年有150多个观潮佳日。",
+    "source_url": "http://www.haining.gov.cn/art/2024/1/8/art_1229519873_59041111.html",
+    "source_title": "最新！海宁盐官观潮景区上榜嘉兴十大疗休养基地",
+    "source_publisher": "海宁市人民政府",
+    "evidence_quote": "盐官的不同凡响在于它是世界著名的观潮胜地，素有世界“潮乡”之称。自古以来，天下奇观钱江潮以其独特的壮美雄姿而令人神往。盐官地处钱塘江强潮地段，是天下奇观钱江潮的最佳观赏地，“海宁天天可观潮，盐官月月有大潮”，全年有150多个观潮佳日。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "海宁市政府页面"
+   },
+   {
+    "text": "景区有国家级文保单位5个6处：鱼鳞石塘和海神庙、王国维故居、陈阁老宅、安国寺经幢、钱塘江海塘海宁段。",
+    "source_url": "http://www.haining.gov.cn/art/2024/1/8/art_1229519873_59041111.html",
+    "source_title": "最新！海宁盐官观潮景区上榜嘉兴十大疗休养基地",
+    "source_publisher": "海宁市人民政府",
+    "evidence_quote": "目前有国家级文保单位5个6处，分别是鱼鳞石塘和海神庙、王国维故居、陈阁老宅、安国寺经幢、钱塘江海塘海宁段",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "海宁市政府页面"
+   },
+   {
+    "text": "景区另有金庸书院、孔庙学宫等人文景点。",
+    "source_url": "http://www.haining.gov.cn/art/2024/1/8/art_1229519873_59041111.html",
+    "source_title": "最新！海宁盐官观潮景区上榜嘉兴十大疗休养基地",
+    "source_publisher": "海宁市人民政府",
+    "evidence_quote": "此外还有金庸书院、孔庙学宫等人文景点。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "海宁市政府页面"
+   },
+   {
+    "text": "盐官镇位于钱塘江北岸，以“一线潮”出名，为第五批中国历史文化名镇，历史上长期为海宁县治。",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%9B%90%E5%AE%98%E9%95%87_(%E6%B5%B7%E5%AE%81%E5%B8%82)",
+    "source_title": "维基百科：盐官镇 (海宁市)",
+    "source_publisher": "维基百科",
+    "evidence_quote": "盐官镇位于浙江省海宁市境内，钱塘江北岸，钱江潮观赏地。以钱塘江“一线潮”出名。为第五批中国历史文化名镇。海宁盐官观潮景区是国家4A级旅游景区。历史上长期为海宁县治。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "维基百科条目数据"
+   }
+  ],
+  "cultural_significance": "钱塘江一线潮最佳观赏地，国家级历史文化名镇。",
+  "keywords_en": [
+   "Yanguan",
+   "Haining tide",
+   "Qiantang River bore",
+   "historic town"
+  ],
+  "imagery": [
+   "一线潮横贯江面",
+   "鱼鳞石塘",
+   "海神庙红墙"
+  ],
+  "best_season": "农历八月十八前后（观潮）"
+ },
+ {
+  "id": "jx-sce-b0ccb7",
+  "name": "东湖景区",
+  "facts": [
+   "东湖由九条河流汇聚而成，位于平湖市区东侧，古称“九龙港”，俯瞰如“九龙戏珠”图。",
+   "东湖新区建设三环三辐射道路、三十二桥、八大景区和大批公建设施。",
+   "东湖风景区在古“东湖十景”基础上新建“东湖八景”：鹉湖春色、九龙戏珠、含珠凝晖、南村书堆、塔影垂虹、案山晓翠、北原牧唱、西浦鱼罾。",
+   "东湖景区2006年跨入国家AAAA级旅游景区行列。",
+   "景区临水而筑，突出湖光风景和水乡文化。"
+  ],
+  "fact_records": [
+   {
+    "text": "东湖由九条河流汇聚而成，位于平湖市区东侧，古称“九龙港”，俯瞰如“九龙戏珠”图。",
+    "source_url": "http://www.pinghu.gov.cn/art/2024/11/13/art_1229438647_59858960.html",
+    "source_title": "东湖公园",
+    "source_publisher": "平湖市人民政府",
+    "evidence_quote": "东湖由九条河流汇聚而成，位于平湖市区东侧，古时喻为“九龙港”，俯瞰犹如一幅“九龙戏珠”图。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "平湖市政府页面"
+   },
+   {
+    "text": "东湖新区建设三环三辐射道路、三十二桥、八大景区和大批公建设施。",
+    "source_url": "http://www.pinghu.gov.cn/art/2024/11/13/art_1229438647_59858960.html",
+    "source_title": "东湖公园",
+    "source_publisher": "平湖市人民政府",
+    "evidence_quote": "建设三环三辐射道路、三十二桥、八大景区和一大批公建设施。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "平湖市政府页面"
+   },
+   {
+    "text": "东湖风景区在古“东湖十景”基础上新建“东湖八景”：鹉湖春色、九龙戏珠、含珠凝晖、南村书堆、塔影垂虹、案山晓翠、北原牧唱、西浦鱼罾。",
+    "source_url": "http://www.pinghu.gov.cn/art/2024/11/13/art_1229438647_59858960.html",
+    "source_title": "东湖公园",
+    "source_publisher": "平湖市人民政府",
+    "evidence_quote": "新建起“东湖八景”，即“鹉湖春色，九龙戏珠，含珠凝晖，南村书堆，塔影垂虹，案山晓翠，北原牧唱，西浦鱼罾”",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "平湖市政府页面"
+   },
+   {
+    "text": "东湖景区2006年跨入国家AAAA级旅游景区行列。",
+    "source_url": "http://www.pinghu.gov.cn/art/2024/11/13/art_1229438647_59858960.html",
+    "source_title": "东湖公园",
+    "source_publisher": "平湖市人民政府",
+    "evidence_quote": "2006年跨入国家AAAA级旅游景区的行列。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "平湖市政府页面"
+   },
+   {
+    "text": "景区临水而筑，突出湖光风景和水乡文化。",
+    "source_url": "http://www.pinghu.gov.cn/art/2024/11/13/art_1229438647_59858960.html",
+    "source_title": "东湖公园",
+    "source_publisher": "平湖市人民政府",
+    "evidence_quote": "景区临水而筑，建筑旁水而立，人家依水而居，突出湖光风景和水乡文化",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "平湖市政府页面"
+   }
+  ],
+  "cultural_significance": "平湖市区由九河汇成的湖泊景区，以“东湖八景”著称。",
+  "keywords_en": [
+   "Donghu Lake",
+   "Pinghu",
+   "Nine Dragon Harbor",
+   "landscape garden"
+  ],
+  "imagery": [
+   "九曲桥跨过湖面",
+   "案山晓翠的晨雾",
+   "湖畔塔影"
+  ],
+  "best_season": "春秋两季"
+ },
+ {
+  "id": "jx-sce-2bca9a",
+  "name": "绮园景区",
+  "facts": [
+   "绮园位于海盐县武原街道海滨东路44号，俗称“冯家花园”。",
+   "绮园由冯缵斋集拙宜园、砚园两园精华建造，至同治十年（1871）初具规模。",
+   "绮园为前宅后园布局，花园以树木山池为主，占地约十五亩。",
+   "园内现有林木千余株，百年古树名木61株。",
+   "绮园2001年公布为全国重点文物保护单位，2014年评为国家AAAA级旅游景区。",
+   "陈从周撰文赞绮园“浙中第一”，《红楼梦》《聊斋》《霸王别姬》等曾入园取景。"
+  ],
+  "fact_records": [
+   {
+    "text": "绮园位于海盐县武原街道海滨东路44号，俗称“冯家花园”。",
+    "source_url": "http://www.haiyan.gov.cn/art/2023/7/14/art_1229738283_59421741.html",
+    "source_title": "海盐县绮园",
+    "source_publisher": "海盐县人民政府",
+    "evidence_quote": "绮园位于海盐城内（今武原街道海滨东路44号）。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "海盐县政府页面"
+   },
+   {
+    "text": "绮园由冯缵斋集拙宜园、砚园两园精华建造，至同治十年（1871）初具规模。",
+    "source_url": "http://www.haiyan.gov.cn/art/2023/7/14/art_1229738283_59421741.html",
+    "source_title": "海盐县绮园",
+    "source_publisher": "海盐县人民政府",
+    "evidence_quote": "其婿冯缵斋集两园之精华建造绮园，至十年（1871）初具规模，俗称“冯家花园”。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "海盐县政府页面"
+   },
+   {
+    "text": "绮园为前宅后园布局，花园以树木山池为主，占地约十五亩。",
+    "source_url": "http://www.haiyan.gov.cn/art/2023/7/14/art_1229738283_59421741.html",
+    "source_title": "海盐县绮园",
+    "source_publisher": "海盐县人民政府",
+    "evidence_quote": "绮园为前宅后园布局，宅、园分立，各自成区。西南为冯宅，前后三进，砖木结构，粉墙黛瓦。东北为花园，园内以树木山池为主，占地约十五亩。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "海盐县政府页面"
+   },
+   {
+    "text": "园内现有林木千余株，百年古树名木61株。",
+    "source_url": "http://www.haiyan.gov.cn/art/2023/7/14/art_1229738283_59421741.html",
+    "source_title": "海盐县绮园",
+    "source_publisher": "海盐县人民政府",
+    "evidence_quote": "现有林木千余株，其中百年古树名木有61株",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "海盐县政府页面"
+   },
+   {
+    "text": "绮园2001年公布为全国重点文物保护单位，2014年评为国家AAAA级旅游景区。",
+    "source_url": "http://www.haiyan.gov.cn/art/2023/7/14/art_1229738283_59421741.html",
+    "source_title": "海盐县绮园",
+    "source_publisher": "海盐县人民政府",
+    "evidence_quote": "2001年，绮园被公布为全国重点文物保护单位。2014年，被评为国家AAAA级旅游景区。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "海盐县政府页面"
+   },
+   {
+    "text": "陈从周撰文赞绮园“浙中第一”，《红楼梦》《聊斋》《霸王别姬》等曾入园取景。",
+    "source_url": "http://www.haiyan.gov.cn/art/2023/7/14/art_1229738283_59421741.html",
+    "source_title": "海盐县绮园",
+    "source_publisher": "海盐县人民政府",
+    "evidence_quote": "著名园林学家陈从周先生撰文赞之“浙中第一”，《红楼梦》《聊斋》《霸王别姬》等影视剧都曾入园取景。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "海盐县政府页面"
+   }
+  ],
+  "cultural_significance": "浙江保存最好、规模最大的私家园林，被誉为“浙中第一”。",
+  "keywords_en": [
+   "Qiyuan Garden",
+   "Haiyan",
+   "private garden",
+   "Chen Congzhou"
+  ],
+  "imagery": [
+   "九曲桥与假山",
+   "潭影轩临水",
+   "百年古树浓荫"
+  ],
+  "best_season": "四季皆宜，春末最佳"
+ },
+ {
+  "id": "jx-sce-e447e4",
+  "name": "嘉兴云澜湾温泉景区",
+  "facts": [
+   "云澜湾位于13平方公里的嘉善大云旅游度假区，地处沪杭高铁嘉善南站和沪杭高速大云出口处。",
+   "云澜湾是杭嘉湖平原最大的温泉旅游度假项目。",
+   "项目一期占地约360亩，总建筑面积约27万方，2011年5月18日开工建设。",
+   "云澜湾依托优质温泉，打造国际化、艺术化、文化型为一体的温泉度假圣地。"
+  ],
+  "fact_records": [
+   {
+    "text": "云澜湾位于13平方公里的嘉善大云旅游度假区，地处沪杭高铁嘉善南站和沪杭高速大云出口处。",
+    "source_url": "http://www.jiashan.gov.cn/art/2020/9/28/art_1229245372_1322.html",
+    "source_title": "云澜湾国际度假区",
+    "source_publisher": "嘉善县人民政府",
+    "evidence_quote": "云澜湾位于13平方公里的嘉善大云旅游度假区，地处沪杭高铁嘉善南站和沪杭高速大云出口处",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "嘉善县政府页面"
+   },
+   {
+    "text": "云澜湾是杭嘉湖平原最大的温泉旅游度假项目。",
+    "source_url": "http://www.jiashan.gov.cn/art/2020/9/28/art_1229245372_1322.html",
+    "source_title": "云澜湾国际度假区",
+    "source_publisher": "嘉善县人民政府",
+    "evidence_quote": "是杭嘉湖平原最大的温泉旅游度假项目。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "嘉善县政府页面"
+   },
+   {
+    "text": "项目一期占地约360亩，总建筑面积约27万方，2011年5月18日开工建设。",
+    "source_url": "http://www.jiashan.gov.cn/art/2020/9/28/art_1229245372_1322.html",
+    "source_title": "云澜湾国际度假区",
+    "source_publisher": "嘉善县人民政府",
+    "evidence_quote": "一期占地约360亩，总建筑面积约27万方，已于2011年5月18日开工建设。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "嘉善县政府页面"
+   },
+   {
+    "text": "云澜湾依托优质温泉，打造国际化、艺术化、文化型为一体的温泉度假圣地。",
+    "source_url": "http://www.jiashan.gov.cn/art/2020/9/28/art_1229245372_1322.html",
+    "source_title": "云澜湾国际度假区",
+    "source_publisher": "嘉善县人民政府",
+    "evidence_quote": "筑就国际化、艺术化、文化型为一体的温泉度假圣地，打造长三角温泉度假旅游新标杆。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "嘉善县政府页面"
+   }
+  ],
+  "cultural_significance": "杭嘉湖平原规模最大的温泉度假项目，长三角温泉度假地。",
+  "keywords_en": [
+   "Yunlanwan",
+   "hot spring resort",
+   "Jiashan",
+   "Dayun"
+  ],
+  "imagery": [
+   "温泉池热气升腾",
+   "江南园林式汤池",
+   "夜色中的度假酒店"
+  ],
+  "best_season": "秋冬泡汤最佳"
+ },
+ {
+  "id": "jx-sce-cfd801",
+  "name": "歌斐颂巧克力小镇",
+  "facts": [
+   "歌斐颂巧克力小镇位于嘉善大云省级旅游度假区，是歌斐颂集团投资的省级重点项目。",
+   "小镇计划总投资9亿元，规划用地430亩。",
+   "小镇总体规划为“一心四区、九个项目”，包括歌斐颂巧克力制造中心和瑞士小镇体验区。",
+   "小镇还建有浪漫婚庆区、儿童游乐体验区、休闲农业观光区（含可可森林、蓝莓观光园）。"
+  ],
+  "fact_records": [
+   {
+    "text": "歌斐颂巧克力小镇位于嘉善大云省级旅游度假区，是歌斐颂集团投资的省级重点项目。",
+    "source_url": "http://www.jiashan.gov.cn/art/2020/9/28/art_1229245372_1321.html",
+    "source_title": "歌斐颂巧克力小镇",
+    "source_publisher": "嘉善县人民政府",
+    "evidence_quote": "歌斐颂巧克力小镇位于浙江省嘉善大云省级旅游度假区，是歌斐颂集团投资的省级重点项目",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "嘉善县政府页面"
+   },
+   {
+    "text": "小镇计划总投资9亿元，规划用地430亩。",
+    "source_url": "http://www.jiashan.gov.cn/art/2020/9/28/art_1229245372_1321.html",
+    "source_title": "歌斐颂巧克力小镇",
+    "source_publisher": "嘉善县人民政府",
+    "evidence_quote": "计划总投资9亿元，规划用地430亩",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "嘉善县政府页面"
+   },
+   {
+    "text": "小镇总体规划为“一心四区、九个项目”，包括歌斐颂巧克力制造中心和瑞士小镇体验区。",
+    "source_url": "http://www.jiashan.gov.cn/art/2020/9/28/art_1229245372_1321.html",
+    "source_title": "歌斐颂巧克力小镇",
+    "source_publisher": "嘉善县人民政府",
+    "evidence_quote": "总体规划布局为“一心四区、九个项目”：歌斐颂巧克力制造中心、瑞士小镇体验区",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "嘉善县政府页面"
+   },
+   {
+    "text": "小镇还建有浪漫婚庆区、儿童游乐体验区、休闲农业观光区（含可可森林、蓝莓观光园）。",
+    "source_url": "http://www.jiashan.gov.cn/art/2020/9/28/art_1229245372_1321.html",
+    "source_title": "歌斐颂巧克力小镇",
+    "source_publisher": "嘉善县人民政府",
+    "evidence_quote": "浪漫婚庆区（含歌斐颂婚庆庄园、玫瑰庄园）、儿童游乐体验区、休闲农业观光区（含可可森林、蓝莓观光园）。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "嘉善县政府页面"
+   }
+  ],
+  "cultural_significance": "以巧克力制造与瑞士风情体验为主题的工业旅游小镇。",
+  "keywords_en": [
+   "Gefeisong",
+   "chocolate town",
+   "Jiashan",
+   "industrial tourism"
+  ],
+  "imagery": [
+   "巧克力生产线",
+   "瑞士风情街",
+   "花田中的城堡"
+  ],
+  "best_season": "四季皆宜"
+ },
+ {
+  "id": "jx-xiashi-dengcai",
+  "name": "硖石灯彩",
+  "facts": [
+   "硖石灯彩主要流传于海宁市硖石镇，唐僖宗乾符年间（874-879）已誉满江南，南宋时被列为朝廷贡品。",
+   "清代乾隆年间，硖石形成演灯、顺灯、斗灯的盛况。",
+   "硖石灯彩以针刺花纹出名，灯体以宣纸、竹篾、铅丝为主要材料。",
+   "其制作有画、拗、刻、扎、针刺、裱、糊、结八大技法。",
+   "硖石灯彩形成座灯、提灯、壁灯、挂灯和礼品灯五大品种。"
+  ],
+  "fact_records": [
+   {
+    "text": "硖石灯彩主要流传于海宁市硖石镇，唐僖宗乾符年间（874-879）已誉满江南，南宋时被列为朝廷贡品。",
+    "source_url": "https://www.ihchina.cn/project_details/14057.html",
+    "source_title": "灯彩（硖石灯彩） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "硖石灯彩主要流传于浙江省海宁市硖石镇。早在唐僖宗乾符年间（874-879），硖石灯彩即已誉满江南，南宋时，被列为朝廷贡品。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "清代乾隆年间，硖石形成演灯、顺灯、斗灯的盛况。",
+    "source_url": "https://www.ihchina.cn/project_details/14057.html",
+    "source_title": "灯彩（硖石灯彩） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "清代乾隆年间，硖石形成了演灯、顺灯、斗灯的盛况",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "硖石灯彩以针刺花纹出名，灯体以宣纸、竹篾、铅丝为主要材料。",
+    "source_url": "https://www.ihchina.cn/project_details/14057.html",
+    "source_title": "灯彩（硖石灯彩） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "硖石灯彩以针剌花纹出名，制品工细绚丽，玲珑剔透。灯体以宣纸、竹篾、铅丝为主要材料",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "其制作有画、拗、刻、扎、针刺、裱、糊、结八大技法。",
+    "source_url": "https://www.ihchina.cn/project_details/14057.html",
+    "source_title": "灯彩（硖石灯彩） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "有画、拗、刻、扎、针刺、裱、糊、结等八大制作技法",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "硖石灯彩形成座灯、提灯、壁灯、挂灯和礼品灯五大品种。",
+    "source_url": "https://www.ihchina.cn/project_details/14057.html",
+    "source_title": "灯彩（硖石灯彩） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "形成座灯、提灯、壁灯、挂灯和礼品灯五大品种",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   }
+  ],
+  "cultural_significance": "以针刺花纹与八大技法闻名的海宁传统灯彩，南宋贡品。",
+  "keywords_en": [
+   "Xiashi lantern",
+   "Haining",
+   "needle-pricked lantern",
+   "Zhejiang craft"
+  ],
+  "imagery": [
+   "针刺灯片透光",
+   "元宵灯会人流",
+   "艺人裱糊灯体"
+  ],
+  "best_season": "元宵节前后"
+ },
+ {
+  "id": "jx-haining-piying",
+  "name": "海宁皮影戏",
+  "facts": [
+   "海宁皮影戏流传于钱塘江北岸的海宁市，自南宋传入。",
+   "它与“海塘盐工曲”“海宁小调”融合，吸收弋阳腔等，形成以弋阳腔、海盐腔为基调的古风音乐。",
+   "因长演“蚕花戏”，海宁皮影戏班被称作“蚕花班”。",
+   "海宁皮影人像用羊皮或牛皮制成，特点是“少雕镂、重彩绘、单线平涂”。",
+   "20世纪三四十年代，海宁境内尚有戏班20多个、剧目300余个、演员120多人。"
+  ],
+  "fact_records": [
+   {
+    "text": "海宁皮影戏流传于钱塘江北岸的海宁市，自南宋传入。",
+    "source_url": "https://www.ihchina.cn/project_details/13397.html",
+    "source_title": "皮影戏（海宁皮影戏） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "位于钱塘江北岸的浙江省海宁市境内，至今流传着具有南宋风格的古典剧种——海宁皮影戏。海宁皮影戏自南宋传入",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "它与“海塘盐工曲”“海宁小调”融合，吸收弋阳腔等，形成以弋阳腔、海盐腔为基调的古风音乐。",
+    "source_url": "https://www.ihchina.cn/project_details/13397.html",
+    "source_title": "皮影戏（海宁皮影戏） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "即与当地的“海塘盐工曲”和“海宁小调”相融合，并吸收了“弋阳腔”等古典声腔，改北曲为南腔，形成以“弋阳腔”、“海盐腔”两大声腔为基调的古风音乐",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "因长演“蚕花戏”，海宁皮影戏班被称作“蚕花班”。",
+    "source_url": "https://www.ihchina.cn/project_details/13397.html",
+    "source_title": "皮影戏（海宁皮影戏） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "皮影戏也因长演“蚕花戏”，称作“蚕花班”。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "海宁皮影人像用羊皮或牛皮制成，特点是“少雕镂、重彩绘、单线平涂”。",
+    "source_url": "https://www.ihchina.cn/project_details/13397.html",
+    "source_title": "皮影戏（海宁皮影戏） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "海宁皮影的人像用羊皮或牛皮为材料，通过绘图、剪形、勾线、上色、缝制插签等工序制成，主要特点是：“少雕镂、重彩绘、单线平涂”",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "20世纪三四十年代，海宁境内尚有戏班20多个、剧目300余个、演员120多人。",
+    "source_url": "https://www.ihchina.cn/project_details/13397.html",
+    "source_title": "皮影戏（海宁皮影戏） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "至20世纪三四十年代，海宁境内尚有戏班20多个，剧目达300余个，演员120多人。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   }
+  ],
+  "cultural_significance": "南宋传入海宁的古典皮影，唱腔融合弋阳腔与海盐腔。",
+  "keywords_en": [
+   "Haining shadow puppetry",
+   "piyingxi",
+   "silk town",
+   "traditional opera"
+  ],
+  "imagery": [
+   "影窗上的人物剪影",
+   "艺人操纵竹扦",
+   "蚕乡戏台"
+  ],
+  "best_season": "四季皆宜"
+ },
+ {
+  "id": "jx-jiashan-tiange",
+  "name": "嘉善田歌",
+  "facts": [
+   "嘉善田歌原名“山歌”“田山歌”，据明代冯梦龙《山歌》记载，系从明代吴歌直接承继而来。",
+   "嘉善田歌曲调有平调、滴落声、急急歌、落秋歌、羊骚头、嗨罗调、埭头歌七种。",
+   "前三种由一人演唱，后四种由多人演唱，含“主头”“卖”“细腰”“了稍”“满棚叫”等续唱、接唱、齐唱。",
+   "民间“歌班”按规定需由三人、五人、七人或九人组成。",
+   "嘉善田歌代表作有《五姑娘》等。",
+   "目前嘉善田歌演唱者仅有五十多人，且大都年事已高。"
+  ],
+  "fact_records": [
+   {
+    "text": "嘉善田歌原名“山歌”“田山歌”，据明代冯梦龙《山歌》记载，系从明代吴歌直接承继而来。",
+    "source_url": "https://www.ihchina.cn/project_details/12617.html",
+    "source_title": "嘉善田歌 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "嘉善民歌习称“田歌”，它原名“山歌”、“田山歌”，据明代冯梦龙所编《山歌》记载，嘉善田歌系从明代吴歌直接承继而来。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "嘉善田歌曲调有平调、滴落声、急急歌、落秋歌、羊骚头、嗨罗调、埭头歌七种。",
+    "source_url": "https://www.ihchina.cn/project_details/12617.html",
+    "source_title": "嘉善田歌 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "嘉善田歌的曲调共有平调、滴落声、急急歌、落秋歌、羊骚头、嗨罗调、埭头歌七种",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "前三种由一人演唱，后四种由多人演唱，含“主头”“卖”“细腰”“了稍”“满棚叫”等续唱、接唱、齐唱。",
+    "source_url": "https://www.ihchina.cn/project_details/12617.html",
+    "source_title": "嘉善田歌 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "前三种由一人演唱，后四种由多人演唱，其中包括“主头”、“卖”、“细腰”、“了稍”、“满棚叫”等不同方式的续唱、接唱、齐唱。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "民间“歌班”按规定需由三人、五人、七人或九人组成。",
+    "source_url": "https://www.ihchina.cn/project_details/12617.html",
+    "source_title": "嘉善田歌 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "但民间“歌班”按规定却需由三人、五人、七人或九人组成",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "嘉善田歌代表作有《五姑娘》等。",
+    "source_url": "https://www.ihchina.cn/project_details/12617.html",
+    "source_title": "嘉善田歌 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "嘉善田歌代表性的作品有《五姑娘》等。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "目前嘉善田歌演唱者仅有五十多人，且大都年事已高。",
+    "source_url": "https://www.ihchina.cn/project_details/12617.html",
+    "source_title": "嘉善田歌 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "目前，嘉善田歌演唱者仅有五十多人，且大都年事已高",
+    "fact_type": "person",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   }
+  ],
+  "cultural_significance": "从明代吴歌承继而来的水乡田歌，以《五姑娘》为代表。",
+  "keywords_en": [
+   "Jiashan field song",
+   "tiange",
+   "Wu song",
+   "rice paddies"
+  ],
+  "imagery": [
+   "田头对唱",
+   "歌班围坐",
+   "水稻田与河网"
+  ],
+  "best_season": "春夏农事时节"
+ },
+ {
+  "id": "jx-wangchuanhui",
+  "name": "网船会",
+  "facts": [
+   "网船会是流行于嘉兴市秀洲区王江泾镇民主村的渔民水上庙会，每年清明、中秋、除夕举行三期。",
+   "庙会祭祀主神“刘猛将”，传说为元代灭蝗将军刘承宗，当地刘王庙主祀刘猛将。",
+   "庙会时江浙沪渔民、船民数万人驾船前来，船只汇集荡面不下数千艘。",
+   "网船会堪称研究古代虫灾史的“活化石”，具有极高史料价值。",
+   "清光绪《点石斋画报》记载网船会“远近赴会者扁舟巨舰不下四五千艘，长虹桥自庙前十余里内排泊如鳞”。",
+   "民国三十六年（1947年）庙会献猪头“十八万三千之多”，竖桅大船约八百余艘。"
+  ],
+  "fact_records": [
+   {
+    "text": "网船会是流行于嘉兴市秀洲区王江泾镇民主村的渔民水上庙会，每年清明、中秋、除夕举行三期。",
+    "source_url": "https://www.ihchina.cn/project_details/15296.html",
+    "source_title": "网船会 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "网船会是流行于浙江省嘉兴市秀洲区王江泾镇民主村的渔民水上庙会。每年清明、中秋、除夕举行三期庙会。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "庙会祭祀主神“刘猛将”，传说为元代灭蝗将军刘承宗，当地刘王庙主祀刘猛将。",
+    "source_url": "https://www.ihchina.cn/project_details/15296.html",
+    "source_title": "网船会 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "庙会的祭祀主神叫“刘猛将”。传说为元代灭蝗将军刘承宗。当地有刘王庙，主祀刘猛将。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "庙会时江浙沪渔民、船民数万人驾船前来，船只汇集荡面不下数千艘。",
+    "source_url": "https://www.ihchina.cn/project_details/15296.html",
+    "source_title": "网船会 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "届时，江浙沪一带渔民、船民数万人，纷纷驾船前来赶庙会，船只汇集荡面，不下数千艘，蔚为壮观。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "网船会堪称研究古代虫灾史的“活化石”，具有极高史料价值。",
+    "source_url": "https://www.ihchina.cn/project_details/15296.html",
+    "source_title": "网船会 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "嘉兴网船会堪称研究古代虫灾史的“活化石”，具有极高的史料价值。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "清光绪《点石斋画报》记载网船会“远近赴会者扁舟巨舰不下四五千艘，长虹桥自庙前十余里内排泊如鳞”。",
+    "source_url": "http://www.jiaxing.gov.cn/art/2015/8/31/art_1536221_22023166.html",
+    "source_title": "网船会",
+    "source_publisher": "嘉兴市人民政府",
+    "evidence_quote": "清光绪年间的《点石斋画报》有一幅直接反映网船会的图画，云：“远近赴会者扁舟巨舰不下四五千艘，长虹桥自庙前十余里内排泊如鳞。”",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "嘉兴市政府页面"
+   },
+   {
+    "text": "民国三十六年（1947年）庙会献猪头“十八万三千之多”，竖桅大船约八百余艘。",
+    "source_url": "http://www.jiaxing.gov.cn/art/2015/8/31/art_1536221_22023166.html",
+    "source_title": "网船会",
+    "source_publisher": "嘉兴市人民政府",
+    "evidence_quote": "有文字记载的民国三十六年（1947年）庙会，“十八万三千之多的猪头献上神座”，“高高竖着桅杆的大船约有八百余艘",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "嘉兴市政府页面"
+   }
+  ],
+  "cultural_significance": "江南独特的水上渔民庙会，祭祀刘猛将，堪称虫灾史活化石。",
+  "keywords_en": [
+   "Wangchuanhui",
+   "boat temple fair",
+   "Liu Mengjiang",
+   "Xiuzhou"
+  ],
+  "imagery": [
+   "千船汇集莲泗荡",
+   "船头祭祀旗帜",
+   "水上踏白船"
+  ],
+  "best_season": "清明、中秋、除夕"
+ },
+ {
+  "id": "jx-int-4af588",
+  "name": "嘉兴掼牛",
+  "facts": [
+   "掼牛是回族民众喜爱的传统体育，来自游牧劳作生活，是宰牲节必备项目。",
+   "据嘉兴志记载，“嘉兴掼牛”始于元代回族南迁聚居嘉兴之际，至今已有六百多年历史。",
+   "掼牛士赤手空拳紧握牛角，运用拧、扛、压等技巧把公牛掼倒。",
+   "掼牛有单臂掼、双臂掼、肩掼、扛掼等技法，以“四脚朝天”为最高级。",
+   "嘉兴掼牛传承人连续4届在全国少数民族体育运动会上表演掼牛绝技。"
+  ],
+  "fact_records": [
+   {
+    "text": "掼牛是回族民众喜爱的传统体育，来自游牧劳作生活，是宰牲节必备项目。",
+    "source_url": "https://www.ihchina.cn/project_details/13882.html",
+    "source_title": "掼牛 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "掼牛是回族民众喜爱的一项传统体育。它来自游牧劳作生活，是宰牲节必备项目。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "据嘉兴志记载，“嘉兴掼牛”始于元代回族南迁聚居嘉兴之际，至今已有六百多年历史。",
+    "source_url": "https://www.ihchina.cn/project_details/13882.html",
+    "source_title": "掼牛 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "据嘉兴志记载，“嘉兴掼牛”始于元代回族南迁聚居浙江嘉兴之际，积习相沿，逐渐形成在喜庆节日时举行的民俗竞技活动。至今已有六百多年的历史。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "掼牛士赤手空拳紧握牛角，运用拧、扛、压等技巧把公牛掼倒。",
+    "source_url": "https://www.ihchina.cn/project_details/13882.html",
+    "source_title": "掼牛 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "择机双手紧握牛角，运用拧、扛、压等灵活多变的技巧把大公牛掼倒在地",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "掼牛有单臂掼、双臂掼、肩掼、扛掼等技法，以“四脚朝天”为最高级。",
+    "source_url": "https://www.ihchina.cn/project_details/13882.html",
+    "source_title": "掼牛 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "掼牛有单臂掼、双臂掼、肩掼、扛掼等类型与技法，掼牛的标准分为“失蹄”、“倒地”、“四脚朝天”等，以“四脚朝天”为最高级。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "嘉兴掼牛传承人连续4届在全国少数民族体育运动会上表演掼牛绝技。",
+    "source_url": "https://www.ihchina.cn/project_details/13882.html",
+    "source_title": "掼牛 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "嘉兴掼牛传承人连续4届在全国少数民族体育运动会上表演掼牛绝技。",
+    "fact_type": "person",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   }
+  ],
+  "cultural_significance": "嘉兴回族传统竞技，赤手掼牛而不伤牛，已传六百余年。",
+  "keywords_en": [
+   "Guanniu",
+   "bull wrestling",
+   "Hui people",
+   "Jiaxing"
+  ],
+  "imagery": [
+   "掼牛士紧握牛角",
+   "公牛四脚朝天",
+   "节日赛场人潮"
+  ],
+  "best_season": "节庆期间"
+ },
+ {
+  "id": "jx-int-e4e36b",
+  "name": "嘉兴灶头画",
+  "facts": [
+   "灶画又称“灶头画”“灶壁画”，是绘制在乡间农家柴灶上的吉祥图案和文字纹样，为江南典型乡土艺术。",
+   "从第八代传人赵祥松的传承历史推断，嘉兴灶头画至少在清代中期已经流传。",
+   "20世纪80年代前，嘉兴共有1112个村，每村有2—3名灶画艺人。",
+   "民间艺人在约3平方米的灶壁上依灶绘图、适形造型。",
+   "灶画一般多用白酒调制颜料，以黑线勾勒为主，敷以红、蓝、白、黑等色。",
+   "灶画题材多为五谷丰登、六畜兴旺、喜庆有余、桃李满天，配福、禄、寿、喜字样。"
+  ],
+  "fact_records": [
+   {
+    "text": "灶画又称“灶头画”“灶壁画”，是绘制在乡间农家柴灶上的吉祥图案和文字纹样，为江南典型乡土艺术。",
+    "source_url": "https://www.ihchina.cn/project_details/14233.html",
+    "source_title": "嘉兴灶头画 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "灶画又称“灶头画”、“灶壁画”，指民间艺人用烟灰、水彩、色粉颜料绘制在乡间农家柴灶上的各种吉祥图案和文字纹样，是江南典型的乡土艺术。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "从第八代传人赵祥松的传承历史推断，嘉兴灶头画至少在清代中期已经流传。",
+    "source_url": "https://www.ihchina.cn/project_details/14233.html",
+    "source_title": "嘉兴灶头画 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "但从嘉兴灶头画世家第八代传人赵祥松的传承历史推断，嘉兴灶头画至少在清代中期已经流传。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "20世纪80年代前，嘉兴共有1112个村，每村有2—3名灶画艺人。",
+    "source_url": "https://www.ihchina.cn/project_details/14233.html",
+    "source_title": "嘉兴灶头画 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "在20世纪80年代前，嘉兴共有1112个村，每个村都有2—3名灶画艺人（泥瓦匠）",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "民间艺人在约3平方米的灶壁上依灶绘图、适形造型。",
+    "source_url": "https://www.ihchina.cn/project_details/14233.html",
+    "source_title": "嘉兴灶头画 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "民间艺人在约3平方米的灶壁上，依灶绘图，适形造型",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "灶画一般多用白酒调制颜料，以黑线勾勒为主，敷以红、蓝、白、黑等色。",
+    "source_url": "https://www.ihchina.cn/project_details/14233.html",
+    "source_title": "嘉兴灶头画 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "一般多用白酒调制颜料，造型以黑线勾勒为主，敷以红、蓝、白、黑等色。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "灶画题材多为五谷丰登、六畜兴旺、喜庆有余、桃李满天，配福、禄、寿、喜字样。",
+    "source_url": "https://www.ihchina.cn/project_details/14233.html",
+    "source_title": "嘉兴灶头画 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "其题材和内容大都是五谷丰登、六畜兴旺、喜庆有余、桃李满天等，再配上福、禄、寿、喜的吉祥字样",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   }
+  ],
+  "cultural_significance": "绘制在农家柴灶上的江南乡土壁画，寓意五谷丰登。",
+  "keywords_en": [
+   "Zaotou painting",
+   "stove mural",
+   "Jiaxing",
+   "folk art"
+  ],
+  "imagery": [
+   "灶壁上的吉祥图案",
+   "泥瓦匠执笔绘制",
+   "柴火映亮灶画"
+  ],
+  "best_season": "四季皆宜"
+ },
+ {
+  "id": "jx-int-7fcf66",
+  "name": "平湖钹子书",
+  "facts": [
+   "平湖钹子书旧称“说因果”，新中国成立前后一度称“农民书”，流布于平湖及上海浦东、金山、松江、青浦等地。",
+   "它起源于明代万历年间，形成于明末清初，至今已有三百多年历史。",
+   "平湖钹子书以平湖方言演出，集说、唱、演于一体，以说表见长。",
+   "常用一面钹子、一根竹筷、一块醒木伴奏，边敲边唱。",
+   "唱词以七字句为主，带吟诵风格，句末往往出现拖音。",
+   "传统长篇作品有《杨家将》《八义侠》《天宝图》等百多部，不少一部能演唱数月。"
+  ],
+  "fact_records": [
+   {
+    "text": "平湖钹子书旧称“说因果”，新中国成立前后一度称“农民书”，流布于平湖及上海浦东、金山、松江、青浦等地。",
+    "source_url": "https://www.ihchina.cn/project_details/13697.html",
+    "source_title": "平湖钹子书 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "平湖钹子书旧称“说因果”，新中国成立前后一度称为“农民书”，主要流布于浙江平湖及上海浦东的川沙、南汇和浦西的金山、松江、青浦等地。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "它起源于明代万历年间，形成于明末清初，至今已有三百多年历史。",
+    "source_url": "https://www.ihchina.cn/project_details/13697.html",
+    "source_title": "平湖钹子书 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "它起源于明代万历年间，形成于明末清初，至今已有三百多年的历史。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "平湖钹子书以平湖方言演出，集说、唱、演于一体，以说表见长。",
+    "source_url": "https://www.ihchina.cn/project_details/13697.html",
+    "source_title": "平湖钹子书 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "平湖钹子书以平湖方言演出，集说、唱、演于一体，而以说表见长。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "常用一面钹子、一根竹筷、一块醒木伴奏，边敲边唱。",
+    "source_url": "https://www.ihchina.cn/project_details/13697.html",
+    "source_title": "平湖钹子书 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "常用一面钹子、一根竹筷、一块醒木为伴奏乐器，边敲边唱。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "唱词以七字句为主，带吟诵风格，句末往往出现拖音。",
+    "source_url": "https://www.ihchina.cn/project_details/13697.html",
+    "source_title": "平湖钹子书 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "唱词以七字句为主，带有吟诵风格，句末往往出现拖音，余音袅袅，别有韵味。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "传统长篇作品有《杨家将》《八义侠》《天宝图》等百多部，不少一部能演唱数月。",
+    "source_url": "https://www.ihchina.cn/project_details/13697.html",
+    "source_title": "平湖钹子书 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "创作出了《杨家将》、《八义侠》、《天宝图》、《五龙图》、《彩妆楼》、《金告传》、《白鹤图》、《胡必松》、《独臂尼姑》、《毒手疯丐》、《九更天》、《十美图》等百多部传统长篇作品，其中有不少一部就能演唱数月之久。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   }
+  ],
+  "cultural_significance": "以钹子、竹筷伴奏的平湖方言说唱，旧称“说因果”。",
+  "keywords_en": [
+   "Pinghu bozishu",
+   "storytelling",
+   "Pinghu dialect",
+   "folk opera"
+  ],
+  "imagery": [
+   "艺人敲钹说唱",
+   "茶馆书场",
+   "一块醒木"
+  ],
+  "best_season": "四季皆宜"
+ },
+ {
+  "id": "jx-int-8e86a2",
+  "name": "海盐滚灯",
+  "facts": [
+   "海盐滚灯是节庆灯会期间表演的竞技舞蹈，起源于海盐县，至今已有八百多年历史，南宋和清初地方文献均有记载。",
+   "海盐地处杭州湾北岸，为御海患海盗形成尚武风气，民间盛行滚灯竞技比武。",
+   "比武时有的村出红心灯、有的村出黑心灯，夺到黑心灯者公认为武艺高超。",
+   "清代彭孙贻《轮灯》诗小序记载“儿童缚竹为轮，展转相环，旋转飞覆，而灯不倾灭”。",
+   "1956年秦山镇滚灯队参加全县文艺汇演，首次将滚灯表演搬上舞台。"
+  ],
+  "fact_records": [
+   {
+    "text": "海盐滚灯是节庆灯会期间表演的竞技舞蹈，起源于海盐县，至今已有八百多年历史，南宋和清初地方文献均有记载。",
+    "source_url": "https://www.ihchina.cn/project_details/12921.html",
+    "source_title": "滚灯（海盐滚灯） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "海盐滚灯是浙江民间在节庆和灯会期间表演的一种竞技舞蹈，起源于浙江省海盐县，并在当地长期流传，至今已有八百多年历史。南宋和清初的海盐地方文献中均有记载。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "海盐地处杭州湾北岸，为御海患海盗形成尚武风气，民间盛行滚灯竞技比武。",
+    "source_url": "https://www.ihchina.cn/project_details/12921.html",
+    "source_title": "滚灯（海盐滚灯） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "据民间传说，海盐地处杭州湾北岸，濒临大海，古代又有通商口岸澉浦港，经常遭受海患和海盗的侵袭。为御外侮，海盐当地形成了尚武的风气，民间盛行滚灯竞技比武活动，以此来展示村坊的实力。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "比武时有的村出红心灯、有的村出黑心灯，夺到黑心灯者公认为武艺高超。",
+    "source_url": "https://www.ihchina.cn/project_details/12921.html",
+    "source_title": "滚灯（海盐滚灯） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "比武时有的村出红心灯，有的村出黑心灯，夺到黑心灯的村坊公认为武艺高超、实力强大",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "清代彭孙贻《轮灯》诗小序记载“儿童缚竹为轮，展转相环，旋转飞覆，而灯不倾灭”。",
+    "source_url": "https://www.ihchina.cn/project_details/12921.html",
+    "source_title": "滚灯（海盐滚灯） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "清代海盐文人彭孙贻在《轮灯》诗的小序中记载了海盐滚灯表演的状况：“儿童缚竹为轮，展转相环，旋转飞覆，而灯不倾灭。壮士运之，衢中腾掷不休，曰滚灯。”",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "1956年秦山镇滚灯队参加全县文艺汇演，首次将滚灯表演搬上舞台。",
+    "source_url": "https://www.ihchina.cn/project_details/12921.html",
+    "source_title": "滚灯（海盐滚灯） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "1956年，秦山镇滚灯队参加全县文艺汇演，首次将滚灯表演搬上舞台。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   }
+  ],
+  "cultural_significance": "海盐节庆灯会中的竞技舞蹈，以滚灯比武展示村坊实力。",
+  "keywords_en": [
+   "Haiyan rolling lantern",
+   "dance",
+   "lantern festival",
+   "Zhejiang"
+  ],
+  "imagery": [
+   "壮士旋转滚灯",
+   "元宵巡游",
+   "锣鼓伴奏"
+  ],
+  "best_season": "元宵节"
+ },
+ {
+  "id": "jx-int-02fa53",
+  "name": "桐乡蓝印花布印染技艺",
+  "facts": [
+   "蓝印花布又称“药斑布”“拷花布”，其印染技艺利用物理防染印花法在白色坯布上隔染而成。",
+   "桐乡蓝印花布印染技艺主要流布于崇福、石门、乌镇、梧桐等中心城镇及周边20多个乡村集镇。",
+   "蓝印花布印染流程包括设计、刻版、上浆、浸染、刮浆、漂洗、晾晒、整理。",
+   "清末民初桐乡开办印染作坊数十家，较有名的是丰子恺祖父丰小康1841年创办的石门丰同裕。",
+   "用传统技艺生产的蓝印花布远销日、法、美、古等10多个国家和地区。"
+  ],
+  "fact_records": [
+   {
+    "text": "蓝印花布又称“药斑布”“拷花布”，其印染技艺利用物理防染印花法在白色坯布上隔染而成。",
+    "source_url": "https://www.ihchina.cn/project_details/14299.html",
+    "source_title": "蓝印花布印染技艺 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "蓝印花布又称“药斑布”“拷花布”，蓝印花布印染技艺是利用物理防染印花法在自然白色坯布上隔染而成的传统民间染整技艺。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "桐乡蓝印花布印染技艺主要流布于崇福、石门、乌镇、梧桐等中心城镇及周边20多个乡村集镇。",
+    "source_url": "https://www.ihchina.cn/project_details/14299.html",
+    "source_title": "蓝印花布印染技艺 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "桐乡蓝印花布印染技艺主要流布于浙江省桐乡市的崇福、石门、乌镇、梧桐等中心城镇及其周边的20多个乡村集镇。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "蓝印花布印染流程包括设计、刻版、上浆、浸染、刮浆、漂洗、晾晒、整理。",
+    "source_url": "https://www.ihchina.cn/project_details/14299.html",
+    "source_title": "蓝印花布印染技艺 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "蓝印花布整个印染工艺流程包括设计、刻版、上浆、浸染、刮浆、漂洗、晾晒、整理。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "清末民初桐乡开办印染作坊数十家，较有名的是丰子恺祖父丰小康1841年创办的石门丰同裕。",
+    "source_url": "https://www.ihchina.cn/project_details/14299.html",
+    "source_title": "蓝印花布印染技艺 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "据桐乡有关镇志记载，清末民初共开办印染作坊数十家，其中较有名的是丰子恺祖父丰小康在1841年创办的石门丰同裕",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "用传统技艺生产的蓝印花布远销日、法、美、古等10多个国家和地区。",
+    "source_url": "https://www.ihchina.cn/project_details/14299.html",
+    "source_title": "蓝印花布印染技艺 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "用传统技艺生产的蓝印花布远销日、法、美、古等10多个国家和地区。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   }
+  ],
+  "cultural_significance": "桐乡传统防染印花技艺，蓝白冰纹被誉为手工印染的灵魂。",
+  "keywords_en": [
+   "blue calico",
+   "indigo dye",
+   "Tongxiang",
+   "resist printing"
+  ],
+  "imagery": [
+   "蓝印花布晾满晒场",
+   "刻版上浆",
+   "靛蓝染缸"
+  ],
+  "best_season": "四季皆宜"
+ },
+ {
+  "id": "jx-int-e9cc9b",
+  "name": "五芳斋粽子制作技艺",
+  "facts": [
+   "五芳斋粽子制作技艺发祥于浙江嘉兴，并辐射至长三角流域。",
+   "民国初年张锦泉在嘉兴北大街孩儿桥堍设摊卖粽，1921年在张家弄口开设首家“五芳斋”粽子店，被誉为“粽子大王”。",
+   "五芳斋粽子传统制作技艺分选料、浸米、煮叶、制馅、打壳、包裹、扎线、烧煮等36道工序。",
+   "五芳斋粽子以“糯而不糊、肥而不腻、肉嫩味香、咸甜适中”著称，是江南粽子典型代表。",
+   "五芳斋粽子有鲜肉粽、豆沙粽、火腿粽、蛋黄粽、栗子粽、枣泥粽、南湖菱粽等数十个品种。"
+  ],
+  "fact_records": [
+   {
+    "text": "五芳斋粽子制作技艺发祥于浙江嘉兴，并辐射至长三角流域。",
+    "source_url": "https://www.ihchina.cn/project_details/14728.html",
+    "source_title": "五芳斋粽子制作技艺 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "五芳斋粽子制作技艺发祥于浙江省嘉兴，并辐射至长三角流域，是中国传统食品制作技艺的典型代表。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "民国初年张锦泉在嘉兴北大街孩儿桥堍设摊卖粽，1921年在张家弄口开设首家“五芳斋”粽子店，被誉为“粽子大王”。",
+    "source_url": "https://www.ihchina.cn/project_details/14728.html",
+    "source_title": "五芳斋粽子制作技艺 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "民国初年，张锦泉在嘉兴城区北大街孩儿桥堍设摊卖粽子，因粽子外形和口味独特而深受欢迎。1921年，张锦泉在嘉兴城内张家弄口开了首家“五芳斋”粽子店，并凭借着精湛的制作技艺逐渐驰名江南，被誉为“粽子大王”。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "五芳斋粽子传统制作技艺分选料、浸米、煮叶、制馅、打壳、包裹、扎线、烧煮等36道工序。",
+    "source_url": "https://www.ihchina.cn/project_details/14728.html",
+    "source_title": "五芳斋粽子制作技艺 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "主要分为选料、浸米、煮叶、制馅、打壳、包裹、扎线、烧煮等36道工序",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "五芳斋粽子以“糯而不糊、肥而不腻、肉嫩味香、咸甜适中”著称，是江南粽子典型代表。",
+    "source_url": "https://www.ihchina.cn/project_details/14728.html",
+    "source_title": "五芳斋粽子制作技艺 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "造就了五芳斋粽子“糯而不糊、肥而不腻、肉嫩味香、咸甜适中”的显著特征，成为江南粽子的典型代表。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "五芳斋粽子有鲜肉粽、豆沙粽、火腿粽、蛋黄粽、栗子粽、枣泥粽、南湖菱粽等数十个品种。",
+    "source_url": "https://www.ihchina.cn/project_details/14728.html",
+    "source_title": "五芳斋粽子制作技艺 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "目前，五芳斋粽子品种有鲜肉粽、豆沙粽、火腿粽、蛋黄粽、栗子粽、枣泥粽、南湖菱粽等数十个品种。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   }
+  ],
+  "cultural_significance": "起源于嘉兴的粽子制作技艺，36道工序成就江南粽子代表。",
+  "keywords_en": [
+   "Wufangzhai",
+   "zongzi",
+   "rice dumpling",
+   "Jiaxing"
+  ],
+  "imagery": [
+   "粽叶包裹糯米",
+   "大锅煮粽",
+   "老字号柜台"
+  ],
+  "best_season": "端午前后"
+ },
+ {
+  "id": "jx-int-e00c08",
+  "name": "嘉兴端午习俗",
+  "facts": [
+   "嘉兴端午发端于纪念春秋末期名将伍子胥，民间有“五月五日，时迎伍君”的说法。",
+   "节庆主要活动有伍子胥祭祀、南湖龙舟竞渡和摇快船竞技。",
+   "民间除裹粽子外，还有挂菖蒲艾叶、燃熏苍术白芷、佩香袋等习俗。",
+   "嘉兴端午要吃“五黄”（黄瓜、黄鱼、黄鳝、咸鸭蛋、雄黄酒）和“五白”（白干、白鳌、白菜、白切肉、白斩鸡）。",
+   "嘉兴端午习俗自明代以来地方志记载延续不断。"
+  ],
+  "fact_records": [
+   {
+    "text": "嘉兴端午发端于纪念春秋末期名将伍子胥，民间有“五月五日，时迎伍君”的说法。",
+    "source_url": "https://www.ihchina.cn/project_details/14921.html",
+    "source_title": "端午节（嘉兴端午习俗） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "嘉兴端午是传统节日的一项重要民俗活动，发端于纪念春秋末期我国名将伍子胥。嘉兴百姓有“五月五日，时迎伍君”的说法",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "节庆主要活动有伍子胥祭祀、南湖龙舟竞渡和摇快船竞技。",
+    "source_url": "https://www.ihchina.cn/project_details/14921.html",
+    "source_title": "端午节（嘉兴端午习俗） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "主要活动有：规模盛大的伍子胥祭祀；在南湖上举行龙舟竞渡和摇快船竞技",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "民间除裹粽子外，还有挂菖蒲艾叶、燃熏苍术白芷、佩香袋等习俗。",
+    "source_url": "https://www.ihchina.cn/project_details/14921.html",
+    "source_title": "端午节（嘉兴端午习俗） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "除民间裹粽子外，还有挂菖蒲艾叶、燃熏苍术白芷、佩香袋",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "嘉兴端午要吃“五黄”（黄瓜、黄鱼、黄鳝、咸鸭蛋、雄黄酒）和“五白”（白干、白鳌、白菜、白切肉、白斩鸡）。",
+    "source_url": "https://www.ihchina.cn/project_details/14921.html",
+    "source_title": "端午节（嘉兴端午习俗） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "吃“五黄”（黄瓜、黄鱼、黄鳝、黄泥蛋即咸鸭蛋、雄黄酒）、吃“五白”（白干、白鳌、白菜、白切肉、白斩鸡）",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "嘉兴端午习俗自明代以来地方志记载延续不断。",
+    "source_url": "https://www.ihchina.cn/project_details/14921.html",
+    "source_title": "端午节（嘉兴端午习俗） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "明代以来，地方志记载延续不断。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   }
+  ],
+  "cultural_significance": "纪念伍子胥的嘉兴端午民俗，含龙舟竞渡、五黄五白。",
+  "keywords_en": [
+   "Jiaxing Dragon Boat Festival",
+   "Wu Zixu",
+   "zongzi",
+   "customs"
+  ],
+  "imagery": [
+   "南湖龙舟竞渡",
+   "挂菖蒲艾叶",
+   "五黄宴"
+  ],
+  "best_season": "农历五月初五"
+ },
+ {
+  "id": "jx-int-3418d2",
+  "name": "高杆船技",
+  "facts": [
+   "桐乡市洲泉镇地处杭嘉湖三府之交，百姓多以蚕桑为业，每年清明节前后三日举行蚕花水会。",
+   "高杆船技模拟蚕宝宝吐丝作茧，据方志记载起源于明末清初，以清代后期和民国时期为盛。",
+   "高杆船由两只农用木船并排绑扎，高杆为粗壮带梢毛竹，以石臼为杆基、三支毛竹绑成三角支撑。",
+   "演者攀至杆巅，利用体重和毛竹柔韧性使竹上端弯曲约90度，形成与水面平行的高空杠杆表演区。",
+   "全套动作达18式，包括顺撬、反撬、反张飞、蜘蛛放丝、倒扎滚灯等。",
+   "现在能表演爬高杆的约10人，能完成全套动作的仅一两人。"
+  ],
+  "fact_records": [
+   {
+    "text": "桐乡市洲泉镇地处杭嘉湖三府之交，百姓多以蚕桑为业，每年清明节前后三日举行蚕花水会。",
+    "source_url": "https://www.ihchina.cn/project_details/13883.html",
+    "source_title": "高杆船技 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "浙江省桐乡市洲泉镇，地处杭、嘉、湖三府之交，河汊密如蛛网，漾荡星罗棋布。长期以来，百姓多以蚕桑生产为业，蚕神祭祀便是当地最重要的民俗活动。每年清明节前后三日都会举行蚕花水会。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "高杆船技模拟蚕宝宝吐丝作茧，据方志记载起源于明末清初，以清代后期和民国时期为盛。",
+    "source_url": "https://www.ihchina.cn/project_details/13883.html",
+    "source_title": "高杆船技 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "模拟蚕宝宝吐丝作茧的高杆船技应运而生。据方志记载，其技艺起源于明末清初，以清代后期和民国时期为盛。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "高杆船由两只农用木船并排绑扎，高杆为粗壮带梢毛竹，以石臼为杆基、三支毛竹绑成三角支撑。",
+    "source_url": "https://www.ihchina.cn/project_details/13883.html",
+    "source_title": "高杆船技 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "高杆船由两只农用木船并排绑扎而成，船面铺满木板，“高杆”是一支粗壮带梢的毛竹，以石臼为杆基，用三支较粗的毛竹绑扎成三角支撑",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "演者攀至杆巅，利用体重和毛竹柔韧性使竹上端弯曲约90度，形成与水面平行的高空杠杆表演区。",
+    "source_url": "https://www.ihchina.cn/project_details/13883.html",
+    "source_title": "高杆船技 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "演出时演者攀爬至杆巅，利用人体重量及毛竹天然的柔韧性，使毛竹上端自然弯曲约90度，形成与水面平行的高空杠杆表演区域。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "全套动作达18式，包括顺撬、反撬、反张飞、蜘蛛放丝、倒扎滚灯等。",
+    "source_url": "https://www.ihchina.cn/project_details/13883.html",
+    "source_title": "高杆船技 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "做顺撬、反撬、反张飞、硬死撑、勾脚面、扎脚踝、扎脚尖、坐大蒲团、咬大升箩、咬小升箩、围竹、掮竹、蜘蛛放丝、立绷、躺丝、张飞卖肉、田鸡伸腰、倒扎滚灯等形体技巧，全套动作达18式之多。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "现在能表演爬高杆的约10人，能完成全套动作的仅一两人。",
+    "source_url": "https://www.ihchina.cn/project_details/13883.html",
+    "source_title": "高杆船技 - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "现在能表演爬高杆杂技的人约有10人，其中能完成全套动作的仅一两人。",
+    "fact_type": "person",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   }
+  ],
+  "cultural_significance": "桐乡蚕乡的水上高杆杂技，演者如蚕宝宝吐丝作茧。",
+  "keywords_en": [
+   "high-pole boat acrobatics",
+   "Tongxiang",
+   "silkworm",
+   "folk performance"
+  ],
+  "imagery": [
+   "毛竹高杆弯成90度",
+   "白衣演者倒挂杆梢",
+   "船行河上"
+  ],
+  "best_season": "清明蚕花水会"
+ },
+ {
+  "id": "jx-int-f49378",
+  "name": "民间信俗（潮神祭祀）",
+  "facts": [
+   "潮神祭祀是流传于海宁市的祭祀钱塘江潮神的传统信俗，被尊为潮神的人物以春秋吴国大夫伍子胥较为著名。",
+   "南宋程珌《洺水集》中的《盐官祷海》是已知关于海宁祭祀潮神的最早文字记载。",
+   "清雍正七年八月二十三日，朝廷下诏“发内帑十万两于海宁县地方勅建海神之庙”祭祀潮神。",
+   "海宁海神庙内供奉21位潮神；1994年起每年农历八月十八日在盐官海神庙举行祭祀仪式。",
+   "潮神祭祀的官方祭典分小祭、中祭、大祭。",
+   "按祭祀场所不同，潮神祭祀又可分为家祭、塘祭、庙祭。"
+  ],
+  "fact_records": [
+   {
+    "text": "潮神祭祀是流传于海宁市的祭祀钱塘江潮神的传统信俗，被尊为潮神的人物以春秋吴国大夫伍子胥较为著名。",
+    "source_url": "https://www.ihchina.cn/project_details/15163.html",
+    "source_title": "民间信俗（潮神祭祀） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "潮神祭祀是流传于浙江省海宁市境内，祭祀钱塘江潮神的传统信俗活动。潮神是因钱塘潮而生，能让人祈福避灾的神。被尊为潮神的人物众多，其中以春秋时期吴国大夫伍子胥较为著名。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "南宋程珌《洺水集》中的《盐官祷海》是已知关于海宁祭祀潮神的最早文字记载。",
+    "source_url": "https://www.ihchina.cn/project_details/15163.html",
+    "source_title": "民间信俗（潮神祭祀） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "南宋程珌（1164-1242）所著《洺水集》中的《盐官祷海》一文，是已知关于海宁祭祀潮神的最早文字记载。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "清雍正七年八月二十三日，朝廷下诏“发内帑十万两于海宁县地方勅建海神之庙”祭祀潮神。",
+    "source_url": "https://www.ihchina.cn/project_details/15163.html",
+    "source_title": "民间信俗（潮神祭祀） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "清雍正七年八月二十三日，朝廷下诏“发内帑十万两于海宁县地方勅建海神之庙”来祭祀潮神",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "海宁海神庙内供奉21位潮神；1994年起每年农历八月十八日在盐官海神庙举行祭祀仪式。",
+    "source_url": "https://www.ihchina.cn/project_details/15163.html",
+    "source_title": "民间信俗（潮神祭祀） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "时至今日，几经修缮的海宁海神庙内一直供奉着21位潮神。1994年，海宁市人民政府组织恢复了每年农历八月十八日在盐官海神庙（该庙为第五批全国重点文物保护单位）举行潮神祭祀仪式",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "潮神祭祀的官方祭典分小祭、中祭、大祭。",
+    "source_url": "https://www.ihchina.cn/project_details/15163.html",
+    "source_title": "民间信俗（潮神祭祀） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "官方祭典分为小祭、中祭和大祭",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "按祭祀场所不同，潮神祭祀又可分为家祭、塘祭、庙祭。",
+    "source_url": "https://www.ihchina.cn/project_details/15163.html",
+    "source_title": "民间信俗（潮神祭祀） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "根据祭祀场所的不同，又可分为家祭、塘祭、庙祭等。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   }
+  ],
+  "cultural_significance": "海宁祭祀钱塘江潮神的传统信俗，以伍子胥为尊。",
+  "keywords_en": [
+   "tide god worship",
+   "Haining",
+   "Wu Zixu",
+   "temple ritual"
+  ],
+  "imagery": [
+   "海神庙祭典",
+   "江边塘祭",
+   "八月十八人潮"
+  ],
+  "best_season": "农历八月十八"
+ },
+ {
+  "id": "jx-int-4925cc",
+  "name": "蚕桑习俗（含山轧蚕花）",
+  "facts": [
+   "含山轧蚕花庙会是桐乡蚕乡最具代表性的祭蚕神习俗，桐乡是江南蚕桑主要产地。",
+   "含山有“蚕花圣地”之称，蚕花庙会大约起源于宋代，明清以来日趋兴盛。",
+   "庙会分头清明、二清明、三清明几个阶段，前后延续十来天。",
+   "《尚书·禹贡》已有“桑土既蚕”的记载。",
+   "汉代乐府《陌上桑》有“罗敷善蚕桑，采桑城南隅”诗句。"
+  ],
+  "fact_records": [
+   {
+    "text": "含山轧蚕花庙会是桐乡蚕乡最具代表性的祭蚕神习俗，桐乡是江南蚕桑主要产地。",
+    "source_url": "https://www.ihchina.cn/project_details/15232.html",
+    "source_title": "蚕桑习俗（含山轧蚕花） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "桐乡地处浙江北部，是江南蚕桑的主要产地，这里的乡间流传着丰富的蚕乡习俗，其中以祭拜蚕神的含山轧蚕花庙会最具代表性。",
+    "fact_type": "geography",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "含山有“蚕花圣地”之称，蚕花庙会大约起源于宋代，明清以来日趋兴盛。",
+    "source_url": "https://www.ihchina.cn/project_details/15232.html",
+    "source_title": "蚕桑习俗（含山轧蚕花） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "含山当地流传着蚕神发祥或降临的传说，因此有“蚕花圣地”之称。含山轧蚕花庙会又叫“蚕花庙会”，大约起源于宋代，明清以来日趋兴盛。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "庙会分头清明、二清明、三清明几个阶段，前后延续十来天。",
+    "source_url": "https://www.ihchina.cn/project_details/15232.html",
+    "source_title": "蚕桑习俗（含山轧蚕花） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "庙会时间分头清明、二清明、三清明几个阶段，从开始到结束前后延续十来天。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "《尚书·禹贡》已有“桑土既蚕”的记载。",
+    "source_url": "https://www.ihchina.cn/project_details/15232.html",
+    "source_title": "蚕桑习俗（含山轧蚕花） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "中国最早典籍《尚书》的《禹贡》篇就有“桑土既蚕”的记载",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "汉代乐府《陌上桑》有“罗敷善蚕桑，采桑城南隅”诗句。",
+    "source_url": "https://www.ihchina.cn/project_details/15232.html",
+    "source_title": "蚕桑习俗（含山轧蚕花） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "汉代乐府《陌上桑》中描写民间蚕桑习俗的诗句“罗敷善蚕桑，采桑城南隅”更是脍炙人口。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   }
+  ],
+  "cultural_significance": "桐乡含山蚕花庙会，祭蚕神、轧蚕花，源于宋代。",
+  "keywords_en": [
+   "Hanshan silkworm fair",
+   "Tongxiang",
+   "silkworm god",
+   "folklore"
+  ],
+  "imagery": [
+   "蚕花庙会人潮",
+   "蚕花娘娘巡游",
+   "桑田与蚕匾"
+  ],
+  "best_season": "清明前后"
+ },
+ {
+  "id": "jx-int-95b99f",
+  "name": "琵琶艺术（平湖派）",
+  "facts": [
+   "平湖派琵琶是我国琵琶演奏艺术主要流派之一，清末民初主要流播于江、浙、沪一带。",
+   "李祖棻（约1850—1901）为平湖派琵琶集大成者，其艺术得之四代家传。",
+   "李祖棻于清光绪二十一年（1895）整理汇编成《南北派十三套大曲琵琶新谱》出版。",
+   "平湖派特色指法有“下出轮指”“蝴蝶双飞”“抹复扫”“七操”“马蹄轮”“挂线轮”等。",
+   "名曲《春江花月夜》的源头是平湖派琵琶曲《夕阳箫鼓》。"
+  ],
+  "fact_records": [
+   {
+    "text": "平湖派琵琶是我国琵琶演奏艺术主要流派之一，清末民初主要流播于江、浙、沪一带。",
+    "source_url": "https://www.ihchina.cn/project_details/12691.html",
+    "source_title": "琵琶艺术（平湖派） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "平湖派琵琶是我国琵琶演奏艺术的主要流派之一，清末民初时主要流播于江、浙、沪一带。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "李祖棻（约1850—1901）为平湖派琵琶集大成者，其艺术得之四代家传。",
+    "source_url": "https://www.ihchina.cn/project_details/12691.html",
+    "source_title": "琵琶艺术（平湖派） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "平湖派琵琶艺术以李祖棻（约1850—1901）为集大成者。李祖棻号芳园，浙江平湖人，其琵琶艺术得之四代家传。",
+    "fact_type": "person",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "李祖棻于清光绪二十一年（1895）整理汇编成《南北派十三套大曲琵琶新谱》出版。",
+    "source_url": "https://www.ihchina.cn/project_details/12691.html",
+    "source_title": "琵琶艺术（平湖派） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "于清光绪二十一年（1895）整理汇编成《南北派十三套大曲琵琶新谱》出版。",
+    "fact_type": "history",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "平湖派特色指法有“下出轮指”“蝴蝶双飞”“抹复扫”“七操”“马蹄轮”“挂线轮”等。",
+    "source_url": "https://www.ihchina.cn/project_details/12691.html",
+    "source_title": "琵琶艺术（平湖派） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "特色指法有“下出轮指”、“蝴蝶双飞”、“抹复扫”、“七操”、“马蹄轮”、“挂线轮”等。",
+    "fact_type": "craft",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   },
+   {
+    "text": "名曲《春江花月夜》的源头是平湖派琵琶曲《夕阳箫鼓》。",
+    "source_url": "https://www.ihchina.cn/project_details/12691.html",
+    "source_title": "琵琶艺术（平湖派） - 中国非物质文化遗产网",
+    "source_publisher": "中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+    "evidence_quote": "名曲《春江花月夜》的源头即是平湖派琵琶曲《夕阳箫鼓》。",
+    "fact_type": "culture",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "license_status": "官网公开信息，仅摘短事实并保留链接，许可待核",
+    "reuse_status": "fact-only-pending-license-review",
+    "notes": "中国非物质文化遗产网项目页"
+   }
+  ],
+  "cultural_significance": "清末民初形成的琵琶流派，以丰满华丽、坚实淡远著称。",
+  "keywords_en": [
+   "Pinghu school pipa",
+   "Li Zufen",
+   "pipa",
+   "Jiangnan music"
+  ],
+  "imagery": [
+   "琵琶轮指特写",
+   "《夕阳箫鼓》曲谱",
+   "江南厅堂演奏"
+  ],
+  "best_season": "四季皆宜"
+ }
+]

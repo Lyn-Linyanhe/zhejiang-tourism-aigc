@@ -1,0 +1,452 @@
+[
+  {
+    "name": "金华酥饼",
+    "city": "金华",
+    "type": "cuisine",
+    "level": "浙江省农家特色小吃百强（2021）",
+    "source_url": "https://zh.wikipedia.org/wiki/%E9%87%91%E5%8D%8E%E5%B8%82",
+    "source_title": "维基百科：金华市",
+    "row_quote": "饼类特色小吃包括金华酥饼、雅畈肉饼、义乌东河肉饼、永康肉麦饼、东阳拍拍饼、浦江麦饼、武义宣平卷饼、兰溪鸡子馃、磐安大蒜饼等"
+  },
+  {
+    "name": "东阳沃面",
+    "city": "金华",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E9%87%91%E5%8D%8E%E5%B8%82",
+    "source_title": "维基百科：金华市",
+    "row_quote": "面类包括属于拉面的雅畈黄鳝面、兰溪牛肉面、浦江潘周家一根面、汤溪拉面、佛堂千张面、东阳沃面、永康与磐安的土索面，以及金华牛杂面等"
+  },
+  {
+    "name": "义乌东河肉饼",
+    "city": "金华",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E9%87%91%E5%8D%8E%E5%B8%82",
+    "source_title": "维基百科：金华市",
+    "row_quote": "饼类特色小吃包括金华酥饼、雅畈肉饼、义乌东河肉饼、永康肉麦饼、东阳拍拍饼、浦江麦饼、武义宣平卷饼、兰溪鸡子馃、磐安大蒜饼等"
+  },
+  {
+    "name": "永康肉麦饼",
+    "city": "金华",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E9%87%91%E5%8D%8E%E5%B8%82",
+    "source_title": "维基百科：金华市",
+    "row_quote": "饼类特色小吃包括金华酥饼、雅畈肉饼、义乌东河肉饼、永康肉麦饼、东阳拍拍饼、浦江麦饼、武义宣平卷饼、兰溪鸡子馃、磐安大蒜饼等"
+  },
+  {
+    "name": "兰溪鸡子馃",
+    "city": "金华",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E9%87%91%E5%8D%8E%E5%B8%82",
+    "source_title": "维基百科：金华市",
+    "row_quote": "饼类特色小吃包括金华酥饼、雅畈肉饼、义乌东河肉饼、永康肉麦饼、东阳拍拍饼、浦江麦饼、武义宣平卷饼、兰溪鸡子馃、磐安大蒜饼等"
+  },
+  {
+    "name": "浦江一根面",
+    "city": "金华",
+    "type": "cuisine",
+    "level": "浙江省农家特色小吃百强（2021）",
+    "source_url": "https://zh.wikipedia.org/wiki/%E9%87%91%E5%8D%8E%E5%B8%82",
+    "source_title": "维基百科：金华市",
+    "row_quote": "2021年1月，金华酥饼、金华佛手饼、兰溪鸡子馃、兰溪咸汤头、东阳沃面、义乌东河肉饼、永康肉麦饼、浦江一根面、武义艾糕、磐安大蒜饼、磐安方前扁食入选浙江省农家特色小吃百强。"
+  },
+  {
+    "name": "兰溪牛肉面",
+    "city": "金华",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%85%B0%E6%BA%AA%E7%89%9B%E8%82%89%E9%9D%A2",
+    "source_title": "维基百科：兰溪牛肉面",
+    "row_quote": "兰溪牛肉面是源于中国浙江兰溪的汤面，属兰溪传统小吃之一，以牛肉和手擀面条为主要原料，经特制调味后制成。"
+  },
+  {
+    "name": "义乌红糖",
+    "city": "金华",
+    "type": "cuisine",
+    "level": "地理标志农产品",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%B9%89%E4%B9%8C%E5%B8%82",
+    "source_title": "维基百科：义乌市",
+    "row_quote": "义乌农业发达，主产水稻、甘蔗等，特产主要有南枣、蜜枣、红糖、火腿、豆腐皮、腐竹、白字酒、顶陈酒、三花梨，是金华火腿主要产地之一。"
+  },
+  {
+    "name": "武义宣莲",
+    "city": "金华",
+    "type": "cuisine",
+    "level": "地理标志农产品",
+    "source_url": "https://zh.wikipedia.org/wiki/%E9%87%91%E5%8D%8E%E5%B8%82",
+    "source_title": "维基百科：金华市",
+    "row_quote": "地理标志农产品包括金华火腿、金华两头乌猪、金华佛手、义乌红糖、兰溪小萝卜、兰溪枇杷、兰溪杨梅、浦江葡萄、磐安云峰茶、磐五味中药材（白术、元胡、玄参、浙贝母、杭白芍）、武义“武阳春雨”茶、武义宣莲等。"
+  },
+  {
+    "name": "金华佛手",
+    "city": "金华",
+    "type": "cuisine",
+    "level": "地理标志农产品",
+    "source_url": "https://zh.wikipedia.org/wiki/%E9%87%91%E5%8D%8E%E5%B8%82",
+    "source_title": "维基百科：金华市",
+    "row_quote": "地理标志农产品包括金华火腿、金华两头乌猪、金华佛手、义乌红糖、兰溪小萝卜、兰溪枇杷、兰溪杨梅、浦江葡萄、磐安云峰茶、磐五味中药材（白术、元胡、玄参、浙贝母、杭白芍）、武义“武阳春雨”茶、武义宣莲等。"
+  },
+  {
+    "name": "方岩庙会",
+    "city": "金华",
+    "type": "festival",
+    "level": "国家级非遗（第三批·民俗）",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%83%A1%E5%88%99",
+    "source_title": "维基百科：胡则",
+    "row_quote": "每年农历八月十三是胡则生日，民间在此期间举行胡公庙会，以婺衢为中心，覆盖浙中、浙西、浙东、浙南乃至整个江浙闽地区的信众门便会于方岩上祭拜、欢庆，以求风调雨顺。"
+  },
+  {
+    "name": "赶茶场",
+    "city": "金华",
+    "type": "festival",
+    "level": "国家级非遗（第二批·民俗）",
+    "source_url": "https://www.ihchina.cn/project_details/15123.html",
+    "source_title": "中国非物质文化遗产网：庙会（赶茶场）",
+    "row_quote": "赶茶场是浙江省磐安县玉山一带的传统民俗，玉山古茶场位于磐安县玉山镇马塘村，它始建于宋代，清代乾隆年间重修，是目前全国发现的最早的古代茶叶交易场所遗存。"
+  },
+  {
+    "name": "迎大旗",
+    "city": "金华",
+    "type": "festival",
+    "level": "国家级非遗（第五批·传统体育、游艺与杂技）",
+    "source_url": "https://www.ihchina.cn/project_details/23523.html",
+    "source_title": "中国非物质文化遗产网：迎大旗",
+    "row_quote": "迎大旗在每年农历十月十六举行，程序严谨，包含祭旗、穿旗、竖旗、迎旗、收旗5个主要环节。"
+  },
+  {
+    "name": "磐安炼火",
+    "city": "金华",
+    "type": "festival",
+    "level": "国家级非遗（第五批·民俗）",
+    "source_url": "https://www.ihchina.cn/project_details/23623.html",
+    "source_title": "中国非物质文化遗产网：炼火",
+    "row_quote": "炼火习俗是磐安西南山区部分村镇在每年重阳或胡公生日前后举行的以祛灾逐疫、祈福纳祥为主旨的民俗活动，主要流布于浙江省磐安县西南部深泽、双峰、仁川、盘峰等乡镇，其风貌原始古朴，集民俗信仰、舞蹈、音乐、体育、游艺于一体。"
+  },
+  {
+    "name": "浦江迎会",
+    "city": "金华",
+    "type": "festival",
+    "level": "国家级非遗（第二批·民俗）",
+    "source_url": "https://www.ihchina.cn/project_details/15191.html",
+    "source_title": "中国非物质文化遗产网：抬阁（浦江迎会）",
+    "row_quote": "浦江迎会是一种极富特色的节庆巡游民俗活动，相传它起源于纪念胡公大帝的祭祀仪式，长期流行于浙江省浦江县的黄宅、前吴、通化（今属兰溪）等地。"
+  },
+  {
+    "name": "浦江板凳龙",
+    "city": "金华",
+    "type": "festival",
+    "level": "国家级非遗（第一批·传统舞蹈）",
+    "source_url": "https://www.ihchina.cn/project_details/12829.html",
+    "source_title": "中国非物质文化遗产网：龙舞（浦江板凳龙）",
+    "row_quote": "据浦江白马镇夏张村张姓族谱载，自唐朝始，“龙腾灯舞闹元宵”便成了浦江民间的习俗，浦江县志中称之为“灯节”。"
+  },
+  {
+    "name": "颜乌传说",
+    "city": "金华",
+    "type": "legend",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%B9%89%E4%B9%8C%E5%B8%82",
+    "source_title": "维基百科：义乌市",
+    "row_quote": "传说秦时有个颜乌，事亲至孝，父死后负土筑坟，一群乌鸦衔土相助，结果乌鸦嘴喙皆伤，故称乌伤县。"
+  },
+  {
+    "name": "聂小倩与宁采臣传说",
+    "city": "金华",
+    "type": "legend",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%A4%AA%E5%B9%B3%E5%A4%A9%E5%9B%BD%E4%BE%8D%E7%8E%8B%E5%BA%9C",
+    "source_title": "维基百科：太平天国侍王府",
+    "row_quote": "金华民间认为蒲松龄《聊斋志异》中聂小倩和宁采臣的故事即发生在侍王府后的永福寺，而当时作为金华府试院的侍王府正是宁采臣前往参加科举童试的考场"
+  },
+  {
+    "name": "叱石成羊传说",
+    "city": "金华",
+    "type": "legend",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E9%BB%84%E5%88%9D%E5%B9%B3",
+    "source_title": "维基百科：黄初平",
+    "row_quote": "黃大仙以東晉會稽郡金華縣以「叱石成羊」的傳說而著名。初平少年時在金華山放羊，於15歲得道士指引，到赤松山金華洞內石室修仙。"
+  },
+  {
+    "name": "胡公大帝传说",
+    "city": "金华",
+    "type": "legend",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%83%A1%E5%88%99",
+    "source_title": "维基百科：胡则",
+    "row_quote": "由于胡则在为官时善于行事，尽职尽责，卒后亦为百姓所称道，“胡公”逐渐成为一种信仰，并一直延续至今。胡则逝世后，人们在永康方岩之上建祠奉祀。"
+  },
+  {
+    "name": "胡则",
+    "city": "金华",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%83%A1%E5%88%99",
+    "source_title": "维基百科：胡则",
+    "row_quote": "胡则（963年—1039年），初名厕，字子正，北宋名臣，婺州永康人，一生历仕太宗、仁宗、真宗三朝，“十握州符，六持使节”，为官四十八载。"
+  },
+  {
+    "name": "陈亮",
+    "city": "金华",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E9%99%88%E4%BA%AE",
+    "source_title": "维基百科：陈亮",
+    "row_quote": "陈亮（1143年10月16日—1194年），原名汝能，字同甫，号龙川，學者稱龍川先生，婺州永康縣（今浙江永康市）人，南宋政治家、哲學家、詞人。"
+  },
+  {
+    "name": "吕祖谦",
+    "city": "金华",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%90%95%E7%A5%96%E8%B0%A6",
+    "source_title": "维基百科：吕祖谦",
+    "row_quote": "吕祖谦（1137年2月17日—1181年），字伯恭，婺州（今浙江金华）人，原籍寿州（今安徽凤台），因呂姓郡望東萊，世稱東萊先生，為南宋哲學家、教育家。"
+  },
+  {
+    "name": "宗泽",
+    "city": "金华",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%AE%97%E6%B3%BD",
+    "source_title": "维基百科：宗泽",
+    "row_quote": "宗澤（1060年1月20日—1128年7月29日），字汝霖，婺州义乌人，中国宋朝名臣，南宋高宗時任東京留守兼知開封府，重用岳飛北伐，並多次請高宗遷回開封府未果，為權臣所抑，積憤成疾，疽發與背而死。"
+  },
+  {
+    "name": "朱震亨",
+    "city": "金华",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E9%9C%87%E4%BA%A8",
+    "source_title": "维基百科：朱震亨",
+    "row_quote": "朱震亨（1281年—1358年），字彥修，婺州義烏縣人，元朝醫學家。世居義烏丹溪，故稱朱丹溪，或尊稱為丹溪翁，又因活动多在南方，而有南医之称，与李东垣北医相对。與劉完素、張從正、李杲並稱金元四大醫學家，為“養陰派”的創始人。"
+  },
+  {
+    "name": "贯休",
+    "city": "金华",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%B4%AF%E4%BC%91",
+    "source_title": "维基百科：贯休",
+    "row_quote": "贯休（832年—912年），又称貫休法師，字德隐，俗姓姜氏，兰溪人，是唐末至五代十國時期的和尚。"
+  },
+  {
+    "name": "黄宾虹",
+    "city": "金华",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E9%BB%84%E5%AE%BE%E8%99%B9",
+    "source_title": "维基百科：黄宾虹",
+    "row_quote": "黄宾虹（1865年1月27日—1955年3月25日），名质，字朴存、朴人，别号予向、虹庐、虹叟，中年更号宾虹，以号著称，祖籍安徽歙县西乡潭渡村，生于浙江金华，中国近代山水画画家。"
+  },
+  {
+    "name": "施光南",
+    "city": "金华",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%96%BD%E5%85%89%E5%8D%97",
+    "source_title": "维基百科：施光南",
+    "row_quote": "施光南（1940年8月22日—1990年5月2日），籍贯浙江金华，生于重庆，中华人民共和国著名作曲家。"
+  },
+  {
+    "name": "邵飘萍",
+    "city": "金华",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E9%82%B5%E9%A3%98%E8%90%8D",
+    "source_title": "维基百科：邵飘萍",
+    "row_quote": "邵飘萍（1886年10月11日—1926年4月26日），原名新成，学名锡康，后改作镜清，字振青、新成，号飘萍，笔名阿平、素昧平生等。男，浙江省金华县人，中国新闻工作者，中共秘密黨員，1918年创办《京报》。被称为新闻界全才。早年任《申报》的特约通讯员，后任《汉民日报》主编，1913被捕入狱，1914年至日本创办东京通讯社，专为京、沪报纸提供东京通讯。1916年回国后，为《申报》等多家报社撰写时评。根据他的讲义出版的《实际应用新闻学》是中国第一部新闻采访学专著。1926年，被北洋政府处决。"
+  },
+  {
+    "name": "陈望道",
+    "city": "金华",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E9%99%88%E6%9C%9B%E9%81%93",
+    "source_title": "维基百科：陈望道",
+    "row_quote": "陈望道（1891年1月18日—1977年10月29日），原名参一、融，后改望道，字任重，笔名佛突、雪帆，浙江义乌人，中國学者、教育家。"
+  },
+  {
+    "name": "吴晗",
+    "city": "金华",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%90%B4%E6%99%97",
+    "source_title": "维基百科：吴晗",
+    "row_quote": "吴晗（1909年8月11日—1969年10月11日），原名吳春晗，字辰伯，笔名语轩、酉生等，男，浙江义乌人，中國近代历史学家。"
+  },
+  {
+    "name": "严济慈",
+    "city": "金华",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%B8%A5%E6%B5%8E%E6%85%88",
+    "source_title": "维基百科：严济慈",
+    "row_quote": "严济慈（1901年1月23日—1996年11月2日），乳名朱銀，譜名澤榮，學名寓慈、濟慈，字華庭、慕光，號子祥、厂佛、岸佛，男，汉族，浙江东阳人，中华人民共和国物理学家、教育家及政治人物，原副国级领导人，中国现代物理研究奠基者之一。"
+  },
+  {
+    "name": "李渔",
+    "city": "金华",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%8E%E6%B8%94",
+    "source_title": "维基百科：李渔",
+    "row_quote": "李漁（1611年9月13日—1680年2月12日），原名仙侣，號天徒，字謫凡，於1646年自名漁，取號笠翁，字笠鴻。又號笠道人、隨庵主人、湖上笠翁、覺世稗官、覺道人、十郎等，浙江蘭溪人。"
+  },
+  {
+    "name": "方岩风景名胜区",
+    "city": "金华",
+    "type": "scenic",
+    "level": "国家级风景名胜区、国家4A级旅游景区",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B0%B8%E5%BA%B7%E5%B8%82",
+    "source_title": "维基百科：永康市",
+    "row_quote": "城区以东的国家重点风景名胜区、国家4A级风景名胜区、浙江十佳美景乐园之一的方岩风景区为典型丹霞地貌，峰峦如画。方岩山顶供祀胡公大帝（北宋胡则），景区内有五峰书院，南宋朱熹、陈亮等曾在此讲学。"
+  },
+  {
+    "name": "佛堂古镇",
+    "city": "金华",
+    "type": "scenic",
+    "level": "中国历史文化名镇（第三批）",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%BD%9B%E5%A0%82%E9%95%87",
+    "source_title": "维基百科：佛堂镇",
+    "row_quote": "佛堂镇是中华人民共和国浙江省义乌市下属的一个镇，位于市区以南10公里，面积134平方公里，人口22万，自明清以来便是义乌、东阳一带数县的商品集散地，民国时期号称“浙东四大重镇”之一，目前是义乌南部大镇。并被列为第三批中国历史文化名镇。"
+  },
+  {
+    "name": "太平天国侍王府",
+    "city": "金华",
+    "type": "scenic",
+    "level": "全国重点文物保护单位",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%A4%AA%E5%B9%B3%E5%A4%A9%E5%9B%BD%E4%BE%8D%E7%8E%8B%E5%BA%9C",
+    "source_title": "维基百科：太平天国侍王府",
+    "row_quote": "太平天国侍王府位于中国浙江省金华市婺城区鼓楼里70号，历史上曾用作唐宋婺州州署、明代巡按御史行台、清代金华府试院和太平天国侍王李世贤王府，建筑由东院、西院、练兵场和后花园（内有水池、假山等）等组成，为现存太平天国建筑中保存最完整、规模最宏大、壁画等艺术品最多的一处。"
+  },
+  {
+    "name": "芝堰村",
+    "city": "金华",
+    "type": "scenic",
+    "level": "全国重点文物保护单位（芝堰村建筑群）",
+    "source_url": "https://zh.wikipedia.org/wiki/%E8%8A%9D%E5%A0%B0%E6%9D%91",
+    "source_title": "维基百科：芝堰村",
+    "row_quote": "芝堰村，中国浙江省金华市兰溪市黄店镇下辖的一个村，位于芝山南麓、与建德市交界处，距新叶村不到4千米。"
+  },
+  {
+    "name": "东阳卢宅",
+    "city": "金华",
+    "type": "scenic",
+    "level": "全国重点文物保护单位（第三批）",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%98%B3%E5%8D%A2%E5%AE%85",
+    "source_title": "维基百科：东阳卢宅",
+    "row_quote": "东阳卢宅位于中国浙江省东阳市城东，为卢氏民居建筑群，1988年被列为第三批全国重点文物保护单位。\n卢氏于南宋定居此处，明永乐年间卢睿中进士后家族逐渐兴旺，陆续兴建形成这一规模宏大的宅第。卢宅以卢氏大宗祠为中心，复荆堂、肃雍堂、树德堂三大宗支建筑群位于其周围，总占地25000余平方米。"
+  },
+  {
+    "name": "义乌国际商贸城",
+    "city": "金华",
+    "type": "scenic",
+    "level": "国家4A级旅游景区",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%B9%89%E4%B9%8C%E5%9B%BD%E9%99%85%E5%95%86%E8%B4%B8%E5%9F%8E",
+    "source_title": "维基百科：义乌国际商贸城",
+    "row_quote": "义乌国际商贸城又称福田市场，是位于浙江义乌的一个小商品专业批发市场，市场发展商和管理者为浙江中国小商品城集团股份有限公司。公司成立于1993年，2002年5月在上海证券交易所挂牌交易，股票代码600415。它是国家4A级旅游景区。"
+  },
+  {
+    "name": "兰溪摊簧",
+    "city": "金华",
+    "type": "intangible",
+    "level": "国家级非遗（第一批·曲艺）",
+    "source_url": "https://www.ihchina.cn/project_details/13615.html",
+    "source_title": "中国非物质文化遗产网：兰溪摊簧",
+    "row_quote": "相传清乾隆末年，一位县衙中的官差公务之暇在兰溪集商贾子弟传授由江苏传来的“摊簧”曲调，采用当地方言演唱，借以消闲自娱，久而久之，逐渐发展形成了具有自身体系的兰溪摊簧。"
+  },
+  {
+    "name": "金华道情",
+    "city": "金华",
+    "type": "intangible",
+    "level": "国家级非遗（第二批·曲艺）",
+    "source_url": "https://www.ihchina.cn/project_details/13717.html",
+    "source_title": "中国非物质文化遗产网：金华道情",
+    "row_quote": "金华道情发源于义乌市，原为在道观内演唱的诗赞体“经韵”，后吸收其他词调和曲牌音乐，演变为在民间布道时演唱的“新经韵”，也称“道歌”。南宋开始在“新经韵”演唱时用渔鼓道情筒和指拍作伴奏乐器，这一形式明清以来得到广泛流传。民国时期，义乌道情已十分成熟，出现了骆樟林等名家。"
+  },
+  {
+    "name": "金华酒传统酿造技艺",
+    "city": "金华",
+    "type": "intangible",
+    "level": "国家级非遗（第二批·传统技艺）",
+    "source_url": "https://www.ihchina.cn/project_details/14600.html",
+    "source_title": "中国非物质文化遗产网：酿造酒传统酿造技艺（金华酒传统酿造技艺）",
+    "row_quote": "金华酒产于浙江金华，是中国历史名酒之一，它以悠久的历史、独特的酿造技艺、清洌甘醇的色味和养生益体的功效在我国众多黄酒中自成一格。"
+  },
+  {
+    "name": "婺州窑陶瓷烧制技艺",
+    "city": "金华",
+    "type": "intangible",
+    "level": "国家级非遗（第四批·传统技艺）",
+    "source_url": "https://www.ihchina.cn/project_details/14737.html",
+    "source_title": "中国非物质文化遗产网：婺州窑陶瓷烧制技艺",
+    "row_quote": "婺州窑陶瓷烧制技艺是指产于古代婺州（今浙江省金华市附近），以本地的粉砂岩红色粘土为主的传统陶瓷制作和烧成的窑系技艺。历史上，婺州窑广泛流布于浙江省中部的金华市、衢州市一带地区，其烧成的瓷器统称为“婺州窑”。"
+  },
+  {
+    "name": "浦江麦秆剪贴",
+    "city": "金华",
+    "type": "intangible",
+    "level": "国家级非遗（第二批·传统美术）",
+    "source_url": "https://www.ihchina.cn/project_details/14170.html",
+    "source_title": "中国非物质文化遗产网：麦秆剪贴",
+    "row_quote": "麦秆剪贴是以麦秆为原料的一种民间装饰艺术，主要流行于浙江省浦江地区。"
+  },
+  {
+    "name": "义乌红糖制作技艺",
+    "city": "金华",
+    "type": "intangible",
+    "level": "国家级非遗（第四批·传统技艺）",
+    "source_url": "https://www.ihchina.cn/project_details/14755.html",
+    "source_title": "中国非物质文化遗产网：传统制糖技艺（义乌红糖制作技艺）",
+    "row_quote": "义乌红糖制作技艺是以浙江省义乌市本地所产的青皮糖梗为原料，用木车牛力绞取蔗水，用铁锅熬制红糖的一种传统手工技艺，源于浙江省义乌市，主要流传于义亭镇、佛堂镇及其周边地区，影响辐射至我国江南地区。"
+  },
+  {
+    "name": "永康锡艺",
+    "city": "金华",
+    "type": "intangible",
+    "level": "国家级非遗（第二批·传统美术）",
+    "source_url": "https://www.ihchina.cn/project_details/14149.html",
+    "source_title": "中国非物质文化遗产网：锡雕",
+    "row_quote": "永康锡艺俗称“打镴”，是流传于浙江省永康市的传统锡作艺术。"
+  },
+  {
+    "name": "十八蝴蝶",
+    "city": "金华",
+    "type": "intangible",
+    "level": "国家级非遗（第二批·传统舞蹈）",
+    "source_url": "https://www.ihchina.cn/project_details/13027.html",
+    "source_title": "中国非物质文化遗产网：十八蝴蝶",
+    "row_quote": "民间舞蹈十八蝴蝶又名“彩蝶迎春”，流传于浙江省永康市境内。"
+  },
+  {
+    "name": "醒感戏",
+    "city": "金华",
+    "type": "intangible",
+    "level": "国家级非遗（第三批·传统戏剧）",
+    "source_url": "https://www.ihchina.cn/project_details/13554.html",
+    "source_title": "中国非物质文化遗产网：醒感戏",
+    "row_quote": "醒感戏，又名“省感戏”，是道教超度幽灵、导人归正的仪式剧，明代已有演出活动。"
+  },
+  {
+    "name": "翻九楼",
+    "city": "金华",
+    "type": "intangible",
+    "level": "国家级非遗（第二批·传统体育、游艺与杂技）",
+    "source_url": "https://www.ihchina.cn/project_details/13864.html",
+    "source_title": "中国非物质文化遗产网：翻九楼",
+    "row_quote": "九楼又称“洪楼”，多在浙江省东阳市流传。据传最早与秦朝孟姜女长城祭夫相关，是民间道教施仪形式的一部分。"
+  },
+  {
+    "name": "东阳竹编",
+    "city": "金华",
+    "type": "intangible",
+    "level": "国家级非遗",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E9%98%B3%E7%AB%B9%E7%BC%96",
+    "source_title": "维基百科：东阳竹编",
+    "row_quote": "东阳竹编为流行于中华人民共和国浙江省金华东阳市的一种传统手工艺品，清代时曾被选为朝廷贡品，作为浙江竹编的杰出代表现已被列为中华人民共和国国家级非物质文化遗产。"
+  }
+]

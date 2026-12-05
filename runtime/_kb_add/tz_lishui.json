@@ -1,0 +1,497 @@
+[
+  {
+    "name": "三门青蟹",
+    "city": "台州",
+    "type": "cuisine",
+    "level": "中国青蟹之乡",
+    "source_url": "https://www.zjtz.gov.cn/art/2015/8/29/art_1229502877_59040615.html",
+    "source_title": "三门青蟹",
+    "row_quote": "全县共有水产养殖面积23.9万亩，其中青蟹养殖面积9.5万亩，产量约占浙江全省的三分之一和全国的九分之一，是浙江省海水养殖第一大县，被命名为中国青蟹之乡，浙江对虾之乡、牡蛎之乡、缢蛏之乡。"
+  },
+  {
+    "name": "糟羹",
+    "city": "台州",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "http://wgltj.zjtz.gov.cn/art/2022/2/15/art_1229568811_58906221.html",
+    "source_title": "台州元宵习俗：吃了糟羹上街观灯",
+    "row_quote": "台州元宵节不吃汤圆，吃糟羹。糟羹有甜有咸。"
+  },
+  {
+    "name": "黄岩蜜橘",
+    "city": "台州",
+    "type": "cuisine",
+    "level": "中国蜜橘之乡",
+    "source_url": "https://zh.wikipedia.org/wiki/%E9%BB%84%E5%B2%A9%E5%8C%BA",
+    "source_title": "黄岩区",
+    "row_quote": "其中“黄岩蜜橘”是黄岩的特产，不但种植历史久，影响力也大，而且是世界柑橘的始祖之一。黄岩因此被称为“中国蜜橘之乡”。"
+  },
+  {
+    "name": "玉环文旦",
+    "city": "台州",
+    "type": "cuisine",
+    "level": "中国文旦之乡",
+    "source_url": "http://wgltj.zjtz.gov.cn/art/2022/11/22/art_1229568808_58906789.html",
+    "source_title": "2022玉环文旦旅游节，开幕啦！",
+    "row_quote": "玉环是中国著名的文旦之乡。"
+  },
+  {
+    "name": "温岭嵌糕",
+    "city": "台州",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B8%A9%E5%B2%AD%E5%B8%82",
+    "source_title": "温岭市",
+    "row_quote": "馅糕(书面语又称嵌糕、夹糕)\n温岭特色早点之一，用年糕裹着馅料，经常搭配豆腐生一起。年糕使用粳米制作，馅料有炒米面、胡萝卜丝、榨菜丝、油条碎等。"
+  },
+  {
+    "name": "姜汤面",
+    "city": "台州",
+    "type": "cuisine",
+    "level": "台州市级非物质文化遗产代表性项目",
+    "source_url": "https://zjnews.zjol.com.cn/zjnews/202410/t20241016_30582958.shtml",
+    "source_title": "入秋，在一碗姜汤面里遇见滚烫山海",
+    "row_quote": "姜汤面，是台州地区的一道传统美食。据了解，姜汤面制作工艺是台州市级非物质文化遗产代表性项目，一碗浓缩精华的好姜汤，让姜汤面香味奇特、鲜辣甘醇、回味无穷。"
+  },
+  {
+    "name": "乌饭麻糍",
+    "city": "台州",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "https://wgltj.zjtz.gov.cn/col/col1229052967/art/2026/art_27e1f875f741474dbeedf2ffc36ce6d1.html",
+    "source_title": "从乌饭麻糍到敲鱼面，“问学台州”带孩子们品读山海滋味",
+    "row_quote": "台州自古善将山野精华融入饮食，乌饭麻糍便是这份智慧的生动注脚。"
+  },
+  {
+    "name": "三门祭冬",
+    "city": "台州",
+    "type": "festival",
+    "level": "国家级非物质文化遗产（二十四节气扩展项目）",
+    "source_url": "https://www.ihchina.cn/solarname_details/50.html",
+    "source_title": "三门祭冬",
+    "row_quote": "三门祭冬是传承于浙江省三门县各乡镇聚族而居村落之中、在冬至节举行的隆重而庄严的拜冬祭祖民俗活动。"
+  },
+  {
+    "name": "送大暑船",
+    "city": "台州",
+    "type": "festival",
+    "level": "国家级非物质文化遗产（二十四节气扩展项目）",
+    "source_url": "https://www.ihchina.cn/project_details/23868.html",
+    "source_title": "农历二十四节气（送大暑船）",
+    "row_quote": "“送大暑船”，是以椒江区葭沚街道一带渔村为中心区域举办的集送五圣仪式、民间文艺表演等为一体的综合性、群体传承的民俗活动。"
+  },
+  {
+    "name": "石塘七夕习俗",
+    "city": "台州",
+    "type": "festival",
+    "level": "国家级非物质文化遗产（七夕节扩展项目）",
+    "source_url": "https://www.ihchina.cn/project_details/14928.html",
+    "source_title": "七夕节（石塘七夕习俗）",
+    "row_quote": "石塘七夕习俗流行于浙江温岭沿海的石塘、箬山一带，为16岁以下儿童于七夕节之日向七娘妈祈福的传统民间活动。"
+  },
+  {
+    "name": "玉环文旦旅游节",
+    "city": "台州",
+    "type": "festival",
+    "level": "",
+    "source_url": "http://wgltj.zjtz.gov.cn/art/2022/11/22/art_1229568808_58906789.html",
+    "source_title": "2022玉环文旦旅游节，开幕啦！",
+    "row_quote": "特别是玉环文旦旅游节，活动丰富、主题新颖，通过十多年的连续举办，成为玉环市展示独特文化、孵化旅游品牌、探索共富路径、加强交流合作的重要平台和窗口。"
+  },
+  {
+    "name": "中国（温岭）曙光节",
+    "city": "台州",
+    "type": "festival",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B8%A9%E5%B2%AD%E5%B8%82",
+    "source_title": "温岭市",
+    "row_quote": "中国（温岭）曙光节：自2000年起，每年元旦在石塘镇千年曙光园举行迎曙光活动。"
+  },
+  {
+    "name": "济公传说",
+    "city": "台州",
+    "type": "legend",
+    "level": "国家级非物质文化遗产",
+    "source_url": "https://www.ihchina.cn/project_details/12205.html",
+    "source_title": "济公传说",
+    "row_quote": "济公传说是以南宋禅宗高僧道济的故事发展演变而来的一种民间口头文学，以天台为中心分布于浙江省境内，并由此辐射全国，影响世界。"
+  },
+  {
+    "name": "和合二仙",
+    "city": "台州",
+    "type": "legend",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%8B%BE%E5%BE%97",
+    "source_title": "拾得",
+    "row_quote": "拾得（？—？），唐朝诗僧。和寒山、丰干一起隐居于天台山国清寺，被誉为“国清三隐”。拾得與寒山二禪師，於民間合稱和合二仙供奉之。"
+  },
+  {
+    "name": "济公",
+    "city": "台州",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B5%8E%E5%85%AC",
+    "source_title": "济公",
+    "row_quote": "济公（1148年—1209年），南宋時期佛教楊岐宗禪師，台州（今浙江省台州市天台县赤城街道永宁村）人，法號道濟"
+  },
+  {
+    "name": "张伯端",
+    "city": "台州",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E4%BC%AF%E7%AB%AF",
+    "source_title": "张伯端",
+    "row_quote": "张伯端（987年—1082年），字平叔，一名用成或用诚（或谓得道后改名用成），号紫阳，因尊为“紫阳真人”。又人称“悟真先生”。北宋台州临海（今属浙江）人，全真派南宗五祖（南五祖）之第一祖。"
+  },
+  {
+    "name": "方国珍",
+    "city": "台州",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%96%B9%E5%9B%BD%E7%8F%8D",
+    "source_title": "方国珍",
+    "row_quote": "方国珍（1319年—1374年5月8日），名珍，字国珍，又作谷珍，以字行，後改谷贞，又作谷真，元朝江浙行省台州路黄岩县人，元末民变领袖之一，最先起兵抗元。"
+  },
+  {
+    "name": "柯九思",
+    "city": "台州",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%9F%AF%E4%B9%9D%E6%80%9D",
+    "source_title": "柯九思",
+    "row_quote": "柯九思（1290年—1343年），字敬仲，号丹丘生，别号五云阁吏。浙江仙居人，元代文物鉴藏家，画家。"
+  },
+  {
+    "name": "杜范",
+    "city": "台州",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%9D%9C%E8%8C%83",
+    "source_title": "杜范",
+    "row_quote": "杜範（1182年—1245年5月19日），字成之或成己，號立齋，黃岩杜家村人。"
+  },
+  {
+    "name": "国清寺",
+    "city": "台州",
+    "type": "scenic",
+    "level": "全国重点文物保护单位",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E6%B8%85%E5%AF%BA",
+    "source_title": "國清寺",
+    "row_quote": "國清寺是一所佛教寺院，位於中华人民共和国浙江台州天台縣城北天台山麓，建成於隋代，已有一千四百多年歷史，乃中國佛教天台宗和日本佛教天台宗的祖庭。"
+  },
+  {
+    "name": "桃渚城",
+    "city": "台州",
+    "type": "scenic",
+    "level": "全国重点文物保护单位",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%A1%83%E6%B8%9A%E5%9F%8E",
+    "source_title": "桃渚城",
+    "row_quote": "桃渚城，位于浙江省临海市东南41公里东海之滨的桃渚镇城里村，东南距海仅10余公里。明正统八年（1443年）建。桃渚城是明代专门为抗倭而设置的千户所所城，周长1366米，城高4.5米，现除垛口外，城墙主体及三个城门（包括瓮城）均保持完好。"
+  },
+  {
+    "name": "长屿硐天",
+    "city": "台州",
+    "type": "scenic",
+    "level": "国家4A级旅游景区、世界地质公园",
+    "source_url": "https://zh.wikipedia.org/wiki/%E9%95%BF%E5%B1%BF%E7%A1%90%E5%A4%A9",
+    "source_title": "长屿硐天",
+    "row_quote": "长屿洞天位于浙江省温岭市新河镇，因长屿山中石矿资源丰富，经过南北朝以来1500年人工开采石板，形成了石洞群，共有28个洞群，1314多个硐穴，总面积为3.3平方公里。"
+  },
+  {
+    "name": "石梁飞瀑",
+    "city": "台州",
+    "type": "scenic",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E6%A2%81%E9%A3%9E%E7%80%91",
+    "source_title": "石梁飞瀑",
+    "row_quote": "石梁飞瀑位于台州市天台县城东北14.5千米的石桥山中，发源于华顶的福溪，会合了大兴坑和金溪，流向石桥山。两涧在瞻风桥下形成瀑布群，三折穿梁而出，从高30多米的峭壁上直泻深潭，色如霜雪、势若雷霆。"
+  },
+  {
+    "name": "黄沙狮子",
+    "city": "台州",
+    "type": "intangible",
+    "level": "国家级非物质文化遗产（狮舞）",
+    "source_url": "https://www.ihchina.cn/project_details/12868.html",
+    "source_title": "狮舞（黄沙狮子）",
+    "row_quote": "“黄沙狮子”始创于北宋年间，主要活动于浙江临海市西北山区白水洋镇的黄沙洋一带。此地民风剽悍，朴茂近古，崇尚习武，且舞狮风俗由来已久。"
+  },
+  {
+    "name": "大奏鼓",
+    "city": "台州",
+    "type": "intangible",
+    "level": "国家级非物质文化遗产（鼓舞）",
+    "source_url": "https://www.ihchina.cn/project_details/12990.html",
+    "source_title": "鼓舞（大奏鼓）",
+    "row_quote": "大奏鼓原名“车鼓亭”，是浙江省温岭市石塘镇一带流行的一种渔村传统舞蹈。据说大奏鼓随福建惠安渔民迁移流传到石塘，至今已有三百多年的历史。"
+  },
+  {
+    "name": "处州白莲",
+    "city": "丽水",
+    "type": "cuisine",
+    "level": "国家地理标志证明商标",
+    "source_url": "http://www.lishui.gov.cn/art/2022/5/10/art_1229218389_57334126.html",
+    "source_title": "我家乡的地标：丽水覆盆子、处州白莲",
+    "row_quote": "自隋开皇九年（589年）置处州以来，州治都设在莲都，故把产于莲都的莲子称为“处州白莲”，至今已有1400多年的种植历史。"
+  },
+  {
+    "name": "庆元香菇",
+    "city": "丽水",
+    "type": "cuisine",
+    "level": "中国农产品地理标志",
+    "source_url": "http://www.zjqy.gov.cn/art/2021/11/23/art_1229356027_58944289.html",
+    "source_title": "省政府命名！庆元香菇小镇入选省级特色小镇",
+    "row_quote": "2019年“庆元林菇共育系统”通过农业农村部遴选，被列入全球重要农业文化遗产项目之一；2020年小镇成功创建国家3A级旅游景区，“庆元香菇”获得“中国农产品地理标志”称号，并入选首批中欧地理标志协定名单"
+  },
+  {
+    "name": "惠明茶",
+    "city": "丽水",
+    "type": "cuisine",
+    "level": "全国重点名茶",
+    "source_url": "http://www.lishui.gov.cn/art/2012/1/10/art_1229433645_57185502.html",
+    "source_title": "惠明茶",
+    "row_quote": "金奖惠明，又称云和惠明、景宁惠明，简 称惠明茶。因1915年在巴拿马国博览会上荣获一等奖证书与金质章而名声大振。"
+  },
+  {
+    "name": "松阳银猴",
+    "city": "丽水",
+    "type": "cuisine",
+    "level": "浙江省名茶、浙江十大名茶",
+    "source_url": "http://syxww.zjol.com.cn/syxww/system/2010/06/24/012291633.shtml",
+    "source_title": "松阳银猴国内名茶中的珍品",
+    "row_quote": "松阳银猴茶原产于赤寿乡半古月村，于1981年利用福云池边3号品种芽叶研制而成。经不断改进完善，连续三届评为浙江省一类优质茶，并于1984年正式评定为浙江省名茶。"
+  },
+  {
+    "name": "遂昌长粽",
+    "city": "丽水",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "http://zj.people.com.cn/n2/2022/0602/c186327-35298225.html",
+    "source_title": "丽水遂昌：一根长粽裹住山乡共富幸福“甜”",
+    "row_quote": "“我们的遂昌长粽又名‘长情粽’‘分享粽’。一家人一起分享一根长粽，寓意长长久久、团团圆圆。”"
+  },
+  {
+    "name": "缙云爽面",
+    "city": "丽水",
+    "type": "cuisine",
+    "level": "浙江非遗产品、浙江名小吃",
+    "source_url": "https://www.thepaper.cn/newsDetail_forward_18290103",
+    "source_title": "妈妈的味道之缙云爽面",
+    "row_quote": "缙云爽面是丽水市缙云县极具地方特色的传统小吃，被中国烹饪协会、浙江省农业厅评为“中餐特色小吃”和“浙江名小吃”，是浙江非遗产品。缙云爽面色泽金黄，细如银丝，选用传统农耕有机栽培的优质小麦品种，以古老的传统工具，经五次反复发酵和十四道独特工艺流程，烹制出的爽面Q弹可口、滋溜顺滑"
+  },
+  {
+    "name": "畲族三月三",
+    "city": "丽水",
+    "type": "festival",
+    "level": "国家级非物质文化遗产",
+    "source_url": "https://www.ihchina.cn/project_details/15094.html",
+    "source_title": "畲族三月三",
+    "row_quote": "农历三月初三是畲族人民的传统节日，畲民对它的重视程度可与春节相媲美。浙江省景宁县是全国唯一的畲族自治县，畲族三月三的习俗即在这里流传。"
+  },
+  {
+    "name": "缙云轩辕祭典",
+    "city": "丽水",
+    "type": "festival",
+    "level": "国家级非物质文化遗产（黄帝祭典）",
+    "source_url": "https://www.ihchina.cn/project_details/14977.html",
+    "source_title": "黄帝祭典（缙云轩辕祭典）",
+    "row_quote": "世代传承至今的缙云轩辕氏祭祀，分春（清明）秋（重阳）二祭，形式分黄帝祠宇大殿祭拜、各地宗祠祭拜或自家“道坛”（民居四合院的天井）祭拜等多种。"
+  },
+  {
+    "name": "班春劝农",
+    "city": "丽水",
+    "type": "festival",
+    "level": "国家级非物质文化遗产（二十四节气扩展项目）",
+    "source_url": "https://www.ihchina.cn/solarname_details/49.html",
+    "source_title": "班春劝农",
+    "row_quote": "“班春劝农”是遂昌的传统迎春文化形式。“班”同“颁”，“班春”即颁布春令，“劝农”以劝农事，策励春耕。"
+  },
+  {
+    "name": "梅源芒种开犁节",
+    "city": "丽水",
+    "type": "festival",
+    "level": "国家级非物质文化遗产（二十四节气扩展项目）",
+    "source_url": "https://www.ihchina.cn/project_details/23869.html",
+    "source_title": "农历二十四节气（梅源芒种开犁节）",
+    "row_quote": "梅源芒种开犁节是浙江省云和县梅源山区农民在每年芒种期间启动夏耕的一项民俗活动，民间也叫“牛大王节”，活动范围主要集中在云和县西南崇头镇一带以梅竹村、下垟村为中心的18个村落中。"
+  },
+  {
+    "name": "庆元香菇文化节",
+    "city": "丽水",
+    "type": "festival",
+    "level": "",
+    "source_url": "http://www.lishui.gov.cn/art/2022/11/12/art_1229218389_57340585.html",
+    "source_title": "第十二届庆元香菇文化节暨2022年庆元人才科技峰会开幕",
+    "row_quote": "11月10日晚，由中国食用菌协会、浙江省农业农村厅、浙江省文化和旅游厅、丽水市人民政府共同主办的第十二届庆元香菇文化节暨2022年庆元人才科技峰会在庆元开幕。"
+  },
+  {
+    "name": "刘伯温传说",
+    "city": "丽水",
+    "type": "legend",
+    "level": "国家级非物质文化遗产",
+    "source_url": "https://www.ihchina.cn/project_details/12258.html",
+    "source_title": "刘伯温传说",
+    "row_quote": "刘伯温传说源远流长，在其家乡浙南青田、文成一带家喻户晓、妇孺皆知。"
+  },
+  {
+    "name": "鼎湖峰黄帝传说",
+    "city": "丽水",
+    "type": "legend",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%BC%99%E4%BA%91%E5%8E%BF",
+    "source_title": "缙云县",
+    "row_quote": "当地流传黄帝在仙都鼎湖峰炼丹升天，因黄帝又名缙云氏，固由此得名。"
+  },
+  {
+    "name": "叶法善",
+    "city": "丽水",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%8F%B6%E6%B3%95%E5%96%84",
+    "source_title": "叶法善",
+    "row_quote": "叶法善（616年—720年），字道元，一字道素，括州括苍县（今浙江省丽水市）人。"
+  },
+  {
+    "name": "张玉娘",
+    "city": "丽水",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E7%8E%89%E5%A8%98",
+    "source_title": "张玉娘",
+    "row_quote": "张玉娘（1250年—1277年），字若琼，自号贞一居士（一说号一贞居士），女，浙江松阳人，宋末诗人，擅长诗词。"
+  },
+  {
+    "name": "章溢",
+    "city": "丽水",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%AB%A0%E6%BA%A2",
+    "source_title": "章溢",
+    "row_quote": "章溢（1314年—1369年），字三益，别号损斋，龙泉八都横溪村人。"
+  },
+  {
+    "name": "何执中",
+    "city": "丽水",
+    "type": "person",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%BD%95%E6%89%A7%E4%B8%AD",
+    "source_title": "何执中",
+    "row_quote": "何执中（1043年—1116年），字伯通，处州龙泉人，北宋政治人物。"
+  },
+  {
+    "name": "吴三公",
+    "city": "丽水",
+    "type": "person",
+    "level": "",
+    "source_url": "http://www.lishui.gov.cn/art/2022/11/12/art_1229218389_57340585.html",
+    "source_title": "第十二届庆元香菇文化节暨2022年庆元人才科技峰会开幕",
+    "row_quote": "期间将举办庆元人才科技峰会、香菇始祖吴三公朝圣大典、浙西南中药产业高峰论坛"
+  },
+  {
+    "name": "河阳村",
+    "city": "丽水",
+    "type": "scenic",
+    "level": "国家4A级旅游景区、全国重点文物保护单位",
+    "source_url": "https://zh.wikipedia.org/wiki/%E6%B2%B3%E9%98%B3%E6%9D%91",
+    "source_title": "河阳村",
+    "row_quote": "河阳村乡土建筑位于浙江省丽水市缙云县新建镇河阳村，为朱氏血缘村落建筑群。河阳村三面环山，一面临水，东西长约730米，南北宽约500，面积约0.4平方公里，始建于五代，元代规划重建。"
+  },
+  {
+    "name": "石门洞",
+    "city": "丽水",
+    "type": "scenic",
+    "level": "道教三十六小洞天",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E9%97%A8%E6%B4%9E%E6%91%A9%E5%B4%96%E9%A2%98%E5%88%BB",
+    "source_title": "石门洞摩崖题刻",
+    "row_quote": "石门洞摩崖题刻位于浙江省丽水市青田县高市乡石门洞风景区内月洞旗鼓山处。唐代时，石门洞被列为道教三十六小洞天之第十二洞天。"
+  },
+  {
+    "name": "处州廊桥",
+    "city": "丽水",
+    "type": "scenic",
+    "level": "全国重点文物保护单位",
+    "source_url": "https://zh.wikipedia.org/wiki/%E5%A4%84%E5%B7%9E%E5%BB%8A%E6%A1%A5",
+    "source_title": "处州廊桥",
+    "row_quote": "处州廊桥是浙江省丽水市的廊桥的总称。2013年，其中25座分布在庆元县、龙泉市、景宁畲族自治县、青田县、松阳县等地的廊桥以处州廊桥之名成为全国重点文物保护单位"
+  },
+  {
+    "name": "巾子峰",
+    "city": "丽水",
+    "type": "scenic",
+    "level": "浙江省森林康养基地",
+    "source_url": "http://www.lishui.gov.cn/art/2021/11/30/art_1229440614_57329210.html",
+    "source_title": "巾子峰森林公园",
+    "row_quote": "巾子峰森林公园距庆元县城17公里，总面积5751.8公顷。该公园位于福建武夷山——浙江雁荡山两大跨省域国家级风景名胜区中间核心地带，拥有可观两省三县的海拔1561米的巾子峰、有丽水十大峡谷之一的“千岗峡”、有“濛洲八景”之一的“巾子祥云”，还有省内罕见的万亩天然次生阔叶林带，旅游资源丰富，自然生态条件优越，是浙江省少有的未被开发的旅游处女地。"
+  },
+  {
+    "name": "延庆寺塔",
+    "city": "丽水",
+    "type": "scenic",
+    "level": "",
+    "source_url": "http://www.lishui.gov.cn/art/2021/1/18/art_1229268129_57312375.html",
+    "source_title": "“丽博观古•处州遗存”——延庆寺塔",
+    "row_quote": "延庆寺塔位于松阳县城西云龙山下，三面环山，南面是广袤的松古平原，与“石笋仙踪”、“百仞云峰”等胜景遥遥相望。塔始建于北宋咸平二年（999），咸平五年建成。"
+  },
+  {
+    "name": "杨家堂",
+    "city": "丽水",
+    "type": "scenic",
+    "level": "中国传统村落",
+    "source_url": "http://www.songyang.gov.cn/art/2023/3/8/art_1229361217_58989202.html",
+    "source_title": "深耕“乡村旅游”，松阳杨家堂村持续擦亮“国家传统村落”金名片",
+    "row_quote": "“国家地理”杂志赋予杨家堂“金色布达拉宫”的美誉，称之为“最后的江南秘境”。"
+  },
+  {
+    "name": "箬寮原始林",
+    "city": "丽水",
+    "type": "scenic",
+    "level": "",
+    "source_url": "http://www.lishui.gov.cn/art/2021/11/30/art_1229440615_57329217.html",
+    "source_title": "箬寮原始森林景区",
+    "row_quote": "箬寮原始林区（自然保护区） 距松阳县城50公里，景区面积近万亩，山险、岩怪、树奇，自然景观独特，海拔1500米的主峰西北一硕大无比的擎天巨石拔地而起，陡峭的崖壁上虬龙般的苍松横空而出，大有长啸一声山鸣谷应之势。"
+  },
+  {
+    "name": "百山祖",
+    "city": "丽水",
+    "type": "scenic",
+    "level": "国家级自然保护区",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%99%BE%E5%B1%B1%E7%A5%96",
+    "source_title": "百山祖",
+    "row_quote": "百山祖国家级自然保护区位于浙江省庆元县，面积约108.8平方千米。管理处设于庆元县百山祖乡车根村，距庆元县城38千米，距丽水市261公里。主峰海拔1856.7米，为浙江第二高峰，享有“百山之祖”及“三江之源”之美誉。"
+  },
+  {
+    "name": "丽水鼓词",
+    "city": "丽水",
+    "type": "intangible",
+    "level": "国家级非物质文化遗产",
+    "source_url": "https://www.ihchina.cn/project_details/13765.html",
+    "source_title": "丽水鼓词",
+    "row_quote": "丽水鼓词是在浙江省丽水市及缙云县、云和县、松阳县、景宁畲族自治县和青田县流布的以丽水方音说唱相间表演的说书形式。因以鼓为主要伴奏乐器，故称“丽水鼓词”。"
+  },
+  {
+    "name": "畲族彩带编织技艺",
+    "city": "丽水",
+    "type": "intangible",
+    "level": "国家级非物质文化遗产",
+    "source_url": "https://www.ihchina.cn/project_details/23560.html",
+    "source_title": "彩带编织技艺（畲族彩带编织技艺）",
+    "row_quote": "畲族彩带又称“山哈带”“字带”，是畲族传统的手工编织品，其编制技艺主要流布于浙江省丽水市景宁畲族自治县的畲村畲寨，以东弄村、岗石村、安亭村等村镇为主要分布区域，并辐射至周边地区。"
+  },
+  {
+    "name": "遂昌昆曲十番",
+    "city": "丽水",
+    "type": "intangible",
+    "level": "国家级非物质文化遗产（十番音乐）",
+    "source_url": "https://www.ihchina.cn/project_details/12540.html",
+    "source_title": "十番音乐（遂昌昆曲十番）",
+    "row_quote": "遂昌昆曲十番以民间器乐演奏传统昆曲曲牌，是我国一种极具特色的器乐表演形式。它形成于明代晚期，源头直接来自正（苏州）昆的曲唱谱。"
+  },
+  {
+    "name": "木拱桥传统营造技艺",
+    "city": "丽水",
+    "type": "intangible",
+    "level": "国家级非物质文化遗产",
+    "source_url": "https://www.ihchina.cn/project_details/19965.html",
+    "source_title": "木拱桥传统营造技艺",
+    "row_quote": "庆元县位于浙江省西南部，境内谷深涧幽，人们苦于“舟楫不通”，望壑兴叹。在此情形下，木拱廊桥便应运而生，成为山区必备的交通设施。据光绪《庆元县志》记载，自宋代以来，庆元县境内营造过各式木拱廊桥两百三十多座，目前尚存九十余座，为全国之冠。"
+  }
+]

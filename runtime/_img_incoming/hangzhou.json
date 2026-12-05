@@ -1,0 +1,242 @@
+[
+ {
+  "entity": "西湖",
+  "city": "杭州",
+  "entity_id": "hz-xihu",
+  "file": "runtime/image_db/files/杭州/4b9a47ad50/img1.jpg",
+  "width": 3504,
+  "height": 2336,
+  "title": "West Lake - Hangzhou, China.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:West_Lake_-_Hangzhou%2C_China.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "artist": "Louisa Salazar",
+  "description": "Leifeng Pagoda as seen from West Lake in Hangzhou, China.",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "西湖",
+  "city": "杭州",
+  "entity_id": "hz-xihu",
+  "file": "runtime/image_db/files/杭州/4b9a47ad50/img2.jpg",
+  "width": 2560,
+  "height": 1536,
+  "title": "West Lake in Hangzhou 1.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:West_Lake_in_Hangzhou_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Pauloleong2002",
+  "description": "This photo has been taken in the country: China",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "西湖",
+  "city": "杭州",
+  "entity_id": "hz-xihu",
+  "file": "runtime/image_db/files/杭州/4b9a47ad50/img3.jpg",
+  "width": 1706,
+  "height": 1280,
+  "title": "西湖黄昏.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E6%B9%96%E9%BB%84%E6%98%8F.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Lqy328",
+  "description": "​西湖黄昏景色",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "灵隐寺·飞来峰",
+  "city": "杭州",
+  "entity_id": "hz-lingyinsi",
+  "file": "runtime/image_db/files/杭州/ff22e7381e/img1.jpg",
+  "width": 4080,
+  "height": 3072,
+  "title": "浙江省杭州市灵隐寺石窟.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B5%99%E6%B1%9F%E7%9C%81%E6%9D%AD%E5%B7%9E%E5%B8%82%E7%81%B5%E9%9A%90%E5%AF%BA%E7%9F%B3%E7%AA%9F.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Wshzhcn",
+  "description": "Lingyin Temple in Hangzhou is not only one of the most renowned Buddhist monasteries in Jiangnan, but also home to the Feilai Peak grottoes, a true treasure of Buddhist art. Feilai",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "灵隐寺·飞来峰",
+  "city": "杭州",
+  "entity_id": "hz-lingyinsi",
+  "file": "runtime/image_db/files/杭州/ff22e7381e/img2.jpg",
+  "width": 4032,
+  "height": 3024,
+  "title": "浙江省杭州市灵隐寺石窟佛像.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B5%99%E6%B1%9F%E7%9C%81%E6%9D%AD%E5%B7%9E%E5%B8%82%E7%81%B5%E9%9A%90%E5%AF%BA%E7%9F%B3%E7%AA%9F%E4%BD%9B%E5%83%8F.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "Wshzhcn",
+  "description": "Lingyin Temple in Hangzhou is not only one of the most renowned Buddhist monasteries in Jiangnan, but also home to the Feilai Peak grottoes, a true treasure of Buddhist art. Feilai",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "灵隐寺·飞来峰",
+  "city": "杭州",
+  "entity_id": "hz-lingyinsi",
+  "file": "runtime/image_db/files/杭州/ff22e7381e/img3.jpg",
+  "width": 1453,
+  "height": 1600,
+  "title": "杭州. 灵隐寺（飞来峰） - panoramio.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E6%9D%AD%E5%B7%9E._%E7%81%B5%E9%9A%90%E5%AF%BA%EF%BC%88%E9%A3%9E%E6%9D%A5%E5%B3%B0%EF%BC%89_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "zhiyin586@163.com",
+  "description": "杭州. 灵隐寺（飞来峰）",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "良渚古城遗址",
+  "city": "杭州",
+  "entity_id": "hz-qingminghetu",
+  "file": "runtime/image_db/files/杭州/9bb9008a02/img1.jpg",
+  "width": 5472,
+  "height": 3648,
+  "title": "Liangzhu High Dams, 2020-10-18 02.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Liangzhu_High_Dams%2C_2020-10-18_02.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Siyuwj",
+  "description": "​良渚古城高坝遗址（老虎岭遗址）",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "杭州宋城",
+  "city": "杭州",
+  "entity_id": "hz-wuzhen-side",
+  "file": "runtime/image_db/files/杭州/25f84abd7e/img1.jpg",
+  "width": 1430,
+  "height": 790,
+  "title": "宋城千古情舞台演出",
+  "source": "宋城官网",
+  "source_url": "https://www.songcn.com/show/1",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "宋城集团",
+  "description": "宋城千古情舞台演出",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "杭州宋城",
+  "city": "杭州",
+  "entity_id": "hz-wuzhen-side",
+  "file": "runtime/image_db/files/杭州/25f84abd7e/img2.jpg",
+  "width": 1430,
+  "height": 790,
+  "title": "宋城千古情演员与舞台",
+  "source": "宋城官网",
+  "source_url": "https://www.songcn.com/show/1",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "宋城集团",
+  "description": "宋城千古情演员与舞台",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "杭州乐园景区",
+  "city": "杭州",
+  "entity_id": "hz-sce-fe7ffb",
+  "file": "runtime/image_db/files/杭州/fe7ffb62fe/img1.jpg",
+  "width": 1518,
+  "height": 934,
+  "title": "杭州乐园旋转秋千项目",
+  "source": "杭州乐园官网（宋城集团）",
+  "source_url": "https://www.songcn.com/theme/1",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "宋城集团",
+  "description": "杭州乐园旋转秋千项目",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "杭州乐园景区",
+  "city": "杭州",
+  "entity_id": "hz-sce-fe7ffb",
+  "file": "runtime/image_db/files/杭州/fe7ffb62fe/img2.jpg",
+  "width": 1430,
+  "height": 952,
+  "title": "杭州乐园激流勇进项目",
+  "source": "杭州乐园官网（宋城集团）",
+  "source_url": "https://www.songcn.com/theme/1",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "宋城集团",
+  "description": "杭州乐园激流勇进项目",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "良渚古城遗址",
+  "city": "杭州",
+  "entity_id": "hz-qingminghetu",
+  "file": "runtime/image_db/files/杭州/9bb9008a02/img2.jpg",
+  "width": 5472,
+  "height": 3648,
+  "title": "Liangzhu High Dams, 2020-10-18 11.jpg",
+  "source": "commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Liangzhu_High_Dams,_2020-10-18_11.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Siyuwj",
+  "description": "​良渚古城高坝遗址（岗公岭遗址）",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ }
+]

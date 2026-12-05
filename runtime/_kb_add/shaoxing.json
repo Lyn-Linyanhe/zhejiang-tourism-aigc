@@ -1,0 +1,407 @@
+[
+  {
+    "name": "绍兴黄酒",
+    "city": "绍兴",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/绍兴酒",
+    "source_title": "绍兴酒 - 维基百科，自由的百科全书",
+    "row_quote": "绍兴酒主要是指产自中华人民共和国浙江省绍兴市的黄酒，属于酿造酒的一种。"
+  },
+  {
+    "name": "霉干菜",
+    "city": "绍兴",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/梅菜",
+    "source_title": "梅菜 - 维基百科，自由的百科全书",
+    "row_quote": "绍兴霉干菜或称乌干菜，有芥菜干、油菜干、白菜干之分，是一种合称，不能单纯的说梅干菜等同于霉干菜。"
+  },
+  {
+    "name": "茴香豆",
+    "city": "绍兴",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/茴香豆",
+    "source_title": "茴香豆 - 维基百科，自由的百科全书",
+    "row_quote": "茴香豆是浙江省绍兴市一带的常见下酒物之俗称，颜色青黄，表皮起皱，因鲁迅的《孔乙己》一文而闻名。"
+  },
+  {
+    "name": "绍兴臭豆腐",
+    "city": "绍兴",
+    "type": "cuisine",
+    "level": "绍兴市级非物质文化遗产（2015）",
+    "source_url": "https://www.feiyiw.cn/mobile/index.php?act=view&app=article&article_id=32437",
+    "source_title": "【传统技艺】绍兴臭豆腐制作技艺（绍兴市）",
+    "row_quote": "绍兴臭豆腐依旧按照传统手工技艺进行生产，用苋菜梗卤浸制，所生产的臭豆腐外酥内嫩、清咸奇鲜，味美无以伦比，亦臭亦香的特色更是独领风骚。"
+  },
+  {
+    "name": "绍兴大鹅",
+    "city": "绍兴",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "http://sxwg.sx.gov.cn/art/2024/11/27/art_1229534582_59016829.html",
+    "source_title": "绍兴大鹅 - 绍兴市文化广电旅游局",
+    "row_quote": "绍兴养鹅历史悠久，古代传说中有一个“会稽鸟耘”的故事：大禹在位十年，外出巡狩，死在会稽，于是就有鸟来为这个地方耘田，啄去杂草。"
+  },
+  {
+    "name": "绍兴醉鸡",
+    "city": "绍兴",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "http://sxwg.sx.gov.cn/art/2024/9/19/art_1229534582_59016520.html",
+    "source_title": "绍兴醉鸡 - 绍兴市文化广电旅游局",
+    "row_quote": "醉鸡属于地道的绍兴菜，据说绍兴醉鸡的历史可以追溯到宋朝，可谓家喻户晓，来绍必尝。"
+  },
+  {
+    "name": "嵊州小笼包",
+    "city": "绍兴",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "https://www.szzj.gov.cn/art/2025/5/12/art_1529971_59100287.html",
+    "source_title": "嵊州小笼包 - 嵊州市人民政府",
+    "row_quote": "嵊州小笼包收口留孔，形似鲤鱼嘴，以“皮薄馅多，韧滑弹润，汤汁鲜美”著称。"
+  },
+  {
+    "name": "次坞打面",
+    "city": "绍兴",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "https://www.zj.gov.cn/dctslm/bxqw/art/2020/art_9182a72c685f47519f946a190536750c.html",
+    "source_title": "次坞打面 - 浙江省人民政府门户网站",
+    "row_quote": "很多诸暨人爱吃面，大概这简简单单的一碗次坞打面，就是家乡的味道。作为诸暨次坞镇的传统风味小吃。次坞打面与草塔的羊肉、安华牛淘汤等齐名，是来到诸暨不得不尝的美味。"
+  },
+  {
+    "name": "桔红糕",
+    "city": "绍兴",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "http://sxwg.sx.gov.cn/art/2024/11/5/art_1229534582_59016711.html",
+    "source_title": "桔红糕 - 绍兴市文化广电旅游局",
+    "row_quote": "绍兴桔红糕（又称橘红糕、吉红糕）具体起源时间无明确记载，但据传始于清嘉庆年间，至今已有200余年历史。"
+  },
+  {
+    "name": "黄酒棒冰",
+    "city": "绍兴",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "http://sxwg.sx.gov.cn/art/2024/9/14/art_1229534582_59016500.html",
+    "source_title": "黄酒棒冰 - 绍兴市文化广电旅游局",
+    "row_quote": "黄酒棒冰的制作工艺主要包括选用正宗的绍兴陈酿黄酒、秘制糯米以及细腻的奶油和牛奶作为原料。"
+  },
+  {
+    "name": "麦镬",
+    "city": "绍兴",
+    "type": "cuisine",
+    "level": "嵊州市级非物质文化遗产",
+    "source_url": "https://www.szzj.gov.cn/col/col1529971/art/2026/art_4d470d6f342249b7858ed9c869cb9af1.html",
+    "source_title": "麦镬 - 嵊州市人民政府",
+    "row_quote": "麦镬（huò）是嵊州特有的传统小吃，尤其在端午节前后食用，已被列入嵊州市非物质文化遗产名录。"
+  },
+  {
+    "name": "油墩果",
+    "city": "绍兴",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "https://www.szzj.gov.cn/col/col1529971/art/2026/art_476de5319a76486d95e0c84605311391.html",
+    "source_title": "油墩果 - 嵊州市人民政府",
+    "row_quote": "油墩果是嵊州经典街头小吃，外酥里嫩、咸香多汁，《繁花》里的“油墩儿”就是它。外形多为椭圆或圆形，鸭蛋大小，金黄酥脆。"
+  },
+  {
+    "name": "嵊州榨面",
+    "city": "绍兴",
+    "type": "cuisine",
+    "level": "",
+    "source_url": "https://www.szzj.gov.cn/art/2025/5/14/art_1529971_59100379.html",
+    "source_title": "嵊州榨面 - 嵊州市人民政府",
+    "row_quote": "榨面又名米粉干，产于越乡-浙江嵊州，据绍兴志记载，明清时期当地乡民常以榨面作为馈赠佳品，或送之产妇，或赠之长者，或赠之亲友，以示吉祥如意。"
+  },
+  {
+    "name": "兰亭书法节",
+    "city": "绍兴",
+    "type": "festival",
+    "level": "绍兴市主办年度书法节",
+    "source_url": "https://www.sxlanting.com/new/2196.html",
+    "source_title": "墨香四溢，雅韵千年||第四十二届兰亭书法节盛大开幕！",
+    "row_quote": "第四十二届兰亭书法节由绍兴市人民政府主办；浙江省书法家协会、中共绍兴市委宣传部、绍兴市文化广电旅游局、绍兴市文学艺术界联合会、绍兴市文化旅游集团有限公司、绍兴市兰亭文化旅游度假区管委会承办。"
+  },
+  {
+    "name": "大禹祭典",
+    "city": "绍兴",
+    "type": "festival",
+    "level": "国家级非物质文化遗产（第一批，2006）",
+    "source_url": "https://www.ihchina.cn/project_details/14996.html",
+    "source_title": "大禹祭典 - 中国非物质文化遗产网",
+    "row_quote": "大禹陵位于浙江省绍兴市东南的会稽山。《越绝书·越绝外传记地传》称：“禹因病亡死，葬会稽。”据“夏商周断代工程”研究确定，禹在位10年葬于会稽时为公元前2062年，距今已有四千多年。"
+  },
+  {
+    "name": "绍兴舜王庙会",
+    "city": "绍兴",
+    "type": "festival",
+    "level": "国家级非物质文化遗产（第五批，2021）",
+    "source_url": "https://www.ihchina.cn/project_details/23882.html",
+    "source_title": "庙会（绍兴舜王庙会） - 中国非物质文化遗产网",
+    "row_quote": "绍兴舜王庙会是绍兴南部会稽山区在每年季秋九月举行的集祭祀、文艺表演与商贸交易为一体的民俗活动。它以祭祀舜帝为中心，依托绍兴柯桥王坛镇双江溪舜王庙展开，内容包括神灵崇拜、传说、仪式、民间艺术、经贸活动等，是当地民众创造、传承、共享的非物质文化遗产。"
+  },
+  {
+    "name": "绍兴黄酒节",
+    "city": "绍兴",
+    "type": "festival",
+    "level": "绍兴市年度黄酒节",
+    "source_url": "http://www.shaoxing.com.cn/p/2899640.html",
+    "source_title": "第27届绍兴黄酒节上午开幕 - 绍兴网",
+    "row_quote": "今天上午，2021中国国际黄酒产业博览会暨第27届绍兴黄酒节在奥体开幕。"
+  },
+  {
+    "name": "安昌腊月风情节",
+    "city": "绍兴",
+    "type": "festival",
+    "level": "安昌古镇年度节庆",
+    "source_url": "http://travel.sina.com.cn/97/2011-02-04/1217.html",
+    "source_title": "安昌古镇腊月风情节 - 新浪旅游",
+    "row_quote": "从2000年开始，在每年的1月份都要举行安昌古镇腊月风情节，推出诸如水乡社戏、船上迎亲、民俗婚礼、古镇庙会、传统手工艺表演等特色活动项目，集中展示民俗风情，有兴趣的游客可直接参与各项活动。"
+  },
+  {
+    "name": "中国越剧艺术节",
+    "city": "绍兴",
+    "type": "festival",
+    "level": "国家级越剧艺术节（第六届，2026）",
+    "source_url": "https://www.shaoxing.com.cn/p/3442309.html",
+    "source_title": "第六届中国越剧艺术节闭幕式在嵊州举行 - 绍兴网",
+    "row_quote": "6月12日晚，第六届中国越剧艺术节闭幕式，在越剧故乡嵊州市体育中心举行，为这场为期近一个月的文化盛会画上圆满句号，也为越剧迈入第三个甲子再启新程。"
+  },
+  {
+    "name": "西施文化节",
+    "city": "绍兴",
+    "type": "festival",
+    "level": "诸暨市西施文化节（第八届，2018）",
+    "source_url": "http://www.shaoxing.com.cn/p/81205.html",
+    "source_title": "诸暨第八届西施文化节盛大开幕啦！ - 绍兴网",
+    "row_quote": "12月4日上午，中国·诸暨第八届西施文化节暨西施文化的传承与弘扬研讨会在诸暨隆重举行。"
+  },
+  {
+    "name": "曹娥庙会",
+    "city": "绍兴",
+    "type": "festival",
+    "level": "上虞区传统庙会",
+    "source_url": "https://www.shaoxing.com.cn/yuanchuang/p/2626794.html",
+    "source_title": "上虞曹娥庙举行盛大庙会，香客云集纪念孝女曹娥 - 绍兴网",
+    "row_quote": "按照习俗，每年农历五月廿二日举办隆重的庙会活动，以纪念孝女曹娥。"
+  },
+  {
+    "name": "西施传说",
+    "city": "绍兴",
+    "type": "legend",
+    "level": "国家级非物质文化遗产（第一批，2006）",
+    "source_url": "https://www.ihchina.cn/project_details/12204.html",
+    "source_title": "西施传说 - 中国非物质文化遗产网",
+    "row_quote": "西施居中国古代四大美女之首，是中国传统文化中美的象征。西施传说的发端地——浙江省中北部的诸暨，曾是春秋时期越国的古都。"
+  },
+  {
+    "name": "徐文长故事",
+    "city": "绍兴",
+    "type": "legend",
+    "level": "国家级非物质文化遗产（第二批，2008）",
+    "source_url": "https://www.ihchina.cn/project_details/12286.html",
+    "source_title": "徐文长故事 - 中国非物质文化遗产网",
+    "row_quote": "徐文长故事是汉民族重要的机智人物故事之一，产生于明代中晚期，至今绵延不绝。"
+  },
+  {
+    "name": "梁祝传说",
+    "city": "绍兴",
+    "type": "legend",
+    "level": "国家级非物质文化遗产（第一批，2006）",
+    "source_url": "https://zh.wikipedia.org/wiki/梁山伯与祝英台",
+    "source_title": "梁山伯与祝英台 - 维基百科，自由的百科全书",
+    "row_quote": "相传东晋时，浙江上虞祝家有一女祝英台（又名：祝九妹），女扮男装到杭州游学，途中遇到会稽来的同学梁山伯，两人便相偕同行。"
+  },
+  {
+    "name": "曹娥投江",
+    "city": "绍兴",
+    "type": "legend",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/曹娥",
+    "source_title": "曹娥 - 维基百科，自由的百科全书",
+    "row_quote": "当时曹娥年仅十四岁，遂投江而死，五日后曹娥尸抱父尸出，乡人为纪念曹娥的孝节，遂改舜江为曹娥江，并以曹娥为水神。"
+  },
+  {
+    "name": "女儿红",
+    "city": "绍兴",
+    "type": "legend",
+    "level": "绍兴黄酒传统民俗",
+    "source_url": "https://zh.wikipedia.org/wiki/花雕",
+    "source_title": "花雕 - 维基百科，自由的百科全书",
+    "row_quote": "此后千百年间，古绍兴一带逐渐形成“生女必酿女儿酒，嫁女必饮女儿红”的习俗，人们更把这种酒当名贵的礼品来款待最尊贵的客人。"
+  },
+  {
+    "name": "兰亭雅集",
+    "city": "绍兴",
+    "type": "legend",
+    "level": "",
+    "source_url": "https://zh.wikipedia.org/wiki/兰亭集序",
+    "source_title": "兰亭集序 - 维基百科，自由的百科全书",
+    "row_quote": "晋穆帝永和九年（353年）三月初，王羲之与儿子王凝之、王徽之、王操之、王献之，孙统、李充、孙绰、谢安、支遁、太原王蕴、许询、广汉王彬之、高平郗昙、余姚令谢胜等“少长群贤”共42人在会稽山阴集会，为兰亭集会，是时有二十六人得诗三十七首，后辑为《兰亭诗》。"
+  },
+  {
+    "name": "大禹传说",
+    "city": "绍兴",
+    "type": "legend",
+    "level": "国家级非物质文化遗产（大禹祭典，第一批，2006）",
+    "source_url": "https://www.ihchina.cn/project_details/14996.html",
+    "source_title": "大禹祭典 - 中国非物质文化遗产网",
+    "row_quote": "《越绝书·越绝外传记地传》称：“禹因病亡死，葬会稽。”"
+  },
+  {
+    "name": "虞舜传说",
+    "city": "绍兴",
+    "type": "legend",
+    "level": "浙江省级非物质文化遗产（第三批，2009）",
+    "source_url": "https://www.feiyiw.cn/index.php?act=view&app=article&article_id=32245",
+    "source_title": "【民间文学】虞舜传说（绍兴市）",
+    "row_quote": "上虞，史载乃虞舜的出生地。《水经注》引《晋太康三年地记》载：“舜避丹朱于此，故以名县。百官从之，故县北有百官桥。亦云舜与诸侯会事讫，因相娱乐，故曰上娱（娱通虞）。”西汉史家司马迁在《史记·五帝本纪·正义》引《会稽旧志》云：“舜，上虞人。去虞三十里有姚丘，即舜所生也。”"
+  },
+  {
+    "name": "鲁迅",
+    "city": "绍兴",
+    "type": "person",
+    "level": "中国现代文学家、思想家",
+    "source_url": "https://zh.wikipedia.org/wiki/鲁迅",
+    "source_title": "鲁迅 - 维基百科，自由的百科全书",
+    "row_quote": "周树人（1881年9月25日—1936年10月19日），原名周樟寿，字豫山、豫亭，后改字豫才，笔名鲁迅，浙江绍兴人，中国近代作家、设计师、新文化运动领袖之一。"
+  },
+  {
+    "name": "蔡元培",
+    "city": "绍兴",
+    "type": "person",
+    "level": "教育家、北京大学校长",
+    "source_url": "https://zh.wikipedia.org/wiki/蔡元培",
+    "source_title": "蔡元培 - 维基百科，自由的百科全书",
+    "row_quote": "蔡元培（1868年1月11日—1940年3月5日），字仲申，又字鹤卿、民友、孑民，号隺庼，小名宜哥，小字意可，乳名阿培，并曾化名蔡振、周子馀，男，浙江绍兴府山阴县（今绍兴市）人，原籍绍兴诸暨，中国近代革命家、教育家、政治人物、翻译家。"
+  },
+  {
+    "name": "秋瑾",
+    "city": "绍兴",
+    "type": "person",
+    "level": "近代民主革命志士",
+    "source_url": "https://zh.wikipedia.org/wiki/秋瑾",
+    "source_title": "秋瑾 - 维基百科，自由的百科全书",
+    "row_quote": "秋瑾（1875年11月8日—1907年7月15日），初名闺瑾，乳名玉姑，字璿卿，号旦吾，留学日本后改名瑾，号（或作别号）竞雄，自称鉴湖女侠，笔名秋千、汉侠女儿，曾用笔名白萍。浙江省绍兴府山阴县人，生于福建省福州府闽县。中国近代女权运动家、革命志士。"
+  },
+  {
+    "name": "周恩来",
+    "city": "绍兴",
+    "type": "person",
+    "level": "中华人民共和国国务院总理",
+    "source_url": "https://zh.wikipedia.org/wiki/周恩来",
+    "source_title": "周恩来 - 维基百科，自由的百科全书",
+    "row_quote": "周恩来（1898年3月5日—1976年1月8日），字翔宇，小名大鸾，祖籍浙江绍兴，生于江苏淮安，原正国级领导人。"
+  },
+  {
+    "name": "王羲之",
+    "city": "绍兴",
+    "type": "person",
+    "level": "东晋书法家、书圣",
+    "source_url": "https://zh.wikipedia.org/wiki/王羲之",
+    "source_title": "王羲之 - 维基百科，自由的百科全书",
+    "row_quote": "353年（永和九年三月三日），50岁的王羲之与孙绰、许询、谢尚、支遁等当时一流名士42人于会稽山阴（浙江绍兴）之兰亭赏酒玩诗。"
+  },
+  {
+    "name": "徐渭",
+    "city": "绍兴",
+    "type": "person",
+    "level": "明代文学家、书画家",
+    "source_url": "https://zh.wikipedia.org/wiki/徐渭",
+    "source_title": "徐渭 - 维基百科，自由的百科全书",
+    "row_quote": "徐渭（1521年3月12日—1593年），字文长，号青藤老人、青藤道士、天池生、天池山人、天池渔隐、金垒、 金回山人、山阴布衣、白鹇山人、鹅鼻山侬、田丹水、田水月，浙江绍兴府山阴县人，明朝文学家、书画家、军事家。"
+  },
+  {
+    "name": "西施",
+    "city": "绍兴",
+    "type": "person",
+    "level": "中国古代四大美女之一",
+    "source_url": "https://zh.wikipedia.org/wiki/西施",
+    "source_title": "西施 - 维基百科，自由的百科全书",
+    "row_quote": "西施又称西子，传闻本名施夷光，越国诸暨人，中国古代四大美女之一，2003年浙江省诸暨市兴建了西施故里加以纪念。"
+  },
+  {
+    "name": "东湖",
+    "city": "绍兴",
+    "type": "scenic",
+    "level": "绍兴著名园林景区",
+    "source_url": "https://www.sxyc.gov.cn/art/2021/2/19/art_1559713_59025834.html",
+    "source_title": "东湖景区 - 绍兴市越城区人民政府",
+    "row_quote": "东湖，位于绍兴城东5公里处，与运河仅一堤相隔，是浙东大运河及唐诗之路的重要节点，被誉为“浙东古运河边的璀璨明珠”。"
+  },
+  {
+    "name": "柯岩",
+    "city": "绍兴",
+    "type": "scenic",
+    "level": "国家4A级旅游景区",
+    "source_url": "https://www.kq.gov.cn/art/2019/11/25/art_1504948_40488782.html",
+    "source_title": "柯岩风景区 - 绍兴市柯桥区人民政府",
+    "row_quote": "柯岩风景区位于绍兴城西8公里处，离杭州东郊12公里。它南濒鉴湖，北倚柯山，毗邻萧山国际机场，104国道、杭甬高速直达，区位环境优越。"
+  },
+  {
+    "name": "新昌大佛寺",
+    "city": "绍兴",
+    "type": "scenic",
+    "level": "国家4A级旅游区",
+    "source_url": "https://www.zj.gov.cn/dctslm/Ajjq/art/2020/art_0c13a987c55b46fe9635dee0e996e9c6.html",
+    "source_title": "新昌大佛寺 - 浙江省人民政府门户网站",
+    "row_quote": "景区位于新昌南明山中，紧依县城，是天姥山国家级风景名胜区、国家4A级旅游区、国家地质公园。"
+  },
+  {
+    "name": "会稽山",
+    "city": "绍兴",
+    "type": "scenic",
+    "level": "中国五大镇山之南镇",
+    "source_url": "https://zh.wikipedia.org/wiki/会稽山",
+    "source_title": "会稽山 - 维基百科，自由的百科全书",
+    "row_quote": "会（kuài）稽（jī）山，原名茅山、苗山，亦称亩山、防山、镇山、覆釜山、宛委山、嵞山，位于浙江省绍兴市南部，长约100公里。"
+  },
+  {
+    "name": "绍剧",
+    "city": "绍兴",
+    "type": "intangible",
+    "level": "国家级非物质文化遗产（第二批，2008）",
+    "source_url": "https://www.ihchina.cn/project_details/13490.html",
+    "source_title": "绍剧 - 中国非物质文化遗产网",
+    "row_quote": "绍剧又称“绍兴乱弹”，流行于浙江绍兴北部及相邻省区。"
+  },
+  {
+    "name": "新昌调腔",
+    "city": "绍兴",
+    "type": "intangible",
+    "level": "国家级非物质文化遗产（第一批，2006）",
+    "source_url": "https://www.ihchina.cn/project_details/13155.html",
+    "source_title": "新昌调腔 - 中国非物质文化遗产网",
+    "row_quote": "新昌调腔是古老的戏曲声腔之一，又名掉腔、绍兴高调、新昌高腔，以新昌为中心，流布于浙东绍兴、萧山、上虞、余姚、嵊县、宁海等地。"
+  },
+  {
+    "name": "嵊州竹编",
+    "city": "绍兴",
+    "type": "intangible",
+    "level": "国家级非物质文化遗产（第一批，2006）",
+    "source_url": "https://www.ihchina.cn/project_details/14073.html",
+    "source_title": "嵊州竹编 - 中国非物质文化遗产网",
+    "row_quote": "嵊州地处浙江东部，曹娥江上游，四明山西麓，竹资源丰富，且劈篾性能好，适宜发展竹编工艺。"
+  },
+  {
+    "name": "绍兴平湖调",
+    "city": "绍兴",
+    "type": "intangible",
+    "level": "国家级非物质文化遗产（第一批，2006）",
+    "source_url": "https://www.ihchina.cn/project_details/13614.html",
+    "source_title": "绍兴平湖调 - 中国非物质文化遗产网",
+    "row_quote": "绍兴平湖调又称“越郡南词”，简称“绍兴平调”，是流行于浙江绍兴及其周围地区的一种曲艺形式，因所唱主要曲调为【平湖调】而得名。相传这一曲艺初创于明代初期，成型于清代初期。"
+  },
+  {
+    "name": "绍兴目连戏",
+    "city": "绍兴",
+    "type": "intangible",
+    "level": "国家级非物质文化遗产（第四批，2014）",
+    "source_url": "https://www.ihchina.cn/project_details/13373.html",
+    "source_title": "目连戏（绍兴目连戏） - 中国非物质文化遗产网",
+    "row_quote": "绍兴目连戏，是指流传于浙江省绍兴市及所属各县以目连救母为题材的戏文，是绍兴水乡“社戏”乃至民间戏曲的主要剧种之一。"
+  }
+]

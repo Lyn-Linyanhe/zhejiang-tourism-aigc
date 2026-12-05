@@ -1,0 +1,302 @@
+[
+  {
+    "entity": "江郎山",
+    "city": "衢州",
+    "entity_id": "qz-jianglangshan",
+    "file": "runtime/image_db/files/衢州/b8c0792547/img1.jpg",
+    "width": 3840,
+    "height": 2880,
+    "title": "File:20240608 Jianglang Shan (103530).jpg",
+    "source": "wikimedia-commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:20240608_Jianglang_Shan_(103530).jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artist": "Yumeto",
+    "description": "江郎山三爿石远眺",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "江郎山",
+    "city": "衢州",
+    "entity_id": "qz-jianglangshan",
+    "file": "runtime/image_db/files/衢州/b8c0792547/img2.jpg",
+    "width": 3840,
+    "height": 2560,
+    "title": "File:Mount Jianglang.jpg",
+    "source": "wikimedia-commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mount_Jianglang.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Tyj1982338",
+    "description": "江郎山峰林与登山步道",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "江郎山",
+    "city": "衢州",
+    "entity_id": "qz-jianglangshan",
+    "file": "runtime/image_db/files/衢州/b8c0792547/img3.jpg",
+    "width": 3840,
+    "height": 2560,
+    "title": "File:Jiangshan Jianglangshan 2016.11.19 16-55-01.jpg",
+    "source": "wikimedia-commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jiangshan_Jianglangshan_2016.11.19_16-55-01.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artist": "Zhangzhugang",
+    "description": "江郎山丹霞绝壁",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "廿八都古镇",
+    "city": "衢州",
+    "entity_id": "qz-nianbadu",
+    "file": "runtime/image_db/files/衢州/ce88a9a608/img1.jpg",
+    "width": 3840,
+    "height": 2880,
+    "title": "File:20240608 Nianbadu.jpg",
+    "source": "wikimedia-commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:20240608_Nianbadu.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artist": "Yumeto",
+    "description": "廿八都古镇街巷",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "廿八都古镇",
+    "city": "衢州",
+    "entity_id": "qz-nianbadu",
+    "file": "runtime/image_db/files/衢州/ce88a9a608/img2.jpg",
+    "width": 3840,
+    "height": 2880,
+    "title": "File:20240608 Nianbadu Xi.jpg",
+    "source": "wikimedia-commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:20240608_Nianbadu_Xi.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artist": "Yumeto",
+    "description": "枫溪穿廿八都古镇",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "廿八都古镇",
+    "city": "衢州",
+    "entity_id": "qz-nianbadu",
+    "file": "runtime/image_db/files/衢州/ce88a9a608/img3.jpg",
+    "width": 3840,
+    "height": 2560,
+    "title": "File:Jiangshan Nianbadu 2012.08.20 11-32-22.jpg",
+    "source": "wikimedia-commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jiangshan_Nianbadu_2012.08.20_11-32-22.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Zhangzhugang",
+    "description": "廿八都珠坡桥",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "龙游石窟",
+    "city": "衢州",
+    "entity_id": "qz-longyoushiku",
+    "file": "runtime/image_db/files/衢州/7001d4d14a/img1.jpg",
+    "width": 3840,
+    "height": 2560,
+    "title": "File:Longyou Xiaonanhai Shishi 2016.12.11 15-26-33.jpg",
+    "source": "wikimedia-commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Longyou_Xiaonanhai_Shishi_2016.12.11_15-26-33.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artist": "Zhangzhugang",
+    "description": "龙游石窟洞窟内部",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "龙游石窟",
+    "city": "衢州",
+    "entity_id": "qz-longyoushiku",
+    "file": "runtime/image_db/files/衢州/7001d4d14a/img2.jpg",
+    "width": 3840,
+    "height": 2560,
+    "title": "File:Longyou Xiaonanhai Shishi 2016.12.11 15-51-03.jpg",
+    "source": "wikimedia-commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Longyou_Xiaonanhai_Shishi_2016.12.11_15-51-03.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artist": "Zhangzhugang",
+    "description": "龙游石窟石室穹顶与凿痕",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "龙游石窟",
+    "city": "衢州",
+    "entity_id": "qz-longyoushiku",
+    "file": "runtime/image_db/files/衢州/7001d4d14a/img3.jpg",
+    "width": 3840,
+    "height": 2560,
+    "title": "File:Longyou Xiaonanhai Shishi 2016.12.11 15-45-29.jpg",
+    "source": "wikimedia-commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Longyou_Xiaonanhai_Shishi_2016.12.11_15-45-29.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artist": "Zhangzhugang",
+    "description": "龙游石窟5号洞",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "龙游民居苑景区",
+    "city": "衢州",
+    "entity_id": "qz-sce-a2e382",
+    "file": "runtime/image_db/files/衢州/a2e38279a5/img1.jpg",
+    "width": 3840,
+    "height": 2560,
+    "title": "File:Longyou Jimingshan Minjuyuan 2016.12.10 15-03-18.jpg",
+    "source": "wikimedia-commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Longyou_Jimingshan_Minjuyuan_2016.12.10_15-03-18.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artist": "Zhangzhugang",
+    "description": "龙游民居苑迁建民居",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "龙游民居苑景区",
+    "city": "衢州",
+    "entity_id": "qz-sce-a2e382",
+    "file": "runtime/image_db/files/衢州/a2e38279a5/img2.jpg",
+    "width": 3840,
+    "height": 2560,
+    "title": "File:Longyou Jimingshan Minjuyuan 2016.12.10 15-22-34.jpg",
+    "source": "wikimedia-commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Longyou_Jimingshan_Minjuyuan_2016.12.10_15-22-34.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artist": "Zhangzhugang",
+    "description": "龙游民居苑滋树堂内部",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "龙游民居苑景区",
+    "city": "衢州",
+    "entity_id": "qz-sce-a2e382",
+    "file": "runtime/image_db/files/衢州/a2e38279a5/img3.jpg",
+    "width": 3840,
+    "height": 2560,
+    "title": "File:Longyou Jimingshan Minjuyuan 2016.12.10 15-57-59.jpg",
+    "source": "wikimedia-commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Longyou_Jimingshan_Minjuyuan_2016.12.10_15-57-59.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artist": "Zhangzhugang",
+    "description": "龙游民居苑廊桥",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "根宫佛国文化旅游区",
+    "city": "衢州",
+    "entity_id": "qz-sce-bc7887",
+    "file": "runtime/image_db/files/衢州/bc7887f281/img1.jpg",
+    "width": 1440,
+    "height": 884,
+    "title": "根雕恐龙群",
+    "source": "根宫佛国文化旅游区官网",
+    "source_url": "http://www.qzzg.com/jingdianjieshao/",
+    "license": "官网图（授权待核）",
+    "license_url": "",
+    "artist": "",
+    "description": "根宫佛国根雕恐龙群",
+    "watermark": false,
+    "location_verified": "官网页面明确为该地",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "根宫佛国文化旅游区",
+    "city": "衢州",
+    "entity_id": "qz-sce-bc7887",
+    "file": "runtime/image_db/files/衢州/bc7887f281/img2.jpg",
+    "width": 1599,
+    "height": 1199,
+    "title": "根宫佛国建筑群",
+    "source": "根宫佛国文化旅游区官网",
+    "source_url": "http://www.qzzg.com/jingdianjieshao/",
+    "license": "官网图（授权待核）",
+    "license_url": "",
+    "artist": "",
+    "description": "根宫佛国建筑群与醉根宝塔",
+    "watermark": false,
+    "location_verified": "官网页面明确为该地",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "根宫佛国文化旅游区",
+    "city": "衢州",
+    "entity_id": "qz-sce-bc7887",
+    "file": "runtime/image_db/files/衢州/bc7887f281/img3.jpg",
+    "width": 1600,
+    "height": 1039,
+    "title": "根雕人物群像",
+    "source": "根宫佛国文化旅游区官网",
+    "source_url": "http://www.qzzg.com/jingdianjieshao/",
+    "license": "官网图（授权待核）",
+    "license_url": "",
+    "artist": "",
+    "description": "根宫佛国根雕人物群像",
+    "watermark": false,
+    "location_verified": "官网页面明确为该地",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  }
+]

@@ -1,0 +1,1622 @@
+[
+ {
+  "entity": "云和梯田",
+  "city": "丽水",
+  "entity_id": "ls-yunhetitian",
+  "file": "runtime/image_db/files/丽水/0c2c6b90fa/img1.jpg",
+  "width": 5999,
+  "height": 3456,
+  "title": "云和梯田.jpg",
+  "source": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E5%92%8C%E6%A2%AF%E7%94%B0.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "唐代吉",
+  "description": "​秋日云和梯田阴雨蒙蒙",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "云和梯田",
+  "city": "丽水",
+  "entity_id": "ls-yunhetitian",
+  "file": "runtime/image_db/files/丽水/0c2c6b90fa/img2.jpg",
+  "width": 6000,
+  "height": 3375,
+  "title": "云和梯田某处的瀑布.jpg",
+  "source": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E5%92%8C%E6%A2%AF%E7%94%B0%E6%9F%90%E5%A4%84%E7%9A%84%E7%80%91%E5%B8%83.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "唐代吉",
+  "description": "​云和梯田下山路上的某处小瀑布",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "仙都",
+  "city": "丽水",
+  "entity_id": "ls-xiandu",
+  "file": "runtime/image_db/files/丽水/5b0db9cc8c/img1.jpg",
+  "width": 5472,
+  "height": 3648,
+  "title": "Jinyun Xiandu 2017.09.10 06-47-19.jpg",
+  "source": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jinyun_Xiandu_2017.09.10_06-47-19.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "artist": "Zhangzhugang",
+  "description": "Shiliang Bridge (石梁桥, Shíliáng qiáo, \"Stone Beam Bridge\") in front of Dinghu Peak (鼎湖峰, Dǐnghú fēng) in Jinyuan County, Lishui Prefecture, i",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "仙都",
+  "city": "丽水",
+  "entity_id": "ls-xiandu",
+  "file": "runtime/image_db/files/丽水/5b0db9cc8c/img2.jpg",
+  "width": 5472,
+  "height": 3648,
+  "title": "缙云仙都小赤壁婆媳岩 - panoramio.jpg",
+  "source": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E7%BC%99%E4%BA%91%E4%BB%99%E9%83%BD%E5%B0%8F%E8%B5%A4%E5%A3%81%E5%A9%86%E5%AA%B3%E5%B2%A9_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "江上清风1961",
+  "description": "缙云仙都小赤壁婆媳岩",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "仙都",
+  "city": "丽水",
+  "entity_id": "ls-xiandu",
+  "file": "runtime/image_db/files/丽水/5b0db9cc8c/img3.jpg",
+  "width": 5472,
+  "height": 3648,
+  "title": "缙云仙都朱潭山风光 - panoramio (8).jpg",
+  "source": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E7%BC%99%E4%BA%91%E4%BB%99%E9%83%BD%E6%9C%B1%E6%BD%AD%E5%B1%B1%E9%A3%8E%E5%85%89_-_panoramio_(8).jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "artist": "江上清风1961",
+  "description": "缙云仙都朱潭山风光",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "龙泉宝剑",
+  "city": "丽水",
+  "entity_id": "ls-longquanbaojian",
+  "file": "runtime/image_db/files/丽水/4187da0e13/img1.jpg",
+  "width": 6000,
+  "height": 4000,
+  "title": "龙泉宝剑厂（官网图）",
+  "source": "丽水市人民政府官网",
+  "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440609_57329150.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：龙泉宝剑厂",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "龙泉宝剑",
+  "city": "丽水",
+  "entity_id": "ls-longquanbaojian",
+  "file": "runtime/image_db/files/丽水/4187da0e13/img2.jpg",
+  "width": 944,
+  "height": 1511,
+  "title": "龙泉宝剑厂（官网图）",
+  "source": "丽水市人民政府官网",
+  "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440609_57329150.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：龙泉宝剑厂",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "松阳高腔",
+  "city": "丽水",
+  "entity_id": "ls-songyanggaoqiang",
+  "file": "runtime/image_db/files/丽水/259efefdef/img1.jpg",
+  "width": 3125,
+  "height": 1459,
+  "title": "老街变戏台 松阳高腔带火夜经济",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/6ac704ef98bfb574d6a9c226.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：老街变戏台 松阳高腔带火夜经济",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "松阳高腔",
+  "city": "丽水",
+  "entity_id": "ls-songyanggaoqiang",
+  "file": "runtime/image_db/files/丽水/259efefdef/img2.jpg",
+  "width": 1080,
+  "height": 811,
+  "title": "古韵新声 薪火相传！2026年松阳高腔文化周暨市文化特派员项目成果展示活动举行",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/6a3879cfb135956147ed4e90.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：古韵新声 薪火相传！2026年松阳高腔文化周暨市文化特派员项目成果展示活动举行",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "松阳高腔",
+  "city": "丽水",
+  "entity_id": "ls-songyanggaoqiang",
+  "file": "runtime/image_db/files/丽水/259efefdef/img3.jpg",
+  "width": 1080,
+  "height": 756,
+  "title": "古韵新声 薪火相传！2026年松阳高腔文化周暨市文化特派员项目成果展示活动举行",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/6a3879cfb135956147ed4e90.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：古韵新声 薪火相传！2026年松阳高腔文化周暨市文化特派员项目成果展示活动举行",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "畲族民歌",
+  "city": "丽水",
+  "entity_id": "ls-shezumingge",
+  "file": "runtime/image_db/files/丽水/1cfe04e8e5/img1.jpg",
+  "width": 2349,
+  "height": 1316,
+  "title": "文化的力量｜一支畲族民歌，唱响民族文化交融曲",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/6897d7905c34ff0eac33e2c0.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：文化的力量｜一支畲族民歌，唱响民族文化交融曲",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "畲族民歌",
+  "city": "丽水",
+  "entity_id": "ls-shezumingge",
+  "file": "runtime/image_db/files/丽水/1cfe04e8e5/img2.jpg",
+  "width": 1677,
+  "height": 901,
+  "title": "文化的力量｜一支畲族民歌，唱响民族文化交融曲",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/6897d7905c34ff0eac33e2c0.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：文化的力量｜一支畲族民歌，唱响民族文化交融曲",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "畲族民歌",
+  "city": "丽水",
+  "entity_id": "ls-shezumingge",
+  "file": "runtime/image_db/files/丽水/1cfe04e8e5/img3.jpg",
+  "width": 1280,
+  "height": 853,
+  "title": "文化的力量｜一支畲族民歌，唱响民族文化交融曲",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/6897d7905c34ff0eac33e2c0.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：文化的力量｜一支畲族民歌，唱响民族文化交融曲",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "缙云烧饼",
+  "city": "丽水",
+  "entity_id": "ls-jinyunshaobing",
+  "file": "runtime/image_db/files/丽水/4e21f62588/img1.jpg",
+  "width": 1280,
+  "height": 1106,
+  "title": "丽水日报头版｜缙云烧饼制作技艺随“中餐”入选人类非遗",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/6b0f62cedfd7cd1cebf58788.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：丽水日报头版｜缙云烧饼制作技艺随“中餐”入选人类非遗",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "缙云烧饼",
+  "city": "丽水",
+  "entity_id": "ls-jinyunshaobing",
+  "file": "runtime/image_db/files/丽水/4e21f62588/img2.jpg",
+  "width": 1493,
+  "height": 882,
+  "title": "瓯江特刊·聚焦｜一炉炭火映千年——缙云烧饼的山乡根脉与世界回响",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/6b120dcce746922941886a23.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：瓯江特刊·聚焦｜一炉炭火映千年——缙云烧饼的山乡根脉与世界回响",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "缙云烧饼",
+  "city": "丽水",
+  "entity_id": "ls-jinyunshaobing",
+  "file": "runtime/image_db/files/丽水/4e21f62588/img3.jpg",
+  "width": 1491,
+  "height": 875,
+  "title": "瓯江特刊·聚焦｜一炉炭火映千年——缙云烧饼的山乡根脉与世界回响",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/6b120dcce746922941886a23.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：瓯江特刊·聚焦｜一炉炭火映千年——缙云烧饼的山乡根脉与世界回响",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "十番音乐（遂昌昆曲十番）",
+  "city": "丽水",
+  "entity_id": "ls-int-186585",
+  "file": "runtime/image_db/files/丽水/1865851659/img1.jpg",
+  "width": 1366,
+  "height": 1025,
+  "title": "瓯江特刊｜奕山：一曲十番传古韵",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/6ac83373d079a903553460d6.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：瓯江特刊｜奕山：一曲十番传古韵",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "十番音乐（遂昌昆曲十番）",
+  "city": "丽水",
+  "entity_id": "ls-int-186585",
+  "file": "runtime/image_db/files/丽水/1865851659/img2.jpg",
+  "width": 1080,
+  "height": 1010,
+  "title": "瓯江特刊｜奕山：一曲十番传古韵",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/6ac83373d079a903553460d6.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：瓯江特刊｜奕山：一曲十番传古韵",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "十番音乐（遂昌昆曲十番）",
+  "city": "丽水",
+  "entity_id": "ls-int-186585",
+  "file": "runtime/image_db/files/丽水/1865851659/img3.jpg",
+  "width": 1080,
+  "height": 801,
+  "title": "瓯江特刊｜奕山：一曲十番传古韵",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/6ac83373d079a903553460d6.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：瓯江特刊｜奕山：一曲十番传古韵",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "灯舞（青田鱼灯舞）",
+  "city": "丽水",
+  "entity_id": "ls-int-1a1eea",
+  "file": "runtime/image_db/files/丽水/1a1eea8aab/img1.jpg",
+  "width": 1080,
+  "height": 720,
+  "title": "瓯江特刊·人物｜一盏鱼灯的时间",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/6ae3db2825323f1602c5ab10.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：瓯江特刊·人物｜一盏鱼灯的时间",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "灯舞（青田鱼灯舞）",
+  "city": "丽水",
+  "entity_id": "ls-int-1a1eea",
+  "file": "runtime/image_db/files/丽水/1a1eea8aab/img2.jpg",
+  "width": 1080,
+  "height": 718,
+  "title": "火出圈！这盏鱼灯，惊艳大展",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/6adc6644d5e1816322265c0f.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：火出圈！这盏鱼灯，惊艳大展",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "灯舞（青田鱼灯舞）",
+  "city": "丽水",
+  "entity_id": "ls-int-1a1eea",
+  "file": "runtime/image_db/files/丽水/1a1eea8aab/img3.jpg",
+  "width": 1080,
+  "height": 675,
+  "title": "瓯江特刊·人物｜一盏鱼灯的时间",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/6ae3db2825323f1602c5ab10.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：瓯江特刊·人物｜一盏鱼灯的时间",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "畲族三月三",
+  "city": "丽水",
+  "entity_id": "ls-int-a4b6ba",
+  "file": "runtime/image_db/files/丽水/a4b6ba8a9c/img1.jpg",
+  "width": 3369,
+  "height": 2246,
+  "title": "景宁“三月三”宣讲有新意 烟火里讲活文化故事",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/69e9bfb05ececc2a3198b475.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：景宁“三月三”宣讲有新意 烟火里讲活文化故事",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "畲族三月三",
+  "city": "丽水",
+  "entity_id": "ls-int-a4b6ba",
+  "file": "runtime/image_db/files/丽水/a4b6ba8a9c/img2.jpg",
+  "width": 3238,
+  "height": 2159,
+  "title": "景宁“三月三”宣讲有新意 烟火里讲活文化故事",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/69e9bfb05ececc2a3198b475.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：景宁“三月三”宣讲有新意 烟火里讲活文化故事",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "畲族三月三",
+  "city": "丽水",
+  "entity_id": "ls-int-a4b6ba",
+  "file": "runtime/image_db/files/丽水/a4b6ba8a9c/img3.jpg",
+  "width": 2551,
+  "height": 1913,
+  "title": "景宁“三月三”宣讲有新意 烟火里讲活文化故事",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/69e9bfb05ececc2a3198b475.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：景宁“三月三”宣讲有新意 烟火里讲活文化故事",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "松阳双童山景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-a060cb",
+  "file": "runtime/image_db/files/丽水/a060cbe2e5/img1.jpg",
+  "width": 800,
+  "height": 534,
+  "title": "双童山（官网图）",
+  "source": "丽水市文广体旅局官网",
+  "source_url": "https://www.lishui.gov.cn/art/2022/11/9/art_1229440615_57340489.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：双童山",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "松阳双童山景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-a060cb",
+  "file": "runtime/image_db/files/丽水/a060cbe2e5/img2.jpg",
+  "width": 800,
+  "height": 533,
+  "title": "双童山（官网图）",
+  "source": "丽水市文广体旅局官网",
+  "source_url": "https://www.lishui.gov.cn/art/2022/11/9/art_1229440615_57340489.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：双童山",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "松阳双童山景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-a060cb",
+  "file": "runtime/image_db/files/丽水/a060cbe2e5/img3.jpg",
+  "width": 800,
+  "height": 452,
+  "title": "双童山（官网图）",
+  "source": "丽水市文广体旅局官网",
+  "source_url": "https://www.lishui.gov.cn/art/2022/11/9/art_1229440615_57340489.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：双童山",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "古堰画乡景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-9b847a",
+  "file": "runtime/image_db/files/丽水/9b847a0172/img1.jpg",
+  "width": 5451,
+  "height": 3066,
+  "title": "古堰画乡（官网图）",
+  "source": "丽水市文广体旅局官网",
+  "source_url": "https://www.lishui.gov.cn/art/2022/11/8/art_1229440608_57340417.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：古堰画乡",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "古堰画乡景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-9b847a",
+  "file": "runtime/image_db/files/丽水/9b847a0172/img2.jpg",
+  "width": 4928,
+  "height": 3280,
+  "title": "古堰画乡（官网图）",
+  "source": "丽水市文广体旅局官网",
+  "source_url": "https://www.lishui.gov.cn/art/2022/11/8/art_1229440608_57340417.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：古堰画乡",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "古堰画乡景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-9b847a",
+  "file": "runtime/image_db/files/丽水/9b847a0172/img3.jpg",
+  "width": 4681,
+  "height": 2630,
+  "title": "古堰画乡（官网图）",
+  "source": "丽水市文广体旅局官网",
+  "source_url": "https://www.lishui.gov.cn/art/2022/11/8/art_1229440608_57340417.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：古堰画乡",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "宝溪景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-a40d37",
+  "file": "runtime/image_db/files/丽水/a40d37a016/img1.jpg",
+  "width": 6000,
+  "height": 3620,
+  "title": "宝溪（官网图）",
+  "source": "丽水市文广体旅局官网",
+  "source_url": "https://www.lishui.gov.cn/art/2022/11/8/art_1229440609_57340421.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：宝溪",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "宝溪景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-a40d37",
+  "file": "runtime/image_db/files/丽水/a40d37a016/img2.jpg",
+  "width": 800,
+  "height": 533,
+  "title": "宝溪（官网图）",
+  "source": "丽水市文广体旅局官网",
+  "source_url": "https://www.lishui.gov.cn/art/2022/11/8/art_1229440609_57340421.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：宝溪",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "宝溪景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-a40d37",
+  "file": "runtime/image_db/files/丽水/a40d37a016/img3.jpg",
+  "width": 800,
+  "height": 533,
+  "title": "宝溪（官网图）",
+  "source": "丽水市文广体旅局官网",
+  "source_url": "https://www.lishui.gov.cn/art/2022/11/8/art_1229440609_57340421.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：宝溪",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "大木山茶园景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-0b4b41",
+  "file": "runtime/image_db/files/丽水/0b4b41f9bb/img1.jpg",
+  "width": 1199,
+  "height": 799,
+  "title": "大木山（官网图）",
+  "source": "丽水市文广体旅局官网",
+  "source_url": "https://www.lishui.gov.cn/art/2022/11/9/art_1229440615_57340488.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：大木山",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "大木山茶园景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-0b4b41",
+  "file": "runtime/image_db/files/丽水/0b4b41f9bb/img2.jpg",
+  "width": 1199,
+  "height": 373,
+  "title": "大木山（官网图）",
+  "source": "丽水市文广体旅局官网",
+  "source_url": "https://www.lishui.gov.cn/art/2022/11/9/art_1229440615_57340488.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：大木山",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "大木山茶园景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-0b4b41",
+  "file": "runtime/image_db/files/丽水/0b4b41f9bb/img3.jpg",
+  "width": 800,
+  "height": 475,
+  "title": "大木山（官网图）",
+  "source": "丽水市文广体旅局官网",
+  "source_url": "https://www.lishui.gov.cn/art/2022/11/9/art_1229440615_57340488.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：大木山",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "浙江龙泉中国青瓷小镇.披云青瓷文化园景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-2669db",
+  "file": "runtime/image_db/files/丽水/2669dbbabe/img1.jpg",
+  "width": 1366,
+  "height": 911,
+  "title": "深读丽水｜“青瓷小镇”复苏进行时",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/68af9dc6c617b27785840df7.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：深读丽水｜“青瓷小镇”复苏进行时",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "浙江龙泉中国青瓷小镇.披云青瓷文化园景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-2669db",
+  "file": "runtime/image_db/files/丽水/2669dbbabe/img2.jpg",
+  "width": 1366,
+  "height": 806,
+  "title": "深读丽水｜“青瓷小镇”复苏进行时",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/68af9dc6c617b27785840df7.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：深读丽水｜“青瓷小镇”复苏进行时",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "浙江龙泉中国青瓷小镇.披云青瓷文化园景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-2669db",
+  "file": "runtime/image_db/files/丽水/2669dbbabe/img3.jpg",
+  "width": 1131,
+  "height": 509,
+  "title": "深读丽水｜“青瓷小镇”复苏进行时",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/68af9dc6c617b27785840df7.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：深读丽水｜“青瓷小镇”复苏进行时",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "箬寮原始林景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-246301",
+  "file": "runtime/image_db/files/丽水/246301a81b/img1.jpg",
+  "width": 6000,
+  "height": 1634,
+  "title": "走进百山祖园区征集作品展播 | 箬寮尖 晨曦之恋（组照）",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/68982e4a86f915771d4ec4fb.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：走进百山祖园区征集作品展播 | 箬寮尖 晨曦之恋（组照）",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "箬寮原始林景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-246301",
+  "file": "runtime/image_db/files/丽水/246301a81b/img2.jpg",
+  "width": 6000,
+  "height": 1473,
+  "title": "走进百山祖园区征集作品展播 | 箬寮尖 晨曦之恋（组照）",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/68982e4a86f915771d4ec4fb.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：走进百山祖园区征集作品展播 | 箬寮尖 晨曦之恋（组照）",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "南尖岩景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-658768",
+  "file": "runtime/image_db/files/丽水/658768b214/img1.jpg",
+  "width": 6000,
+  "height": 4000,
+  "title": "国家AAAA级旅游景区——南尖岩（官网图）",
+  "source": "丽水市人民政府官网",
+  "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440613_57329190.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：国家AAAA级旅游景区——南尖岩",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "南尖岩景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-658768",
+  "file": "runtime/image_db/files/丽水/658768b214/img2.jpg",
+  "width": 4283,
+  "height": 2855,
+  "title": "国家AAAA级旅游景区——南尖岩（官网图）",
+  "source": "丽水市人民政府官网",
+  "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440613_57329190.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：国家AAAA级旅游景区——南尖岩",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "南尖岩景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-658768",
+  "file": "runtime/image_db/files/丽水/658768b214/img3.jpg",
+  "width": 4233,
+  "height": 2648,
+  "title": "国家AAAA级旅游景区——南尖岩（官网图）",
+  "source": "丽水市人民政府官网",
+  "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440613_57329190.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：国家AAAA级旅游景区——南尖岩",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "东西岩景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-5ef0b7",
+  "file": "runtime/image_db/files/丽水/5ef0b7993d/img1.jpg",
+  "width": 800,
+  "height": 533,
+  "title": "国家AAAA级旅游景区——东西岩（官网图）",
+  "source": "丽水市人民政府官网",
+  "source_url": "https://www.lishui.gov.cn/art/2023/5/22/art_1229440608_57346567.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：国家AAAA级旅游景区——东西岩",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "东西岩景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-5ef0b7",
+  "file": "runtime/image_db/files/丽水/5ef0b7993d/img2.jpg",
+  "width": 800,
+  "height": 533,
+  "title": "国家AAAA级旅游景区——东西岩（官网图）",
+  "source": "丽水市人民政府官网",
+  "source_url": "https://www.lishui.gov.cn/art/2023/5/22/art_1229440608_57346567.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：国家AAAA级旅游景区——东西岩",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "东西岩景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-5ef0b7",
+  "file": "runtime/image_db/files/丽水/5ef0b7993d/img3.jpg",
+  "width": 800,
+  "height": 533,
+  "title": "国家AAAA级旅游景区——东西岩（官网图）",
+  "source": "丽水市人民政府官网",
+  "source_url": "https://www.lishui.gov.cn/art/2023/5/22/art_1229440608_57346567.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：国家AAAA级旅游景区——东西岩",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "畲乡之窗景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-c30bf1",
+  "file": "runtime/image_db/files/丽水/c30bf17935/img1.jpg",
+  "width": 1024,
+  "height": 683,
+  "title": "国家AAAA级旅游景区——景宁中国大均畲乡之窗（官网图）",
+  "source": "丽水市人民政府官网",
+  "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440612_57329183.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：国家AAAA级旅游景区——景宁中国大均畲乡之窗",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "畲乡之窗景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-c30bf1",
+  "file": "runtime/image_db/files/丽水/c30bf17935/img2.jpg",
+  "width": 777,
+  "height": 507,
+  "title": "国家AAAA级旅游景区——景宁中国大均畲乡之窗（官网图）",
+  "source": "丽水市人民政府官网",
+  "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440612_57329183.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：国家AAAA级旅游景区——景宁中国大均畲乡之窗",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "畲乡之窗景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-c30bf1",
+  "file": "runtime/image_db/files/丽水/c30bf17935/img3.jpg",
+  "width": 779,
+  "height": 503,
+  "title": "国家AAAA级旅游景区——景宁中国大均畲乡之窗（官网图）",
+  "source": "丽水市人民政府官网",
+  "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440612_57329183.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：国家AAAA级旅游景区——景宁中国大均畲乡之窗",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "河阳古民居景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-099913",
+  "file": "runtime/image_db/files/丽水/099913fb49/img1.jpg",
+  "width": 3504,
+  "height": 4884,
+  "title": "河阳民居（官网图）",
+  "source": "丽水市人民政府官网",
+  "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440610_57329164.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：河阳民居",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "河阳古民居景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-099913",
+  "file": "runtime/image_db/files/丽水/099913fb49/img2.jpg",
+  "width": 2421,
+  "height": 3000,
+  "title": "河阳民居（官网图）",
+  "source": "丽水市人民政府官网",
+  "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440610_57329164.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：河阳民居",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "云和湖仙宫景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-15de02",
+  "file": "runtime/image_db/files/丽水/15de02ed32/img1.jpg",
+  "width": 1366,
+  "height": 1025,
+  "title": "2026首届云和湖桨板定向赛暨第五届云和水上运动嘉年华火热开赛",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/6ae8338e2750a2306690693a.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：2026首届云和湖桨板定向赛暨第五届云和水上运动嘉年华火热开赛",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "云和湖仙宫景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-15de02",
+  "file": "runtime/image_db/files/丽水/15de02ed32/img2.jpg",
+  "width": 1366,
+  "height": 1025,
+  "title": "2026首届云和湖桨板定向赛暨第五届云和水上运动嘉年华火热开赛",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/6ae8338e2750a2306690693a.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：2026首届云和湖桨板定向赛暨第五届云和水上运动嘉年华火热开赛",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "云和湖仙宫景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-15de02",
+  "file": "runtime/image_db/files/丽水/15de02ed32/img3.jpg",
+  "width": 1280,
+  "height": 852,
+  "title": "图说丽水｜鸬鹚栖息云和湖",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/691a663377e7447aa2c5fc2d.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：图说丽水｜鸬鹚栖息云和湖",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "黄龙景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-fa8ebf",
+  "file": "runtime/image_db/files/丽水/fa8ebf10a0/img1.jpg",
+  "width": 4256,
+  "height": 2832,
+  "title": "国家AAAA级旅游景区——缙云黄龙景区（官网图）",
+  "source": "丽水市人民政府官网",
+  "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440610_57329154.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：国家AAAA级旅游景区——缙云黄龙景区",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "黄龙景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-fa8ebf",
+  "file": "runtime/image_db/files/丽水/fa8ebf10a0/img2.jpg",
+  "width": 3460,
+  "height": 2404,
+  "title": "国家AAAA级旅游景区——缙云黄龙景区（官网图）",
+  "source": "丽水市人民政府官网",
+  "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440610_57329154.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：国家AAAA级旅游景区——缙云黄龙景区",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "百山祖景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-f69144",
+  "file": "runtime/image_db/files/丽水/f69144be3a/img1.jpg",
+  "width": 1200,
+  "height": 900,
+  "title": "丽水市庆元百山祖景区（官网图）",
+  "source": "浙江省人民政府官网",
+  "source_url": "https://www.zj.gov.cn/dctslm/fjms/art/2021/art_61988bd7fff44409adf0e4168e5b0a9c.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：丽水市庆元百山祖景区",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "百山祖景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-f69144",
+  "file": "runtime/image_db/files/丽水/f69144be3a/img2.jpg",
+  "width": 1200,
+  "height": 900,
+  "title": "丽水市庆元百山祖景区（官网图）",
+  "source": "浙江省人民政府官网",
+  "source_url": "https://www.zj.gov.cn/dctslm/fjms/art/2021/art_61988bd7fff44409adf0e4168e5b0a9c.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：丽水市庆元百山祖景区",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "百山祖景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-f69144",
+  "file": "runtime/image_db/files/丽水/f69144be3a/img3.jpg",
+  "width": 1111,
+  "height": 739,
+  "title": "丽水市庆元百山祖景区（官网图）",
+  "source": "浙江省人民政府官网",
+  "source_url": "https://www.zj.gov.cn/dctslm/fjms/art/2021/art_61988bd7fff44409adf0e4168e5b0a9c.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：丽水市庆元百山祖景区",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "巾子峰景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-6a037d",
+  "file": "runtime/image_db/files/丽水/6a037d36dc/img1.jpg",
+  "width": 6000,
+  "height": 4000,
+  "title": "巾子峰森林公园（官网图）",
+  "source": "丽水市人民政府官网",
+  "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440614_57329210.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：巾子峰森林公园",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "巾子峰景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-6a037d",
+  "file": "runtime/image_db/files/丽水/6a037d36dc/img2.jpg",
+  "width": 1920,
+  "height": 1280,
+  "title": "巾子峰森林公园（官网图）",
+  "source": "丽水市人民政府官网",
+  "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440614_57329210.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：巾子峰森林公园",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "巾子峰景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-6a037d",
+  "file": "runtime/image_db/files/丽水/6a037d36dc/img3.jpg",
+  "width": 1920,
+  "height": 1079,
+  "title": "巾子峰森林公园（官网图）",
+  "source": "丽水市人民政府官网",
+  "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440614_57329210.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：巾子峰森林公园",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "遂昌金矿国家矿山公园景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-50bf1a",
+  "file": "runtime/image_db/files/丽水/50bf1a25be/img1.jpg",
+  "width": 1366,
+  "height": 1025,
+  "title": "中国蓝客户端刊发｜连续18年不间断 遂昌金矿景区又现“桃花水母”",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/6729db486fcab82112191ecd.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：中国蓝客户端刊发｜连续18年不间断 遂昌金矿景区又现“桃花水母”",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "遂昌金矿国家矿山公园景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-50bf1a",
+  "file": "runtime/image_db/files/丽水/50bf1a25be/img2.jpg",
+  "width": 1366,
+  "height": 1025,
+  "title": "中国蓝客户端刊发｜连续18年不间断 遂昌金矿景区又现“桃花水母”",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/6729db486fcab82112191ecd.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：中国蓝客户端刊发｜连续18年不间断 遂昌金矿景区又现“桃花水母”",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "遂昌金矿国家矿山公园景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-50bf1a",
+  "file": "runtime/image_db/files/丽水/50bf1a25be/img3.jpg",
+  "width": 1015,
+  "height": 571,
+  "title": "中国蓝客户端刊发｜连续18年不间断 遂昌金矿景区又现“桃花水母”",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/6729db486fcab82112191ecd.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：中国蓝客户端刊发｜连续18年不间断 遂昌金矿景区又现“桃花水母”",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "千佛山景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-ae75ed",
+  "file": "runtime/image_db/files/丽水/ae75ed658b/img1.jpg",
+  "width": 6000,
+  "height": 2644,
+  "title": "国家AAAA级旅游景区——遂昌千佛山景区（官网图）",
+  "source": "丽水市人民政府官网",
+  "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440613_57329193.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：国家AAAA级旅游景区——遂昌千佛山景区",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "千佛山景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-ae75ed",
+  "file": "runtime/image_db/files/丽水/ae75ed658b/img2.jpg",
+  "width": 4290,
+  "height": 2503,
+  "title": "国家AAAA级旅游景区——遂昌千佛山景区（官网图）",
+  "source": "丽水市人民政府官网",
+  "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440613_57329193.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：国家AAAA级旅游景区——遂昌千佛山景区",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "青田中国石雕文化旅游区",
+  "city": "丽水",
+  "entity_id": "ls-sce-2bf8d3",
+  "file": "runtime/image_db/files/丽水/2bf8d3f49c/img1.jpg",
+  "width": 4256,
+  "height": 2832,
+  "title": "国家AAAA级旅游景区——青田中国石雕文化旅游区（官网图）",
+  "source": "丽水市人民政府官网",
+  "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440616_57329230.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：国家AAAA级旅游景区——青田中国石雕文化旅游区",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "青田中国石雕文化旅游区",
+  "city": "丽水",
+  "entity_id": "ls-sce-2bf8d3",
+  "file": "runtime/image_db/files/丽水/2bf8d3f49c/img2.jpg",
+  "width": 3456,
+  "height": 2304,
+  "title": "国家AAAA级旅游景区——青田中国石雕文化旅游区（官网图）",
+  "source": "丽水市人民政府官网",
+  "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440616_57329230.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：国家AAAA级旅游景区——青田中国石雕文化旅游区",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "青田中国石雕文化旅游区",
+  "city": "丽水",
+  "entity_id": "ls-sce-2bf8d3",
+  "file": "runtime/image_db/files/丽水/2bf8d3f49c/img3.jpg",
+  "width": 3000,
+  "height": 2400,
+  "title": "国家AAAA级旅游景区——青田中国石雕文化旅游区（官网图）",
+  "source": "丽水市人民政府官网",
+  "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440616_57329230.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：国家AAAA级旅游景区——青田中国石雕文化旅游区",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "住龙景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-f23e73",
+  "file": "runtime/image_db/files/丽水/f23e73fcfb/img1.jpg",
+  "width": 3125,
+  "height": 1459,
+  "title": "配空调、备热饭！龙泉住龙镇安置点里，群众台风天稳稳“安家”",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/6a79829ff97c8b6d0d2a070c.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：配空调、备热饭！龙泉住龙镇安置点里，群众台风天稳稳“安家”",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "住龙景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-f23e73",
+  "file": "runtime/image_db/files/丽水/f23e73fcfb/img2.jpg",
+  "width": 1706,
+  "height": 1279,
+  "title": "马克思主义学院开展“星火住龙，青春挺进行”思政实践教学活动",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/6ae9d0acb9aaaf3c147839f1.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：马克思主义学院开展“星火住龙，青春挺进行”思政实践教学活动",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "住龙景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-f23e73",
+  "file": "runtime/image_db/files/丽水/f23e73fcfb/img3.jpg",
+  "width": 1706,
+  "height": 1279,
+  "title": "马克思主义学院开展“星火住龙，青春挺进行”思政实践教学活动",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/6ae9d0acb9aaaf3c147839f1.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：马克思主义学院开展“星火住龙，青春挺进行”思政实践教学活动",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "石门洞景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-a631df",
+  "file": "runtime/image_db/files/丽水/a631df3a02/img1.jpg",
+  "width": 3702,
+  "height": 2161,
+  "title": "国家AAAA级旅游景区——石门洞（官网图）",
+  "source": "丽水市人民政府官网",
+  "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440616_57329227.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：国家AAAA级旅游景区——石门洞",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "石门洞景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-a631df",
+  "file": "runtime/image_db/files/丽水/a631df3a02/img2.jpg",
+  "width": 2592,
+  "height": 1944,
+  "title": "国家AAAA级旅游景区——石门洞（官网图）",
+  "source": "丽水市人民政府官网",
+  "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440616_57329227.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：国家AAAA级旅游景区——石门洞",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "石门洞景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-a631df",
+  "file": "runtime/image_db/files/丽水/a631df3a02/img3.jpg",
+  "width": 928,
+  "height": 574,
+  "title": "国家AAAA级旅游景区——石门洞（官网图）",
+  "source": "丽水市人民政府官网",
+  "source_url": "https://www.lishui.gov.cn/art/2021/11/30/art_1229440616_57329227.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "官网页面配图：国家AAAA级旅游景区——石门洞",
+  "watermark": false,
+  "location_verified": "官网页面明确为该地",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "龙泉山旅游度假景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-860334",
+  "file": "runtime/image_db/files/丽水/8603345017/img1.jpg",
+  "width": 1280,
+  "height": 960,
+  "title": "过年去哪玩？今天我们去龙泉山旅游区国家级4A景区",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/65c19bf4ce043b1c6c1076e7.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：过年去哪玩？今天我们去龙泉山旅游区国家级4A景区",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "龙泉山旅游度假景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-860334",
+  "file": "runtime/image_db/files/丽水/8603345017/img2.jpg",
+  "width": 1280,
+  "height": 866,
+  "title": "过年去哪玩？今天我们去龙泉山旅游区国家级4A景区",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/65c19bf4ce043b1c6c1076e7.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：过年去哪玩？今天我们去龙泉山旅游区国家级4A景区",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ },
+ {
+  "entity": "龙泉山旅游度假景区",
+  "city": "丽水",
+  "entity_id": "ls-sce-860334",
+  "file": "runtime/image_db/files/丽水/8603345017/img3.jpg",
+  "width": 1280,
+  "height": 853,
+  "title": "过年去哪玩？今天我们去龙泉山旅游区国家级4A景区",
+  "source": "丽水网（丽水日报社）",
+  "source_url": "https://www.lsnews.com.cn/news/65c19bf4ce043b1c6c1076e7.html",
+  "license": "官网图（授权待核）",
+  "license_url": "",
+  "artist": "",
+  "description": "丽水网报道配图：过年去哪玩？今天我们去龙泉山旅游区国家级4A景区",
+  "watermark": false,
+  "location_verified": "unverified",
+  "usable_as": [
+   "in_film_pending_license"
+  ]
+ }
+]

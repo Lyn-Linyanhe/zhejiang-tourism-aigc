@@ -1,0 +1,1082 @@
+[
+ {
+  "id": "jh-sce-870f65",
+  "type": "scenic",
+  "name": "佛堂古镇",
+  "aliases": [],
+  "level": "中国历史文化名镇（第三批）",
+  "location": "金华市",
+  "facts": [
+   "佛堂镇是中华人民共和国浙江省义乌市下属的一个镇，位于市区以南10公里，面积134平方公里，人口22万，自明清以来便是义乌、东阳一带数县的商品集散地，民国时期号称“浙东四大重镇”之一，目前是义乌南部大镇。并被列为第三批中国历史文化名镇。"
+  ],
+  "cultural_significance": "佛堂镇是中华人民共和国浙江省义乌市下属的一个镇，位于市区以南10公里，面积134平方公里，人口22万，自明清以来便是义乌、东阳一带数县的商品集散地，民国时期号称",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "佛堂镇是中华人民共和国浙江省义乌市下属的一个镇，位于市区以南10公里，面积134平方公里，人口22万，自明清以来便是义乌、东阳一带数县的商品集散地，民国时期号称“浙东四大重镇”之一，目前是义乌南部大镇。并被列为第三批中国历史文化名镇。",
+    "fact_index": 0,
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%BD%9B%E5%A0%82%E9%95%87",
+    "source_title": "维基百科：佛堂镇",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "佛堂镇是中华人民共和国浙江省义乌市下属的一个镇，位于市区以南10公里，面积134平方公里，人口22万，自明清以来便是义乌、东阳一带数县的商品集散地，民国时期号称“浙东四大重镇”之一，目前是义乌南部大镇。并被列为第三批中国历史文化名镇。",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "jh-int-2a4a94",
+  "type": "intangible",
+  "name": "蔡宅高跷",
+  "aliases": [],
+  "level": "省级",
+  "location": "金华市",
+  "facts": [
+   "蔡宅高跷 东阳市"
+  ],
+  "cultural_significance": "蔡宅高跷 东阳市",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "蔡宅高跷 东阳市",
+    "fact_index": 0,
+    "source_url": "http://www.minzunet.cn/eportal/ui?articleKey=766572&columnId=765279&pageId=663068",
+    "source_title": "浙江省第四批省级非物质文化遗产名录",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "蔡宅高跷 东阳市",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "jh-int-c0404d",
+  "type": "intangible",
+  "name": "调花钹",
+  "aliases": [],
+  "level": "省级",
+  "location": "金华市",
+  "facts": [
+   "调花钹 永康市"
+  ],
+  "cultural_significance": "调花钹 永康市",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "调花钹 永康市",
+    "fact_index": 0,
+    "source_url": "http://www.minzunet.cn/eportal/ui?articleKey=766572&columnId=765279&pageId=663068",
+    "source_title": "浙江省第四批省级非物质文化遗产名录",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "调花钹 永康市",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "jh-int-4bd464",
+  "type": "intangible",
+  "name": "乌龟端茶",
+  "aliases": [],
+  "level": "省级",
+  "location": "金华市",
+  "facts": [
+   "乌龟端茶 磐安县"
+  ],
+  "cultural_significance": "乌龟端茶 磐安县",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "乌龟端茶 磐安县",
+    "fact_index": 0,
+    "source_url": "http://www.minzunet.cn/eportal/ui?articleKey=766572&columnId=765279&pageId=663068",
+    "source_title": "浙江省第四批省级非物质文化遗产名录",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "乌龟端茶 磐安县",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "jh-int-540f48",
+  "type": "intangible",
+  "name": "西吴高腔",
+  "aliases": [],
+  "level": "省级",
+  "location": "金华市",
+  "facts": [
+   "西吴高腔 金华市"
+  ],
+  "cultural_significance": "西吴高腔 金华市",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "西吴高腔 金华市",
+    "fact_index": 0,
+    "source_url": "http://www.minzunet.cn/eportal/ui?articleKey=766572&columnId=765279&pageId=663068",
+    "source_title": "浙江省第四批省级非物质文化遗产名录",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "西吴高腔 金华市",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "jh-int-80c937",
+  "type": "intangible",
+  "name": "徽戏",
+  "aliases": [],
+  "level": "省级",
+  "location": "金华市",
+  "facts": [
+   "徽戏 金华市"
+  ],
+  "cultural_significance": "徽戏 金华市",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "徽戏 金华市",
+    "fact_index": 0,
+    "source_url": "http://www.minzunet.cn/eportal/ui?articleKey=766572&columnId=765279&pageId=663068",
+    "source_title": "浙江省第四批省级非物质文化遗产名录",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "徽戏 金华市",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "jh-int-d1f25b",
+  "type": "intangible",
+  "name": "毕矮的故事",
+  "aliases": [],
+  "level": "省级",
+  "location": "金华市",
+  "facts": [
+   "７      毕矮的故事          兰溪市"
+  ],
+  "cultural_significance": "７      毕矮的故事          兰溪市",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "７      毕矮的故事          兰溪市",
+    "fact_index": 0,
+    "source_url": "https://www.zj.gov.cn/zfxxgkold/170111114621749.pdf",
+    "source_title": "浙江省人民政府关于公布第五批浙江省非物质文化遗产代表性项目名录的通知（浙政发〔2016〕52号）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "７      毕矮的故事          兰溪市",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "jh-int-afab6e",
+  "type": "intangible",
+  "name": "永康拱瑞手狮",
+  "aliases": [],
+  "level": "省级",
+  "location": "金华市",
+  "facts": [
+   "１３       永康拱瑞手狮            永康市"
+  ],
+  "cultural_significance": "１３       永康拱瑞手狮            永康市",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "１３       永康拱瑞手狮            永康市",
+    "fact_index": 0,
+    "source_url": "https://www.zj.gov.cn/zfxxgkold/170111114621749.pdf",
+    "source_title": "浙江省人民政府关于公布第五批浙江省非物质文化遗产代表性项目名录的通知（浙政发〔2016〕52号）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "１３       永康拱瑞手狮            永康市",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "jh-int-b67af4",
+  "type": "intangible",
+  "name": "浦江鱼灯",
+  "aliases": [],
+  "level": "省级",
+  "location": "金华市",
+  "facts": [
+   "１４        浦江鱼灯            浦江县"
+  ],
+  "cultural_significance": "１４        浦江鱼灯            浦江县",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "１４        浦江鱼灯            浦江县",
+    "fact_index": 0,
+    "source_url": "https://www.zj.gov.cn/zfxxgkold/170111114621749.pdf",
+    "source_title": "浙江省人民政府关于公布第五批浙江省非物质文化遗产代表性项目名录的通知（浙政发〔2016〕52号）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "１４        浦江鱼灯            浦江县",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "jh-int-be9420",
+  "type": "intangible",
+  "name": "磐安长旗",
+  "aliases": [],
+  "level": "省级",
+  "location": "金华市",
+  "facts": [
+   "１５        磐安长旗            磐安县"
+  ],
+  "cultural_significance": "１５        磐安长旗            磐安县",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "１５        磐安长旗            磐安县",
+    "fact_index": 0,
+    "source_url": "https://www.zj.gov.cn/zfxxgkold/170111114621749.pdf",
+    "source_title": "浙江省人民政府关于公布第五批浙江省非物质文化遗产代表性项目名录的通知（浙政发〔2016〕52号）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "１５        磐安长旗            磐安县",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "jh-int-143a7c",
+  "type": "intangible",
+  "name": "木版年画",
+  "aliases": [],
+  "level": "省级",
+  "location": "金华市",
+  "facts": [
+   "３８         木版年画           金华市金东区"
+  ],
+  "cultural_significance": "３８         木版年画           金华市金东区",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "３８         木版年画           金华市金东区",
+    "fact_index": 0,
+    "source_url": "https://www.zj.gov.cn/zfxxgkold/170111114621749.pdf",
+    "source_title": "浙江省人民政府关于公布第五批浙江省非物质文化遗产代表性项目名录的通知（浙政发〔2016〕52号）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "３８         木版年画           金华市金东区",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "jh-int-8e3a41",
+  "type": "intangible",
+  "name": "东阳竹根雕",
+  "aliases": [],
+  "level": "省级",
+  "location": "金华市",
+  "facts": [
+   "３９        东阳竹根雕             东阳市"
+  ],
+  "cultural_significance": "３９        东阳竹根雕             东阳市",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "３９        东阳竹根雕             东阳市",
+    "fact_index": 0,
+    "source_url": "https://www.zj.gov.cn/zfxxgkold/170111114621749.pdf",
+    "source_title": "浙江省人民政府关于公布第五批浙江省非物质文化遗产代表性项目名录的通知（浙政发〔2016〕52号）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "３９        东阳竹根雕             东阳市",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "jh-int-f4ffb6",
+  "type": "intangible",
+  "name": "孔明锁制作技艺",
+  "aliases": [],
+  "level": "省级",
+  "location": "金华市",
+  "facts": [
+   "６９       孔明锁制作技艺      兰溪市"
+  ],
+  "cultural_significance": "６９       孔明锁制作技艺      兰溪市",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "６９       孔明锁制作技艺      兰溪市",
+    "fact_index": 0,
+    "source_url": "https://www.zj.gov.cn/zfxxgkold/170111114621749.pdf",
+    "source_title": "浙江省人民政府关于公布第五批浙江省非物质文化遗产代表性项目名录的通知（浙政发〔2016〕52号）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "６９       孔明锁制作技艺      兰溪市",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "jh-int-cb69ca",
+  "type": "intangible",
+  "name": "永康铸铁（铁锅、铁壶）",
+  "aliases": [],
+  "level": "省级",
+  "location": "金华市",
+  "facts": [
+   "７０    永康铸铁（铁锅、铁壶）     永康市"
+  ],
+  "cultural_significance": "７０    永康铸铁（铁锅、铁壶）     永康市",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "７０    永康铸铁（铁锅、铁壶）     永康市",
+    "fact_index": 0,
+    "source_url": "https://www.zj.gov.cn/zfxxgkold/170111114621749.pdf",
+    "source_title": "浙江省人民政府关于公布第五批浙江省非物质文化遗产代表性项目名录的通知（浙政发〔2016〕52号）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "７０    永康铸铁（铁锅、铁壶）     永康市",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "jh-int-bdd43b",
+  "type": "intangible",
+  "name": "武义大漆髹饰技艺",
+  "aliases": [],
+  "level": "省级",
+  "location": "金华市",
+  "facts": [
+   "７１      武义大漆髹饰技艺     武义县"
+  ],
+  "cultural_significance": "７１      武义大漆髹饰技艺     武义县",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "７１      武义大漆髹饰技艺     武义县",
+    "fact_index": 0,
+    "source_url": "https://www.zj.gov.cn/zfxxgkold/170111114621749.pdf",
+    "source_title": "浙江省人民政府关于公布第五批浙江省非物质文化遗产代表性项目名录的通知（浙政发〔2016〕52号）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "７１      武义大漆髹饰技艺     武义县",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "jh-int-dd13c2",
+  "type": "intangible",
+  "name": "汤溪城隍庙摆胜",
+  "aliases": [],
+  "level": "省级",
+  "location": "金华市",
+  "facts": [
+   "９２       汤溪城隍庙摆胜         金华市婺城区"
+  ],
+  "cultural_significance": "９２       汤溪城隍庙摆胜         金华市婺城区",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "９２       汤溪城隍庙摆胜         金华市婺城区",
+    "fact_index": 0,
+    "source_url": "https://www.zj.gov.cn/zfxxgkold/170111114621749.pdf",
+    "source_title": "浙江省人民政府关于公布第五批浙江省非物质文化遗产代表性项目名录的通知（浙政发〔2016〕52号）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "９２       汤溪城隍庙摆胜         金华市婺城区",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "jh-int-d131bf",
+  "type": "intangible",
+  "name": "祭马会",
+  "aliases": [],
+  "level": "省级",
+  "location": "金华市",
+  "facts": [
+   "祭马会 磐安县"
+  ],
+  "cultural_significance": "祭马会 磐安县",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "祭马会 磐安县",
+    "fact_index": 0,
+    "source_url": "https://www.zj.gov.cn/art/2023/1/30/art_1229019364_2455818.html",
+    "source_title": "浙江省人民政府关于公布第六批省级非物质文化遗产代表性项目名录的通知",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "祭马会 磐安县",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "jh-sce-e4a2a0",
+  "type": "scenic",
+  "name": "佛堂镇",
+  "aliases": [],
+  "level": "中国历史文化名镇",
+  "location": "金华市",
+  "facts": [
+   "义乌市佛堂镇"
+  ],
+  "cultural_significance": "义乌市佛堂镇",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "义乌市佛堂镇",
+    "fact_index": 0,
+    "source_url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%8E%86%E5%8F%B2%E6%96%87%E5%8C%96%E5%90%8D%E9%95%87",
+    "source_title": "维基百科：中国历史文化名镇",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "义乌市佛堂镇",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "jh-sce-9b4bfd",
+  "type": "scenic",
+  "name": "大溪口乡山下鲍村",
+  "aliases": [],
+  "level": "中国传统村落",
+  "location": "金华市",
+  "facts": [
+   "金华市武义县大溪口乡山下鲍村"
+  ],
+  "cultural_significance": "金华市武义县大溪口乡山下鲍村",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "金华市武义县大溪口乡山下鲍村",
+    "fact_index": 0,
+    "source_url": "https://web.archive.org/web/20190714044244/http://www.mohurd.gov.cn/zcfg/jsbwj_0/jsbwjczghyjs/201212/W020121219044438.doc",
+    "source_title": "第一批列入中国传统村落名录的村落名单（住房和城乡建设部，2012）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "金华市武义县大溪口乡山下鲍村",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "jh-sce-bd57b8",
+  "type": "scenic",
+  "name": "熟溪街道郭洞村",
+  "aliases": [],
+  "level": "中国传统村落",
+  "location": "金华市",
+  "facts": [
+   "金华市武义县熟溪街道郭洞村"
+  ],
+  "cultural_significance": "金华市武义县熟溪街道郭洞村",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "金华市武义县熟溪街道郭洞村",
+    "fact_index": 0,
+    "source_url": "https://web.archive.org/web/20190714044244/http://www.mohurd.gov.cn/zcfg/jsbwj_0/jsbwjczghyjs/201212/W020121219044438.doc",
+    "source_title": "第一批列入中国传统村落名录的村落名单（住房和城乡建设部，2012）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "金华市武义县熟溪街道郭洞村",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "jh-sce-078a70",
+  "type": "scenic",
+  "name": "虞宅乡新光村",
+  "aliases": [],
+  "level": "中国传统村落",
+  "location": "金华市",
+  "facts": [
+   "金华市浦江县虞宅乡新光村"
+  ],
+  "cultural_significance": "金华市浦江县虞宅乡新光村",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "金华市浦江县虞宅乡新光村",
+    "fact_index": 0,
+    "source_url": "https://web.archive.org/web/20190714044244/http://www.mohurd.gov.cn/zcfg/jsbwj_0/jsbwjczghyjs/201212/W020121219044438.doc",
+    "source_title": "第一批列入中国传统村落名录的村落名单（住房和城乡建设部，2012）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "金华市浦江县虞宅乡新光村",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "jh-sce-4c1e3b",
+  "type": "scenic",
+  "name": "郑宅镇郑宅镇区",
+  "aliases": [],
+  "level": "中国传统村落",
+  "location": "金华市",
+  "facts": [
+   "金华市浦江县郑宅镇郑宅镇区"
+  ],
+  "cultural_significance": "金华市浦江县郑宅镇郑宅镇区",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "金华市浦江县郑宅镇郑宅镇区",
+    "fact_index": 0,
+    "source_url": "https://web.archive.org/web/20190714044244/http://www.mohurd.gov.cn/zcfg/jsbwj_0/jsbwjczghyjs/201212/W020121219044438.doc",
+    "source_title": "第一批列入中国传统村落名录的村落名单（住房和城乡建设部，2012）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "金华市浦江县郑宅镇郑宅镇区",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "jh-sce-c98cfa",
+  "type": "scenic",
+  "name": "上溪镇苦竹塘村",
+  "aliases": [],
+  "level": "省级传统村落",
+  "location": "金华市",
+  "facts": [
+   "金华市义乌市上溪镇苦竹塘村"
+  ],
+  "cultural_significance": "金华市义乌市上溪镇苦竹塘村",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "金华市义乌市上溪镇苦竹塘村",
+    "fact_index": 0,
+    "source_url": "https://jst.zj.gov.cn/cms_files/jcms1/web3162/site/attach/-1/1904041246562448167.xls",
+    "source_title": "浙江省第一批省级传统村落公示名单（浙江省住房和城乡建设厅，2017）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "金华市义乌市上溪镇苦竹塘村",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "jh-sce-15350f",
+  "type": "scenic",
+  "name": "佛堂镇云山村",
+  "aliases": [],
+  "level": "省级传统村落",
+  "location": "金华市",
+  "facts": [
+   "金华市义乌市佛堂镇云山村"
+  ],
+  "cultural_significance": "金华市义乌市佛堂镇云山村",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "金华市义乌市佛堂镇云山村",
+    "fact_index": 0,
+    "source_url": "https://jst.zj.gov.cn/cms_files/jcms1/web3162/site/attach/-1/1904041246562448167.xls",
+    "source_title": "浙江省第一批省级传统村落公示名单（浙江省住房和城乡建设厅，2017）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "金华市义乌市佛堂镇云山村",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "jh-sce-0c6d7f",
+  "type": "scenic",
+  "name": "佛堂镇寺前街",
+  "aliases": [],
+  "level": "省级传统村落",
+  "location": "金华市",
+  "facts": [
+   "金华市义乌市佛堂镇寺前街"
+  ],
+  "cultural_significance": "金华市义乌市佛堂镇寺前街",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "金华市义乌市佛堂镇寺前街",
+    "fact_index": 0,
+    "source_url": "https://jst.zj.gov.cn/cms_files/jcms1/web3162/site/attach/-1/1904041246562448167.xls",
+    "source_title": "浙江省第一批省级传统村落公示名单（浙江省住房和城乡建设厅，2017）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "金华市义乌市佛堂镇寺前街",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "jh-sce-dfe553",
+  "type": "scenic",
+  "name": "佛堂镇田心村",
+  "aliases": [],
+  "level": "省级传统村落",
+  "location": "金华市",
+  "facts": [
+   "金华市义乌市佛堂镇田心村"
+  ],
+  "cultural_significance": "金华市义乌市佛堂镇田心村",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "金华市义乌市佛堂镇田心村",
+    "fact_index": 0,
+    "source_url": "https://jst.zj.gov.cn/cms_files/jcms1/web3162/site/attach/-1/1904041246562448167.xls",
+    "source_title": "浙江省第一批省级传统村落公示名单（浙江省住房和城乡建设厅，2017）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "金华市义乌市佛堂镇田心村",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "jh-sce-e7f7f6",
+  "type": "scenic",
+  "name": "大溪口乡水头村",
+  "aliases": [],
+  "level": "省级传统村落",
+  "location": "金华市",
+  "facts": [
+   "金华市武义县大溪口乡水头村"
+  ],
+  "cultural_significance": "金华市武义县大溪口乡水头村",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "金华市武义县大溪口乡水头村",
+    "fact_index": 0,
+    "source_url": "https://jst.zj.gov.cn/cms_files/jcms1/web3162/site/attach/-1/1904041246562448167.xls",
+    "source_title": "浙江省第一批省级传统村落公示名单（浙江省住房和城乡建设厅，2017）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "金华市武义县大溪口乡水头村",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "jh-sce-fc18c5",
+  "type": "scenic",
+  "name": "桃溪镇上陈村",
+  "aliases": [],
+  "level": "省级传统村落",
+  "location": "金华市",
+  "facts": [
+   "金华市武义县桃溪镇上陈村"
+  ],
+  "cultural_significance": "金华市武义县桃溪镇上陈村",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "金华市武义县桃溪镇上陈村",
+    "fact_index": 0,
+    "source_url": "https://jst.zj.gov.cn/cms_files/jcms1/web3162/site/attach/-1/1904041246562448167.xls",
+    "source_title": "浙江省第一批省级传统村落公示名单（浙江省住房和城乡建设厅，2017）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "金华市武义县桃溪镇上陈村",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "jh-sce-b43d45",
+  "type": "scenic",
+  "name": "桃溪镇子坑村",
+  "aliases": [],
+  "level": "省级传统村落",
+  "location": "金华市",
+  "facts": [
+   "金华市武义县桃溪镇子坑村"
+  ],
+  "cultural_significance": "金华市武义县桃溪镇子坑村",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "金华市武义县桃溪镇子坑村",
+    "fact_index": 0,
+    "source_url": "https://jst.zj.gov.cn/cms_files/jcms1/web3162/site/attach/-1/1904041246562448167.xls",
+    "source_title": "浙江省第一批省级传统村落公示名单（浙江省住房和城乡建设厅，2017）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "金华市武义县桃溪镇子坑村",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ },
+ {
+  "id": "jh-sce-e2da9a",
+  "type": "scenic",
+  "name": "桃溪镇里九畈村",
+  "aliases": [],
+  "level": "省级传统村落",
+  "location": "金华市",
+  "facts": [
+   "金华市武义县桃溪镇里九畈村"
+  ],
+  "cultural_significance": "金华市武义县桃溪镇里九畈村",
+  "keywords_en": [],
+  "imagery": [],
+  "best_season": "",
+  "micro_drama_hook": "",
+  "scenario_tags": [],
+  "coverage_tier": "C",
+  "fact_records": [
+   {
+    "text": "金华市武义县桃溪镇里九畈村",
+    "fact_index": 0,
+    "source_url": "https://jst.zj.gov.cn/cms_files/jcms1/web3162/site/attach/-1/1904041246562448167.xls",
+    "source_title": "浙江省第一批省级传统村落公示名单（浙江省住房和城乡建设厅，2017）",
+    "source_publisher": "维基百科",
+    "source_id": "zhwiki-list",
+    "evidence_quote": "金华市武义县桃溪镇里九畈村",
+    "fact_type": "designation",
+    "retrieved_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "valid_until": null,
+    "license_status": "维基百科文本为 CC BY-SA 4.0；仅摘短事实并署名来源，商业使用需评估相同方式共享义务",
+    "reuse_status": "fact-only-cc-by-sa-attribution",
+    "notes": "来源为名录列表页，非独立条目；仅保留名录层面的归属/批次事实"
+   }
+  ]
+ }
+]

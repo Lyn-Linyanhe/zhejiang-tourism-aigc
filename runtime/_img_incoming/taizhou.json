@@ -1,0 +1,742 @@
+[
+  {
+    "entity": "台州府城墙",
+    "city": "台州",
+    "entity_id": "tz-fucheng",
+    "file": "runtime/image_db/files/台州/06a6fe1cb6/img1.jpg",
+    "width": 1920,
+    "height": 1282,
+    "title": "台州府城墙城门与城楼",
+    "source": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Linhai_Ancient_City_Wall,_2016-06-10_03.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Siyuwj",
+    "description": "台州府城墙城门与城楼",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "台州府城墙",
+    "city": "台州",
+    "entity_id": "tz-fucheng",
+    "file": "runtime/image_db/files/台州/06a6fe1cb6/img2.jpg",
+    "width": 1920,
+    "height": 1282,
+    "title": "台州府城墙登城石阶与城门",
+    "source": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Linhai_Ancient_City_Wall,_2016-06-10_06.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Siyuwj",
+    "description": "台州府城墙登城石阶与城门",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "台州府城墙",
+    "city": "台州",
+    "entity_id": "tz-fucheng",
+    "file": "runtime/image_db/files/台州/06a6fe1cb6/img3.jpg",
+    "width": 1920,
+    "height": 1282,
+    "title": "台州府城墙城墙步道",
+    "source": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Linhai_Ancient_City_Wall,_2016-06-10_07.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Siyuwj",
+    "description": "台州府城墙城墙步道",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "神仙居",
+    "city": "台州",
+    "entity_id": "tz-shenxianju",
+    "file": "runtime/image_db/files/台州/322f677588/img1.jpg",
+    "width": 1920,
+    "height": 1080,
+    "title": "神仙居南天桥",
+    "source": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E5%B7%9E%E7%A5%9E%E4%BB%99%E5%B1%85_9.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "钉钉",
+    "description": "神仙居南天桥",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "神仙居",
+    "city": "台州",
+    "entity_id": "tz-shenxianju",
+    "file": "runtime/image_db/files/台州/322f677588/img2.jpg",
+    "width": 1920,
+    "height": 1080,
+    "title": "神仙居悬崖栈道与观景台",
+    "source": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B5%99%E6%B1%9F%E5%8F%B0%E5%B7%9E%E7%A5%9E%E4%BB%99%E5%B1%85%E5%A4%A9%E6%A1%A5.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "钉钉",
+    "description": "神仙居悬崖栈道与观景台",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "天台山",
+    "city": "台州",
+    "entity_id": "tz-tiantaishan",
+    "file": "runtime/image_db/files/台州/5b5f123e23/img1.jpg",
+    "width": 1920,
+    "height": 1440,
+    "title": "天台山全景",
+    "source": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_panorama_of_Tiantai_Mountain.jpg",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "artist": "Huangdan2060",
+    "description": "天台山全景",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "天台山",
+    "city": "台州",
+    "entity_id": "tz-tiantaishan",
+    "file": "runtime/image_db/files/台州/5b5f123e23/img2.jpg",
+    "width": 1920,
+    "height": 1332,
+    "title": "华顶山历史影像（黑白）",
+    "source": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tiantai_Mountains_(Huading_Peak).jpg",
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Tokiwa Daijō",
+    "description": "华顶山历史影像（黑白）",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "石塘",
+    "city": "台州",
+    "entity_id": "tz-shitang",
+    "file": "runtime/image_db/files/台州/b9d39e9886/img1.jpg",
+    "width": 1439,
+    "height": 810,
+    "title": "石塘渔港与石屋全景",
+    "source": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Shitang_Town.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kejunorg",
+    "description": "石塘渔港与石屋全景",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "石塘",
+    "city": "台州",
+    "entity_id": "tz-shitang",
+    "file": "runtime/image_db/files/台州/b9d39e9886/img2.jpg",
+    "width": 1920,
+    "height": 1275,
+    "title": "石塘千年曙光园",
+    "source": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%E5%8D%83%E5%B9%B4%E6%9B%99%E5%85%89%E5%9B%AD%E5%86%85_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "江上清风1961",
+    "description": "石塘千年曙光园",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "台州市黄岩博物馆景区",
+    "city": "台州",
+    "entity_id": "tz-sce-c8d5d6",
+    "file": "runtime/image_db/files/台州/c8d5d63fb7/img1.jpg",
+    "width": 1920,
+    "height": 1280,
+    "title": "黄岩博物馆新馆外观",
+    "source": "黄岩博物馆官网",
+    "source_url": "https://www.hybwg.com.cn/home/single/single_hbgk",
+    "license": "官网图（授权待核）",
+    "license_url": "",
+    "artist": "",
+    "description": "黄岩博物馆新馆外观",
+    "watermark": false,
+    "location_verified": "官网页面明确为该地",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "台州市黄岩博物馆景区",
+    "city": "台州",
+    "entity_id": "tz-sce-c8d5d6",
+    "file": "runtime/image_db/files/台州/c8d5d63fb7/img2.jpg",
+    "width": 1920,
+    "height": 1440,
+    "title": "黄岩博物馆新馆俯瞰",
+    "source": "黄岩博物馆官网",
+    "source_url": "https://www.hybwg.com.cn/home/single/single_hbgk",
+    "license": "官网图（授权待核）",
+    "license_url": "",
+    "artist": "",
+    "description": "黄岩博物馆新馆俯瞰",
+    "watermark": false,
+    "location_verified": "官网页面明确为该地",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "天台山大瀑布（琼台仙谷）",
+    "city": "台州",
+    "entity_id": "tz-sce-c99035",
+    "file": "runtime/image_db/files/台州/c9903511d8/img1.jpg",
+    "width": 1920,
+    "height": 1080,
+    "title": "琼台仙谷廊桥与水库",
+    "source": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E5%B7%9E%E7%90%BC%E5%8F%B0%E4%BB%99%E8%B0%B7_3.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "钉钉",
+    "description": "琼台仙谷廊桥与水库",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "天台山大瀑布（琼台仙谷）",
+    "city": "台州",
+    "entity_id": "tz-sce-c99035",
+    "file": "runtime/image_db/files/台州/c9903511d8/img2.jpg",
+    "width": 1920,
+    "height": 1470,
+    "title": "琼台仙谷山峰与观景亭",
+    "source": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B5%99%E6%B1%9F%E5%8F%B0%E5%B7%9E%E7%90%BC%E5%8F%B0%E4%BB%99%E8%B0%B7_1.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "钉钉",
+    "description": "琼台仙谷山峰与观景亭",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "天台山大瀑布（琼台仙谷）",
+    "city": "台州",
+    "entity_id": "tz-sce-c99035",
+    "file": "runtime/image_db/files/台州/c9903511d8/img3.jpg",
+    "width": 1920,
+    "height": 1080,
+    "title": "琼台仙谷水上廊桥",
+    "source": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B5%99%E6%B1%9F%E5%8F%B0%E5%B7%9E%E7%90%BC%E5%8F%B0%E4%BB%99%E8%B0%B7_5.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "钉钉",
+    "description": "琼台仙谷水上廊桥",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "漩门湾观光农业园景区",
+    "city": "台州",
+    "entity_id": "tz-sce-b32f24",
+    "file": "runtime/image_db/files/台州/b32f24d1d1/img1.jpg",
+    "width": 1920,
+    "height": 1440,
+    "title": "漩门湾观光农业园农展馆",
+    "source": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%E7%8E%89%E7%8E%AF%E5%8E%BF%E8%A7%82%E5%85%89%E5%86%9C%E4%B8%9A%E5%9B%AD%E7%9A%84%E5%86%9C%E5%B1%95%E9%A6%86_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "江上清风1961",
+    "description": "漩门湾观光农业园农展馆",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "漩门湾观光农业园景区",
+    "city": "台州",
+    "entity_id": "tz-sce-b32f24",
+    "file": "runtime/image_db/files/台州/b32f24d1d1/img2.jpg",
+    "width": 1920,
+    "height": 1440,
+    "title": "漩门湾观光农业园日月园酒店大门",
+    "source": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%E7%8E%89%E7%8E%AF%E5%8E%BF%E8%A7%82%E5%85%89%E5%86%9C%E4%B8%9A%E5%9B%AD%E5%86%85%E7%9A%84%E6%97%A5%E6%9C%88%E5%9B%AD%E9%85%92%E5%BA%97%E5%A4%A7%E9%97%A8_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "江上清风1961",
+    "description": "漩门湾观光农业园日月园酒店大门",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "九峰景区",
+    "city": "台州",
+    "entity_id": "tz-sce-8dba09",
+    "file": "runtime/image_db/files/台州/8dba095930/img1.jpg",
+    "width": 1920,
+    "height": 1282,
+    "title": "九峰公园瑞隆感应塔塔基",
+    "source": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%E7%91%9E%E9%9A%86%E6%84%9F%E5%BA%94%E5%A1%94,_2022-02-14_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Siyuwj",
+    "description": "九峰公园瑞隆感应塔塔基",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "九峰景区",
+    "city": "台州",
+    "entity_id": "tz-sce-8dba09",
+    "file": "runtime/image_db/files/台州/8dba095930/img2.jpg",
+    "width": 1281,
+    "height": 1920,
+    "title": "九峰公园瑞隆感应塔全景",
+    "source": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%E7%91%9E%E9%9A%86%E6%84%9F%E5%BA%94%E5%A1%94,_2022-02-14_05.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Siyuwj",
+    "description": "九峰公园瑞隆感应塔全景",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "灵湖景区",
+    "city": "台州",
+    "entity_id": "tz-sce-ad43f0",
+    "file": "runtime/image_db/files/台州/ad43f065c0/img1.jpg",
+    "width": 1920,
+    "height": 1079,
+    "title": "灵湖湖面与远山",
+    "source": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%E6%B5%99%E6%B1%9F%E4%B8%B4%E6%B5%B7%E5%B8%82%E7%81%B5%E6%B9%96%E6%99%AF%E5%8C%BA_-_3.jpg",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "artist": "黑揍红",
+    "description": "灵湖湖面与远山",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "长屿硐天旅游区",
+    "city": "台州",
+    "entity_id": "tz-sce-4e4f51",
+    "file": "runtime/image_db/files/台州/4e4f515873/img1.jpg",
+    "width": 1920,
+    "height": 932,
+    "title": "长屿硐天硐窟景观",
+    "source": "长屿硐天风景区官网",
+    "source_url": "http://www.changyudongtian.com/",
+    "license": "官网图（授权待核）",
+    "license_url": "",
+    "artist": "",
+    "description": "长屿硐天硐窟景观",
+    "watermark": false,
+    "location_verified": "官网页面明确为该地",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "长屿硐天旅游区",
+    "city": "台州",
+    "entity_id": "tz-sce-4e4f51",
+    "file": "runtime/image_db/files/台州/4e4f515873/img2.jpg",
+    "width": 1280,
+    "height": 895,
+    "title": "长屿硐天景区入口石牌坊",
+    "source": "长屿硐天风景区官网",
+    "source_url": "http://www.changyudongtian.com/",
+    "license": "官网图（授权待核）",
+    "license_url": "",
+    "artist": "",
+    "description": "长屿硐天景区入口石牌坊",
+    "watermark": false,
+    "location_verified": "官网页面明确为该地",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "长屿硐天旅游区",
+    "city": "台州",
+    "entity_id": "tz-sce-4e4f51",
+    "file": "runtime/image_db/files/台州/4e4f515873/img3.jpg",
+    "width": 1466,
+    "height": 1025,
+    "title": "长屿硐天景区入口",
+    "source": "长屿硐天风景区官网",
+    "source_url": "http://www.changyudongtian.com/",
+    "license": "官网图（授权待核）",
+    "license_url": "",
+    "artist": "",
+    "description": "长屿硐天景区入口",
+    "watermark": false,
+    "location_verified": "官网页面明确为该地",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "方山景区",
+    "city": "台州",
+    "entity_id": "tz-sce-16b4b1",
+    "file": "runtime/image_db/files/台州/16b4b142b0/img1.jpg",
+    "width": 1920,
+    "height": 1440,
+    "title": "方山远景",
+    "source": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mountain_Fang_01.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Qiyue2001",
+    "description": "方山远景",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "方山景区",
+    "city": "台州",
+    "entity_id": "tz-sce-16b4b1",
+    "file": "runtime/image_db/files/台州/16b4b142b0/img2.jpg",
+    "width": 1920,
+    "height": 919,
+    "title": "方山平顶山体全貌",
+    "source": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%E6%96%B9%E5%B1%B1%E5%85%A8%E8%B2%8C_-_Fang_Mountain_-_2014.06_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "rheins",
+    "description": "方山平顶山体全貌",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "仙居花灯",
+    "city": "台州",
+    "entity_id": "tz-xianju-huadeng",
+    "file": "runtime/image_db/files/台州/c515d2d9c1/img1.jpg",
+    "width": 800,
+    "height": 1067,
+    "title": "仙居针刺无骨花灯展品",
+    "source": "中国彩灯博物馆官网",
+    "source_url": "https://www.lantern-museum.cn/product/1099441480.html",
+    "license": "官网图（授权待核）",
+    "license_url": "",
+    "artist": "",
+    "description": "仙居针刺无骨花灯展品",
+    "watermark": false,
+    "location_verified": "官网页面明确为该地",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "黄岩翻簧竹雕",
+    "city": "台州",
+    "entity_id": "tz-fanhuang-zhudiao",
+    "file": "runtime/image_db/files/台州/7671929e61/img1.jpg",
+    "width": 1280,
+    "height": 853,
+    "title": "翻簧竹雕台屏、扇骨与竹簧料",
+    "source": "浙江在线",
+    "source_url": "https://tz.zjol.com.cn/tzxw/202607/t20260715_31788184.shtml",
+    "license": "媒体图（授权待核）",
+    "license_url": "",
+    "artist": "浙江在线",
+    "description": "翻簧竹雕台屏、扇骨与竹簧料",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "黄岩翻簧竹雕",
+    "city": "台州",
+    "entity_id": "tz-fanhuang-zhudiao",
+    "file": "runtime/image_db/files/台州/7671929e61/img2.jpg",
+    "width": 1280,
+    "height": 1030,
+    "title": "翻簧竹雕茶叶盒",
+    "source": "浙江在线",
+    "source_url": "https://tz.zjol.com.cn/tzxw/202607/t20260715_31788184.shtml",
+    "license": "媒体图（授权待核）",
+    "license_url": "",
+    "artist": "浙江在线",
+    "description": "翻簧竹雕茶叶盒",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "黄岩翻簧竹雕",
+    "city": "台州",
+    "entity_id": "tz-fanhuang-zhudiao",
+    "file": "runtime/image_db/files/台州/7671929e61/img3.jpg",
+    "width": 1280,
+    "height": 1213,
+    "title": "翻簧竹雕人物纹台屏",
+    "source": "浙江在线",
+    "source_url": "https://tz.zjol.com.cn/tzxw/202607/t20260715_31788184.shtml",
+    "license": "媒体图（授权待核）",
+    "license_url": "",
+    "artist": "浙江在线",
+    "description": "翻簧竹雕人物纹台屏",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "刘阮传说",
+    "city": "台州",
+    "entity_id": "tz-liuruan",
+    "file": "runtime/image_db/files/台州/d7f4ab5aae/img1.jpg",
+    "width": 1920,
+    "height": 914,
+    "title": "元代《刘晨阮肇入天台山图》",
+    "source": "commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Liu_Chen_and_Ruan_Zhao_Entering_the_Tiantai_Mountains.jpg",
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Zhao Cangyun",
+    "description": "元代《刘晨阮肇入天台山图》",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "龙舞（坎门花龙）",
+    "city": "台州",
+    "entity_id": "tz-int-34d8d8",
+    "file": "runtime/image_db/files/台州/34d8d8be61/img1.jpg",
+    "width": 1620,
+    "height": 1080,
+    "title": "坎门花龙舞龙队合影",
+    "source": "台州市文化广电旅游体育局",
+    "source_url": "https://wgltj.zjtz.gov.cn/art/2020/8/12/art_1229052967_54403782.html",
+    "license": "官网图（授权待核）",
+    "license_url": "",
+    "artist": "",
+    "description": "坎门花龙舞龙队合影",
+    "watermark": false,
+    "location_verified": "官网页面明确为该地",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "鼓舞（大奏鼓）",
+    "city": "台州",
+    "entity_id": "tz-int-c010b8",
+    "file": "runtime/image_db/files/台州/c010b8dd50/img1.jpg",
+    "width": 1080,
+    "height": 720,
+    "title": "大奏鼓亮相中国国际进口博览会",
+    "source": "温岭市人民政府",
+    "source_url": "https://www.wl.gov.cn/art/2022/11/15/art_1402247_59011232.html",
+    "license": "官网图（授权待核）",
+    "license_url": "",
+    "artist": "",
+    "description": "大奏鼓亮相中国国际进口博览会",
+    "watermark": false,
+    "location_verified": "官网页面明确为该地",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "鼓舞（大奏鼓）",
+    "city": "台州",
+    "entity_id": "tz-int-c010b8",
+    "file": "runtime/image_db/files/台州/c010b8dd50/img2.jpg",
+    "width": 1080,
+    "height": 721,
+    "title": "大奏鼓在千年曙光碑前表演",
+    "source": "温岭市人民政府",
+    "source_url": "https://www.wl.gov.cn/art/2023/2/22/art_1402247_59017692.html",
+    "license": "官网图（授权待核）",
+    "license_url": "",
+    "artist": "",
+    "description": "大奏鼓在千年曙光碑前表演",
+    "watermark": false,
+    "location_verified": "官网页面明确为该地",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "农历二十四节气（三门祭冬）",
+    "city": "台州",
+    "entity_id": "tz-int-9a185b",
+    "file": "runtime/image_db/files/台州/9a185b8a4e/img1.jpg",
+    "width": 1199,
+    "height": 799,
+    "title": "三门祭冬祠堂祭祖场景",
+    "source": "三门县人民政府",
+    "source_url": "https://www.sanmen.gov.cn/art/2025/6/27/art_1229726444_59080982.html",
+    "license": "官网图（授权待核）",
+    "license_url": "",
+    "artist": "",
+    "description": "三门祭冬祠堂祭祖场景",
+    "watermark": false,
+    "location_verified": "官网页面明确为该地",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "农历二十四节气（三门祭冬）",
+    "city": "台州",
+    "entity_id": "tz-int-9a185b",
+    "file": "runtime/image_db/files/台州/9a185b8a4e/img2.jpg",
+    "width": 1080,
+    "height": 720,
+    "title": "三门祭冬杨氏宗祠祭祖大典",
+    "source": "澎湃新闻",
+    "source_url": "https://www.thepaper.cn/newsDetail_forward_25701869",
+    "license": "媒体图（授权待核）",
+    "license_url": "",
+    "artist": "澎湃新闻",
+    "description": "三门祭冬杨氏宗祠祭祖大典",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "农历二十四节气（三门祭冬）",
+    "city": "台州",
+    "entity_id": "tz-int-9a185b",
+    "file": "runtime/image_db/files/台州/9a185b8a4e/img3.jpg",
+    "width": 1080,
+    "height": 720,
+    "title": "三门祭冬祭祖仪式跪拜",
+    "source": "澎湃新闻",
+    "source_url": "https://www.thepaper.cn/newsDetail_forward_25701869",
+    "license": "媒体图（授权待核）",
+    "license_url": "",
+    "artist": "澎湃新闻",
+    "description": "三门祭冬祭祖仪式跪拜",
+    "watermark": false,
+    "location_verified": "unverified",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "蛇蟠岛景区",
+    "city": "台州",
+    "entity_id": "tz-sce-bda150",
+    "file": "runtime/image_db/files/台州/bda150c21a/img1.jpg",
+    "width": 1080,
+    "height": 720,
+    "title": "蛇蟠岛草坪星空电影",
+    "source": "蛇蟠岛旅游官网",
+    "source_url": "http://www.shepandao.com/",
+    "license": "官网图（授权待核）",
+    "license_url": "",
+    "artist": "",
+    "description": "蛇蟠岛草坪星空电影",
+    "watermark": false,
+    "location_verified": "官网页面明确为该地",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  },
+  {
+    "entity": "蛇蟠岛景区",
+    "city": "台州",
+    "entity_id": "tz-sce-bda150",
+    "file": "runtime/image_db/files/台州/bda150c21a/img2.jpg",
+    "width": 1080,
+    "height": 720,
+    "title": "蛇蟠岛星空营地帐篷",
+    "source": "蛇蟠岛旅游官网",
+    "source_url": "http://www.shepandao.com/",
+    "license": "官网图（授权待核）",
+    "license_url": "",
+    "artist": "",
+    "description": "蛇蟠岛星空营地帐篷",
+    "watermark": false,
+    "location_verified": "官网页面明确为该地",
+    "usable_as": [
+      "in_film_pending_license"
+    ]
+  }
+]
