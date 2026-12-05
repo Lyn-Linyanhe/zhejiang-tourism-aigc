@@ -215,7 +215,12 @@ class TaskInput:
             raise ValueError("未知的配音语气")
         if not math.isfinite(values["voice_expressiveness"]) or not 0 <= values["voice_expressiveness"] <= 1:
             raise ValueError("语气强度必须在 0 到 1 之间")
-        if values["voice_engine"] not in {"configured", "edge", "windows", "upload", "voicebank", "reselect"}:
+        if values["voice_engine"] not in {
+            "configured", "edge", "windows", "upload", "voicebank", "reselect",
+            # TokenDance 网关上的自然语音引擎。新增引擎时必须同步这里，
+            # 否则任务保存/确认会被判成"未知的配音来源"。
+            "minimax", "minimax-turbo", "doubao", "qwen", "mimo", "kling",
+        }:
             raise ValueError("未知的配音来源")
         if not 0.0 <= values["voice_volume"] <= 2.0:
             raise ValueError("voice_volume must be between 0 and 2")
@@ -366,7 +371,7 @@ class Task:
     # 用户提交的选择与排序：[{"candidate_id": "...", "order": 1}, ...]
     selection: list[dict[str, Any]] = field(default_factory=list)
     candidates_arc: dict[str, str] = field(default_factory=dict)
-    # 用户计划拍的镜头数（候选池 2.5 倍放大的基数），前端用它显示「N 选 M」
+    # 用户计划拍的镜头数（候选池 2.5 倍放大的基数）；实际镜数以用户选择为准
     candidate_target: int = 0
     audio: dict[str, Any] = field(default_factory=dict)
     render: dict[str, Any] = field(default_factory=dict)

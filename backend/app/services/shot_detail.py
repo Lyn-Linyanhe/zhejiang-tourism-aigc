@@ -90,6 +90,9 @@ def build_detail_instruction(
     cap = int(narration_budget["per_shot_chars"])
     return (
         "为已选定的镜头写「可直接发给生成模型」的完整画面规格，并按用户选择的顺序写连贯旁白。\n"
+        f"全片主题：{task_input.get('theme') or '未指定'}；"
+        f"文化线索：{task_input.get('culture') or '未指定'}；"
+        f"节庆/活动：{task_input.get('festival') or '未指定'}。\n"
         f"全片风格：{style}；受众：{audience}；镜头数 {len(selected)}，"
         f"各镜时长依次为 {durations} 秒（旁白按此时长写）。\n"
         f"用户选择的镜头（顺序即成片顺序）：{payload}\n\n"

@@ -316,6 +316,21 @@ class DetailGateTests(unittest.TestCase):
         self.assertGreater(minimax["total_chars"], edge["total_chars"])
         self.assertGreater(minimax["chars_per_second"], edge["chars_per_second"])
 
+    def test_detail_instruction_carries_brief_context(self):
+        instruction = sd.build_detail_instruction(
+            selected=[{"candidate_id": "c1", "imagery": ["断桥石栏"], "place": "杭州西湖"}],
+            task_input={
+                "city": "杭州", "landmark": "西湖", "duration": 15, "style": "城市漫游",
+                "audience": "亲子家庭", "theme": "春日漫游", "culture": "江南水乡",
+                "festival": "春季文旅推广",
+            },
+            knowledge_context="",
+            narration_budget=plan_narration_budget(15, 1),
+            per_shot_seconds=[15],
+        )
+        for expected in ("春日漫游", "江南水乡", "春季文旅推广", "亲子家庭"):
+            self.assertIn(expected, instruction)
+
     def test_banned_words_fail(self):
         selected = self._selected()
         shots = [

@@ -20,6 +20,7 @@ from backend.app.providers.llm import (
     STYLE_VOICES,
     OpenAICompatibleLLMProvider,
     _refine_instruction,
+    narration_chars_per_second,
     plan_narration_budget,
 )
 from backend.app.services import copy_quality
@@ -117,6 +118,27 @@ class StyleRulesTests(unittest.TestCase):
         self.assertIn("让我们一起", COPY_STYLE_RULES)
         self.assertIn("反例", FEWSHOT_EXAMPLES)
         self.assertIn("正例", FEWSHOT_EXAMPLES)
+
+    def test_brief_fields_reach_the_script_instruction(self):
+        # 第一步的每个"内容型"选项都必须能影响脚本，不做假选项。
+        budget = plan_narration_budget(15, 4, narration_chars_per_second("minimax"))
+        instruction = OpenAICompatibleLLMProvider._build_instruction(
+            "杭州西湖，春日漫游",
+            {
+                "city": "杭州", "landmark": "西湖", "theme": "春日漫游",
+                "culture": "江南水乡", "festival": "春季文旅推广", "audience": "亲子家庭",
+                "style": "诗意纪实",
+            },
+            shot_count=4,
+            duration=15,
+            budget=budget,
+            subject_lock="同一座断桥的青灰石栏",
+            knowledge_context="",
+            custom_brief="开场先出橹声",
+        )
+        for expected in ("亲子家庭", "江南水乡", "春季文旅推广", "开场先出橹声", "同一座断桥的青灰石栏"):
+            self.assertIn(expected, instruction)
+        self.assertIn("5.0 字", instruction)
 
 
 class _StubChatProvider(OpenAICompatibleLLMProvider):

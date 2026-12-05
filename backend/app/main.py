@@ -439,7 +439,7 @@ class AppHandler(BaseHTTPRequestHandler):
             if path == "/api/previews":
                 body = self._read_json()
                 task_input = TaskInput.from_dict(body)
-                # creation_mode=explore：先生成 10 个候选方向（10 选 4），
+                # creation_mode=explore：先生成一组候选方向（默认计划镜数 ×2.5），
                 # 不直接出分镜；direct 保持原有"一次出脚本"的流程。
                 if str(body.get("creation_mode") or "direct").lower() == "explore":
                     task = orchestrator.create_candidates(task_input)

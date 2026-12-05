@@ -1,9 +1,13 @@
 from __future__ import annotations
 
+import base64
 import json
+import math
 import os
 import subprocess
+import time
 import urllib.request
+import uuid
 from ..services.cost import provider_call, record_response
 from dataclasses import dataclass
 from pathlib import Path
@@ -58,6 +62,69 @@ MINIMAX_VOICES: dict[str, str] = {
 MINIMAX_VOICE_CHOICES: tuple[str, ...] = tuple(MINIMAX_VOICES)
 MINIMAX_DEFAULT_VOICE = "MiniMax·温暖女声"
 
+# Turbo 与 HD 用同一套 voice_id，但下拉里必须是不同的 label，否则同名
+# option 的 value 冲突，选中后无法区分模型。
+MINIMAX_TURBO_VOICES: dict[str, str] = {
+    f"MiniMax Turbo·{label.split('·', 1)[1]}": voice_id
+    for label, voice_id in MINIMAX_VOICES.items()
+}
+
+# 豆包 Seed TTS 2.0（Ark）。网关当前只为这两个 uranus 音色开了端点，
+# 其余官方音色会返回 no_endpoints_available，所以不要凭印象扩表。
+DOUBAO_VOICES: dict[str, str] = {
+    "豆包·Vivi（温暖女声）": "zh_female_vv_uranus_bigtts",
+    "豆包·小何（清亮女声）": "zh_female_xiaohe_uranus_bigtts",
+}
+DOUBAO_DEFAULT_VOICE = "豆包·Vivi（温暖女声）"
+
+# Qwen-Audio TTS 当前网关可用的公开音色；longanhuan_v3.1 是协议文档里的
+# 示例音色，其他 CosyVoice 音色名会报 Engine error 411。
+QWEN_VOICES: dict[str, str] = {
+    "Qwen·龙安欢（女声）": "longanhuan_v3.1",
+}
+QWEN_DEFAULT_VOICE = "Qwen·龙安欢（女声）"
+
+# MiMo TTS 走 OpenAI chat-completions：assistant 消息的 content 就是要读的
+# 文本，user 消息是一句自然语言音色指令。没有固定 voice_id 表，所以这里
+# 用三条稳定的描述当"音色"。
+MIMO_VOICES: dict[str, str] = {
+    "MiMo·温暖女声": "用温暖、自然的女声朗读，语速稍慢，句尾放松。",
+    "MiMo·清亮男声": "用清亮、年轻的男声朗读，语速自然，吐字清楚。",
+    "MiMo·沉稳男声": "用沉稳、低沉的男声朗读，语速稍慢，语气克制。",
+}
+MIMO_DEFAULT_VOICE = "MiMo·温暖女声"
+
+# 各引擎实测的中文语速（speed=1.0、裁掉首尾静音）。旁白字数预算按这个
+# 取值，否则同样 15 秒，MiMo 会把字读完还剩半镜，Qwen 却已经超时。
+ENGINE_NARRATION_CHARS_PER_SECOND: dict[str, float] = {
+    "minimax": 5.0,
+    "minimax-turbo": 5.0,
+    "doubao": 5.2,
+    "qwen": 5.4,
+    "mimo": 3.8,
+}
+
+
+def _mapped_voice(voice: str, mapping: dict[str, str], default_label: str, prefixes: tuple[str, ...]) -> str:
+    value = str(voice or "").strip()
+    if value in mapping:
+        return mapping[value]
+    if value.startswith(prefixes):
+        return value
+    return mapping[default_label]
+
+
+def doubao_voice_id(voice: str) -> str:
+    return _mapped_voice(voice, DOUBAO_VOICES, DOUBAO_DEFAULT_VOICE, ("zh_",))
+
+
+def qwen_voice_id(voice: str) -> str:
+    return _mapped_voice(voice, QWEN_VOICES, QWEN_DEFAULT_VOICE, ("long", "Cherry", "Serena"))
+
+
+def mimo_voice_instruction(voice: str) -> str:
+    return MIMO_VOICES.get(str(voice or "").strip(), MIMO_VOICES[MIMO_DEFAULT_VOICE])
+
 
 def minimax_voice_id(voice: str) -> str:
     """把工作台里的中文音色名翻成 MiniMax 的 voice_id。
@@ -69,6 +136,8 @@ def minimax_voice_id(voice: str) -> str:
     value = str(voice or "").strip()
     if value in MINIMAX_VOICES:
         return MINIMAX_VOICES[value]
+    if value in MINIMAX_TURBO_VOICES:
+        return MINIMAX_TURBO_VOICES[value]
     if value.startswith(("Chinese (Mandarin)_", "male-qn-", "female-")):
         return value
     return MINIMAX_VOICES[MINIMAX_DEFAULT_VOICE]
@@ -276,6 +345,7 @@ def generate_minimax_tts(
     base_url: str = "",
     api_key: str = "",
     model: str = "minimax-speech-2.8-hd",
+    pitch_hz: float = 0.0,
 ) -> dict[str, Any]:
     """MiniMax T2A v2（TokenDance 网关）同步合成。
 
@@ -293,10 +363,16 @@ def generate_minimax_tts(
     # MiniMax 的 speed 是倍率，官方范围 0.5–2.0。超出范围直接夹住，
     # 避免上游 400 让整条配音线失败。
     speed = min(2.0, max(0.5, float(rate or 1.0)))
+    # MiniMax 的 pitch 单位是半音（-12~12），工作台给的是赫兹偏移。
+    # 以 200 Hz 作为中性基频换算，足够让用户听出高低变化，且不会超出范围。
+    semitone = int(round(12 * math.log2(max(20.0, 200.0 + float(pitch_hz or 0.0)) / 200.0)))
+    semitone = max(-12, min(12, semitone))
     body = {
         "model": model,
         "text": text,
-        "voice_setting": {"voice_id": voice_id, "speed": round(speed, 3), "vol": 1, "pitch": 0},
+        "voice_setting": {
+            "voice_id": voice_id, "speed": round(speed, 3), "vol": 1, "pitch": semitone
+        },
         "audio_setting": {"sample_rate": 32000, "bitrate": 128000, "format": "mp3", "channel": 1},
         "output_format": "hex",
     }
@@ -327,7 +403,282 @@ def generate_minimax_tts(
         "model": model,
         "voice_id": voice_id,
         "usage_characters": extra.get("usage_characters") or len(text),
+        "pitch_semitone": semitone,
         "request_id": payload.get("request_id") or base_resp.get("session_id"),
+    }
+
+
+def generate_doubao_tts(
+    text: str,
+    output_path: Path,
+    voice: str,
+    rate: float = 1.0,
+    *,
+    base_url: str = "",
+    api_key: str = "",
+    resource_id: str = "seed-tts-2.0",
+) -> dict[str, Any]:
+    """豆包 Seed TTS 2.0（Ark 单向流式 SSE）。
+
+    成功帧有两类：`code=0` 带 base64 音频片段，`code=20000000` 表示结束。
+    把结束码当错误判断会让每次正常合成都被当成失败。
+    """
+    if not text.strip():
+        raise ValueError("speech text cannot be empty")
+    if not base_url or not api_key:
+        raise RuntimeError("豆包语音未配置：需要 TokenDance 网关 key")
+    speaker = doubao_voice_id(voice)
+    speech_rate = max(-50, min(100, int(round((float(rate) - 1.0) * 100))))
+    body = {
+        "req_params": {
+            "text": text,
+            "speaker": speaker,
+            "audio_params": {"format": "mp3", "sample_rate": 24000, "speech_rate": speech_rate},
+        }
+    }
+    request = urllib.request.Request(
+        f"{base_url.rstrip('/')}/tts/unidirectional",
+        data=json.dumps(body, ensure_ascii=False).encode("utf-8"),
+        headers={
+            "Content-Type": "application/json",
+            "Authorization": f"Bearer {api_key}",
+            "X-Api-Resource-Id": resource_id,
+        },
+        method="POST",
+    )
+    audio = bytearray()
+    with provider_call("audio", "doubao-tts", resource_id) as billing:
+        billing["usage"] = {"input_characters": len(text)}
+        with urllib.request.urlopen(request, timeout=90) as response:
+            for raw_line in response:
+                line = raw_line.strip()
+                if not line.startswith(b"data: "):
+                    continue
+                frame = json.loads(line[6:])
+                code = frame.get("code")
+                if code == 20000000:
+                    break
+                if code not in (0, None):
+                    raise RuntimeError(
+                        f"豆包 TTS 失败（{code}）：{frame.get('message') or 'unknown error'}"
+                    )
+                chunk = frame.get("data")
+                if chunk:
+                    audio += base64.b64decode(chunk)
+    if len(audio) < 200:
+        raise RuntimeError("豆包 TTS 没有返回音频数据")
+    output_path.write_bytes(bytes(audio))
+    return {
+        "path": str(output_path),
+        "provider": "doubao-tts",
+        "model": resource_id,
+        "voice_id": speaker,
+        "usage_characters": len(text),
+        "request_id": None,
+    }
+
+
+def generate_qwen_tts(
+    text: str,
+    output_path: Path,
+    voice: str,
+    rate: float = 1.0,
+    *,
+    ws_url: str = "",
+    api_key: str = "",
+    model: str = "qwen-audio-3.1-tts-flash",
+) -> dict[str, Any]:
+    """Qwen-Audio TTS（DashScope WebSocket 分段合成）。
+
+    websockets 是可选依赖：没装时给出明确提示，不把整个任务打成
+    "没有可用 TTS" 的模糊错误。
+    """
+    if not text.strip():
+        raise ValueError("speech text cannot be empty")
+    if not ws_url or not api_key:
+        raise RuntimeError("Qwen 语音未配置：需要 TokenDance 网关 key")
+    try:
+        from websockets.sync.client import connect
+    except ImportError as exc:  # pragma: no cover - 缺可选依赖
+        raise RuntimeError("Qwen 语音需要 websockets：pip install 'websockets>=13'") from exc
+    task_id = uuid.uuid4().hex
+    speaker = qwen_voice_id(voice)
+
+    def frame(action: str, payload: dict[str, Any]) -> str:
+        return json.dumps(
+            {"header": {"action": action, "task_id": task_id, "streaming": "duplex"}, "payload": payload}
+        )
+
+    audio = bytearray()
+    deadline = time.monotonic() + 60
+    with connect(
+        ws_url, additional_headers={"Authorization": f"Bearer {api_key}"}, open_timeout=20
+    ) as socket:
+        socket.send(
+            frame(
+                "run-task",
+                {
+                    "task_group": "audio",
+                    "task": "tts",
+                    "function": "SpeechSynthesizer",
+                    "model": model,
+                    "parameters": {
+                        "text_type": "PlainText",
+                        "voice": speaker,
+                        "format": "mp3",
+                        "sample_rate": 22050,
+                        # Qwen 接受 rate 倍率；实测 1.2 更快、0.8 更慢。
+                        "rate": min(2.0, max(0.5, float(rate or 1.0))),
+                    },
+                    "input": {},
+                },
+            )
+        )
+        started = False
+        while time.monotonic() < deadline:
+            message = socket.recv(timeout=max(1.0, deadline - time.monotonic()))
+            if isinstance(message, (bytes, bytearray)):
+                audio.extend(message)
+                continue
+            event = json.loads(message)
+            header = event.get("header") or {}
+            kind = header.get("event")
+            if kind == "task-started" and not started:
+                started = True
+                socket.send(frame("continue-task", {"input": {"text": text}}))
+                socket.send(frame("finish-task", {"input": {}}))
+            elif kind == "task-failed":
+                raise RuntimeError(
+                    f"Qwen TTS 失败：{header.get('error_message') or header.get('error_code') or 'unknown'}"
+                )
+            elif kind == "task-finished":
+                break
+    if len(audio) < 200:
+        raise RuntimeError("Qwen TTS 没有返回音频数据")
+    output_path.write_bytes(bytes(audio))
+    return {
+        "path": str(output_path),
+        "provider": "qwen-tts",
+        "model": model,
+        "voice_id": speaker,
+        "usage_characters": len(text),
+        "request_id": task_id,
+    }
+
+
+def generate_mimo_tts(
+    text: str,
+    output_path: Path,
+    voice: str,
+    rate: float = 1.0,
+    *,
+    base_url: str = "",
+    api_key: str = "",
+    model: str = "mimo-v2.5-tts",
+    pitch_hz: float = 0.0,
+) -> dict[str, Any]:
+    """小米 MiMo TTS（OpenAI chat-completions 协议）。
+
+    assistant 消息的 content 是要朗读的文本，user 消息写音色/语速要求。
+    返回的 `choices[0].message.audio.data` 是 base64 WAV。
+    """
+    if not text.strip():
+        raise ValueError("speech text cannot be empty")
+    if not base_url or not api_key:
+        raise RuntimeError("MiMo 语音未配置：需要 TokenDance 网关 key")
+    instruction = mimo_voice_instruction(voice)
+    if abs(float(rate) - 1.0) > 0.05:
+        instruction += f" 语速约为正常语速的 {float(rate):.2f} 倍。"
+    if abs(float(pitch_hz or 0.0)) >= 5:
+        instruction += " 音调比默认" + ("高一些。" if float(pitch_hz) > 0 else "低一些。")
+    body = {
+        "model": model,
+        "messages": [
+            {"role": "user", "content": instruction},
+            {"role": "assistant", "content": text},
+        ],
+        "stream": False,
+    }
+    request = urllib.request.Request(
+        f"{base_url.rstrip('/')}/chat/completions",
+        data=json.dumps(body, ensure_ascii=False).encode("utf-8"),
+        headers={"Content-Type": "application/json", "Authorization": f"Bearer {api_key}"},
+        method="POST",
+    )
+    with provider_call("audio", "mimo-tts", model) as billing:
+        billing["usage"] = {"input_characters": len(text)}
+        with urllib.request.urlopen(request, timeout=90) as response:
+            payload = json.loads(response.read().decode("utf-8"))
+    choices = payload.get("choices") or []
+    audio_b64 = ((choices[0] if choices else {}).get("message") or {}).get("audio", {}).get("data")
+    if not isinstance(audio_b64, str) or len(audio_b64) < 200:
+        raise RuntimeError("MiMo TTS 没有返回音频数据")
+    output_path.write_bytes(base64.b64decode(audio_b64))
+    return {
+        "path": str(output_path),
+        "provider": "mimo-tts",
+        "model": model,
+        "voice_id": str(voice or MIMO_DEFAULT_VOICE),
+        "usage_characters": len(text),
+        "request_id": payload.get("id"),
+    }
+
+
+def generate_kling_tts(
+    text: str,
+    output_path: Path,
+    voice_id: str,
+    rate: float = 1.0,
+    *,
+    base_url: str = "",
+    api_key: str = "",
+) -> dict[str, Any]:
+    """可灵 TTS：同步返回音频 URL，再下载到本地。
+
+    可灵没有公开的系统音色表，voice_id 必须来自官方试听表或自定义音色，
+    所以这条引擎只有在显式配置了 voice_id 时才会启用。
+    """
+    if not text.strip():
+        raise ValueError("speech text cannot be empty")
+    if not base_url or not api_key or not voice_id:
+        raise RuntimeError("可灵语音需要 KLING_TTS_VOICES 里配置的 voice_id")
+    body = {
+        "model_name": "kling-tts",
+        "text": text,
+        "voice_id": voice_id,
+        "voice_language": "zh",
+        "voice_speed": min(2.0, max(0.8, float(rate or 1.0))),
+    }
+    request = urllib.request.Request(
+        f"{base_url.rstrip('/')}/audio/tts",
+        data=json.dumps(body, ensure_ascii=False).encode("utf-8"),
+        headers={"Content-Type": "application/json", "Authorization": f"Bearer {api_key}"},
+        method="POST",
+    )
+    with provider_call("audio", "kling-tts", "kling-tts") as billing:
+        billing["usage"] = {"input_characters": len(text)}
+        with urllib.request.urlopen(request, timeout=90) as response:
+            payload = json.loads(response.read().decode("utf-8"))
+    data = payload.get("data") or {}
+    status = str(data.get("task_status") or "").lower()
+    if status and status != "succeed":
+        raise RuntimeError(f"可灵 TTS 失败：{data.get('task_status_msg') or status}")
+    audios = ((data.get("task_result") or {}).get("audios") or [])
+    url = next((str(item.get("url")) for item in audios if isinstance(item, dict) and item.get("url")), "")
+    if not url:
+        raise RuntimeError("可灵 TTS 没有返回音频 URL")
+    with urllib.request.urlopen(url, timeout=60) as response:
+        payload_bytes = response.read()
+    if len(payload_bytes) < 200:
+        raise RuntimeError("可灵 TTS 下载到的音频为空")
+    output_path.write_bytes(payload_bytes)
+    return {
+        "path": str(output_path),
+        "provider": "kling-tts",
+        "model": "kling-tts",
+        "voice_id": voice_id,
+        "usage_characters": len(text),
+        "request_id": data.get("task_id"),
     }
 
 

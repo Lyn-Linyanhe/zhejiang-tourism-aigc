@@ -75,6 +75,23 @@ class Settings:
     )
     minimax_tts_api_key: str = _env("MINIMAX_TTS_API_KEY")
     minimax_tts_model: str = _env("MINIMAX_TTS_MODEL", "minimax-speech-2.8-hd")
+    doubao_tts_base_url: str = _env(
+        "DOUBAO_TTS_BASE_URL", "https://tokendance.space/gateway/ark/v3"
+    )
+    doubao_tts_resource_id: str = _env("DOUBAO_TTS_RESOURCE_ID", "seed-tts-2.0")
+    qwen_tts_ws_url: str = _env(
+        "QWEN_TTS_WS_URL",
+        "wss://tokendance.space/gateway/alibaba/tts/api-ws/v1/inference",
+    )
+    mimo_tts_base_url: str = _env(
+        "MIMO_TTS_BASE_URL", "https://tokendance.space/gateway/v1"
+    )
+    kling_tts_base_url: str = _env(
+        "KLING_TTS_BASE_URL", "https://tokendance.space/gateway/kling/v1"
+    )
+    # 可灵没有系统音色表：只有用户从官方试听表拿到 voice_id 后才启用。
+    # 格式 {"可灵·女声":"<voice_id>"}，可配多个。
+    kling_tts_voices: str = _env("KLING_TTS_VOICES", "{}")
     # P3 逐镜配音运行时（可选重依赖，缺省 .venv-audio 不存在时回落系统语音）
     audio_python: Path = _project_path(
         "AUDIO_PYTHON", r".venv-audio\Scripts\python.exe"

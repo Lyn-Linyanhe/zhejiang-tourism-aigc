@@ -59,27 +59,49 @@ function createChoiceValue(name) {
 }
 
 function voiceChoiceOptions(selected) {
-  const voices = [
-    // MiniMax 放在最前：这是目前最接近真人、且不用自己配 key 的一组音色
-    // （复用 TokenDance 网关的 IMAGE/VIDEO key）。Engine 必须跟着 voice
-    // 一起走，否则只改音色不改来源，合成时会退回旧引擎。
-    ...Object.keys(state.catalog?.minimax_voices || {}).map(voice => ({voice, label:voice, engine:"minimax"})),
-    ...Object.entries(state.catalog?.bank_voices || {}).map(([voice,label]) => ({voice,label,engine:"voicebank"})),
-    ...(state.catalog?.voices || ["晓晓·温暖女声", "无配音"]).filter(voice => voice !== "无配音").map(voice => ({voice, label:voice, engine:"edge"})),
-    {voice:"Windows 系统语音", label:"Windows 系统语音（本地）", engine:"windows"},
-    {voice:"上传配音音频", label:"上传配音音频（按镜头绑定）", engine:"upload"},
-    {voice:"无配音", label:"无配音", engine:"configured"},
+  const groups = state.catalog?.voice_groups || [];
+  const known = new Set();
+  const blocks = groups.map((group) => {
+    const voices = Object.keys(group.voices || {});
+    voices.forEach((voice) => known.add(voice));
+    return `<optgroup label="${escapeHtml(group.label)}">${voices.map((voice) =>
+      `<option value="${escapeHtml(voice)}" data-engine="${escapeHtml(group.engine)}" ${voice === selected ? "selected" : ""}>${escapeHtml(voice)}</option>`).join("")}</optgroup>`;
+  });
+  const bank = Object.entries(state.catalog?.bank_voices || {});
+  bank.forEach(([voice]) => known.add(voice));
+  if (bank.length) {
+    blocks.push(`<optgroup label="服务端声库">${bank.map(([voice, label]) =>
+      `<option value="${escapeHtml(voice)}" data-engine="voicebank" ${voice === selected ? "selected" : ""}>${escapeHtml(label)}</option>`).join("")}</optgroup>`);
+  }
+  const edge = (state.catalog?.voices || ["晓晓·温暖女声", "无配音"]).filter((voice) => voice !== "无配音");
+  edge.forEach((voice) => known.add(voice));
+  blocks.push(`<optgroup label="Edge 神经音色">${edge.map((voice) =>
+    `<option value="${escapeHtml(voice)}" data-engine="edge" ${voice === selected ? "selected" : ""}>${escapeHtml(voice)}</option>`).join("")}</optgroup>`);
+  const tail = [
+    { voice: "Windows 系统语音", label: "Windows 系统语音（本地）", engine: "windows" },
+    { voice: "上传配音音频", label: "上传配音音频（按镜头绑定）", engine: "upload" },
+    { voice: "无配音", label: "无配音", engine: "configured" },
   ];
-  if (selected === "请选择新音色") voices.push({voice:selected,label:selected,engine:"reselect"});
-  if (selected && !voices.some(item => item.voice === selected)) voices.push({voice:selected,label:selected,engine:"configured"});
-  return voices.map(item => `<option value="${escapeHtml(item.voice)}" data-engine="${item.engine}" ${item.voice === selected ? "selected" : ""}>${escapeHtml(item.label)}</option>`).join("");
+  // 旧任务里的音色可能已从目录移除：保留一条原值，避免下拉回到第一项。
+  if (selected === "请选择新音色") tail.push({ voice: selected, label: selected, engine: "reselect" });
+  if (selected && !known.has(selected) && !tail.some((item) => item.voice === selected)) {
+    tail.push({ voice: selected, label: selected, engine: "configured" });
+  }
+  blocks.push(tail.map((item) =>
+    `<option value="${escapeHtml(item.voice)}" data-engine="${item.engine}" ${item.voice === selected ? "selected" : ""}>${escapeHtml(item.label)}</option>`).join(""));
+  return blocks.join("");
 }
 
 function syncCreateVoice() {
   const form = $("#create-form");
   const engine = form.elements.voice.selectedOptions[0]?.dataset.engine || "configured";
-  form.elements.voice_pitch.disabled = engine !== "edge";
-  $("#create-voice-note").textContent = engine === "minimax" ? "MiniMax 自然语音：句间呼吸和语气由声学模型生成，比 Edge 更接近真人；可先试听再调语速。" : engine === "voicebank" ? "使用服务端配置的声库音色。" : engine === "upload" ? "生成脚本后，在配音工作台按镜头上传音频。" : engine === "windows" ? "使用本机系统语音。" : form.elements.voice.value === "无配音" ? "仅保留画面和所选背景音乐。" : "联网神经音色，可在脚本预览后试听和调校。";
+  // 只有能真正处理音高的引擎才开放输入；豆包/Qwen/可灵的上游协议不收
+  // 赫兹偏移，留着可调就是假选项。
+  form.elements.voice_pitch.disabled = !["edge", "minimax", "minimax-turbo", "mimo"].includes(engine);
+  const engineGroup = (state.catalog?.voice_groups || []).find((group) => group.engine === engine);
+  $("#create-voice-note").textContent = engineGroup
+    ? `${engineGroup.label}：句间呼吸和语气由声学模型生成；可先在脚本页试听，再调语速。`
+    : engine === "voicebank" ? "使用服务端配置的声库音色。" : engine === "upload" ? "生成脚本后，在配音工作台按镜头上传音频。" : engine === "windows" ? "使用本机系统语音。" : form.elements.voice.value === "无配音" ? "仅保留画面和所选背景音乐。" : "联网神经音色，可在脚本预览后试听和调校。";
 }
 
 function updateCityPreview() {
@@ -804,8 +826,8 @@ const RECORD_FIELDS = [
   ["output_resolution", "输出规格", value => String(value).replace("x", " × ")],
   ["fps", "帧率", value => `${value} fps`],
   ["voice", "配音音色", value => state.catalog?.bank_voices?.[value] || value],
-  ["voice_engine", "声音来源", value => ({
-    edge: "Edge 神经音色", minimax: "MiniMax 自然语音", windows: "Windows 系统语音", upload: "上传配音音频", xstudio: "X Studio 导入",
+  ["voice_engine", "声音来源", value => (state.catalog?.voice_groups || []).find(group => group.engine === value)?.label || ({
+    edge: "Edge 神经音色", windows: "Windows 系统语音", upload: "上传配音音频", xstudio: "X Studio 导入",
     configured: "跟随服务端配置", voicebank: "服务端声库", tianyi: "历史天依声库", reselect: "请选择新音色",
   })[value] || value],
   ["voice_rate", "配音语速", value => `${value} 倍`], ["voice_pitch", "配音音高", value => `${value} Hz`],
@@ -962,9 +984,9 @@ function candidateSelectionMarkup(task) {
   const targetHint = task.candidate_target || (Number(task.input?.shot_count) || 4);
   const canDetail = chosen.length >= 2 && chosen.length <= 12;
   return `<section class="review-block candidate-block">
-    <div class="review-block-head"><span class="section-index">01 / CANDIDATES</span><h5>选镜头：${chosenTotal} 选 ${targetHint}，顺序即成片顺序</h5></div>
+    <div class="review-block-head"><span class="section-index">01 / CANDIDATES</span><h5>选镜头：共 ${chosenTotal} 个方向，顺序即成片顺序</h5></div>
     ${arcText ? `<div class="candidate-arc">${arcText}</div>` : ""}
-    <p class="section-note">点卡片选择/取消；已选卡片右上角数字是它在成片里的顺序。候选数是按你填的镜头数 ×2.5 生成的（计划 ${targetHint} 镜，共 ${chosenTotal} 个方向）；方向互斥由生成端保证，选定后锚点会强制继承到详细 prompt。</p>
+    <p class="section-note">计划约 ${targetHint} 镜，候选共 ${chosenTotal} 个方向；可自由选择 2–12 个，选几个就生成几个，顺序即成片顺序。已选卡片右上角数字是它在成片里的顺序。方向互斥由生成端保证，选定后锚点会强制继承到详细 prompt。</p>
     ${cards}
     <div class="candidate-footer">
       <span><strong>${chosen.length}</strong> 个已选${chosen.length ? `：${chosen.map((id, i) => `${i + 1}.${escapeHtml((task.shot_candidates.find(c => c.id === id) || {}).title || id)}`).join("　")}` : ""}</span>

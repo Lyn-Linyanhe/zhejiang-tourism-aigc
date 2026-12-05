@@ -131,7 +131,7 @@ function scriptSoundMarkup(task) {
       <label>语速<input ${draft("voice_rate")} type="number" min="0.5" max="2" step="0.1" value="${input.voice_rate}" /></label>
       <label>音高 (Hz)<input ${draft("voice_pitch")} type="number" min="-50" max="50" step="5" value="${input.voice_pitch ?? 0}" /></label>
       <label>配音音量<input ${draft("voice_volume")} type="number" min="0" max="2" step="0.05" value="${input.voice_volume}" /></label>
-      <label>背景音乐<select ${draft("music_mood")}>${choiceOptions(state.catalog?.music_moods || [], input.music_mood)}</select></label>
+      <label>背景音乐<select ${draft("music_mood")}>${choiceOptions(state.catalog?.music_moods || [], input.music_mood)}</select><input type="hidden" data-input-field="music_track_id" value="${escapeHtml(input.music_track_id || "")}" /><small class="field-note">${input.music_track_id ? `已锁定曲目 ${escapeHtml(input.music_track_id)}；改情绪会解除锁定` : "选情绪，或到曲库指定一首。"}</small></label>
       <label>音乐音量<input ${draft("music_volume")} type="number" min="0" max="1" step="0.01" value="${input.music_volume}" /></label>
       <label>旁白出现时<select ${draft("music_ducking")}>${(state.catalog?.music_ducking || ["不压低", "轻微", "标准"]).map((value) => `<option value="${escapeHtml(value)}" ${input.music_ducking === value ? "selected" : ""}>${escapeHtml(value === "不压低" ? "保持音量不变" : value + "压低")}</option>`).join("")}</select></label>
       <label class="toggle-label">烧录字幕<input ${draft("include_subtitles")} type="checkbox" ${input.include_subtitles ? "checked" : ""} /><span class="toggle"></span></label>
@@ -166,10 +166,13 @@ function stepScriptMarkup(task) {
   const fullNarration = (task.shots || []).map((shot) => shot.narration).join("") || task.narration;
   const locked = task.status === "completed";
   const perShot = task.shots?.length ? Number(task.input.duration) / task.shots.length : 0;
-  // 旁白长度由"镜头秒数 × 中文语速"决定，不是模型偷懒。MiniMax 实测约
-  // 5.0 字/秒，Edge 约 4.5；镜头切得太碎时每镜只剩一句的空间，这里直接
-  // 告诉用户该加时长还是减镜头。
-  const charsPerSecond = task.input?.voice_engine === "minimax" ? 5.0 : 4.5;
+  // 旁白长度由"镜头秒数 × 中文语速"决定，不是模型偷懒。各引擎语速不同
+  // （MiniMax≈5.0、豆包≈5.2、Qwen≈5.4、MiMo≈3.8），用后端下发的同一份
+  // 实测值算，镜头切得太碎时直接告诉用户该加时长还是减镜头。
+  const engineGroup = (state.catalog?.voice_groups || []).find(
+    (group) => group.engine === task.input?.voice_engine
+  );
+  const charsPerSecond = Number(engineGroup?.chars_per_second) || 4.5;
   const shotCap = Math.max(4, Math.floor(perShot * charsPerSecond));
   const capacity = perShot && perShot < 5
     ? `<p class="section-note">当前每镜约 ${perShot.toFixed(1)} 秒，旁白空间约 ${Math.max(4, shotCap - 2)}–${shotCap} 字。想要更完整的介绍，可加时长或减少镜头数。</p>`
@@ -349,6 +352,16 @@ function bindWizard(task) {
   });
   document.querySelectorAll("[data-brief-restart]").forEach((button) => {
     button.addEventListener("click", () => restartFromBrief(task));
+  });
+  // 曲目锁定优先于情绪。用户在脚本页改了情绪却仍用旧曲目，会显得这个
+  // 选项是假的；显式改情绪就解除锁定，交由情绪重新匹配。
+  const mood = document.querySelector('[data-input-field="music_mood"]');
+  const track = document.querySelector('[data-input-field="music_track_id"]');
+  if (mood) mood.addEventListener("change", () => {
+    if (track && track.value) {
+      track.value = "";
+      showToast("已解除具体曲目锁定，保存后按新情绪重新匹配。");
+    }
   });
   const regenerate = document.querySelector("[data-regenerate-detail]");
   if (regenerate) regenerate.addEventListener("click", () => regenerateDetail(task));

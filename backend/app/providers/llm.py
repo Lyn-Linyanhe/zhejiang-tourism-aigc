@@ -49,18 +49,13 @@ def _resolve_knowledge_context(context: dict[str, Any]) -> str:
 # 引擎内边距的时长标的，裁剪上线后沿用旧值会让成片尾部空出 2~8 秒。
 NARRATION_CHARS_PER_SECOND = 4.5
 
-# MiniMax Speech-2.8 实测（speed=1.0、裁掉首尾静音）约 5.1 字/秒，比 Edge 快
-# 约 15%。预算不按引擎调，MiniMax 会把 13–15 字读成 2.5 秒，5 秒镜头留一半
-# 空白，听感反而更"短"。按 5.0 留一点余量。
-MINIMAX_NARRATION_CHARS_PER_SECOND = 5.0
 
-
+# MiniMax / 豆包 / Qwen / MiMo 的实测语速不同，预算按引擎取；未知引擎
+# 退回 Edge 的 4.5。映射只在 tts.py 维护一份，避免两边漂移。
 def narration_chars_per_second(engine: str = "") -> float:
-    return (
-        MINIMAX_NARRATION_CHARS_PER_SECOND
-        if str(engine or "").strip().lower() in {"minimax", "minimax-tts"}
-        else NARRATION_CHARS_PER_SECOND
-    )
+    from .tts import ENGINE_NARRATION_CHARS_PER_SECOND
+
+    return ENGINE_NARRATION_CHARS_PER_SECOND.get(str(engine or "").strip().lower(), NARRATION_CHARS_PER_SECOND)
 
 # 字数兜底的改写轮数。一轮实测不总能落进区间，两轮封顶。
 NARRATION_REWRITE_ATTEMPTS = 2
@@ -391,6 +386,10 @@ class OpenAICompatibleLLMProvider(LLMProvider):
         return (
             "你是浙江文旅竖屏短视频总编导。请根据用户输入生成可直接用于视频制作的 JSON。"
             f"本次叙事风格是「{style or '未指定'}」，旁白语气要求：{style_voice}\n"
+            f"目标受众：{context.get('audience') or '未指定'}；"
+            f"文化线索：{context.get('culture') or '未指定'}；"
+            f"节庆/活动：{context.get('festival') or '未指定'}。"
+            "受众决定讲解深度与用词，文化线索和节庆决定选景与氛围，不要忽略。\n"
             f"{COPY_STYLE_RULES}"
             "画面描述必须用到知识库条目里的「画面提示」短语或具体物象；"
             "旁白要具体、可拍，但不要求每镜引用事实。"

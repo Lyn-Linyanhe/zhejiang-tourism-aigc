@@ -114,10 +114,67 @@ class VoiceStudioTests(unittest.TestCase):
             self.assertEqual(info["voice_id"], "Chinese (Mandarin)_Warm_Girl")
             self.assertEqual(probe_audio(path)["sample_rate"], 48000)
 
+    def test_gateway_voice_engines_survive_task_input_validation(self):
+        # 回归：白名单漏掉新引擎时，选 MiniMax 的任务保存会报"未知的配音来源"。
+        for engine in ("minimax", "minimax-turbo", "doubao", "qwen", "mimo", "kling"):
+            with self.subTest(engine=engine):
+                value = TaskInput.from_dict({
+                    "city": "杭州", "theme": "漫游", "voice_engine": engine, "voice": "测试音色",
+                })
+                self.assertEqual(value.voice_engine, engine)
+
+    def test_voice_engine_groups_expose_gateway_providers(self):
+        from backend.app.services.catalog import get_catalog
+
+        cfg = replace(settings, image_api_key="gateway-key", kling_tts_voices="{}")
+        groups = {group["engine"]: group for group in get_catalog(cfg)["voice_groups"]}
+        self.assertEqual(
+            set(groups), {"minimax", "minimax-turbo", "doubao", "qwen", "mimo"}
+        )
+        self.assertNotIn("kling", groups)
+        cfg = replace(cfg, kling_tts_voices='{"可灵·女声":"voice_abc"}')
+        groups = {group["engine"]: group for group in get_catalog(cfg)["voice_groups"]}
+        self.assertEqual(groups["kling"]["voices"], {"可灵·女声": "voice_abc"})
+
+    def test_gateway_engines_dispatch_to_their_provider(self):
+        cases = [
+            ("doubao", "generate_doubao_tts", "doubao-tts", ".mp3"),
+            ("qwen", "generate_qwen_tts", "qwen-tts", ".mp3"),
+            ("mimo", "generate_mimo_tts", "mimo-tts", ".wav"),
+        ]
+        for engine, patch_name, provider, suffix in cases:
+            with self.subTest(engine=engine), tempfile.TemporaryDirectory() as directory:
+                def synthesize(text, path, voice, rate, **kwargs):
+                    subprocess.run(
+                        ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-f", "lavfi",
+                         "-i", "sine=frequency=440:sample_rate=32000", "-t", "0.3", str(path)],
+                        check=True,
+                    )
+                    return {"model": kwargs.get("model") or kwargs.get("resource_id") or provider,
+                            "voice_id": voice}
+                cfg = replace(
+                    settings, data_dir=Path(directory), image_api_key="gateway-key",
+                    minimax_tts_api_key="",
+                )
+                builder = PerShotAudioBuilder(cfg, None)
+                with patch(f"backend.app.services.audio_sync.{patch_name}", side_effect=synthesize):
+                    path, info = builder._synthesize_cached("西湖的清晨。", "测试音色", 1, engine)
+                self.assertEqual(info["provider"], provider)
+                self.assertEqual(probe_audio(path)["sample_rate"], 48000)
+
     def test_minimax_voice_names_map_to_ids_and_unknown_falls_back(self):
-        from backend.app.providers.tts import MINIMAX_DEFAULT_VOICE, MINIMAX_VOICES, minimax_voice_id
+        from backend.app.providers.tts import (
+            MINIMAX_DEFAULT_VOICE,
+            MINIMAX_TURBO_VOICES,
+            MINIMAX_VOICES,
+            minimax_voice_id,
+        )
 
         self.assertEqual(minimax_voice_id("MiniMax·温润男声"), MINIMAX_VOICES["MiniMax·温润男声"])
+        self.assertEqual(
+            minimax_voice_id("MiniMax Turbo·温润男声"),
+            MINIMAX_TURBO_VOICES["MiniMax Turbo·温润男声"],
+        )
         self.assertEqual(minimax_voice_id("Chinese (Mandarin)_Radio_Host"), "Chinese (Mandarin)_Radio_Host")
         # 切引擎时残留的 Edge 音色不能让整条配音线报错。
         self.assertEqual(minimax_voice_id("晓晓·温暖女声"), MINIMAX_VOICES[MINIMAX_DEFAULT_VOICE])

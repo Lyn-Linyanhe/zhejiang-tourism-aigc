@@ -190,7 +190,7 @@ class Orchestrator:
             self.update(task, event={"type": "error", "message": str(exc)})
         return task
 
-    # —— 候选池流程（explore 模式：10 选 4 → 逐镜详述 → 生成）——
+    # —— 候选池流程（explore 模式：候选自由选择 → 逐镜详述 → 生成）——
     def create_candidates(self, task_input: TaskInput) -> Task:
         """生成 10 个候选方向，等用户选择。不消耗素材与渲染。"""
         task = Task(

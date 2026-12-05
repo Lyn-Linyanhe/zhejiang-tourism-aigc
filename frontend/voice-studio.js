@@ -17,11 +17,12 @@ function voiceStudioMarkup(task) {
       <button type="button" class="voice-card voice-external" data-voice-upload><strong>上传配音音频</strong><small>使用录音或已制作的配音</small><span>按镜头绑定音频</span></button>
     </div>
     <div class="review-settings-grid">
-      <label>声音来源<select data-input-field="voice_engine">${[["configured","跟随服务端配置"],...(input.voice_engine==="reselect" ? [["reselect","请选择新音色"]] : []),...(Object.keys(state.catalog?.bank_voices || {}).length ? [["voicebank","服务端声库"]] : []),...(Object.keys(state.catalog?.minimax_voices || {}).length ? [["minimax","MiniMax 自然语音"]] : []),["edge","神经音色（联网）"],["windows","Windows 系统语音（本地）"],["upload","上传配音音频"]].map(([key,label])=>`<option value="${key}" ${input.voice_engine===key ? "selected" : ""}>${label}</option>`).join("")}</select></label>
+      <label>声音来源<select data-input-field="voice_engine">${[["configured","跟随服务端配置"],...(input.voice_engine==="reselect" ? [["reselect","请选择新音色"]] : []),...(Object.keys(state.catalog?.bank_voices || {}).length ? [["voicebank","服务端声库"]] : []),...(state.catalog?.voice_groups || []).map(group => [group.engine, group.label]),["edge","神经音色（联网）"],["windows","Windows 系统语音（本地）"],["upload","上传配音音频"]].map(([key,label])=>`<option value="${key}" ${input.voice_engine===key ? "selected" : ""}>${label}</option>`).join("")}</select></label>
       <label>全局语气<select data-input-field="voice_style">${voiceStyleOptions(input.voice_style || "natural")}</select></label>
       <label>自动语气强度<input data-input-field="voice_expressiveness" type="number" min="0" max="1" step="0.1" value="${input.voice_expressiveness ?? 0.5}" /></label>
     </div>
     <p class="section-note">服务端声库和联网神经音色均可逐镜试听。自动语气规划随引擎能力应用，句内声调由语音模型处理。0 为关闭自动变化，局部手动设置仍生效。旁白改动后，失焦自动更新下方整句参数。</p>
+    <p class="section-note" id="voice-engine-capabilities" role="status"></p>
     <div class="voice-source-note" id="voice-source-note"></div>
     <div class="voice-toolbar"><button type="button" data-voice-preview="all">合成整轨试听</button><button type="button" data-voice-preview="selected">试听选中片段</button><button type="button" data-voice-script>下载轨道文本</button><span id="voice-timing">时间轴：分镜预估</span></div>
     <div class="voice-timeline" id="voice-timeline" aria-label="旁白片段时间轴">${task.shots.map(shot=>`<button type="button" data-select-voice="${escapeHtml(shot.id)}" style="flex:${Number(shot.duration_sec)||1}"><small>镜头 ${shot.order}</small><span>${escapeHtml(shot.narration)}</span></button>`).join("")}</div>
@@ -152,6 +153,37 @@ async function previewVoice(taskId, selected) {
   }
 }
 
+function syncVoiceEngineControls() {
+  // 引擎能力不同：能真正应用音高/语气的才开放输入，其余禁用并说明，
+  // 避免"调了没效果"的假选项。
+  const engineField = $("[data-input-field='voice_engine']");
+  if (!engineField) return;
+  const engine = engineField.value;
+  const pitch = $("[data-input-field='voice_pitch']");
+  if (pitch) {
+    const supported = ["edge", "minimax", "minimax-turbo", "mimo"].includes(engine);
+    pitch.disabled = !supported;
+    pitch.title = supported ? "" : "该引擎不支持手动音高";
+  }
+  for (const field of ["voice_style", "voice_expressiveness"]) {
+    const el = $(`[data-input-field='${field}']`);
+    // 语气通过"语速 + 音高"的短语级微调生效；豆包/Qwen/可灵至少应用语速
+    // 那一半，所以不整项禁用，只在下方说明能力差异。
+    if (el) el.disabled = false;
+  }
+  const note = $("#voice-engine-capabilities");
+  if (!note) return;
+  note.textContent = engine === "edge"
+    ? "Edge：可调语速、音高与自动语气。"
+    : ["minimax", "minimax-turbo"].includes(engine)
+      ? "MiniMax：语速、音高与语气微调都生效；句内语气由模型自带。"
+      : engine === "mimo"
+        ? "MiMo：语速与音高通过自然语言指令控制；语气由所选音色描述决定。"
+        : ["doubao", "qwen", "kling"].includes(engine)
+          ? "该引擎应用语速与节奏；音高由上游声学模型固定，音高输入已禁用。"
+          : "";
+}
+
 function bindVoiceStudio(task) {
   voiceStudioRevision++;
   clearTimeout(voiceStudioTimer);
@@ -187,6 +219,7 @@ function bindVoiceStudio(task) {
       const engine = event.target.value;
       const match = voice ? Array.from(voice.options).find(option => option.dataset.engine === engine) : null;
       if (match && voice.selectedOptions[0]?.dataset.engine !== engine) voice.value = match.value;
+      syncVoiceEngineControls();
     }
     if (event.target.matches("[data-input-field], [data-shot-field]") && voicePlanField(event.target)) {
       if (event.target.dataset.shotField === "narration") {
@@ -211,6 +244,7 @@ function bindVoiceStudio(task) {
     if (voiceField) voiceField.value = el.dataset.voicePreset;
     if (engineField) engineField.value = "edge";
     if (styleField) styleField.value = el.dataset.voiceStyle;
+    syncVoiceEngineControls();
     changed();
   }));
   const uploadVoice = $("[data-voice-upload]");
@@ -219,6 +253,7 @@ function bindVoiceStudio(task) {
     const voiceField = $("[data-input-field='voice']");
     if (engineField) engineField.value = "upload";
     if (voiceField) voiceField.value = "上传配音音频";
+    syncVoiceEngineControls();
     changed();
     $("[data-when='voice-upload']")?.scrollIntoView({behavior:"smooth", block:"center"});
     $("#voice-file")?.focus({preventScroll:true});
@@ -240,5 +275,6 @@ function bindVoiceStudio(task) {
     } catch(error) { showToast(error.message); }
   }));
   refreshVoiceSource();
+  syncVoiceEngineControls();
   requestVoicePlan(task.id);
 }
