@@ -25,6 +25,10 @@ _catalog_lock = threading.Lock()
 
 
 def _public_track(record: dict[str, Any]) -> dict[str, Any]:
+    basis = str(record.get("authorization_basis", ""))
+    rights_label = record.get("rights_label") or (
+        "无授权凭证 · 仅限内部" if basis == "uploader_assertion" else ""
+    )
     return {
         "id": record.get("id") or Path(record["file"]).stem,
         "title": record.get("title") or Path(record["file"]).stem,
@@ -33,8 +37,16 @@ def _public_track(record: dict[str, Any]) -> dict[str, Any]:
         "author": record["author"],
         "license": record["license"],
         "usage_scope": record["usage_scope"],
-        "authorization_basis": record.get("authorization_basis", ""),
+        "authorization_basis": basis,
         "authorization_ref": record.get("authorization_ref", ""),
+        # 授权标签是曲库给人看的那一层：CC0/CC BY 可发布，仅限内部则是
+        # 上传者自述、没有授权书。字段缺失时按上传者自述兜底，避免旧
+        # catalog 在界面上看起来像“已授权”。
+        "rights_label": rights_label,
+        "license_status": record.get("license_status", ""),
+        "license_url": record.get("license_url", ""),
+        "source_url": record.get("source_url", ""),
+        "attribution": record.get("attribution", ""),
     }
 
 

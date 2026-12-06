@@ -1,6 +1,6 @@
 {
-  "version": "music-catalog-v2-2026-11-23",
-  "note": "曲库 47 首由项目制作者提供并确认可用于比赛展示与内部评审（2026-11-23）。authorized() 要求 approved=true 且 license/author/usage_scope 不含不确定词；对外发布前仍需逐首确认授权。",
+  "version": "music-catalog-v3-2026-12-06",
+  "note": "原 47 首为制作者自备或上游自带，只有上传者自述、没有授权书，统一标注「无授权凭证·仅限内部」，正式发布模式会拒绝；新增曲目为 CC0 1.0 或 CC BY 4.0，标注「CC0·无需署名」或「CC BY·需署名」，正式发布只接受有授权凭证且 usage_scope=允许公开发布的曲目。",
   "tracks": [
     {
       "id": "bgm-apricity",
@@ -24,7 +24,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-CHINA 春风",
@@ -48,7 +51,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-Do It All Over Again",
@@ -72,7 +78,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-For All Eternity",
@@ -96,7 +105,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-HeartStrings",
@@ -120,7 +132,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-Lemon",
@@ -144,7 +159,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-Love a Little Harder",
@@ -168,7 +186,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-output000",
@@ -192,7 +213,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-output001",
@@ -216,7 +240,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-output002",
@@ -240,7 +267,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-output003",
@@ -264,7 +294,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-output004",
@@ -288,7 +321,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-output005",
@@ -312,7 +348,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-output006",
@@ -336,7 +375,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-output007",
@@ -360,7 +402,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-output008",
@@ -384,7 +429,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-output009",
@@ -408,7 +456,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-output010",
@@ -432,7 +483,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-output011",
@@ -456,7 +510,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-output012",
@@ -480,7 +537,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-output013",
@@ -504,7 +564,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-output014",
@@ -528,7 +591,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-output015",
@@ -552,7 +618,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-output016",
@@ -576,7 +645,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-output017",
@@ -600,7 +672,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-output018",
@@ -624,7 +699,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-output019",
@@ -648,7 +726,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-output020",
@@ -672,7 +753,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-output021",
@@ -696,7 +780,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-output022",
@@ -720,7 +807,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-output023",
@@ -744,7 +834,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-output024",
@@ -768,7 +861,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-output025",
@@ -792,7 +888,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-output027",
@@ -816,7 +915,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-output028",
@@ -840,7 +942,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-output029",
@@ -864,7 +969,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-Rare Love",
@@ -888,7 +996,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-River Flows in You",
@@ -912,7 +1023,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-summer triangle",
@@ -936,7 +1050,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-Weather Any Storm",
@@ -960,7 +1077,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-What If I Told You",
@@ -984,7 +1104,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-去有风的地方",
@@ -1008,7 +1131,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-又见月光光 伴奏",
@@ -1032,7 +1158,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-夏至未至 伴奏",
@@ -1056,7 +1185,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-没语季节 钢琴版",
@@ -1080,7 +1212,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-聘书伴奏",
@@ -1104,7 +1239,10 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
     },
     {
       "id": "bgm-草原之风 Wind Of The Prairie",
@@ -1128,7 +1266,1169 @@
       "license_status": "verified_by_author",
       "review_status": "approved",
       "authorization_basis": "uploader_assertion",
-      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。"
+      "review_note": "2026-11-23 制作者确认：可用于比赛展示与内部评审；对外发布仍需单独确认。",
+      "rights_label": "无授权凭证 · 仅限内部",
+      "license_url": "",
+      "source_url": ""
+    },
+    {
+      "id": "ccby-guzheng-city",
+      "file": "cc-by-guzheng-city.mp3",
+      "source_file": "Guzheng City.mp3",
+      "title": "Guzheng City",
+      "moods": [
+        "轻快"
+      ],
+      "styles": [
+        "城市漫游",
+        "国风雅韵",
+        "节庆热烈"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Guzheng City — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。古筝 + Dhol，104 BPM，偏现代的国风律动，适合城市/钱江新城段。",
+      "bpm": 104,
+      "instruments": "Guzheng, Percussion (Dhol)",
+      "duration_sec": 114.1
+    },
+    {
+      "id": "ccby-cattails",
+      "file": "cc-by-cattails.mp3",
+      "source_file": "Cattails.mp3",
+      "title": "Cattails",
+      "moods": [
+        "舒缓"
+      ],
+      "styles": [
+        "诗意纪实",
+        "国风雅韵"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Cattails — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。二胡 + 吉他/班卓的漂浮感小调，77 BPM，适合雾、水、茶田等舒缓段。",
+      "bpm": 77,
+      "instruments": "Banjo, Accordion, Guitar, Erhu, Violins",
+      "duration_sec": 159.0
+    },
+    {
+      "id": "ccby-nu-flute",
+      "file": "cc-by-nu-flute.mp3",
+      "source_file": "Nu Flute.mp3",
+      "title": "Nu Flute",
+      "moods": [
+        "雅致"
+      ],
+      "styles": [
+        "诗意纪实",
+        "国风雅韵"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Nu Flute — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。笛子 + 弦乐，60 BPM；最贴“江南”的一首，适合全程雅致底。",
+      "bpm": 60,
+      "instruments": "Dizi, Strings",
+      "duration_sec": 82.8
+    },
+    {
+      "id": "ccby-ripples",
+      "file": "cc-by-ripples.mp3",
+      "source_file": "Ripples.mp3",
+      "title": "Ripples",
+      "moods": [
+        "舒缓"
+      ],
+      "styles": [
+        "诗意纪实",
+        "国风雅韵"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Ripples — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 57,
+      "instruments": "Koto",
+      "duration_sec": 205.5,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。古筝/筝独奏，57 BPM；官方描述“如水流动、宁静”，适合水面与留白。"
+    },
+    {
+      "id": "ccby-shenyang",
+      "file": "cc-by-shenyang.mp3",
+      "source_file": "Shenyang.mp3",
+      "title": "Shenyang",
+      "moods": [
+        "热烈"
+      ],
+      "styles": [
+        "节庆热烈",
+        "国风雅韵"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Shenyang — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 130,
+      "instruments": "Erhu, Pipa, Yangqin, Percussion",
+      "duration_sec": 151.5,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。二胡/琵琶/扬琴 + 打击乐，130 BPM，适合潮水、节庆与收尾抬情绪。"
+    },
+    {
+      "id": "ccby-heartwarming",
+      "file": "cc-by-heartwarming.mp3",
+      "source_file": "Heartwarming.mp3",
+      "title": "Heartwarming",
+      "moods": [
+        "舒缓",
+        "雅致"
+      ],
+      "styles": [
+        "诗意纪实",
+        "城市漫游"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Heartwarming — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 82,
+      "instruments": "Piano",
+      "duration_sec": 72.0,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。钢琴如水，温暖明亮；适合片头、晨雾、收尾。"
+    },
+    {
+      "id": "ccby-windswept",
+      "file": "cc-by-windswept.mp3",
+      "source_file": "Windswept.mp3",
+      "title": "Windswept",
+      "moods": [
+        "舒缓",
+        "雅致"
+      ],
+      "styles": [
+        "诗意纪实",
+        "城市漫游"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Windswept — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 79,
+      "instruments": "Guitar, Strings",
+      "duration_sec": 208.3,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。吉他+弦乐，舒展的户外感；适合茶山、湖岸、远景。"
+    },
+    {
+      "id": "ccby-immersed",
+      "file": "cc-by-immersed.mp3",
+      "source_file": "Immersed.mp3",
+      "title": "Immersed",
+      "moods": [
+        "舒缓"
+      ],
+      "styles": [
+        "诗意纪实"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Immersed — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 64,
+      "instruments": "Piano, Strings",
+      "duration_sec": 249.0,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。钢琴+弦乐，极简而平静；适合留白与长镜。"
+    },
+    {
+      "id": "ccby-serene",
+      "file": "cc-by-serene.mp3",
+      "source_file": "Serene.mp3",
+      "title": "Serene",
+      "moods": [
+        "舒缓",
+        "雅致"
+      ],
+      "styles": [
+        "诗意纪实"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Serene — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": null,
+      "instruments": "Full Orchestra",
+      "duration_sec": 130.5,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。全编制弦乐，缓慢而静；适合日落与落版。"
+    },
+    {
+      "id": "ccby-on-the-shore",
+      "file": "cc-by-on-the-shore.mp3",
+      "source_file": "On the Shore.mp3",
+      "title": "On the Shore",
+      "moods": [
+        "舒缓",
+        "雅致"
+      ],
+      "styles": [
+        "诗意纪实"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "On the Shore — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 82,
+      "instruments": "Strings, Glockenspiel, Timpani, Flute",
+      "duration_sec": 100.8,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。弦乐+钟琴+长笛，沉思感；适合水岸与远眺。"
+    },
+    {
+      "id": "ccby-gymnopedie-1",
+      "file": "cc-by-gymnopedie-1.mp3",
+      "source_file": "Gymnopedie No 1.mp3",
+      "title": "Gymnopedie No. 1",
+      "moods": [
+        "雅致",
+        "舒缓"
+      ],
+      "styles": [
+        "诗意纪实",
+        "国风雅韵"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Gymnopedie No. 1 — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 77,
+      "instruments": "Piano",
+      "duration_sec": 187.1,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。萨蒂式钢琴，优雅微暗；适合雨巷与夜色。"
+    },
+    {
+      "id": "ccby-gymnopedie-3",
+      "file": "cc-by-gymnopedie-3.mp3",
+      "source_file": "Gymnopedie No 3.mp3",
+      "title": "Gymnopedie No. 3",
+      "moods": [
+        "雅致",
+        "舒缓"
+      ],
+      "styles": [
+        "诗意纪实"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Gymnopedie No. 3 — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 77,
+      "instruments": "Piano",
+      "duration_sec": 145.0,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。慢圆舞曲，忧郁而美；适合雾与旧城。"
+    },
+    {
+      "id": "cc0-ondrosik-peaceful",
+      "file": "cc0-ondrosik-peaceful.mp3",
+      "source_file": "fma-ondrosik-peaceful.mp3",
+      "title": "Ondrosik - Peaceful",
+      "moods": [
+        "舒缓",
+        "雅致"
+      ],
+      "styles": [
+        "诗意纪实"
+      ],
+      "license": "CC0 1.0（公共领域贡献；无需署名、可商用、可改编）",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Ondrosik（Free Music Archive）",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc0_license",
+      "authorization_ref": "https://freemusicarchive.org/music/Ondrosik/no-words/peaceful-3/",
+      "source_url": "https://freemusicarchive.org/music/Ondrosik/no-words/peaceful-3/",
+      "license_status": "verified_cc0",
+      "review_status": "approved",
+      "rights_label": "CC0 1.0 · 无需署名 · 可商用",
+      "attribution": "Ondrosik — Peaceful（CC0 1.0，Free Music Archive）",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 85,
+      "instruments": "未标注（FMA 器乐）",
+      "duration_sec": 121.8,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。CC0 纯器乐，2:01，平稳安静；无需署名，适合做无署名版本。"
+    },
+    {
+      "id": "ccby-mr-smith-peaceful",
+      "file": "cc-by-mr-smith-peaceful.mp3",
+      "source_file": "fma-mr-smith-peaceful.mp3",
+      "title": "Mr Smith - Peaceful",
+      "moods": [
+        "舒缓",
+        "雅致"
+      ],
+      "styles": [
+        "诗意纪实",
+        "城市漫游"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Mr Smith（Free Music Archive）",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://freemusicarchive.org/music/mr-smith/a-new-roar/peaceful-1/",
+      "source_url": "https://freemusicarchive.org/music/mr-smith/a-new-roar/peaceful-1/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Peaceful — Mr Smith, via Free Music Archive (https://freemusicarchive.org/music/mr-smith/a-new-roar/peaceful-1/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), edited/trimmed.",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 117,
+      "instruments": "未标注（FMA 器乐）",
+      "duration_sec": 197.3,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。3:17，稳定舒缓，偏“peaceful”氛围；可商用需署名。"
+    },
+    {
+      "id": "ccby-music-for-creators-peaceful-background",
+      "file": "cc-by-music-for-creators-peaceful-background.mp3",
+      "source_file": "fma-music-for-creators-peaceful-background.mp3",
+      "title": "Music for Creators - Peaceful Background",
+      "moods": [
+        "舒缓",
+        "轻快"
+      ],
+      "styles": [
+        "诗意纪实",
+        "城市漫游"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Music for Creators（Fretbound / Free Music Archive）",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://freemusicarchive.org/music/fretbound/single/peaceful-background/",
+      "source_url": "https://freemusicarchive.org/music/fretbound/single/peaceful-background/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Peaceful Background — Music for Creators (Fretbound), via Free Music Archive (https://freemusicarchive.org/music/fretbound/single/peaceful-background/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), edited/trimmed.",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 121,
+      "instruments": "未标注（FMA 器乐）",
+      "duration_sec": 185.8,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。3:05，前段安静、约 18 s 起有 build；适合有推进感的段落。"
+    },
+    {
+      "id": "ccby-brylie-christopher-peaceful-moment",
+      "file": "cc-by-brylie-christopher-peaceful-moment.mp3",
+      "source_file": "fma-brylie-christopher-peaceful-moment.mp3",
+      "title": "Brylie Christopher - Peaceful Moment",
+      "moods": [
+        "雅致",
+        "舒缓"
+      ],
+      "styles": [
+        "诗意纪实"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Brylie Christopher Oxley（Free Music Archive）",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://freemusicarchive.org/music/Brylie_Christopher_Oxley/new-beginnings/peaceful-moment/",
+      "source_url": "https://freemusicarchive.org/music/Brylie_Christopher_Oxley/new-beginnings/peaceful-moment/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Peaceful Moment — Brylie Christopher Oxley, via Free Music Archive (https://freemusicarchive.org/music/Brylie_Christopher_Oxley/new-beginnings/peaceful-moment/), licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), edited/trimmed.",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 90,
+      "instruments": "未标注（FMA 器乐）",
+      "duration_sec": 293.4,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。4:25，情绪起伏较大，偏“moment”；适合情感段落，需试听后定。"
+    },
+    {
+      "id": "ccby-there-is-romance",
+      "file": "cc-by-there-is-romance.mp3",
+      "source_file": "There is Romance.mp3",
+      "title": "There is Romance",
+      "moods": [
+        "雅致",
+        "舒缓"
+      ],
+      "styles": [
+        "诗意纪实"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "There is Romance — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 93,
+      "instruments": "Piano",
+      "duration_sec": 197.7,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。钢琴，缓慢深情；适合人文与情感线。"
+    },
+    {
+      "id": "ccby-promises-to-keep",
+      "file": "cc-by-promises-to-keep.mp3",
+      "source_file": "Promises to Keep.mp3",
+      "title": "Promises to Keep",
+      "moods": [
+        "舒缓",
+        "雅致"
+      ],
+      "styles": [
+        "诗意纪实"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Promises to Keep — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": null,
+      "instruments": "Piano",
+      "duration_sec": 304.1,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。钢琴独奏，抱有希望又略带怅惘；适合收尾。"
+    },
+    {
+      "id": "ccby-dream-culture",
+      "file": "cc-by-dream-culture.mp3",
+      "source_file": "Dream Culture.mp3",
+      "title": "Dream Culture",
+      "moods": [
+        "舒缓",
+        "轻快"
+      ],
+      "styles": [
+        "诗意纪实",
+        "城市漫游"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Dream Culture — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 70,
+      "instruments": "Piano, Percussion",
+      "duration_sec": 214.4,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。水感钢琴+轻打击，梦幻；适合水面与转场。"
+    },
+    {
+      "id": "ccby-senbazuru",
+      "file": "cc-by-senbazuru.mp3",
+      "source_file": "Senbazuru.mp3",
+      "title": "Senbazuru",
+      "moods": [
+        "舒缓",
+        "雅致"
+      ],
+      "styles": [
+        "国风雅韵",
+        "诗意纪实"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Senbazuru — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 48,
+      "instruments": "Koto, Synth, Cello, Flute",
+      "duration_sec": 94.1,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。筝/合成器/大提琴/长笛，日式安静；适合禅意与茶室。"
+    },
+    {
+      "id": "ccby-eastminster",
+      "file": "cc-by-eastminster.mp3",
+      "source_file": "Eastminster.mp3",
+      "title": "Eastminster",
+      "moods": [
+        "舒缓"
+      ],
+      "styles": [
+        "诗意纪实",
+        "国风雅韵"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Eastminster — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 51,
+      "instruments": "Plucked Strings, Synths",
+      "duration_sec": 405.0,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。雨声混响+五度 drone，极静；适合雨、水与长镜。"
+    },
+    {
+      "id": "ccby-finding-movement",
+      "file": "cc-by-finding-movement.mp3",
+      "source_file": "Finding Movement.mp3",
+      "title": "Finding Movement",
+      "moods": [
+        "雅致",
+        "舒缓"
+      ],
+      "styles": [
+        "国风雅韵",
+        "诗意纪实"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Finding Movement — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 70,
+      "instruments": "Koto, String Ensemble",
+      "duration_sec": 116.1,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。筝+弦乐，稳定行进；适合运河与舟行。"
+    },
+    {
+      "id": "ccby-ishikari-lore",
+      "file": "cc-by-ishikari-lore.mp3",
+      "source_file": "Ishikari Lore.mp3",
+      "title": "Ishikari Lore",
+      "moods": [
+        "雅致",
+        "轻快"
+      ],
+      "styles": [
+        "国风雅韵",
+        "城市漫游"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Ishikari Lore — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 82,
+      "instruments": "Koto, Flute, Percussion",
+      "duration_sec": 164.1,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。东方民谣，筝/笛/打击；适合节庆与人文。"
+    },
+    {
+      "id": "ccby-paradise-found",
+      "file": "cc-by-paradise-found.mp3",
+      "source_file": "Paradise_Found.mp3",
+      "title": "Paradise Found",
+      "moods": [
+        "轻快",
+        "热烈"
+      ],
+      "styles": [
+        "城市漫游",
+        "青春活力",
+        "节庆热烈"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Paradise Found — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 105,
+      "instruments": "Steel Drum, Synths, Percussion",
+      "duration_sec": 187.5,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。钢鼓+合成器，明亮欢快；适合轻松城市/度假氛围。"
+    },
+    {
+      "id": "ccby-disco-con-tutti",
+      "file": "cc-by-disco-con-tutti.mp3",
+      "source_file": "Disco con Tutti.mp3",
+      "title": "Disco con Tutti",
+      "moods": [
+        "热烈",
+        "轻快"
+      ],
+      "styles": [
+        "节庆热烈",
+        "青春活力",
+        "城市漫游"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Disco con Tutti — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 115,
+      "instruments": "Synths, Electric Piano, Drum Kit, Trumpets, Trombones, Guitar",
+      "duration_sec": 236.4,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。迪斯科+铜管，明亮热闹；适合节庆/夜市/快剪。"
+    },
+    {
+      "id": "ccby-electro-cabello",
+      "file": "cc-by-electro-cabello.mp3",
+      "source_file": "Electro Cabello.mp3",
+      "title": "Electro Cabello",
+      "moods": [
+        "轻快",
+        "热烈"
+      ],
+      "styles": [
+        "青春活力",
+        "节庆热烈",
+        "城市漫游"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Electro Cabello — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 117,
+      "instruments": "Drums, Ukulele, Trumpet, Trombone, Tenor Sax, Synths",
+      "duration_sec": 190.8,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。迪斯科-萨尔萨-尤克里里混合，快乐古怪；适合年轻向片段。"
+    },
+    {
+      "id": "ccby-funky-chunk",
+      "file": "cc-by-funky-chunk.mp3",
+      "source_file": "Funky Chunk.mp3",
+      "title": "Funky Chunk",
+      "moods": [
+        "轻快"
+      ],
+      "styles": [
+        "城市漫游",
+        "青春活力"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Funky Chunk — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 115,
+      "instruments": "Bass, Electric Piano, Drums, Guitar, Synth, Horns",
+      "duration_sec": 239.0,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。干净放克，律动清楚；适合城市街景/市集。"
+    },
+    {
+      "id": "ccby-modern-jazz-samba",
+      "file": "cc-by-modern-jazz-samba.mp3",
+      "source_file": "Modern Jazz Samba.mp3",
+      "title": "Modern Jazz Samba",
+      "moods": [
+        "雅致",
+        "轻快"
+      ],
+      "styles": [
+        "城市漫游"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Modern Jazz Samba — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 85,
+      "instruments": "Drum Kit, Bass, Acoustic Guitar, Piano, Flute",
+      "duration_sec": 248.5,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。爵士桑巴，吉他/钢琴/长笛；适合咖啡馆、运河边。"
+    },
+    {
+      "id": "ccby-backbay-lounge",
+      "file": "cc-by-backbay-lounge.mp3",
+      "source_file": "Backbay Lounge.mp3",
+      "title": "Backbay Lounge",
+      "moods": [
+        "雅致",
+        "轻快"
+      ],
+      "styles": [
+        "城市漫游"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Backbay Lounge — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 120,
+      "instruments": "Piano, Guitar, Drums, Bass",
+      "duration_sec": 266.6,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。酷感沙发爵士；适合夜晚街区/餐厅。"
+    },
+    {
+      "id": "ccby-lobby-time",
+      "file": "cc-by-lobby-time.mp3",
+      "source_file": "Lobby Time.mp3",
+      "title": "Lobby Time",
+      "moods": [
+        "轻快",
+        "雅致"
+      ],
+      "styles": [
+        "城市漫游"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Lobby Time — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 128,
+      "instruments": "Vibraphone, Piano, Bass, Drums",
+      "duration_sec": 193.2,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。电颤琴+钢琴，未来感大堂；适合现代建筑/酒店。"
+    },
+    {
+      "id": "ccby-basic-implosion",
+      "file": "cc-by-basic-implosion.mp3",
+      "source_file": "Basic Implosion.mp3",
+      "title": "Basic Implosion",
+      "moods": [
+        "轻快"
+      ],
+      "styles": [
+        "青春活力",
+        "城市漫游"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Basic Implosion — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 95,
+      "instruments": "Drums, Bass, Synth",
+      "duration_sec": 189.5,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。明亮抓耳的合成流行；适合快节奏混剪。"
+    },
+    {
+      "id": "ccby-life-of-riley",
+      "file": "cc-by-life-of-riley.mp3",
+      "source_file": "Life of Riley.mp3",
+      "title": "Life of Riley",
+      "moods": [
+        "轻快",
+        "舒缓"
+      ],
+      "styles": [
+        "青春活力",
+        "城市漫游",
+        "诗意纪实"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Life of Riley — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 102,
+      "instruments": "Glockenspiel, Ukulele, Guitar, Percussion",
+      "duration_sec": 235.4,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。钟琴+尤克里里， cheerful；适合轻松日常/亲子。"
+    },
+    {
+      "id": "ccby-clear-air",
+      "file": "cc-by-clear-air.mp3",
+      "source_file": "Clear Air.mp3",
+      "title": "Clear Air",
+      "moods": [
+        "舒缓",
+        "雅致"
+      ],
+      "styles": [
+        "诗意纪实",
+        "城市漫游"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Clear Air — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 68,
+      "instruments": "Guitar, Piano",
+      "duration_sec": 183.8,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。钢弦吉他+钢琴，极简放松；适合清晨/山野。"
+    },
+    {
+      "id": "ccby-mystery-bazaar",
+      "file": "cc-by-mystery-bazaar.mp3",
+      "source_file": "Mystery Bazaar.mp3",
+      "title": "Mystery Bazaar",
+      "moods": [
+        "雅致",
+        "舒缓"
+      ],
+      "styles": [
+        "国风雅韵",
+        "城市漫游"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Mystery Bazaar — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 75,
+      "instruments": "Santur, Strings, Percussion",
+      "duration_sec": 158.5,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。桑图尔+弦乐，异域市集感；适合老街/宋韵市集。"
+    },
+    {
+      "id": "ccby-lagoa-v2",
+      "file": "cc-by-lagoa-v2.mp3",
+      "source_file": "Lagoa v2.mp3",
+      "title": "Lagoa v2",
+      "moods": [
+        "热烈"
+      ],
+      "styles": [
+        "节庆热烈"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Lagoa v2 — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 130,
+      "instruments": "Percussion",
+      "duration_sec": 193.9,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。巴西狂欢节打击乐，热烈；适合龙舟/节庆高潮。"
+    },
+    {
+      "id": "ccby-highlight-reel",
+      "file": "cc-by-highlight-reel.mp3",
+      "source_file": "Highlight Reel.mp3",
+      "title": "Highlight Reel",
+      "moods": [
+        "轻快"
+      ],
+      "styles": [
+        "城市漫游",
+        "青春活力"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Highlight Reel — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 90,
+      "instruments": "Drum Kit, Bass, Electric Guitar, Saxes, Trumpet",
+      "duration_sec": 176.0,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。摇滚+爵士/放克，体育集锦感；适合运动/活力段落。"
+    },
+    {
+      "id": "ccby-ave-marimba",
+      "file": "cc-by-ave-marimba.mp3",
+      "source_file": "Ave Marimba.mp3",
+      "title": "Ave Marimba",
+      "moods": [
+        "雅致",
+        "舒缓"
+      ],
+      "styles": [
+        "城市漫游",
+        "诗意纪实"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "Ave Marimba — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": 70,
+      "instruments": "Marimba, Drums",
+      "duration_sec": 169.8,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。马林巴+鼓，民族旅行感；适合市集/手作/人文。"
+    },
+    {
+      "id": "ccby-river-flute",
+      "file": "cc-by-river-flute.mp3",
+      "source_file": "River Flute.mp3",
+      "title": "River Flute",
+      "moods": [
+        "舒缓"
+      ],
+      "styles": [
+        "诗意纪实",
+        "国风雅韵"
+      ],
+      "license": "CC BY 4.0（知识共享 署名 4.0；可商用、可改编、必须署名）",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "author": "Kevin MacLeod (incompetech.com)",
+      "usage_scope": "允许公开发布",
+      "approved": true,
+      "authorization_basis": "cc_by_license",
+      "authorization_ref": "https://incompetech.com/music/royalty-free/pieces.json",
+      "source_url": "https://incompetech.com/music/royalty-free/",
+      "license_status": "verified_cc_by",
+      "review_status": "approved",
+      "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+      "attribution": "River Flute — Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/",
+      "moods_source": "curated-from-catalog-metadata",
+      "bpm": null,
+      "instruments": "Synth, Flute, River",
+      "duration_sec": 1228.1,
+      "review_note": "2026-12-06 从 incompetech.com 官方曲库下载；站点许可证页与 FAQ 明确 CC BY 4.0，可商用、可改编、需署名。未人工听审，情绪按 BPM/乐器/官方描述初分。长笛+真实河声+合成器，20 分钟环境音；最适合水面/雨雾长镜。"
     }
   ]
 }

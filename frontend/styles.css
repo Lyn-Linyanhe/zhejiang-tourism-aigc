@@ -286,10 +286,14 @@ select { color-scheme:light; }
 .music-filters label { font-size:12px;color:#5c6f6a;display:flex;align-items:center;gap:6px; }
 .music-list { overflow-y:auto;margin-top:8px;border-top:1px solid #e8e2d6; }
 .music-row { display:flex;justify-content:space-between;align-items:center;gap:14px;padding:10px 4px;border-bottom:1px solid #f0ebe1; }
-.music-row-main { display:flex;align-items:center;gap:10px;min-width:0; }
+.music-row-main { display:flex;align-items:center;gap:10px;min-width:0;flex-wrap:wrap; }
 .music-row-main strong { font-size:13px;color:#203b36;white-space:nowrap;overflow:hidden;text-overflow:ellipsis; }
 .music-tags em { font-style:normal;font-size:11px;background:#eef3f1;color:#3d5a52;border-radius:9px;padding:1px 7px;margin-left:4px; }
 .music-tags-style em { background:#f6efe2;color:#7a6440; }
+.rights-badge { font-size:11px;font-weight:600;border-radius:9px;padding:1px 7px;white-space:nowrap; }
+.rights-badge.free { background:#e3f3e8;color:#1d6b3c; }
+.rights-badge.attribution { background:#e8f0fc;color:#2b4f86; }
+.rights-badge.internal { background:#f7e8e5;color:#8a3b2e; }
 .music-row-actions { display:flex;align-items:center;gap:10px;flex-shrink:0; }
 .music-row .field-note { font-size:11px;color:#8a9a95;text-align:right;flex-shrink:0;max-width:280px; }
 

@@ -93,6 +93,17 @@ class FrontendStructureTests(unittest.TestCase):
         self.assertIn('id="billing-dialog"', index)
         self.assertIn('id="observation-dialog"', index)
 
+    def test_music_library_shows_rights_labels(self):
+        app_js = self._read("app.js")
+        index = self._read("index.html")
+        for token in ("rights_label", "musicRightsBadge", "rights-badge", "musicPickNote"):
+            self.assertIn(token, app_js, f"app.js 缺少授权标注渲染：{token}")
+        self.assertIn('id="music-filter-style"', index)
+        self.assertIn('id="music-filter-rights"', index)
+        self.assertIn("music-filter-rights", app_js)
+        self.assertIn("无授权凭证 · 仅限内部", index)
+        self.assertIn("CC BY", index)
+
     def test_no_legacy_draft_editor_selectors_and_dirty_sync_intact(self):
         app_js = self._read("app.js")
         wizard_js = self._read("wizard.js")

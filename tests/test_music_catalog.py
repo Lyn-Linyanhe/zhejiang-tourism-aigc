@@ -148,3 +148,47 @@ class TaskInputMusicTrackTests(unittest.TestCase):
 
         with self.assertRaises(ValueError):
             TaskInput.from_dict({"city": "杭州", "theme": "主题", "music_track_id": "x" * 201})
+
+
+class MusicRightsLabelTests(unittest.TestCase):
+    def test_publication_gate_only_accepts_evidenced_license(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for name in ("internal.wav", "ccby.wav"):
+                generate_tone(root / name, 1, 220, 0.1)
+            catalog = root / "catalog.json"
+            catalog.write_text(json.dumps({
+                "tracks": [
+                    {
+                        "id": "internal", "file": "internal.wav", "moods": ["舒缓"],
+                        "styles": ["诗意纪实"], "license": "用户自备素材",
+                        "author": "用户提供", "usage_scope": "比赛展示与内部评审",
+                        "approved": True, "authorization_basis": "uploader_assertion",
+                    },
+                    {
+                        "id": "ccby", "file": "ccby.wav", "moods": ["舒缓"],
+                        "styles": ["诗意纪实"], "license": "CC BY 4.0（可商用，需署名）",
+                        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+                        "author": "Kevin MacLeod", "usage_scope": "允许公开发布",
+                        "approved": True, "authorization_basis": "cc_by_license",
+                        "authorization_ref": "https://example.test/pieces.json",
+                        "rights_label": "CC BY 4.0 · 需署名 · 可商用",
+                    },
+                ]
+            }, ensure_ascii=False), encoding="utf-8")
+
+            items = {item["id"]: item for item in list_music_library(catalog, root)["items"]}
+            self.assertEqual(items["internal"]["rights_label"], "无授权凭证 · 仅限内部")
+            self.assertEqual(items["ccby"]["rights_label"], "CC BY 4.0 · 需署名 · 可商用")
+
+            chosen = select_music(
+                task_audio={}, mood="舒缓", style="诗意纪实", duration=10,
+                catalog_path=catalog, music_dir=root, publication=True,
+            )
+            self.assertEqual(chosen.id, "ccby")
+            with self.assertRaisesRegex(RuntimeError, "缺少正式发布许可凭证"):
+                select_music(
+                    task_audio={}, mood="舒缓", style="诗意纪实", duration=10,
+                    catalog_path=catalog, music_dir=root, track_id="internal",
+                    publication=True,
+                )

@@ -153,3 +153,7 @@ runtime/_run_with_env.py
 
 # 地图边界原始下载缓存（派生结果见 runtime/_kb_geo.json）
 runtime/_geo/
+
+# 曲库扩容候选缓存（原始下载分段、探测页等，1.8GB 级），不入库；
+# 入库曲目与授权审计见 runtime/music/ 与 docs/music-license-audit.md
+runtime/_music_candidates_*/

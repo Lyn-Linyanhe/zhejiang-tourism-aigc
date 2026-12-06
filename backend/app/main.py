@@ -14,7 +14,7 @@ from datetime import datetime, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from urllib.parse import parse_qs, unquote, urlparse
+from urllib.parse import parse_qs, quote, unquote, urlparse
 
 from .config import settings
 from .models import TaskInput
@@ -333,11 +333,21 @@ class AppHandler(BaseHTTPRequestHandler):
                 if target is None:
                     self._send(404, b"Not Found", "text/plain; charset=utf-8")
                     return
+                # 中文文件名不能直接塞进 Content-Disposition：
+                # HTTP 头是 latin-1，未编码的非 ASCII 字符会让响应在发 body
+                # 前抛 UnicodeEncodeError（表现为 200 + 0 字节）。用 ASCII
+                # 回退名 + RFC 5987 的 filename* 保留原名。
+                ascii_name = target.name.encode("ascii", "ignore").decode("ascii").strip() or "music.mp3"
                 self._send(
                     200,
                     target.read_bytes(),
                     mimetypes.guess_type(target.name)[0] or "audio/mpeg",
-                    headers={"Content-Disposition": f'inline; filename="{target.name}"'},
+                    headers={
+                        "Content-Disposition": (
+                            f'inline; filename="{ascii_name}"; '
+                            f"filename*=UTF-8''{quote(target.name, safe='')}"
+                        )
+                    },
                 )
                 return
             if path.startswith("/media/"):

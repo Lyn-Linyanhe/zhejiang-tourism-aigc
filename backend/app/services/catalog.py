@@ -197,11 +197,23 @@ def get_music_library(catalog_path: str | Any = "", music_dir: str | Any = "") -
         tracks.append({
             "id": str(record.get("id") or file_name),
             "file": file_name,
-            "name": Path(file_name).stem,
+            "name": str(record.get("title") or Path(file_name).stem),
             "moods": track_moods,
             "styles": track_styles,
             "usage_scope": str(record.get("usage_scope") or ""),
             "moods_source": str(record.get("moods_source") or ""),
+            "author": str(record.get("author") or ""),
+            "license": str(record.get("license") or ""),
+            "license_url": str(record.get("license_url") or ""),
+            "source_url": str(record.get("source_url") or ""),
+            "license_status": str(record.get("license_status") or ""),
+            "attribution": str(record.get("attribution") or ""),
+            # 没有 rights_label 的旧条目按上传者自述兜底；有凭证的曲目
+            # 必须由 catalog 显式写入标签，避免 UI 把“能选”当成“能公开”。
+            "rights_label": str(record.get("rights_label") or (
+                "无授权凭证 · 仅限内部"
+                if record.get("authorization_basis") == "uploader_assertion" else ""
+            )),
         })
 
     return {

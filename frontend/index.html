@@ -216,9 +216,11 @@
           <h3 id="music-modal-title">浏览曲库</h3>
           <button type="button" id="music-modal-close" class="icon-button" aria-label="关闭">×</button>
         </div>
-        <p class="field-note" id="music-modal-note">只显示已授权且文件存在的曲目。情绪标签按节奏自动估计，未逐首试听，选之前建议先点「试听」。风格目前都是通用，所以不参与筛选。</p>
+        <p class="field-note" id="music-modal-note">曲目按授权状态标注：<strong>CC0 / CC BY</strong> 可公开发布（CC BY 必须署名）；<strong>无授权凭证 · 仅限内部</strong> 只有制作者自述，正式发布模式会被拒绝。情绪标签按节奏自动估计，选之前建议先点「试听」。</p>
         <div class="music-filters">
           <label>情绪 <select id="music-filter-mood"><option value="">全部</option></select></label>
+          <label>风格 <select id="music-filter-style"><option value="">全部</option></select></label>
+          <label>授权 <select id="music-filter-rights"><option value="">全部</option><option value="usable">可商用</option><option value="internal">仅限内部</option></select></label>
         </div>
         <div id="music-list" class="music-list"></div>
       </div>

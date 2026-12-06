@@ -11,7 +11,7 @@ import unittest
 from http.server import ThreadingHTTPServer
 from pathlib import Path
 from unittest.mock import patch
-from urllib.parse import urlencode
+from urllib.parse import quote, urlencode
 
 from backend.app.config import Settings
 from backend.app.models import Shot, Task, TaskInput, TraceRecord
@@ -82,12 +82,15 @@ class LibraryHttpTests(unittest.TestCase):
         music_dir = Path(self.temp.name) / "music"
         music_dir.mkdir()
         (music_dir / "keep.mp3").write_bytes(b"ID3fake-audio")
+        (music_dir / "湖畔.mp3").write_bytes(b"ID3cn-audio")
         (music_dir / "secret.txt").write_bytes(b"secret")
         catalog = music_dir / "catalog.json"
         catalog.write_text(json.dumps({
             "tracks": [
                 {"id": "keep", "file": "keep.mp3", "moods": ["舒缓"],
                  "styles": ["诗意纪实"], "approved": True},
+                {"id": "cn", "file": "湖畔.mp3", "moods": ["雅致"],
+                 "styles": ["国风雅韵"], "approved": True},
                 {"id": "draft", "file": "keep.mp3", "moods": ["热烈"],
                  "styles": ["诗意纪实"], "approved": False},
             ]
@@ -96,12 +99,17 @@ class LibraryHttpTests(unittest.TestCase):
         with patch.object(self.app, "settings", isolated):
             status, body = self.request("GET", "/api/music/library")
             self.assertEqual(status, 200, body)
-            self.assertEqual(body["total"], 1)
-            self.assertEqual([t["id"] for t in body["tracks"]], ["keep"])
+            self.assertEqual(body["total"], 2)
+            self.assertEqual([t["id"] for t in body["tracks"]], ["keep", "cn"])
 
             status, payload = self.request("GET", "/music/keep.mp3")
             self.assertEqual(status, 200)
             self.assertEqual(payload, b"ID3fake-audio")
+            # 中文文件名必须能完整返回；Content-Disposition 里未编码的
+            # 非 ASCII 字符曾导致 200 + 0 字节。
+            status, payload = self.request("GET", "/music/" + quote("湖畔.mp3"))
+            self.assertEqual(status, 200)
+            self.assertEqual(payload, b"ID3cn-audio")
             for path in ("/music/missing.mp3", "/music/secret.txt"):
                 with self.subTest(path=path):
                     status, _ = self.request("GET", path)

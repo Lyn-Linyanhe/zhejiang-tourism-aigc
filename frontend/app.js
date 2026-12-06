@@ -2090,21 +2090,34 @@ function musicStyleTag(track, library) {
   return own ? (track.styles || []).join("、") : "未标风格";
 }
 
-function renderMusicList(library, mood) {
+function musicRightsBadge(track) {
+  // 曲库把授权状态直接画在列表里，避免“能选”被误读成“能公开用”。
+  const label = track.rights_label || "授权状态未标注";
+  let kind = "internal";
+  if (/CC0|公共领域|无需署名/i.test(label)) kind = "free";
+  else if (/CC BY|署名/i.test(label)) kind = "attribution";
+  return `<span class="rights-badge ${kind}">${escapeHtml(label)}</span>`;
+}
+
+function renderMusicList(library, mood, style = "", rights = "") {
   const list = $("#music-list");
   if (!list) return;
   const tracks = (library.tracks || []).filter((track) => {
     if (mood && !(track.moods || []).includes(mood)) return false;
+    if (style && !(track.styles || []).includes(style)) return false;
+    if (rights === "usable" && /仅限内部/.test(track.rights_label || "")) return false;
+    if (rights === "internal" && !/仅限内部/.test(track.rights_label || "")) return false;
     return true;
   });
   if (!tracks.length) {
-    list.innerHTML = '<p class="field-note">没有符合筛选条件的曲目，试试放宽情绪。</p>';
+    list.innerHTML = '<p class="field-note">没有符合筛选条件的曲目，试试放宽情绪/风格/授权。</p>';
     return;
   }
   list.innerHTML = tracks.map((track) => `
     <div class="music-row">
       <div class="music-row-main">
         <strong>${escapeHtml(track.name)}</strong>
+        ${musicRightsBadge(track)}
         <span class="music-tags">${(track.moods || []).map((m) => `<em>${escapeHtml(m)}</em>`).join("")}</span>
         <span class="music-tags music-tags-style"><em>${escapeHtml(musicStyleTag(track, library))}</em></span>
       </div>
@@ -2163,13 +2176,19 @@ function updateMusicCountBadges(total) {
 
 // 点「用这首」= 锁定这一首具体曲目（music_track_id），同时把情绪显示对齐。
 // 后端拿到 music_track_id 会精确使用该曲目，不再从同情绪里随机挑。
+function musicPickNote(track) {
+  const name = track?.name || track?.title || track?.id || "";
+  const rights = track?.rights_label ? ` · ${track.rights_label}` : "";
+  return name ? `已选：${name}${rights}` : "";
+}
+
 function setPickedMusic(track, target = "create") {
   if (target === "draft") {
     const hidden = $(".wizard-body [data-input-field='music_track_id']");
     const note = $("#draft-music-track-note");
     const clear = $(".wizard-body [data-clear-music-track]");
     if (hidden) hidden.value = track?.id || "";
-    if (note) note.textContent = track ? `已选：${track.name || track.title || track.id}` : "";
+    if (note) note.textContent = musicPickNote(track);
     if (clear) clear.hidden = !track?.id;
     return;
   }
@@ -2178,7 +2197,7 @@ function setPickedMusic(track, target = "create") {
   const note = $("#music-track-note");
   const clear = $("#clear-music-track");
   if (hidden) hidden.value = track?.id || "";
-  if (note) note.textContent = track ? `已选：${track.name || track.title || track.id}` : "";
+  if (note) note.textContent = musicPickNote(track);
   if (clear) clear.hidden = !track?.id;
 }
 
@@ -2199,7 +2218,7 @@ function pickMusicTrack(trackId) {
   setPickedMusic(track, target);
   if (target === "draft") state.wizardDirty = true;
   closeMusicLibrary({ restoreFocus: true });
-  showToast(`已选定曲目「${track.name || track.title || track.id}」，生成时直接使用这一首。`);
+  showToast(`已选定曲目「${track.name || track.title || track.id}」${track.rights_label ? ` · ${track.rights_label}` : ""}，生成时直接使用这一首。`);
 }
 
 let musicModalOpener = null;
@@ -2228,7 +2247,16 @@ async function openMusicLibrary(target = "create") {
     if (moodSelect && moodSelect.options.length <= 1) {
       (library.moods || []).forEach((m) => moodSelect.add(new Option(m, m)));
     }
-    renderMusicList(library, moodSelect?.value || "");
+    const styleSelect = $("#music-filter-style");
+    if (styleSelect && styleSelect.options.length <= 1) {
+      (library.styles || []).forEach((s) => styleSelect.add(new Option(s, s)));
+    }
+    renderMusicList(
+      library,
+      moodSelect?.value || "",
+      styleSelect?.value || "",
+      $("#music-filter-rights")?.value || "",
+    );
     modal.hidden = false;
     ($("#music-filter-mood") || $("#music-modal-close"))?.focus?.({ preventScroll: true });
   } catch (error) {
@@ -2269,11 +2297,18 @@ function bindMusicLibrary() {
     const preview = event.target.closest("[data-preview-music]");
     if (preview) toggleMusicPreview(preview.dataset.previewMusic);
   });
-  const moodFilter = $("#music-filter-mood");
-  if (moodFilter) moodFilter.addEventListener("change", async () => {
+  const rerenderMusicList = async () => {
     const library = await loadMusicLibrary();
-    renderMusicList(library, moodFilter.value || "");
-  });
+    renderMusicList(
+      library,
+      $("#music-filter-mood")?.value || "",
+      $("#music-filter-style")?.value || "",
+      $("#music-filter-rights")?.value || "",
+    );
+  };
+  for (const selector of ["#music-filter-mood", "#music-filter-style", "#music-filter-rights"]) {
+    $(selector)?.addEventListener("change", rerenderMusicList);
+  }
   // 首次加载就把曲目数填进按钮文案
   loadMusicLibrary().then((library) => {
     updateMusicCountBadges(library.total);

@@ -22,7 +22,7 @@ STYLES = ["诗意纪实", "城市漫游", "国风雅韵", "青春活力", "节�
 MOODS = ["舒缓", "雅致", "轻快", "热烈"]
 
 NO_TRACKS = (
-    "本地缺少曲库音频文件（仓库随附 47 首 / 196MB）。"
+    "本地缺少曲库音频文件（原 47 首 + 新增 CC0/CC BY 曲目）。"
     "catalog.json 里登记了曲目，音频文件可能被本地清理。"
 )
 
@@ -72,6 +72,10 @@ class MusicLibraryEndpointTests(unittest.TestCase):
         self.assertEqual(sorted(library["styles"]), sorted(STYLES))
         for track in library["tracks"]:
             self.assertTrue((MUSIC_DIR / track["file"]).is_file())
+            self.assertTrue(track.get("rights_label"), f"{track['id']} 缺少授权标注")
+        labels = {track["rights_label"] for track in library["tracks"]}
+        self.assertIn("CC BY 4.0 · 需署名 · 可商用", labels)
+        self.assertIn("无授权凭证 · 仅限内部", labels)
 
     def test_library_skips_unapproved_and_missing_files(self):
         with tempfile.TemporaryDirectory() as directory:
