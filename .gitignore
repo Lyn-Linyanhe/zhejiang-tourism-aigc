@@ -150,3 +150,6 @@ runtime/_resolve_conflicts.py
 
 
 runtime/_run_with_env.py
+
+# 地图边界原始下载缓存（派生结果见 runtime/_kb_geo.json）
+runtime/_geo/
