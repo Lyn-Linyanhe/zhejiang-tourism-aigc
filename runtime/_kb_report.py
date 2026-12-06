@@ -275,20 +275,30 @@ def main():
                 "rec": len(records),
             })
 
+    # 图片索引按实体名记录，但页面按实体 id 查图；这里把 name/city 映射回 id，
+    # 优先用索引里的 entity_id（XHS 参考图那批为空）。
+    by_name, by_city_name = {}, {}
+    for e in entities:
+        by_name.setdefault(e["name"], e["id"])
+        by_city_name[(e["city"], e["name"])] = e["id"]
     imgs = {}
     if IMG_INDEX.exists():
         for r in json.loads(IMG_INDEX.read_text(encoding="utf-8")):
             f = r.get("file") or ""
             if not f:
                 continue
-            imgs.setdefault(r.get("entity"), []).append({
+            eid = r.get("entity_id") or by_city_name.get((r.get("city"), r.get("entity"))) \
+                or by_name.get(r.get("entity"))
+            if not eid:
+                continue
+            imgs.setdefault(eid, []).append({
                 "file": "../" + f.replace("\\", "/"),
                 "w": r.get("width"), "h": r.get("height"),
                 "license": r.get("license") or "",
                 "review": bool(r.get("license_review")),
             })
     for e in entities:
-        e["images"] = len(imgs.get(e["name"], []))
+        e["images"] = len(imgs.get(e["id"], []))
 
     payload = (TEMPLATE
                .replace("__DATA__", json.dumps(entities, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
