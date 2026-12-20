@@ -6,13 +6,16 @@ asset_source=ai → 文生图首帧 → 图生视频 → 逐镜 edge-tts 配音 
 单镜实测约 112 秒（t2i 67s + i2v 44s），四镜串行约 8 分钟，所以预算给到 45 分钟。
 """
 import json
+import os
 import sys
 import time
 import urllib.error
 import urllib.request
 from pathlib import Path
 
-BASE = "http://127.0.0.1:8787"
+# 打的是后端应用的 /api/* 接口，不是聚合网关的 /v1，端口要跟
+# backend/app/config.py 的 APP_PORT 一致（默认 8790）。APP_BASE 可覆盖。
+BASE = os.environ.get("APP_BASE", "http://127.0.0.1:8790")
 ROOT = Path(__file__).resolve().parent
 
 BODY = {

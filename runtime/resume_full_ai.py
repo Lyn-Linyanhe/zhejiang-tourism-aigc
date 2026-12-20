@@ -6,13 +6,15 @@ existing_assets / first_frame_path 复用逻辑会直接捡起来，省掉 3 次
 好让 accept_full_ai.py 直接验收。
 """
 import json
+import os
 import sys
 import time
 import urllib.error
 import urllib.request
 from pathlib import Path
 
-BASE = "http://127.0.0.1:8787"
+# 同 run_full_ai.py：打的是后端 /api/*，端口跟 APP_PORT 一致（默认 8790）。
+BASE = os.environ.get("APP_BASE", "http://127.0.0.1:8790")
 ROOT = Path(__file__).resolve().parent
 
 
